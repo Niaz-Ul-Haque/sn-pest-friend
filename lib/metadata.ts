@@ -1,0 +1,30 @@
+import type { Metadata } from 'next';
+import type { Language, PageMeta } from '@/content/types';
+import type { PageRef } from '@/content/slugs';
+import { BUSINESS_NAME } from '@/constants/contact';
+import { LOCALES, SITE_URL, otherLanguage, urlTo } from './routes';
+
+export function languageAlternates(page: PageRef) {
+  return { [LOCALES.fr]: urlTo('fr', page), [LOCALES.en]: urlTo('en', page), 'x-default': urlTo('fr', page) };
+}
+
+export function buildMetadata(language: Language, page: PageRef, { title, description }: PageMeta, type: 'website' | 'article' = 'website'): Metadata {
+  const url = urlTo(language, page);
+  return {
+    metadataBase: new URL(SITE_URL),
+    title,
+    description,
+    alternates: { canonical: url, languages: languageAlternates(page) },
+    openGraph: {
+      type,
+      url,
+      title,
+      description,
+      siteName: BUSINESS_NAME,
+      locale: LOCALES[language].replace('-', '_'),
+      alternateLocale: LOCALES[otherLanguage(language)].replace('-', '_'),
+      images: [{ url: `/images/og-${language}.jpg`, width: 1200, height: 630, alt: BUSINESS_NAME }],
+    },
+    twitter: { card: 'summary_large_image' },
+  };
+}
