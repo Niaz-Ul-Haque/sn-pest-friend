@@ -1,0 +1,158 @@
+import type { Frequency, PackageId, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
+import type { Localized, PageMeta } from '../types';
+
+export interface QuoteText extends PageMeta {
+  heading: string;
+  summary: string;
+  propertyTitle: string;
+  properties: Record<PropertyType, string>;
+  pestsTitle: string;
+  pestsHint: string;
+  severityLabel: string;
+  severities: Record<Severity, string>;
+  tips: Partial<Record<ServiceId, string>>;
+  optionsTitle: string;
+  packagesTitle: string;
+  packagesHint: string;
+  packages: Record<PackageId, string>;
+  frequencyTitle: string;
+  frequencies: Record<Frequency, string>;
+  protectionTitle: string;
+  protectionHint: string;
+  protections: Record<ProtectionPlan, string>;
+  promoLabel: string;
+  promoApply: string;
+  promoValid: string;
+  promoInvalid: string;
+  estimateTitle: string;
+  emptyEstimate: string;
+  severeDiscount: string;
+  promoDiscount: string;
+  total: string;
+  disclaimer: string;
+  sendWhatsapp: string;
+  sendEmail: string;
+  copy: string;
+  copied: string;
+  copyFailed: string;
+  messageIntro: string;
+}
+
+export const QUOTE: Localized<QuoteText> = {
+  fr: {
+    title: 'Soumission exterminateur Montréal : prix en ligne',
+    description: "Choisissez votre logement et le parasite, et voyez une estimation tout de suite, taxes incluses. Aucune adresse à donner. Envoyez-la ensuite par WhatsApp.",
+    heading: 'Estimez votre prix en ligne',
+    summary: "Choisissez votre logement et ce que vous avez vu. Le prix s'affiche tout de suite, taxes incluses. On le confirme après l'inspection.",
+    propertyTitle: 'Votre logement',
+    properties: {
+      apartment: 'Appartement ou condo',
+      townhouse: 'Maison de ville',
+      'detached-small': 'Petite maison',
+      'detached-large': 'Grande maison',
+      commercial: 'Commerce',
+    },
+    pestsTitle: "Ce que vous avez vu",
+    pestsHint: 'Vous pouvez choisir plus d\'un parasite.',
+    severityLabel: 'Combien en voyez-vous?',
+    severities: { low: 'Un ou deux', medium: 'Plusieurs', high: 'Tous les jours, partout', 'no-idea': 'Je ne sais pas' },
+    tips: {
+      mice: "Mettez la nourriture dans des contenants rigides en attendant notre visite.",
+      rats: "Notez l'endroit où vous l'avez vu. Un rat au sous-sol peut venir de l'égout.",
+      ants: "N'arrosez pas la piste avant notre visite. On la suit jusqu'au nid.",
+      cockroaches: "N'utilisez pas d'aérosol. Il les disperse et nuit au gel-appât.",
+      wasps: "Laissez le trou d'entrée ouvert et tenez les enfants loin du nid.",
+      'bed-bugs': "Ne déplacez pas le matelas dans une autre pièce. Si un deuxième traitement est nécessaire, il coûte 75 $.",
+      fleas: "Faites traiter votre animal par le vétérinaire le même jour que le logement.",
+      silverfish: "Ils aiment l'humidité. Un déshumidificateur au sous-sol aide beaucoup.",
+      'carpenter-ants': 'Cherchez de la fine sciure près des fenêtres et des poutres.',
+    },
+    optionsTitle: 'Forfaits, service régulier et code promo',
+    packagesTitle: 'Forfaits',
+    packagesHint: 'Un forfait coûte moins cher que les mêmes traitements pris séparément.',
+    packages: {
+      'rodent-family': 'Souris et rats',
+      'crawling-defense': 'Fourmis, araignées et coquerelles',
+      'general-guard': 'Fourmis, araignées et souris',
+    },
+    frequencyTitle: 'Fréquence',
+    frequencies: { 'one-time': 'Une seule fois', seasonal: 'Chaque saison (20 % de rabais)', monthly: 'Chaque mois (30 % de rabais)' },
+    protectionTitle: 'Plan de protection',
+    protectionHint: 'Offert avec un service régulier.',
+    protections: { none: 'Aucun', '4-month': '4 mois', '6-month': '6 mois', '1-year': '1 an' },
+    promoLabel: 'Code promo',
+    promoApply: 'Appliquer',
+    promoValid: 'Code appliqué.',
+    promoInvalid: "Ce code n'est pas valide.",
+    estimateTitle: 'Votre estimation',
+    emptyEstimate: 'Choisissez au moins un parasite pour voir un prix.',
+    severeDiscount: 'Rabais pour plusieurs infestations graves',
+    promoDiscount: 'Code promo',
+    total: 'Total, taxes incluses',
+    disclaimer: "Estimation en dollars canadiens. La TPS et la TVQ sont comprises. Le prix final est confirmé après l'inspection.",
+    sendWhatsapp: 'Envoyer par WhatsApp',
+    sendEmail: 'Envoyer par courriel',
+    copy: "Copier l'estimation",
+    copied: 'Estimation copiée.',
+    copyFailed: "La copie n'a pas fonctionné. Sélectionnez le texte à la main.",
+    messageIntro: "Bonjour, j'aimerais confirmer cette estimation :",
+  },
+  en: {
+    title: 'Pest Control Quote Montreal: See Your Price Online',
+    description: 'Pick your type of home and the pest to see an estimate right away, taxes included. No address needed. Then send it to us on WhatsApp or by email.',
+    heading: 'Get your price online',
+    summary: 'Pick your type of home and what you saw. The price shows up right away, taxes included. We confirm it after the inspection.',
+    propertyTitle: 'Your home',
+    properties: {
+      apartment: 'Apartment or condo',
+      townhouse: 'Townhouse',
+      'detached-small': 'Small house',
+      'detached-large': 'Large house',
+      commercial: 'Business',
+    },
+    pestsTitle: 'What you saw',
+    pestsHint: 'You can pick more than one pest.',
+    severityLabel: 'How many do you see?',
+    severities: { low: 'One or two', medium: 'Several', high: 'Every day, everywhere', 'no-idea': 'Not sure' },
+    tips: {
+      mice: 'Move food into hard containers until we get there.',
+      rats: 'Note where you saw it. A rat in the basement may be coming from the sewer.',
+      ants: 'Leave the trail alone until we visit. We follow it back to the nest.',
+      cockroaches: 'Do not use a spray. It scatters them and works against the gel bait.',
+      wasps: 'Leave the entry hole open and keep children away from the nest.',
+      'bed-bugs': 'Do not move the mattress to another room. If a second treatment is needed, it costs $75.',
+      fleas: 'Have your vet treat your pet on the same day we treat the home.',
+      silverfish: 'They like damp rooms. A dehumidifier in the basement helps a lot.',
+      'carpenter-ants': 'Look for fine sawdust near windows and beams.',
+    },
+    optionsTitle: 'Packages, regular service and promo code',
+    packagesTitle: 'Packages',
+    packagesHint: 'A package costs less than the same treatments booked one by one.',
+    packages: {
+      'rodent-family': 'Mice and rats',
+      'crawling-defense': 'Ants, spiders and cockroaches',
+      'general-guard': 'Ants, spiders and mice',
+    },
+    frequencyTitle: 'How often',
+    frequencies: { 'one-time': 'One time', seasonal: 'Every season (20% off)', monthly: 'Every month (30% off)' },
+    protectionTitle: 'Protection plan',
+    protectionHint: 'Available with regular service.',
+    protections: { none: 'None', '4-month': '4 months', '6-month': '6 months', '1-year': '1 year' },
+    promoLabel: 'Promo code',
+    promoApply: 'Apply',
+    promoValid: 'Code applied.',
+    promoInvalid: 'This code is not valid.',
+    estimateTitle: 'Your estimate',
+    emptyEstimate: 'Pick at least one pest to see a price.',
+    severeDiscount: 'Discount for several heavy infestations',
+    promoDiscount: 'Promo code',
+    total: 'Total, taxes included',
+    disclaimer: 'Estimate in Canadian dollars. GST and QST are included. The final price is confirmed after the inspection.',
+    sendWhatsapp: 'Send on WhatsApp',
+    sendEmail: 'Send by email',
+    copy: 'Copy the estimate',
+    copied: 'Estimate copied.',
+    copyFailed: 'Copying did not work. Select the text by hand.',
+    messageIntro: 'Hi, I would like to confirm this estimate:',
+  },
+};
