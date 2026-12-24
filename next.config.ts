@@ -1,22 +1,10 @@
-import type { NextConfig } from 'next'
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  // Enable static exports for deployment
   output: 'export',
-  
-  // Trailing slashes for compatibility with original URLs
   trailingSlash: true,
-  
-  // Image optimization configuration
-  images: {
-    unoptimized: true, // For static export
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'images.unsplash.com',
-      },
-    ],
-  },
-}
+  images: { unoptimized: true },
+  experimental: { globalNotFound: true, inlineCss: true },
+};
 
-export default nextConfig
+export default nextConfig;
