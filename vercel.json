@@ -1,5 +1,132 @@
 {
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/pests",
+      "destination": "/parasites/",
+      "permanent": true
+    },
+    {
+      "source": "/quote-calculator",
+      "destination": "/soumission/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/politique-de-confidentialite/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/conditions-utilisation/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/ants",
+      "destination": "/parasites/fourmis/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/bed-bugs",
+      "destination": "/parasites/punaises-de-lit/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/boxelder-bugs",
+      "destination": "/parasites/punaises-de-l-erable/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/carpet-beetles",
+      "destination": "/parasites/anthrenes/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/centipedes",
+      "destination": "/parasites/scutigeres/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/cockroaches",
+      "destination": "/parasites/coquerelles/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/drain-flies",
+      "destination": "/parasites/mouches-de-drain/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/earwigs",
+      "destination": "/parasites/perce-oreilles/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/fleas",
+      "destination": "/parasites/puces/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/fruit-flies",
+      "destination": "/parasites/mouches-a-fruits/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/hornets",
+      "destination": "/parasites/frelons/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/house-flies",
+      "destination": "/parasites/mouches-domestiques/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/mice",
+      "destination": "/parasites/souris/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/mosquitoes",
+      "destination": "/parasites/moustiques/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/moths",
+      "destination": "/parasites/mites-de-vetements/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/rats",
+      "destination": "/parasites/rats/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/silverfish",
+      "destination": "/parasites/poissons-d-argent/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/spiders",
+      "destination": "/parasites/araignees/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/termites",
+      "destination": "/parasites/termites/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/ticks",
+      "destination": "/parasites/tiques/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/wasps",
+      "destination": "/parasites/guepes/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -11,10 +138,6 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
-        },
-        {
-          "key": "X-XSS-Protection",
-          "value": "1; mode=block"
         },
         {
           "key": "Referrer-Policy",
