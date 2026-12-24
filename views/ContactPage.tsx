@@ -1,0 +1,23 @@
+import ContactDetails from '@/components/ContactDetails';
+import { PageHero, TextSection } from '@/components/PageParts';
+import PageShell from '@/components/PageShell';
+import { CONTACT } from '@/content/pages/company';
+import type { Language } from '@/content/types';
+import { UI } from '@/content/ui';
+import { buildMetadata } from '@/lib/metadata';
+
+export function contactPage(language: Language) {
+  const text = CONTACT[language];
+  return {
+    metadata: buildMetadata(language, 'contact', text),
+    Page: () => (
+      <PageShell language={language} page="contact" crumbs={[{ label: UI[language].contact, page: 'contact' }]}>
+        <PageHero language={language} heading={text.heading} summary={text.summary} />
+        <div className="container narrow">
+          <ContactDetails language={language} />
+          <TextSection language={language} section={{ heading: text.photoTitle, blocks: [{ steps: text.photoSteps }] }} />
+        </div>
+      </PageShell>
+    ),
+  };
+}
