@@ -1,22 +1,29 @@
-// Centralized contact information - Single source of truth (DRY)
+export const BUSINESS_NAME = 'SN Pest Control';
 export const PHONE_NUMBER = '(514) 582-4400';
-export const PHONE_LINK = 'tel:+15145824400';
+export const PHONE_E164 = '+15145824400';
+export const PHONE_LINK = `tel:${PHONE_E164}`;
+export const WHATSAPP_LINK = 'https://wa.me/15145824400';
 export const EMAIL = 'snpest20@gmail.com';
-export const EMAIL_LINK = 'mailto:snpest20@gmail.com';
+export const EMAIL_LINK = `mailto:${EMAIL}`;
+export const FOUNDING_YEAR = '2020';
+export const SERVICE_RADIUS_KM = 50;
 
 export const ADDRESS = {
-  street: '2311 RUE LISE',
-  city: { en: 'Montreal, QC', fr: 'Montréal, QC' },
+  street: '2311 rue Lise',
+  city: 'Montréal',
+  province: 'QC',
   postalCode: 'H8N 1M7',
-  country: 'Canada',
-} as const;
+  latitude: 45.4355217,
+  longitude: -73.6329701,
+};
 
-export const SERVICE_RADIUS_KM = 50;
-export const RESPONSE_TIME_HOURS = '2-4';
+export const OPENING_HOURS = {
+  weekdays: { opens: '08:00', closes: '18:00' },
+  weekend: { opens: '08:00', closes: '19:00' },
+};
 
-export const BUSINESS_HOURS = {
-  weekdays: { en: 'Monday – Friday:', fr: 'Lundi – Vendredi:' },
-  weekdayHours: { en: '8:00 AM – 6:00 PM', fr: '8h00 – 18h00' },
-  weekend: { en: 'Saturday – Sunday:', fr: 'Samedi – Dimanche:' },
-  weekendHours: { en: '8:00 AM – 7:00 PM', fr: '8h00 – 19h00' },
-} as const;
+export const GOOGLE_PROFILE = {
+  url: 'https://www.google.com/maps?cid=7704953807366703522',
+  rating: 5,
+  reviewCount: 30,
+};
