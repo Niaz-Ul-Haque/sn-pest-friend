@@ -1,0 +1,63 @@
+import type { AreaKey, PestKey } from './slugs';
+import type { Localized } from './types';
+
+export const PEST_NAMES: Record<PestKey, Localized> = {
+  'bed-bugs': { fr: 'Punaises de lit', en: 'Bed bugs' },
+  rats: { fr: 'Rats', en: 'Rats' },
+  mice: { fr: 'Souris', en: 'Mice' },
+  cockroaches: { fr: 'Coquerelles', en: 'Cockroaches' },
+  ants: { fr: 'Fourmis', en: 'Ants' },
+  'carpenter-ants': { fr: 'Fourmis charpentières', en: 'Carpenter ants' },
+  wasps: { fr: 'Guêpes', en: 'Wasps' },
+  hornets: { fr: 'Frelons', en: 'Hornets' },
+  spiders: { fr: 'Araignées', en: 'Spiders' },
+  fleas: { fr: 'Puces', en: 'Fleas' },
+  ticks: { fr: 'Tiques', en: 'Ticks' },
+  mosquitoes: { fr: 'Moustiques', en: 'Mosquitoes' },
+  silverfish: { fr: "Poissons d'argent", en: 'Silverfish' },
+  centipedes: { fr: 'Scutigères', en: 'House centipedes' },
+  earwigs: { fr: 'Perce-oreilles', en: 'Earwigs' },
+  woodlice: { fr: 'Cloportes', en: 'Woodlice' },
+  booklice: { fr: 'Psoques', en: 'Booklice' },
+  'carpet-beetles': { fr: 'Anthrènes', en: 'Carpet beetles' },
+  'pantry-moths': { fr: 'Mites alimentaires', en: 'Pantry moths' },
+  'clothes-moths': { fr: 'Mites de vêtements', en: 'Clothes moths' },
+  'fruit-flies': { fr: 'Mouches à fruits', en: 'Fruit flies' },
+  'drain-flies': { fr: 'Mouches de drain', en: 'Drain flies' },
+  'house-flies': { fr: 'Mouches domestiques', en: 'House flies' },
+  'boxelder-bugs': { fr: "Punaises de l'érable", en: 'Boxelder bugs' },
+  termites: { fr: 'Termites', en: 'Termites' },
+};
+
+export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
+  { title: { fr: 'Rongeurs', en: 'Rodents' }, pests: ['rats', 'mice'] },
+  { title: { fr: 'Insectes qui piquent', en: 'Biting insects' }, pests: ['bed-bugs', 'fleas', 'ticks', 'mosquitoes'] },
+  {
+    title: { fr: 'Dans la cuisine', en: 'In the kitchen' },
+    pests: ['cockroaches', 'ants', 'pantry-moths', 'fruit-flies', 'drain-flies', 'house-flies'],
+  },
+  {
+    title: { fr: 'Sous-sol et salle de bain', en: 'Basement and bathroom' },
+    pests: ['silverfish', 'centipedes', 'spiders', 'earwigs', 'woodlice', 'booklice'],
+  },
+  {
+    title: { fr: 'Bois et tissus', en: 'Wood and fabric' },
+    pests: ['carpenter-ants', 'termites', 'carpet-beetles', 'clothes-moths'],
+  },
+  { title: { fr: 'Nids et façades', en: 'Nests and outside walls' }, pests: ['wasps', 'hornets', 'boxelder-bugs'] },
+];
+
+export const AREA_NAMES: Record<AreaKey, Localized> = {
+  lasalle: { fr: 'LaSalle', en: 'LaSalle' },
+  verdun: { fr: 'Verdun', en: 'Verdun' },
+  lachine: { fr: 'Lachine', en: 'Lachine' },
+  downtown: { fr: 'Ville-Marie et centre-ville', en: 'Downtown Montreal' },
+  plateau: { fr: 'Plateau-Mont-Royal', en: 'Plateau-Mont-Royal' },
+  rosemont: { fr: 'Rosemont et La Petite-Patrie', en: "Rosemont and La Petite-Patrie" },
+  'cdn-ndg': { fr: 'Côte-des-Neiges et NDG', en: 'Côte-des-Neiges and NDG' },
+  'saint-laurent': { fr: 'Saint-Laurent', en: 'Saint-Laurent' },
+  'montreal-nord': { fr: 'Montréal-Nord', en: 'Montréal-Nord' },
+  'west-island': { fr: "Ouest-de-l'Île", en: 'West Island' },
+  laval: { fr: 'Laval', en: 'Laval' },
+  'south-shore': { fr: 'Longueuil et Rive-Sud', en: 'Longueuil and South Shore' },
+};

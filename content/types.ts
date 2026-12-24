@@ -1,0 +1,109 @@
+import type { AreaKey, PageRef, PestKey } from './slugs';
+
+export type Language = 'fr' | 'en';
+export type Localized<T = string> = Record<Language, T>;
+
+/** Strings may contain links: [label](pest/rats), [label](guide/bed-bug-bites), [label](prices) or [label](https://...). */
+export type RichString = string;
+
+export type Block =
+  | RichString
+  | { list: RichString[] }
+  | { steps: RichString[] }
+  | { table: { caption: string; head: string[]; rows: RichString[][] } };
+
+export interface Section {
+  heading: string;
+  blocks: Block[];
+}
+
+export interface Card {
+  title: string;
+  text: RichString;
+}
+
+export interface Fact {
+  label: string;
+  value: string;
+}
+
+export interface Faq {
+  question: string;
+  answer: RichString;
+}
+
+export interface Source {
+  label: string;
+  url: string;
+}
+
+export interface PageMeta {
+  title: string;
+  description: string;
+}
+
+export interface PageText extends PageMeta {
+  heading: string;
+  summary: RichString;
+  sections: Section[];
+  faqs: Faq[];
+}
+
+export interface Photo {
+  src: string;
+  width: number;
+  height: number;
+  credit?: { author: string; license: string; url: string };
+}
+
+export interface PestText extends PageMeta {
+  heading: string;
+  summary: RichString;
+  imageAlt: string;
+  imageCaption: string;
+  facts: Fact[];
+  signs: Card[];
+  actNow: RichString[];
+  treatment: Block[];
+  identification: Block[];
+  lifecycle: Card[];
+  hidingPlaces: RichString[];
+  health: Block[];
+  prevention: Card[];
+  extraSections: Section[];
+  faqs: Faq[];
+}
+
+export interface Pest {
+  updated: string;
+  related: PageRef[];
+  sources: Source[];
+  text: Localized<PestText>;
+}
+
+export interface AreaText extends PageText {
+  facts: Fact[];
+}
+
+export interface Area {
+  updated: string;
+  pests: PestKey[];
+  nearby: AreaKey[];
+  sources: Source[];
+  text: Localized<AreaText>;
+}
+
+export interface GuideText extends PageText {
+  cardText: string;
+}
+
+export interface Guide {
+  published: string;
+  updated: string;
+  photo: PestKey;
+  imageAlt: Localized;
+  related: PageRef[];
+  sources: Source[];
+  text: Localized<GuideText>;
+}
+
