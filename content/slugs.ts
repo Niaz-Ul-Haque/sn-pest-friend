@@ -183,6 +183,7 @@ export const GUIDE_SLUGS = {
   'scabies-or-bed-bugs': { fr: 'gale-ou-punaises-de-lit', en: 'scabies-or-bed-bugs' },
   'bites-on-dark-skin': { fr: 'piqures-d-insectes-sur-peau-foncee', en: 'bug-bites-on-dark-skin' },
   'cockroach-allergies': { fr: 'coquerelles-allergies-et-asthme', en: 'cockroach-allergies-and-asthma' },
+  'bugs-in-basement': { fr: 'bibittes-au-sous-sol', en: 'bugs-in-basement' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {

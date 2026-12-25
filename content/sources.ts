@@ -1169,4 +1169,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Université d'État de l'Utah, punaise occidentale des cônes (en anglais)", url: 'https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/western-conifer-seed-bug' },
     en: { label: 'Utah State University, western conifer seed bug', url: 'https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/western-conifer-seed-bug' },
   },
+  {
+    fr: { label: 'Université Penn State, la coquerelle orientale (en anglais)', url: 'https://extension.psu.edu/oriental-cockroaches' },
+    en: { label: 'Penn State Extension, Oriental cockroaches', url: 'https://extension.psu.edu/oriental-cockroaches' },
+  },
+  {
+    fr: { label: 'Université du Kentucky, mille-pattes et scolopendres (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef645' },
+    en: { label: 'University of Kentucky, millipedes and centipedes', url: 'https://entomology.mgcafe.uky.edu/ef645' },
+  },
+  {
+    fr: { label: "Université Cornell, les insectes attirés par l'humidité (en anglais)", url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/moisture-pests' },
+    en: { label: 'Cornell University, moisture pests', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/moisture-pests' },
+  },
 ];

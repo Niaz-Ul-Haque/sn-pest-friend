@@ -90,6 +90,7 @@ import bedBugsOlderParent from './bed-bugs-older-parent';
 import scabiesOrBedBugs from './scabies-or-bed-bugs';
 import bitesOnDarkSkin from './bites-on-dark-skin';
 import cockroachAllergies from './cockroach-allergies';
+import bugsInBasement from './bugs-in-basement';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -182,6 +183,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'scabies-or-bed-bugs': scabiesOrBedBugs,
   'bites-on-dark-skin': bitesOnDarkSkin,
   'cockroach-allergies': cockroachAllergies,
+  'bugs-in-basement': bugsInBasement,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));
