@@ -41,8 +41,8 @@ export const PRICES_PAGE: Localized<PageText> = {
       {
         heading: "Pourquoi cette page n'a pas de liste de prix",
         blocks: [
-          "Deux logements avec des souris peuvent demander un travail très différent. Dans l'un, elles entrent par un seul trou sous l'évier. Dans l'autre, elles passent par la fondation et le mur du voisin, et il faut plusieurs visites. Un montant affiché ici vous donnerait une fausse idée du vôtre.",
-          "Notre [calculateur](quote) donne une estimation à partir de vos réponses. C'est un point de départ. Le vrai prix peut être plus bas ou plus haut, parce qu'il dépend entièrement du travail à faire.",
+          "Deux logements avec des souris peuvent demander un travail très différent. Dans l'un, elles entrent par un seul trou sous l'évier. Dans l'autre, elles passent par la fondation et par le mur mitoyen, et il faut plusieurs visites. Un montant affiché ici vous donnerait une fausse idée de votre prix.",
+          "Notre [calculateur](quote) donne une estimation à partir de vos réponses. Le vrai prix peut être plus bas ou plus haut, parce qu'il dépend entièrement du travail à faire.",
         ],
       },
       {
@@ -53,7 +53,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         ],
       },
       {
-        heading: 'Ce qui le fait monter ou descendre partout',
+        heading: 'Ce qui change le prix, peu importe le parasite',
         blocks: [
           {
             list: [
@@ -99,7 +99,7 @@ export const PRICES_PAGE: Localized<PageText> = {
       },
       {
         question: 'Le montant du calculateur est-il le prix final?',
-        answer: "C'est une estimation basée sur vos réponses. On confirme le prix après avoir vu le logement, et le traitement commence seulement si vous l'acceptez.",
+        answer: "Non, c'est une estimation basée sur vos réponses. On confirme le prix après avoir vu le logement, et le traitement commence seulement si vous l'acceptez.",
       },
       {
         question: 'Pouvez-vous me donner un prix au téléphone?',
@@ -124,8 +124,8 @@ export const PRICES_PAGE: Localized<PageText> = {
       {
         heading: 'Why this page has no price list',
         blocks: [
-          'Two homes with mice can need very different work. In one, they come in through a single hole under the sink. In the other, they use the foundation and the wall shared with a neighbour, and it takes several visits. An amount posted here would give you the wrong idea about yours.',
-          'Our [calculator](quote) gives an estimate from your answers. It is a starting point. The real price can be lower or higher, because it depends entirely on the work needed.',
+          'Two homes with mice can need very different work. In one, they come in through a single hole under the sink. In the other, they use the foundation and the wall shared with a neighbour, and it takes several visits. An amount posted here would give you the wrong idea about your price.',
+          'Our [calculator](quote) gives an estimate from your answers. The real price can be lower or higher, because it depends entirely on the work needed.',
         ],
       },
       {
@@ -136,7 +136,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         ],
       },
       {
-        heading: 'What moves it up or down everywhere',
+        heading: 'What changes the price for any pest',
         blocks: [
           {
             list: [
@@ -182,7 +182,7 @@ export const PRICES_PAGE: Localized<PageText> = {
       },
       {
         question: 'Is the calculator amount the final price?',
-        answer: 'It is an estimate based on your answers. We confirm the price after seeing the home, and treatment starts only if you accept it.',
+        answer: 'No, it is an estimate based on your answers. We confirm the price after seeing the home, and treatment starts only if you accept it.',
       },
       {
         question: 'Can you give me a price over the phone?',

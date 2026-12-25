@@ -46,7 +46,7 @@ export const COMMERCIAL: Localized<PageText> = {
       },
       {
         question: "Combien coûte un contrat d'entretien?",
-        answer: "Il est à déterminer selon le travail à faire : la taille du local, les parasites et la fréquence des visites. On inspecte d'abord, sans frais, puis on vous donne le prix par visite.",
+        answer: "Le prix est à déterminer selon le travail à faire : la taille du local, les parasites et la fréquence des visites. On inspecte d'abord, sans frais, puis on vous donne le prix par visite.",
       },
     ],
   },
@@ -95,7 +95,7 @@ export const COMMERCIAL: Localized<PageText> = {
       },
       {
         question: 'How much does a maintenance contract cost?',
-        answer: 'It is to be determined by the work needed: the size of the space, the pests and how often we visit. We inspect first, at no charge, then give you the price per visit.',
+        answer: 'The price is to be determined by the work needed: the size of the space, the pests and how often we visit. We inspect first, at no charge, then give you the price per visit.',
       },
     ],
   },
