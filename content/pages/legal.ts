@@ -54,7 +54,8 @@ export const PRIVACY: LegalPage = {
           blocks: [
             "Le site n'a pas de formulaire de contact, de compte client ni de paiement en ligne.",
             "Le serveur de [Vercel](https://vercel.com/legal/privacy-notice), qui héberge le site, peut enregistrer votre adresse IP, la ville et le pays qui y correspondent, votre type de navigateur, votre système d'exploitation, les pages vues et le moment de la visite.",
-            "Le calculateur de prix fonctionne dans votre navigateur. Il garde vos choix jusqu'à ce que vous fermiez l'onglet. Ils ne nous sont pas envoyés, sauf si vous nous transmettez l'estimation par WhatsApp ou par courriel.",
+            "Le calculateur de prix fonctionne dans votre navigateur. Il garde vos choix et ce que vous y écrivez jusqu'à ce que vous fermiez l'onglet. Ils ne nous sont pas envoyés, sauf si vous nous transmettez l'estimation par WhatsApp ou par courriel.",
+            "Certains guides ont une liste à cocher. Votre navigateur garde les cases cochées sur votre appareil jusqu'à ce que vous les décochiez ou que vous effaciez les données du site. Elles ne nous sont pas envoyées.",
             "Le site ne dépose pas de témoins (cookies). Il n'a ni outil de statistiques ni publicité.",
             "Si vous nous écrivez sur WhatsApp ou si vous ouvrez notre fiche Google, les politiques de [WhatsApp](https://www.whatsapp.com/legal/privacy-policy?lang=fr) et de [Google](https://policies.google.com/privacy?hl=fr-CA) s'appliquent aussi.",
           ],
@@ -199,7 +200,8 @@ export const PRIVACY: LegalPage = {
           blocks: [
             'The site has no contact form, customer account or online payment.',
             'The server of [Vercel](https://vercel.com/legal/privacy-notice), which hosts the site, may record your IP address, the city and country it points to, your browser type, operating system, the pages you view and the time of your visit.',
-            'The price calculator runs in your browser. It keeps your choices until you close the tab. They are not sent to us unless you send us the estimate by WhatsApp or email.',
+            'The price calculator runs in your browser. It keeps your choices and what you type until you close the tab. They are not sent to us unless you send us the estimate by WhatsApp or email.',
+            'Some guides have a tick list. Your browser keeps the ticked boxes on your device until you untick them or clear the site data. They are not sent to us.',
             'The site does not set cookies. It has no analytics tools and no advertising.',
             'If you write to us on WhatsApp or open our Google listing, the policies of [WhatsApp](https://www.whatsapp.com/legal/privacy-policy?lang=en) and [Google](https://policies.google.com/privacy?hl=en-CA) also apply.',
           ],
