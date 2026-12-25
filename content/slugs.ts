@@ -185,6 +185,7 @@ export const GUIDE_SLUGS = {
   'cockroach-allergies': { fr: 'coquerelles-allergies-et-asthme', en: 'cockroach-allergies-and-asthma' },
   'bugs-in-basement': { fr: 'bibittes-au-sous-sol', en: 'bugs-in-basement' },
   'bugs-in-bathroom': { fr: 'bibittes-dans-la-salle-de-bain', en: 'bugs-in-bathroom' },
+  'bugs-in-kitchen': { fr: 'bibittes-dans-la-cuisine', en: 'bugs-in-kitchen' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
