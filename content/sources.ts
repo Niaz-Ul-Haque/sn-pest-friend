@@ -993,4 +993,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Gouvernement du Québec, services de soutien à domicile', url: 'https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/services-soutien-domicile' },
     en: { label: 'Gouvernement du Québec, programs and services for people losing their independence', url: 'https://www.quebec.ca/en/family-and-support-for-individuals/loss-of-independence/loss-of-independence' },
   },
+  {
+    fr: { label: 'DermNet, gale (en anglais)', url: 'https://dermnetnz.org/topics/scabies' },
+    en: { label: 'DermNet, scabies', url: 'https://dermnetnz.org/topics/scabies' },
+  },
+  {
+    fr: { label: 'Ministère de la Santé et des Services sociaux du Québec, gale (décembre 2026, PDF)', url: 'https://publications.msss.gouv.qc.ca/msss/fichiers/guide-garderie/chap7-gale_2026-12.pdf' },
+    en: { label: 'Quebec health ministry, scabies (December 2026, PDF in French)', url: 'https://publications.msss.gouv.qc.ca/msss/fichiers/guide-garderie/chap7-gale_2026-12.pdf' },
+  },
+  {
+    fr: { label: 'CHU Sainte-Justine, la gale (PDF)', url: 'https://www.chusj.org/getmedia/08471b5c-5d66-48d1-864c-b82f0f7a507e/depliant_F-4703_la-gale_FR.pdf.aspx?ext=.pdf' },
+    en: { label: 'CHU Sainte-Justine, scabies (PDF)', url: 'https://www.chusj.org/getmedia/571018eb-4e85-4301-adae-b4d59b790af6/depliant-F-4703_Scabies_Mai-2022_web.pdf.aspx?ext=.pdf' },
+  },
+  {
+    fr: { label: 'Société canadienne de pédiatrie, la gale', url: 'https://soinsdenosenfants.cps.ca/handouts/health-conditions-and-treatments/scabies' },
+    en: { label: 'Canadian Paediatric Society, scabies', url: 'https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/scabies' },
+  },
 ];
