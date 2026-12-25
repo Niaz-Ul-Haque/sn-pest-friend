@@ -24,7 +24,7 @@ const getRidOfRats: Guide = {
         {
           heading: "Avant d'acheter des trappes",
           blocks: [
-            "Mesurez une crotte. Celle d'un rat fait de 19 à 25 mm, celle d'une souris de 3 à 6 mm ([comparez-les ici](guide/mouse-or-rat-droppings)). Ça change ce que vous achetez : une trappe à souris ne frappe pas assez fort pour tuer un rat.",
+            "Mesurez une crotte. Celle d'un rat fait de 13 à 20 mm, celle d'une souris de 3 à 6 mm ([comparez-les ici](guide/mouse-or-rat-droppings)). Ça change ce que vous achetez : une trappe à souris ne frappe pas assez fort pour tuer un rat.",
             "Si vous louez, écrivez d'abord au propriétaire. La Ville de Montréal demande aux locataires de ne pas régler eux-mêmes un problème de vermine, et c'est au propriétaire de faire venir un exterminateur. Notre guide pour [signaler des rats](guide/report-rats) contient un avis à copier. Les étapes ci-dessous s'adressent surtout à ceux qui possèdent leur maison.",
           ],
         },
@@ -139,7 +139,7 @@ const getRidOfRats: Guide = {
         {
           heading: 'Before you buy traps',
           blocks: [
-            'Measure a dropping. A rat leaves one 19 to 25 mm long, a mouse 3 to 6 mm ([compare them here](guide/mouse-or-rat-droppings)). It changes what you buy, because a mousetrap does not hit hard enough to kill a rat.',
+            'Measure a dropping. A rat leaves one 13 to 20 mm long, a mouse 3 to 6 mm ([compare them here](guide/mouse-or-rat-droppings)). It changes what you buy, because a mousetrap does not hit hard enough to kill a rat.',
             'If you rent, write to your landlord first. The City of Montreal tells tenants not to try to fix a pest problem themselves, and the landlord has to bring in an exterminator. Our guide to [reporting rats](guide/report-rats) has a notice you can copy. The steps below are mostly for people who own their home.',
           ],
         },

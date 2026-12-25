@@ -6,6 +6,7 @@ const mouseOrRatDroppings: Guide = {
   photo: 'mice',
   related: ['pest/mice', 'pest/rats', 'guide/get-rid-of-mice', 'guide/get-rid-of-rats', 'guide/identify-cockroaches'],
   sources: [
+    { label: "Gouvernement de l'Alberta, How to identify a rat", url: 'https://www.alberta.ca/identifying-rats' },
     { label: 'Cornell University, Mouse and Rat Biology', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior' },
     { label: "Agence de la santé publique du Canada, prévention de l'hantavirus", url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/prevention-infection-hantavirus.html' },
     { label: 'Gouvernement du Québec, hantavirus', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/hantavirus' },
@@ -15,10 +16,10 @@ const mouseOrRatDroppings: Guide = {
   text: {
     fr: {
       title: 'Crotte de souris ou de rat? Comparez et nettoyez',
-      description: "Une crotte de souris fait de 3 à 6 mm, celle d'un rat de 19 à 25 mm. Comparez aussi avec la coquerelle et la chauve-souris, puis nettoyez étape par étape.",
+      description: "Une crotte de souris fait de 3 à 6 mm, celle d'un rat de 13 à 20 mm. Comparez aussi avec la coquerelle et la chauve-souris, puis nettoyez étape par étape.",
       cardText: 'Tailles, tableau comparatif et étapes pour nettoyer des crottes sans soulever de poussière.',
       heading: 'Crotte de souris ou crotte de rat : comment les reconnaître?',
-      summary: "Une crotte de souris mesure de 3 à 6 mm, comme un grain de riz. Celle d'un rat mesure de 19 à 25 mm, à peu près comme un noyau d'olive. Avant de nettoyer, mouillez-les avec un désinfectant et attendez 10 minutes. Ne balayez pas.",
+      summary: "Une crotte de souris mesure de 3 à 6 mm, comme un grain de riz. Celle d'un rat mesure de 13 à 20 mm, à peu près comme un noyau d'olive. Avant de nettoyer, mouillez-les avec un désinfectant et attendez 10 minutes. Ne balayez pas.",
       sections: [
         {
           heading: "Comparez la taille et l'endroit",
@@ -29,13 +30,13 @@ const mouseOrRatDroppings: Guide = {
                 head: ['Animal', 'Taille', 'Aspect', 'Où on les trouve'],
                 rows: [
                   ['Souris', '3 à 6 mm', 'Foncée, en grain de riz', "Tiroirs, dessous d'évier, derrière la cuisinière"],
-                  ['Rat surmulot', '19 à 25 mm', "Foncée et cylindrique, comme un noyau d'olive", 'Sous-sol, bas des murs, près des drains'],
+                  ['Rat surmulot', '13 à 20 mm', "Foncée et cylindrique, comme un noyau d'olive", 'Sous-sol, bas des murs, près des drains'],
                   ['Coquerelle', 'Des points', 'Points foncés ou taches étalées', 'Derrière les tiroirs, sous le comptoir, au fond des armoires'],
                   ['Chauve-souris', 'Comme celle de la souris', "Luisante, s'émiette facilement, sent mauvais", "En tas, sous l'endroit où elle dort ou entre"],
                 ],
               },
             },
-            "Posez une pièce de 10 cents à côté, sans toucher aux crottes. Elle a 18 mm de large. Une crotte de rat est plus longue que la pièce, et une crotte de souris en fait le tiers ou moins.",
+            "Posez une pièce de 10 cents à côté, sans toucher aux crottes. Elle a 18 mm de large. Une crotte de rat est presque aussi longue que la pièce, et une crotte de souris en fait le tiers ou moins.",
             "Entre les deux tailles, il peut s'agir d'un jeune rat. Prenez une photo avec la pièce et [envoyez-la-nous](contact). Pour de petits points noirs, regardez plutôt [comment identifier une coquerelle](guide/identify-cockroaches).",
           ],
         },
@@ -128,10 +129,10 @@ const mouseOrRatDroppings: Guide = {
     },
     en: {
       title: 'Mouse or rat droppings? Compare and clean up',
-      description: 'Mouse droppings are 3 to 6 mm long, rat droppings 19 to 25 mm. See how they differ from cockroach and bat droppings, and how to clean them up step by step.',
+      description: 'Mouse droppings are 3 to 6 mm long, rat droppings 13 to 20 mm. See how they differ from cockroach and bat droppings, and how to clean them up step by step.',
       cardText: 'Sizes, a comparison table and the steps to clean up droppings without raising dust.',
       heading: 'Mouse or rat droppings: how to tell the difference',
-      summary: 'A mouse dropping is 3 to 6 mm long, like a grain of rice. A rat dropping is 19 to 25 mm, about the size of an olive pit. Before you clean, wet them with disinfectant and wait 10 minutes. Do not sweep.',
+      summary: 'A mouse dropping is 3 to 6 mm long, like a grain of rice. A rat dropping is 13 to 20 mm, about the size of an olive pit. Before you clean, wet them with disinfectant and wait 10 minutes. Do not sweep.',
       sections: [
         {
           heading: 'Compare the size and location',
@@ -142,13 +143,13 @@ const mouseOrRatDroppings: Guide = {
                 head: ['Animal', 'Size', 'Appearance', 'Where you find them'],
                 rows: [
                   ['Mouse', '3 to 6 mm', 'Dark, shaped like a grain of rice', 'Drawers, under the sink, behind the stove'],
-                  ['Norway rat', '19 to 25 mm', 'Dark and cylindrical, like an olive pit', 'Basement, along walls, near drains'],
+                  ['Norway rat', '13 to 20 mm', 'Dark and cylindrical, like an olive pit', 'Basement, along walls, near drains'],
                   ['Cockroach', 'Specks', 'Dark dots or smears', 'Behind drawers, under the counter, at the back of cabinets'],
                   ['Bat', 'Like a mouse dropping', 'Shiny, crumbles easily, smells bad', 'In a pile, below where it sleeps or gets in'],
                 ],
               },
             },
-            'Put a dime next to them without touching the droppings. It is 18 mm wide. A rat dropping is longer than the coin, and a mouse dropping is a third of it or less.',
+            'Put a dime next to them without touching the droppings. It is 18 mm wide. A rat dropping is nearly as long as the coin, and a mouse dropping is a third of it or less.',
             'Anything between the two sizes may come from a young rat. Take a photo with the dime and [send it to us](contact). For tiny black dots, see [how to identify a cockroach](guide/identify-cockroaches) instead.',
           ],
         },

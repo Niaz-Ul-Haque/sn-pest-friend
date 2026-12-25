@@ -27,7 +27,7 @@ const mice: Pest = {
       signs: [
         {
           title: 'Crottes grosses comme un grain de riz',
-          text: "On les trouve sous l'évier, derrière la cuisinière, dans le tiroir du bas et au fond du garde-manger. Au-delà de 19 mm, ce sont des [crottes de rat](guide/mouse-or-rat-droppings).",
+          text: "On les trouve sous l'évier, derrière la cuisinière, dans le tiroir du bas et au fond du garde-manger. À partir de 13 mm, ce sont plutôt des [crottes de rat](guide/mouse-or-rat-droppings).",
         },
         {
           title: 'Grattements dans le mur',
@@ -186,7 +186,7 @@ const mice: Pest = {
       signs: [
         {
           title: 'Droppings like grains of rice',
-          text: 'Check under the sink, behind the stove, in the bottom drawer and at the back of the pantry. Anything over 19 mm is a [rat dropping](guide/mouse-or-rat-droppings).',
+          text: 'Check under the sink, behind the stove, in the bottom drawer and at the back of the pantry. Anything 13 mm or longer is more likely a [rat dropping](guide/mouse-or-rat-droppings).',
         },
         {
           title: 'Scratching in the wall',

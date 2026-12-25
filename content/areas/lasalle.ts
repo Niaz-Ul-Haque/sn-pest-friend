@@ -81,7 +81,7 @@ const lasalle: Area = {
         },
         {
           question: "J'ai vu un rat au parc des Rapides. Ma maison est-elle à risque?",
-          answer: "Signalez-le au 311, qui s'occupe des parcs. Chez vous, faites le tour de la fondation et cherchez les fissures de plus de 15 mm. Selon la Ville, un rat peut entrer par là. Regardez aussi au sous-sol : des crottes de 19 mm ou plus voudraient dire qu'il y en a déjà un.",
+          answer: "Signalez-le au 311, qui s'occupe des parcs. Chez vous, faites le tour de la fondation et cherchez les fissures de plus de 15 mm. Selon la Ville, un rat peut entrer par là. Regardez aussi au sous-sol : des crottes de 13 mm ou plus voudraient dire qu'il y en a déjà un.",
         },
         {
           question: "Puis-je vous appeler le soir si j'habite à côté?",
@@ -161,7 +161,7 @@ const lasalle: Area = {
         },
         {
           question: 'I saw a rat in Parc des Rapides. Is my house at risk?',
-          answer: 'Report it to 311, which handles parks. At home, walk around the foundation and look for a crack wider than 15 mm, the size the city gives as an entry point. Check the basement as well. Droppings 19 mm or longer would mean one is already inside.',
+          answer: 'Report it to 311, which handles parks. At home, walk around the foundation and look for a crack wider than 15 mm, the size the city gives as an entry point. Check the basement as well. Droppings 13 mm or longer would mean one is already inside.',
         },
         {
           question: 'Can I call at night if I live nearby?',

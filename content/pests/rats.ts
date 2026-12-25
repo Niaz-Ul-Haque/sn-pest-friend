@@ -20,14 +20,14 @@ const rats: Pest = {
       imageCaption: 'Le rat surmulot a le corps trapu et une queue épaisse, un peu plus courte que le corps.',
       facts: [
         { label: 'Taille', value: "Jusqu'à 28 cm sans la queue" },
-        { label: 'Crottes', value: "19 à 25 mm, comme un noyau d'olive" },
+        { label: 'Crottes', value: "13 à 20 mm, comme un noyau d'olive" },
         { label: 'Actif', value: 'Surtout la nuit' },
         { label: 'Où', value: 'Sous-sol, drains, terriers dehors' },
       ],
       signs: [
         {
           title: "Crottes de la taille d'un noyau d'olive",
-          text: "Elles mesurent de 19 à 25 mm. Regardez près du bac de recyclage, des sacs de nourriture pour animaux et le long des murs du sous-sol. Si elles ont plutôt la taille d'un grain de riz, vous avez [des souris](pest/mice).",
+          text: "Elles mesurent de 13 à 20 mm. Regardez près du bac de recyclage, des sacs de nourriture pour animaux et le long des murs du sous-sol. Si elles ont plutôt la taille d'un grain de riz, vous avez [des souris](pest/mice).",
         },
         {
           title: 'Bruits dans les murs la nuit',
@@ -83,7 +83,7 @@ const rats: Pest = {
               ['Queue', 'Un peu plus courte que le corps', 'À peu près aussi longue que le corps'],
               ['Oreilles', 'Petites', 'Grandes'],
               ['Museau', 'Arrondi', 'Pointu'],
-              ['Crottes', '19 à 25 mm', '3 à 6 mm'],
+              ['Crottes', '13 à 20 mm', '3 à 6 mm'],
               ['Trou nécessaire pour entrer', 'Environ 12 mm', '6 mm'],
             ],
           },
@@ -209,14 +209,14 @@ const rats: Pest = {
       imageCaption: 'The Norway rat has a stocky body and a thick tail slightly shorter than the body.',
       facts: [
         { label: 'Size', value: 'Up to 28 cm without the tail' },
-        { label: 'Droppings', value: '19 to 25 mm, like an olive pit' },
+        { label: 'Droppings', value: '13 to 20 mm, like an olive pit' },
         { label: 'Active', value: 'Mostly at night' },
         { label: 'Where', value: 'Basements, drains, burrows outside' },
       ],
       signs: [
         {
           title: 'Droppings the size of an olive pit',
-          text: 'They measure 19 to 25 mm. Look near the recycling bin, bags of pet food and along basement walls. If they are closer to a grain of rice, you have [mice](pest/mice).',
+          text: 'They measure 13 to 20 mm. Look near the recycling bin, bags of pet food and along basement walls. If they are closer to a grain of rice, you have [mice](pest/mice).',
         },
         {
           title: 'Noise in the walls at night',
@@ -272,7 +272,7 @@ const rats: Pest = {
               ['Tail', 'Slightly shorter than the body', 'About as long as the body'],
               ['Ears', 'Small', 'Large'],
               ['Nose', 'Blunt', 'Pointed'],
-              ['Droppings', '19 to 25 mm', '3 to 6 mm'],
+              ['Droppings', '13 to 20 mm', '3 to 6 mm'],
               ['Hole it needs to get in', 'About 12 mm', '6 mm'],
             ],
           },
