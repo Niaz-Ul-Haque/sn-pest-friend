@@ -17,6 +17,7 @@ import mercierHochelaga from './mercier-hochelaga';
 import saintLeonard from './saint-leonard';
 import anjou from './anjou';
 import montrealNord from './montreal-nord';
+import eastEnd from './east-end';
 import westIsland from './west-island';
 import laval from './laval';
 import southShore from './south-shore';
@@ -39,6 +40,7 @@ export const AREAS: Record<AreaKey, Area> = {
   'saint-leonard': saintLeonard,
   anjou,
   'montreal-nord': montrealNord,
+  'east-end': eastEnd,
   'west-island': westIsland,
   laval,
   'south-shore': southShore,

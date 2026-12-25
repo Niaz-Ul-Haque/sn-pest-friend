@@ -161,6 +161,7 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   'saint-leonard': { fr: 'Saint-Léonard', en: 'Saint-Léonard' },
   anjou: { fr: 'Anjou', en: 'Anjou' },
   'montreal-nord': { fr: 'Montréal-Nord', en: 'Montréal-Nord' },
+  'east-end': { fr: 'Rivière-des-Prairies et Pointe-aux-Trembles', en: 'Rivière-des-Prairies and Pointe-aux-Trembles' },
   'west-island': { fr: "Ouest-de-l'Île", en: 'West Island' },
   laval: { fr: 'Laval', en: 'Laval' },
   'south-shore': { fr: 'Longueuil et Rive-Sud', en: 'Longueuil and the South Shore' },

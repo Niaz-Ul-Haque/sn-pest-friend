@@ -717,4 +717,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Ville de Montréal, évaluation du patrimoine urbain d'Anjou", url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/02_evaluation_patrimoine_anj.pdf' },
     en: { label: 'City of Montreal, heritage study of Anjou (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/02_evaluation_patrimoine_anj.pdf' },
   },
+  {
+    fr: { label: 'Ville de Montréal, profil sociodémographique 2016 de Rivière-des-Prairies et Pointe-aux-Trembles', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/5383CF28F327F0F6E0530A930132F0F6' },
+    en: { label: 'City of Montreal, 2016 census profile of Rivière-des-Prairies and Pointe-aux-Trembles (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/5383CF28F327F0F6E0530A930132F0F6' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Rivière-des-Prairies et Pointe-aux-Trembles', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/20_evaluation_patrimoine_rdp.pdf' },
+    en: { label: 'City of Montreal, heritage study of Rivière-des-Prairies and Pointe-aux-Trembles (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/20_evaluation_patrimoine_rdp.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, parc-nature de la Pointe-aux-Prairies', url: 'https://montreal.ca/lieux/parc-nature-de-la-pointe-aux-prairies' },
+    en: { label: 'City of Montreal, Pointe-aux-Prairies nature park', url: 'https://montreal.ca/en/places/parc-nature-de-la-pointe-aux-prairies' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, contrôle des populations des cerfs de Virginie', url: 'https://montreal.ca/articles/controle-des-populations-des-cerfs-de-virginie-68175' },
+    en: { label: 'City of Montreal, controlling white-tailed deer populations', url: 'https://montreal.ca/en/articles/controlling-white-tailed-deer-populations-68175' },
+  },
+  {
+    fr: { label: "Ville de Montréal, les collectes dans l'arrondissement", url: 'https://montreal.ca/articles/pour-sy-retrouver-avec-les-collectes-rdp-pat-5839' },
+    en: { label: 'City of Montreal, collections in the borough (in French)', url: 'https://montreal.ca/articles/pour-sy-retrouver-avec-les-collectes-rdp-pat-5839' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, réaménagement de la rue Notre-Dame Est', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-notre-dame-est-dans-le-vieux-pointe-aux-trembles-71766' },
+    en: { label: 'City of Montreal, redevelopment of rue Notre-Dame Est (in French)', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-notre-dame-est-dans-le-vieux-pointe-aux-trembles-71766' },
+  },
 ];

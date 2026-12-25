@@ -80,6 +80,7 @@ export const AREA_SLUGS = {
   'saint-leonard': { fr: 'saint-leonard', en: 'saint-leonard' },
   anjou: { fr: 'anjou', en: 'anjou' },
   'montreal-nord': { fr: 'montreal-nord', en: 'montreal-nord' },
+  'east-end': { fr: 'riviere-des-prairies-pointe-aux-trembles', en: 'riviere-des-prairies-pointe-aux-trembles' },
   'west-island': { fr: 'ouest-de-l-ile', en: 'west-island' },
   laval: { fr: 'laval', en: 'laval' },
   'south-shore': { fr: 'longueuil-rive-sud', en: 'longueuil-south-shore' },
