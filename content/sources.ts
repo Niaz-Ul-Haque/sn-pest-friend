@@ -1009,4 +1009,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Société canadienne de pédiatrie, la gale', url: 'https://soinsdenosenfants.cps.ca/handouts/health-conditions-and-treatments/scabies' },
     en: { label: 'Canadian Paediatric Society, scabies', url: 'https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/scabies' },
   },
+  {
+    fr: { label: 'NHS, punaises de lit (en anglais)', url: 'https://www.nhs.uk/conditions/bedbugs/' },
+    en: { label: 'NHS, bedbugs', url: 'https://www.nhs.uk/conditions/bedbugs/' },
+  },
+  {
+    fr: { label: "NHS, piqûres d'insectes (en anglais)", url: 'https://www.nhs.uk/conditions/insect-bites-and-stings/' },
+    en: { label: 'NHS, insect bites and stings', url: 'https://www.nhs.uk/conditions/insect-bites-and-stings/' },
+  },
+  {
+    fr: { label: 'NHS, urticaire (en anglais)', url: 'https://www.nhs.uk/conditions/hives/' },
+    en: { label: 'NHS, hives', url: 'https://www.nhs.uk/conditions/hives/' },
+  },
+  {
+    fr: { label: 'DermNet, piqûres de punaises de lit (en anglais)', url: 'https://dermnetnz.org/topics/bed-bugs' },
+    en: { label: 'DermNet, bed bug bites', url: 'https://dermnetnz.org/topics/bed-bugs' },
+  },
+  {
+    fr: { label: 'DermNet, taches foncées après une inflammation de la peau (en anglais)', url: 'https://dermnetnz.org/topics/postinflammatory-hyperpigmentation' },
+    en: { label: 'DermNet, postinflammatory hyperpigmentation', url: 'https://dermnetnz.org/topics/postinflammatory-hyperpigmentation' },
+  },
 ];

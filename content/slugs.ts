@@ -175,6 +175,7 @@ export const GUIDE_SLUGS = {
   'cockroaches-in-appliances': { fr: 'coquerelles-dans-les-electros', en: 'cockroaches-in-appliances' },
   'bed-bugs-older-parent': { fr: 'punaises-de-lit-chez-un-parent-age', en: 'bed-bugs-at-an-older-parents-home' },
   'scabies-or-bed-bugs': { fr: 'gale-ou-punaises-de-lit', en: 'scabies-or-bed-bugs' },
+  'bites-on-dark-skin': { fr: 'piqures-d-insectes-sur-peau-foncee', en: 'bug-bites-on-dark-skin' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
