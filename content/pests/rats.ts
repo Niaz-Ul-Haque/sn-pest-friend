@@ -9,6 +9,7 @@ const rats: Pest = {
     { label: 'CAA-Québec, la souris et le rat', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat' },
     { label: 'University of California IPM, rats', url: 'https://ipm.ucanr.edu/home-and-landscape/rats/' },
     { label: 'Cornell University, mouse and rat biology', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior' },
+    { label: 'Government of Alberta, rat and mouse comparison (PDF)', url: 'https://www.alberta.ca/system/files/custom_downloaded_images/afred-rat-and-mouse-comparison-factsheet.pdf' },
     { label: 'Animal Diversity Web, Rattus norvegicus', url: 'https://animaldiversity.org/accounts/Rattus_norvegicus/' },
   ],
   text: {
