@@ -1329,4 +1329,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, faire réparer un bac brun', url: 'https://montreal.ca/demarches/faire-reparer-un-bac-brun' },
     en: { label: 'City of Montreal, get your brown bin repaired', url: 'https://montreal.ca/en/how-to/get-brown-bin-repaired' },
   },
+  {
+    fr: { label: 'INESSS, prophylaxie de la maladie de Lyme', url: 'https://www.inesss.qc.ca/thematiques/medicaments/protocoles-medicaux-nationaux-et-ordonnances-associees/maladie-de-lyme-ppe.html' },
+    en: { label: 'INESSS, Lyme disease post-exposure prophylaxis', url: 'https://www.inesss.qc.ca/en/themes/medicaments/medical-protocols-and-related-prescriptions/lyme-disease-pep.html' },
+  },
+  {
+    fr: { label: 'Direction de santé publique de Montréal, maladies transmises par les tiques (PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf' },
+    en: { label: 'Montreal public health department, tick-borne diseases (PDF, in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf' },
+  },
 ];

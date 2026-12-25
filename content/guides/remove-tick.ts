@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const removeTick: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'ticks',
   related: ['pest/ticks', 'guide/identify-bug-bites', 'guide/pest-calendar', 'pest/fleas', 'guide/small-bugs'],
   sources: [
@@ -12,6 +12,7 @@ const removeTick: Guide = {
     { label: 'INESSS, prophylaxie de la maladie de Lyme', url: 'https://www.inesss.qc.ca/thematiques/medicaments/protocoles-medicaux-nationaux-et-ordonnances-associees/maladie-de-lyme-ppe.html' },
     { label: 'Direction de santé publique de Montréal, maladies transmises par les tiques (PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf' },
     { label: 'Gouvernement du Québec, maladie de Lyme chez les animaux', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/maladie-lyme-animaux' },
+    { label: 'INSPQ, municipalités à risque pour la maladie de Lyme, juin 2026 (PDF)', url: 'https://www.inspq.qc.ca/sites/default/files/2026-06/Liste_Lyme.pdf' },
   ],
   text: {
     fr: {
@@ -74,7 +75,7 @@ const removeTick: Guide = {
               ],
             },
             "Ne faites pas le tri vous-même. Québec recommande d'appeler le 811 après chaque piqûre de tique, et c'est le professionnel de la santé qui décide. Il s'assure aussi que rien, dans votre état de santé, ne vous empêche de prendre ce médicament.",
-            "Toute la région de Montréal est classée zone endémique pour la maladie de Lyme depuis 2024, selon sa [direction de santé publique](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf). La page sur les [tiques](pest/ticks) donne le nombre de cas et les endroits où on les attrape.",
+            "Toute la région de Montréal est classée zone endémique pour la maladie de Lyme depuis 2024, selon sa [direction de santé publique](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf). Laval, toute la Montérégie et toute l'Estrie sont aussi sur la [liste de juin 2026 de l'INSPQ](https://www.inspq.qc.ca/sites/default/files/2026-06/Liste_Lyme.pdf). Si vous avez été piqué ailleurs au Québec, cherchez-y la municipalité. La page sur les [tiques](pest/ticks) donne le nombre de cas et les endroits où on les attrape.",
             {
               table: {
                 caption: 'Quand appeler',
@@ -178,7 +179,7 @@ const removeTick: Guide = {
               ],
             },
             'Do not rule yourself out. Quebec recommends calling 811 after every tick bite, and the health professional decides. They also make sure that nothing in your health prevents you from taking this drug.',
-            'All of Montreal has been classed as an endemic zone for Lyme disease since 2024, according to its [public health department](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf) (in French). Our page on [ticks](pest/ticks) gives the case numbers and the places where people pick them up.',
+            'All of Montreal has been classed as an endemic zone for Lyme disease since 2024, according to its [public health department](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf) (in French). Laval, all of Montérégie and all of Estrie are also on the [June 2026 list](https://www.inspq.qc.ca/sites/default/files/2026-06/Liste_Lyme.pdf) from the INSPQ, Quebec\'s public health institute (in French). If you were bitten elsewhere in Quebec, look up the municipality there. Our page on [ticks](pest/ticks) gives the case numbers and the places where people pick them up.',
             {
               table: {
                 caption: 'When to call',
