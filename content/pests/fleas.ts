@@ -5,7 +5,6 @@ const fleas: Pest = {
   related: ['guide/bed-bug-bites', 'pest/bed-bugs', 'pest/ticks', 'guide/who-pays-exterminator', 'prices'],
   sources: [
     { label: 'Santé Canada, puces', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/puces.html' },
-    { label: 'Health Canada, fleas', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/fleas.html' },
     { label: 'University of California IPM, fleas', url: 'https://ipm.ucanr.edu/home-and-landscape/fleas/' },
     { label: 'Mississippi State University Extension, fleas in a vacant house', url: 'https://extension.msstate.edu/newsletters/bugs-eye-view/2019/cat-flea-vol-5-no-19' },
     { label: 'University of Kentucky Entomology, flea control', url: 'https://entomology.mgcafe.uky.edu/ef602' },

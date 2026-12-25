@@ -5,7 +5,6 @@ const silverfish: Pest = {
   related: ['pest/booklice', 'pest/centipedes', 'pest/carpet-beetles', 'pest/cockroaches'],
   sources: [
     { label: "Santé Canada, lépisme argenté (poisson d'argent) et thermobie", url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/lepisme-argente-et-thermobie.html' },
-    { label: 'Health Canada, silverfish and firebrats', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/silverfish-firebrats.html' },
     { label: 'University of California IPM, silverfish and firebrats', url: 'https://ipm.ucanr.edu/PMG/PESTNOTES/pn7475.html' },
     { label: 'Virginia Tech, silverfish and firebrats (PDF)', url: 'https://accomack.ext.vt.edu/content/dam/pubs_ext_vt_edu/ENTO/ENTO-24/ENTO-537.pdf' },
     { label: 'Penn State Extension, bristletails: silverfish and firebrats', url: 'https://extension.psu.edu/bristletails-silverfish-and-firebrats' },

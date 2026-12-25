@@ -5,7 +5,6 @@ const mosquitoes: Pest = {
   related: ['pest/ticks', 'guide/bed-bug-bites', 'pest/drain-flies', 'guide/pest-calendar'],
   sources: [
     { label: 'Santé Canada, moustiques', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/moustiques.html' },
-    { label: 'Health Canada, mosquitoes', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/mosquitoes.html' },
     { label: "Gouvernement du Québec, conseils d'utilisation d'un chasse-moustiques", url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/conseils-dutilisation-dun-chasse-moustiques' },
     { label: 'Gouvernement du Québec, West Nile virus', url: 'https://www.quebec.ca/en/health/health-issues/a-z/west-nile-virus-wnv/about' },
     { label: 'INSPQ, surveillance des moustiques en 2024', url: 'https://www.inspq.qc.ca/zoonoses/moustiques/surveillance/2024' },

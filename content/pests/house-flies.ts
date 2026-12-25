@@ -5,7 +5,6 @@ const houseFlies: Pest = {
   related: ['pest/boxelder-bugs', 'pest/fruit-flies', 'pest/drain-flies', 'pest/mice', 'guide/pest-calendar'],
   sources: [
     { label: 'Santé Canada, pollénies et autres mouches infestant les habitations', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/mouches-infestant-habitations.html' },
-    { label: 'Health Canada, clustering flies', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/clustering-flies.html' },
     { label: 'Gouvernement du Québec, gestion des organismes indésirables à la maison', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/gestion-organismes-indesirables-maison' },
     { label: 'University of New Hampshire, house fly', url: 'https://extension.unh.edu/resource/house-fly-fact-sheet' },
     { label: 'University of Maryland, flies indoors', url: 'https://extension.umd.edu/resource/flies-indoors' },

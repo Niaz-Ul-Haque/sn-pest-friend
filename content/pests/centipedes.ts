@@ -5,7 +5,6 @@ const centipedes: Pest = {
   related: ['pest/silverfish', 'pest/woodlice', 'pest/spiders', 'pest/cockroaches'],
   sources: [
     { label: 'Santé Canada, scolopendres, mille-pattes et cloportes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html' },
-    { label: 'Health Canada, centipedes, millipedes, sowbugs and pillbugs', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html' },
     { label: 'Penn State Extension, house centipedes', url: 'https://extension.psu.edu/house-centipedes' },
     { label: 'Animal Diversity Web, Scutigera coleoptrata', url: 'https://animaldiversity.org/accounts/Scutigera_coleoptrata/' },
     { label: 'Santé publique de Montréal, humidité et santé respiratoire', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf' },

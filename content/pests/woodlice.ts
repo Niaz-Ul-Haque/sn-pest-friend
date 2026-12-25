@@ -5,7 +5,6 @@ const woodlice: Pest = {
   related: ['pest/centipedes', 'pest/earwigs', 'pest/carpenter-ants', 'pest/spiders'],
   sources: [
     { label: 'Santé Canada, scolopendres, mille-pattes et cloportes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html' },
-    { label: 'Health Canada, centipedes, millipedes, sowbugs and pillbugs', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html' },
     { label: 'University of Kentucky, sowbugs and pillbugs', url: 'https://entomology.mgcafe.uky.edu/ef439' },
     { label: 'University of Missouri Extension, sowbugs and pillbugs', url: 'https://extension.missouri.edu/publications/g7362' },
     { label: 'Clemson University, sowbugs and pillbugs', url: 'https://hgic.clemson.edu/factsheet/sowbugs-pillbugs/' },

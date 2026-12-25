@@ -5,7 +5,6 @@ const wasps: Pest = {
   related: ['guide/wasp-nest', 'pest/hornets', 'guide/pest-calendar', 'prices'],
   sources: [
     { label: 'Santé Canada, guêpes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/guepes.html' },
-    { label: 'Health Canada, wasps', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/wasps.html' },
     { label: 'CAA-Québec, la guêpe', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-insectes-nuisibles/la-guepe' },
     { label: 'Gouvernement du Québec, frelons, guêpes et abeilles', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/prevention-biosecurite/sante-abeilles/frelons-guepes-abeilles' },
     { label: "Ville de Montréal, signaler un essaim d'abeilles", url: 'https://montreal.ca/signaler-un-essaim-dabeilles' },

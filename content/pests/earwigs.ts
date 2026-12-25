@@ -6,7 +6,6 @@ const earwigs: Pest = {
   sources: [
     { label: 'Espace pour la vie, perce-oreilles', url: 'https://espacepourlavie.ca/insectes-arthropodes/perce-oreilles' },
     { label: 'Santé Canada, perce-oreilles', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/perce-oreilles.html' },
-    { label: 'Health Canada, earwigs', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/earwigs.html' },
     { label: 'Penn State Extension, European earwigs', url: 'https://extension.psu.edu/european-earwigs' },
     { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/pesticide-use' },
   ],

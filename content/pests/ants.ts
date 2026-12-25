@@ -5,7 +5,6 @@ const ants: Pest = {
   related: ['pest/carpenter-ants', 'guide/get-rid-of-ants', 'pest/termites', 'guide/pest-calendar', 'prices'],
   sources: [
     { label: 'Santé Canada, fourmis', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/fourmis.html' },
-    { label: 'Health Canada, ants', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/ants.html' },
     { label: 'CAA-Québec, la fourmi', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-insectes-nuisibles/la-fourmi' },
     { label: 'NC State University, carpenter ants', url: 'https://content.ces.ncsu.edu/biology-and-control-of-carpenter-ants' },
     { label: 'Gouvernement du Québec, organismes indésirables dans la maison', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/gestion-organismes-indesirables-maison' },

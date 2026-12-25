@@ -81,4 +81,236 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, utilisation des pesticides', url: 'https://montreal.ca/sujets/utilisation-des-pesticides' },
     en: { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/pesticide-use' },
   },
+  {
+    fr: { label: 'Ville de Montréal, Côte-des-Neiges-Notre-Dame-de-Grâce', url: 'https://montreal.ca/apropos/cote-des-neiges-notre-dame-de-grace' },
+    en: { label: 'City of Montreal, Côte-des-Neiges-Notre-Dame-de-Grâce', url: 'https://montreal.ca/en/about/cote-des-neiges-notre-dame-de-grace' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, Saint-Laurent', url: 'https://montreal.ca/apropos/saint-laurent' },
+    en: { label: 'City of Montreal, Saint-Laurent', url: 'https://montreal.ca/en/about/saint-laurent' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, clapet antiretour', url: 'https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249' },
+    en: { label: 'City of Montreal, check valves', url: 'https://montreal.ca/en/articles/check-valves-are-key-to-preventing-sewer-backups-and-flooding-27249' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, comment se débarrasser des punaises de lit', url: 'https://montreal.ca/articles/comment-se-debarrasser-des-punaises-de-lit-98709' },
+    en: { label: 'City of Montreal, how to get rid of bed bugs', url: 'https://montreal.ca/en/articles/how-to-get-rid-bed-bugs-98709' },
+  },
+  {
+    fr: { label: "Ville de Montréal, conduite d'eau potable, rues Jean-Milot et Clément", url: 'https://montreal.ca/articles/construction-dune-conduite-deau-potable-lasalle-rues-jean-milot-et-clement-87903' },
+    en: { label: 'City of Montreal, drinking water main, Rue Jean-Milot and Rue Clément', url: 'https://montreal.ca/en/articles/construction-drinking-water-main-lasalle-rue-jean-milot-and-rue-clement-87903' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, quartier Namur-Hippodrome', url: 'https://montreal.ca/articles/quartier-namur-hippodrome-un-projet-inclusif-et-resilient-34160' },
+    en: { label: 'City of Montreal, Namur-Hippodrome neighbourhood', url: 'https://montreal.ca/en/articles/namur-hippodrome-neighborhood-inclusive-and-resilient-project-34160' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, collecte des encombrants', url: 'https://montreal.ca/articles/quoi-deposer-la-collecte-des-encombrants-et-residus-de-construction-100924' },
+    en: { label: 'City of Montreal, bulky object collection', url: 'https://montreal.ca/en/articles/items-can-be-disposed-bulky-objects-and-construction-material-100924' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, travaux dans Saint-Laurent', url: 'https://montreal.ca/articles/travaux-dans-saint-laurent-cette-annee-110517' },
+    en: { label: 'City of Montreal, construction work in Saint-Laurent', url: 'https://montreal.ca/en/articles/construction-work-saint-laurent-year-110517' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, travaux et chantiers à Lachine', url: 'https://montreal.ca/articles/travaux-et-chantiers-dans-larrondissement-de-lachine-74140' },
+    en: { label: 'City of Montreal, work projects in Lachine', url: 'https://montreal.ca/en/articles/work-projects-lachine-74140' },
+  },
+  {
+    fr: { label: "Ville de Montréal, programme de l'écoquartier Lachine-Est", url: 'https://montreal.ca/articles/un-programme-particulier-durbanisme-pour-lecoquartier-lachine-est-20856' },
+    en: { label: 'City of Montreal, Lachine-Est eco-neighbourhood program', url: 'https://montreal.ca/en/articles/special-urban-planning-program-lachine-est-eco-neighbourhood-20856' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, collecte des ordures ménagères', url: 'https://montreal.ca/demarches/connaitre-les-modalites-de-la-collecte-des-ordures-menageres' },
+    en: { label: 'City of Montreal, household waste collection', url: 'https://montreal.ca/en/how-to/get-details-about-household-waste-collections' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, déclarer une extermination de punaises de lit', url: 'https://montreal.ca/demarches/declarer-une-intervention-dextermination-de-punaises-de-lit' },
+    en: { label: 'City of Montreal, declare bed bug extermination work', url: 'https://montreal.ca/en/declare-bedbug-extermination-work' },
+  },
+  {
+    fr: { label: "Ville de Montréal, réparation d'un branchement d'égout", url: 'https://montreal.ca/demarches/demander-la-reparation-dun-branchement-degout' },
+    en: { label: 'City of Montreal, sewer connection repairs', url: 'https://montreal.ca/en/how-to/apply-to-have-sewer-connection-repaired' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, porter plainte contre un établissement alimentaire', url: 'https://montreal.ca/porter-plainte-contre-un-etablissement-alimentaire' },
+    en: { label: 'City of Montreal, file a complaint against a food facility', url: 'https://montreal.ca/en/file-complaint-against-food-facility' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, Domaine Saint-Paul', url: 'https://montreal.ca/lieux/domaine-saint-paul' },
+    en: { label: 'City of Montreal, Domaine Saint-Paul', url: 'https://montreal.ca/en/places/domaine-saint-paul' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, permis commercial pour les pesticides', url: 'https://montreal.ca/obtenir-un-permis-commercial-pour-lutilisation-de-pesticides' },
+    en: { label: 'City of Montreal, commercial permit for pesticide use', url: 'https://montreal.ca/en/get-commercial-permit-pesticide-use' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, signaler des insectes nuisibles', url: 'https://montreal.ca/signaler-la-presence-dinsectes-nuisibles' },
+    en: { label: 'City of Montreal, report harmful insects', url: 'https://montreal.ca/en/report-harmful-insects' },
+  },
+  {
+    fr: { label: "Ville de Montréal, signaler un essaim d'abeilles", url: 'https://montreal.ca/signaler-un-essaim-dabeilles' },
+    en: { label: 'City of Montreal, report a swarm of bees', url: 'https://montreal.ca/en/report-swarm-bees' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },
+    en: { label: 'City of Montreal, rodent control', url: 'https://montreal.ca/en/topics/rodent-control' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, résidus domestiques dangereux', url: 'https://montreal.ca/sujets/residus-domestiques-dangereux' },
+    en: { label: 'City of Montreal, hazardous household waste', url: 'https://montreal.ca/en/topics/hazardous-household-waste' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, insectes vivants dans les aliments emballés", url: 'https://inspection.canada.ca/fr/salubrite-alimentaire-consommateurs/fiches-renseignements/produits-risques/problemes-courants-aliments/insectes-vivants-aliments-emballes' },
+    en: { label: 'Canadian Food Inspection Agency, live insects in packaged food', url: 'https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/specific-products-and-risks/commonly-occurring-issues-food/live-insects-packaged-food' },
+  },
+  {
+    fr: { label: 'Santé Canada, boules à mites contenant du naphtalène', url: 'https://recalls-rappels.canada.ca/fr/avis-rappel/nouvelles-exigences-etiquetage-et-emballage-boules-mites-contenant-du-naphtalene' },
+    en: { label: 'Health Canada, mothballs containing naphthalene', url: 'https://recalls-rappels.canada.ca/en/alert-recall/new-labelling-and-packaging-requirements-naphthalene-containing-mothballs' },
+  },
+  {
+    fr: { label: "Ville de Dollard-des-Ormeaux, refoulement d'égout", url: 'https://ville.ddo.qc.ca/vivre/ma-maison/refoulement-degout/' },
+    en: { label: 'City of Dollard-des-Ormeaux, sewer backflow', url: 'https://ville.ddo.qc.ca/en/live/my-house/sewer-backflow/' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, stégobie des pharmacies', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/stegobie-pharmacies.html' },
+    en: { label: 'Canadian Grain Commission, drugstore beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/drugstore-beetle.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, Cartodere constricta', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/cartodere-constricta.html' },
+    en: { label: 'Canadian Grain Commission, plaster beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/plaster-beetle.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, huit insectes', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/huit-insectes.html' },
+    en: { label: 'Canadian Grain Commission, eight common insect pests', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/eight-insects.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, psoque', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/psoque.html' },
+    en: { label: 'Canadian Grain Commission, psocids', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/psocids.html' },
+  },
+  {
+    fr: { label: 'Institut canadien de conservation, lutte contre les insectes par exposition au froid', url: 'https://www.canada.ca/fr/institut-conservation/services/publications-conservation-preservation/notes-institut-canadien-conservation/lutte-contre-insectes-exposition-froid.html' },
+    en: { label: 'Canadian Conservation Institute, controlling insect pests with low temperature', url: 'https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/controlling-insects-low-temperature.html' },
+  },
+  {
+    fr: { label: "Institut canadien de conservation, les psoques, des indicateurs d'humidité", url: 'https://www.canada.ca/fr/institut-conservation/services/publications-conservation-preservation/notes-institut-canadien-conservation/psoques-humidite.html' },
+    en: { label: 'Canadian Conservation Institute, psocids, a warning of dampness', url: 'https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/psocids-dampness.html' },
+  },
+  {
+    fr: { label: "Santé Canada, modifications à l'homologation des pesticides contenant du bore", url: 'https://www.canada.ca/fr/sante-canada/services/publications/securite-produits/modifications-homologation-pesticides-bore.html' },
+    en: { label: 'Health Canada, changes to the registration of boron pesticides', url: 'https://www.canada.ca/en/health-canada/services/publications/product-safety/changes-registration-boron-pesticides.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, conseils pour le contrôle des parasites', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites.html' },
+    en: { label: 'Health Canada, pest control tips', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, araignées', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/araignees.html' },
+    en: { label: 'Health Canada, spiders', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/spiders.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, coccinelles', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/coccinelles.html' },
+    en: { label: 'Health Canada, ladybugs', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/ladybugs.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, ozone', url: 'https://www.canada.ca/fr/sante-canada/services/qualite-air/contaminants-air-interieur/ozone.html' },
+    en: { label: 'Health Canada, ozone', url: 'https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/ozone.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, rodenticides, questions et réponses', url: 'https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/rapports-publications/pesticides-lutte-antiparasitaire/fiches-renseignements-autres-ressources/rodenticides-milieu-agricole/questions-reponses.html' },
+    en: { label: 'Health Canada, rodenticides, questions and answers', url: 'https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/pesticides-pest-management/fact-sheets-other-resources/rodenticides-agricultural-settings/questions-answers.html' },
+  },
+  {
+    fr: { label: 'Agence de la santé publique du Canada, hantavirus', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus.html' },
+    en: { label: 'Public Health Agency of Canada, hantavirus', url: 'https://www.canada.ca/en/public-health/services/diseases/hantaviruses.html' },
+  },
+  {
+    fr: { label: "Agence de la santé publique du Canada, l'hantavirus pour les professionnels de la santé", url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/pour-professionnels-sante-traitant-infection-hantavirus.html' },
+    en: { label: 'Public Health Agency of Canada, hantavirus for health professionals', url: 'https://www.canada.ca/en/public-health/services/diseases/hantaviruses/health-professionals-treating-hantavirus-infection.html' },
+  },
+  {
+    fr: { label: "Agence de la santé publique du Canada, prévention de l'hantavirus", url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/prevention-infection-hantavirus.html' },
+    en: { label: 'Public Health Agency of Canada, hantavirus prevention', url: 'https://www.canada.ca/en/public-health/services/diseases/hantaviruses/prevention-hantavirus-infection.html' },
+  },
+  {
+    fr: { label: 'INSPQ, empoisonnement et contact avec des produits dangereux', url: 'https://www.inspq.qc.ca/mieux-vivre/enfant/soins-sante/premiers-soins/empoisonnement-et-contact-avec-des-produits-dangereux' },
+    en: { label: 'INSPQ, poisoning and contact with hazardous products', url: 'https://www.inspq.qc.ca/en/tiny-tot/child/care-health/first-aid/poisoning-hazardous-products' },
+  },
+  {
+    fr: { label: "INSPQ, soigner une piqûre d'insecte", url: 'https://www.inspq.qc.ca/node/670856' },
+    en: { label: 'INSPQ, insect bites', url: 'https://www.inspq.qc.ca/en/tiny-tot/child/care-health/first-aid/insec-bites' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, chauves-souris dans un bâtiment', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/quoi-faire-en-presence-de-chauves-souris-dans-un-batiment' },
+    en: { label: 'Gouvernement du Québec, bats in a building', url: 'https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/what-to-do-when-bats-are-found-in-a-building' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, pesticides et insectes piqueurs', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/protection-de-lenvironnement/pesticides/application/application-pesticide-controle-insectes-piqueurs-milieu-aquatique' },
+    en: { label: 'Gouvernement du Québec, pesticides and stinging insects', url: 'https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/protection-de-lenvironnement/pesticides/applying-commercial-pesticides/applying-pesticide-control-stinging-insects-aquatic-environment' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, se protéger des piqûres de moustiques et de tiques', url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/se-proteger-des-piqures-de-moustiques-et-de-tiques' },
+    en: { label: 'Gouvernement du Québec, mosquito and tick bites', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/protecting-yourself-from-mosquito-and-tick-bites' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, maladie de Lyme', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/maladie-de-lyme/a-propos' },
+    en: { label: 'Gouvernement du Québec, Lyme disease', url: 'https://www.quebec.ca/en/health/health-issues/a-z/lyme-disease/about' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, virus du Nil occidental', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/virus-du-nil-occidental-vno/a-propos' },
+    en: { label: 'Gouvernement du Québec, West Nile virus', url: 'https://www.quebec.ca/en/health/health-issues/a-z/west-nile-virus-wnv/about' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, organismes indésirables dans la maison', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/gestion-organismes-indesirables-maison' },
+    en: { label: 'Gouvernement du Québec, managing pests inside the home', url: 'https://www.quebec.ca/en/housing-territory/healthy-living-environment/managing-pests-inside-home' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, excréments de chauves-souris', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/nettoyage-d-un-milieu-contamine-par-des-excrements-de-chauves-souris' },
+    en: { label: 'Gouvernement du Québec, cleaning up bat droppings', url: 'https://www.quebec.ca/en/housing-territory/healthy-living-environment/cleaning-of-an-environment-contaminated-with-bat-droppings' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, procéder à l'extermination de punaises de lit", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/proceder-a-l-extermination-de-punaises-de-lit' },
+    en: { label: 'Gouvernement du Québec, exterminating bed bugs', url: 'https://www.quebec.ca/en/housing-territory/healthy-living-environment/exterminating-bed-bugs' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, reconnaître les punaises de lit', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-les-punaises-de-lit-et-en-prevenir-l-infestation' },
+    en: { label: 'Gouvernement du Québec, recognizing bed bugs', url: 'https://www.quebec.ca/en/housing-territory/healthy-living-environment/recognising-bed-bugs-and-preventing-infestation' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, recourir à une entreprise de gestion parasitaire', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/recourir-services-entreprise-gestion-parasitaire' },
+    en: { label: 'Gouvernement du Québec, hiring a pest management company', url: 'https://www.quebec.ca/en/housing-territory/healthy-living-environment/hire-pest-management-company' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, conseils d'utilisation d'un chasse-moustiques", url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/conseils-dutilisation-dun-chasse-moustiques' },
+    en: { label: 'Gouvernement du Québec, using mosquito repellent', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/instructions-for-using-mosquito-repellent' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, prévenir les intoxications au monoxyde de carbone', url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/prevenir-les-intoxications-au-monoxyde-de-carbone/' },
+    en: { label: 'Gouvernement du Québec, preventing carbon monoxide poisoning', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/preventing-carbon-monoxide-poisoning' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, retrait d'une tique", url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/retrait-dune-tique-en-cas-de-piqure' },
+    en: { label: 'Gouvernement du Québec, removing a tick after a bite', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/removing-a-tick-after-a-bite' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, hantavirus', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/hantavirus' },
+    en: { label: 'Gouvernement du Québec, hantavirus infection', url: 'https://www.quebec.ca/en/health/health-issues/a-z/hantavirus-infection' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, piqûres de punaises de lit', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/piqures-de-punaises-de-lit' },
+    en: { label: 'Gouvernement du Québec, bed bug bites', url: 'https://www.quebec.ca/en/health/health-issues/a-z/bed-bugs-bites' },
+  },
+  {
+    fr: { label: 'Tribunal administratif du logement, insalubrité', url: 'https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite' },
+    en: { label: 'Tribunal administratif du logement, unsanitary conditions', url: 'https://www.tal.gouv.qc.ca/en/the-dwelling/unsanitary-conditions' },
+  },
+  {
+    fr: { label: "Tribunal administratif du logement, résumés de décisions sur l'état du logement", url: 'https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement' },
+    en: { label: 'Tribunal administratif du logement, decisions on the condition of a dwelling', url: 'https://www.tal.gouv.qc.ca/en/summary-decisions-condition-dwelling' },
+  },
 ];

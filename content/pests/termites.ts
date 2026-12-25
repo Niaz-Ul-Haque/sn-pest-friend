@@ -5,7 +5,6 @@ const termites: Pest = {
   related: ['pest/carpenter-ants', 'pest/ants', 'guide/choose-exterminator', 'contact'],
   sources: [
     { label: 'Institut canadien de conservation, principaux insectes nuisibles', url: 'https://www.canada.ca/fr/institut-conservation/services/agents-deterioration/ravageurs/insectes-signes-presence.html' },
-    { label: 'Canadian Conservation Institute, major insect pests', url: 'https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests/insects-diagnostic-signs.html' },
     { label: 'Health Canada, carpenter ants', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/carpenter-ants.html' },
     { label: 'The Canadian Encyclopedia, termite', url: 'https://thecanadianencyclopedia.ca/en/article/termite' },
     { label: 'Phys.org, Western University study of Ontario termites', url: 'https://phys.org/news/2012-12-biologists-canadian-termite-invasion.html' },
