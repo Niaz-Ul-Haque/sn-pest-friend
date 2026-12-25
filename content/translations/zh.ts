@@ -26,6 +26,10 @@ const PRICED_PESTS: [ServiceId, string][] = [
   ['wasps', '黄蜂'],
   ['fleas', '跳蚤'],
   ['spiders', '蜘蛛'],
+  ['silverfish', '衣鱼'],
+  ['centipedes', '蚰蜒'],
+  ['earwigs', '蠼螋（夹板虫）'],
+  ['fruit-flies', '果蝇'],
 ];
 
 const PRICED_PACKAGES: [PackageId, string][] = [
@@ -48,9 +52,9 @@ const translation: Translation = {
     call: '打电话',
     whatsapp: 'WhatsApp',
     whatsappMessages: {
-      general: '您好，我看了你们的中文网页，家里有虫子或老鼠。我看到的情况：/ Hi, I read your page in Chinese and I have a pest problem. Here is what I saw: ',
-      photo: '您好，我看了你们的中文网页。这是照片，请问这是什么？/ Hi, I read your page in Chinese. Here is a photo. Can you tell me what this is? ',
-      about: (page) => `您好，我看了你们的中文网页《${page}》。我看到的情况：/ Hi, I read your page in Chinese. Here is what I saw: `,
+      general: '您好，我看了你们的中文网页，家里有虫子或老鼠。我看到的情况： / Hi, I read your page in Chinese and I have a pest problem. Here is what I saw: ',
+      photo: '您好，我看了你们的中文网页。这是照片，请问这是什么？ / Hi, I read your page in Chinese. Here is a photo. Can you tell me what this is? ',
+      about: (page) => `您好，我看了你们的中文网页《${page}》。我看到的情况： / Hi, I read your page in Chinese (${page}). Here is what I saw: `,
     },
     emergency: '24小时紧急电话：',
     emergencyLabel: '紧急电话',
@@ -62,9 +66,9 @@ const translation: Translation = {
     publicDomain: '公有领域',
     footerCta: { general: { title: '家里有虫子或老鼠？', text: '告诉我们您看到了什么。上门检查免费，我们会说明怎么处理、要多少钱。' } },
     footerText: '2020年起在LaSalle做灭虫，为大蒙特利尔地区的公寓、独立屋和商铺上门处理虫害和鼠害。',
-    privacy: '隐私政策',
-    terms: '服务条款',
-    accessibility: '无障碍说明',
+    privacy: '隐私政策（英文）',
+    terms: '服务条款（英文）',
+    accessibility: '无障碍说明（英文）',
     rights: '版权所有。',
     backToTop: '回到顶部',
     print: '打印本页',
@@ -104,7 +108,7 @@ const translation: Translation = {
                 '打电话或发WhatsApp给我们，有照片会方便很多。拍照时在虫子或粪便旁边放一枚硬币，好看出大小。',
                 '我们上门检查，确认是什么虫、从哪里来，然后报价。检查和报价免费，您可以不接受。',
                 '您接受报价后，我们告诉您要准备什么、要离开多久，再开始处理。',
-                '质保期一般是30到90天，看是哪种虫。这段时间里虫子又出现，我们免费再来，条件是您按要求做了准备。',
+                '质保期一般是30到90天，看是哪种虫害或鼠害。这段时间里虫子或老鼠又出现，我们免费再来，条件是您按要求做了准备。',
               ],
             },
           ],
@@ -144,7 +148,7 @@ const translation: Translation = {
         },
         {
           question: '灭虫费由房东付还是租客付？',
-          answer: `在魁北克，一般由房东负责。房东能证明问题是租客造成的，租客可能要付钱。规定和给房东的通知信见${WHO_PAYS}。`,
+          answer: `在魁北克，一般由房东负责。如果房东能证明问题是租客造成的，租客可能要付钱。规定和给房东的通知信见${WHO_PAYS}。`,
         },
         {
           question: '处理的时候要离开家吗？',
@@ -217,8 +221,8 @@ const translation: Translation = {
         {
           heading: '租客怎么找房东处理',
           blocks: [
-            `灭虫费一般由房东付。房东接到通知后，必须马上请灭虫公司，并让他们检查整栋楼。房东不管，就打311。通知怎么写，见${WHO_PAYS}。`,
-            '在蒙特利尔，灭虫公司每处理一次臭虫，都要在5天内[向市政府申报](https://montreal.ca/en/declare-bedbug-extermination-work)。租客不用填表。',
+            `灭虫费一般由房东付。在蒙特利尔，房东接到臭虫通知后，必须马上请灭虫公司，并让他们检查整栋楼。房东不管，就打311。通知怎么写，见${WHO_PAYS}。`,
+            '灭虫公司每处理一次臭虫，都要在5天内[向市政府申报](https://montreal.ca/en/declare-bedbug-extermination-work)。租客不用填表。',
           ],
         },
       ],
@@ -279,14 +283,14 @@ const translation: Translation = {
                 ],
               },
             },
-            '白天也看得到蟑螂，可能是数量太多，缝里躲不下了。3毫米长的是刚孵出来的，说明它们就在您家或隔壁繁殖。',
+            '白天也看得到蟑螂，多半是数量太多，缝里躲不下了。3毫米长的是刚孵出来的，说明它们就在您家或隔壁繁殖。',
             '它们的粪便和残骸会混进灰尘，可能引起或加重哮喘和过敏性鼻炎（[蒙特利尔公共卫生部门](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes)，法文）。',
           ],
         },
         {
           heading: '我们怎么处理',
           blocks: [
-            '我们先确认种类，再检查厨房、浴室和水管穿墙的地方。对德国小蠊，我们把胶饵一小滴一小滴点在缝隙里、柜门铰链上、水槽下面和电器后面。蟑螂夜里出来吃，吃了就死。',
+            '我们先确认种类，再检查厨房、浴室和水管穿墙的地方。对德国小蠊，我们把胶饵一小滴一小滴点在缝隙里、柜门铰链上、水槽下面和电器后面。蟑螂夜里出来吃胶饵，然后中毒死亡。',
             '胶饵起效要时间。[加拿大卫生部](https://www.canada.ca/en/health-canada/services/pest-control-tips/cockroaches.html)说吃下后48到96小时死亡，[加州大学](https://ipm.ucanr.edu/home-and-landscape/cockroaches/)说要7天或更久才看得出明显变化。母蟑螂带着卵20到30天，小蟑螂会在第一次处理之后孵出来，所以可能要再来一次。',
             '之后台面和地板照常擦洗，但不要碰胶饵，也不要在旁边喷东西。魁北克规定施药时人和宠物都要离开，师傅会告诉您几点回来。',
           ],
@@ -326,7 +330,7 @@ const translation: Translation = {
         },
         {
           question: '家里很干净，为什么还有蟑螂？',
-          answer: '它们会从墙里、二手电器、装杂货的纸箱或隔壁过来。加拿大卫生部也说，有蟑螂不能证明家里脏。打扫拦不住它们进来，但能帮上大忙，因为没有别的可吃，它们才会吃胶饵。',
+          answer: '它们会从墙里或隔壁爬过来，也会跟着二手电器和装杂货的纸箱进门。加拿大卫生部也说，有蟑螂不能证明家里脏。打扫拦不住它们进来，但对灭蟑螂很有帮助，因为没有别的可吃，它们才会吃胶饵。',
         },
         {
           question: '处理后还看到蟑螂，正常吗？',
@@ -395,7 +399,7 @@ const translation: Translation = {
         {
           heading: '老鼠粪便怎么清理',
           blocks: [
-            '干的粪便不要扫，也不要吸尘（[魁北克政府的建议](https://www.quebec.ca/en/health/health-issues/a-z/hantavirus-infection)）。按这些步骤清理：',
+            '干的粪便不要扫，也不要吸尘（[加拿大公共卫生局的建议](https://www.canada.ca/en/public-health/services/diseases/hantaviruses/prevention-hantavirus-infection.html)）。按这些步骤清理：',
             {
               steps: [
                 '打开窗户，离开房间30分钟。',
@@ -587,7 +591,7 @@ const translation: Translation = {
           heading: '我们怎么处理',
           blocks: [
             '我们先认出种类，再顺着路线找蚁巢，屋里屋外都看。院子石板下的巢和厨房墙里的巢，做法不一样。',
-            '屋里主要用饵剂。工蚁把它搬回巢里分着吃，所以起效要慢。我们的产品在加拿大卫生部注册，按标签使用。施用杀虫剂时人和宠物都要离开，我们会告诉您几点回来。',
+            '屋里主要用饵剂。工蚁要把它搬回巢里分着吃，所以药效必须慢一些。我们的产品在加拿大卫生部注册，按标签使用。施用杀虫剂时人和宠物都要离开，我们会告诉您几点回来。',
             '我们走后，就算饵剂旁边还有蚂蚁，也不要动它。[加拿大卫生部](https://www.canada.ca/en/health-canada/services/pest-control-tips/ants.html)建议至少放两周。',
           ],
         },
@@ -607,7 +611,7 @@ const translation: Translation = {
         {
           heading: '已经喷过药怎么办',
           blocks: [
-            '在屋里喷药，可能逼一部分蚂蚁另外做窝，结果第二个房间也有蚂蚁。先停下来，记住喷过哪些地方，罐子留着，把产品名称告诉我们。等蚂蚁又走出一条固定的路线，再把饵剂放在没喷过药的地方。',
+            '在屋里喷药，可能逼一部分蚂蚁另外做窝，结果第二个房间也有蚂蚁。先停下来，记下喷过哪些地方，罐子留着，把产品名称告诉我们。等蚂蚁又走出一条固定的路线，再把饵剂放在没喷过药的地方。',
           ],
         },
         {
@@ -621,7 +625,7 @@ const translation: Translation = {
       faqs: [
         {
           question: '可以自己用硼砂配蚂蚁药吗？',
-          answer: `不要自己配，硼砂有毒。[加拿大卫生部](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html)说不要用硼酸自制杀虫剂，硼砂就可能产生硼酸。可以买注册过的饵剂，剂量已经配好，装在封闭的盒子里。有人误食，请打${POISON_CENTRE}。`,
+          answer: `不要自己配，硼砂有毒。[加拿大卫生部](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html)说不要用硼酸自制杀虫剂，而硼砂可能变成硼酸。可以买注册过的饵剂，剂量已经配好，装在封闭的盒子里。有人误食，请打${POISON_CENTRE}。`,
         },
         {
           question: '冬天家里为什么有蚂蚁？',
@@ -639,7 +643,7 @@ const translation: Translation = {
     },
     prices: {
       title: '蒙特利尔灭虫价格：臭虫、蟑螂、老鼠多少钱',
-      description: `公寓灭老鼠、蟑螂、蚂蚁${startingAt('mice')}，臭虫${startingAt('bed-bugs')}，都含税。这里有独立屋和商铺的起步价，还有哪些情况会加价。${DESCRIPTION_PHONE}`,
+      description: `公寓灭老鼠、蟑螂、蚂蚁${startingAt('mice')}，臭虫${startingAt('bed-bugs')}，都含税。公寓、独立屋和商铺的价格分开列出，虫子多或有洞要堵会贵一些。${DESCRIPTION_PHONE}`,
       name: '价格',
       cardText: '公寓、独立屋和商铺的起步价，都含税。',
       heading: '灭虫要花多少钱',
@@ -715,13 +719,13 @@ const translation: Translation = {
         },
         {
           question: '有质保吗？',
-          answer: '有，一般是30到90天，看是哪种虫。这段时间里虫子又出现，我们免费再来，条件是您按要求做了准备。',
+          answer: '有，一般是30到90天，看是哪种虫害或鼠害。这段时间里虫子或老鼠又出现，我们免费再来，条件是您按要求做了准备。',
         },
       ],
     },
     'guide/who-pays-exterminator': {
       title: '魁北克租房有虫：灭虫费房东付还是租客付',
-      description: '在魁北克，灭虫费多数情况由房东付。这里讲例外情况、怎么书面通知房东、什么时候打311，还有一封可以复制的法文信。',
+      description: '在魁北克，灭虫费多数情况由房东付，证明是租客的错时例外。在蒙特利尔，房东收到通知却不处理，可以打311。附一封可以复制的法文信。',
       name: '灭虫谁付钱',
       cardText: '魁北克的规定和例外，附一封写给房东的法文信。',
       heading: '家里有虫，房东付钱还是租客付钱？',
@@ -733,7 +737,7 @@ const translation: Translation = {
           blocks: [
             '租约期间，房东要让房子一直适合居住。处理租房纠纷的是住房行政法庭（Tribunal administratif du logement，简称TAL）。它把蟑螂、臭虫、蚂蚁、老鼠和大老鼠列为[不卫生状况](https://www.tal.gouv.qc.ca/en/the-dwelling/unsanitary-conditions)的例子。法律信息网站[Éducaloi](https://educaloi.qc.ca/en/legal-news/of-mice-and-men-whos-responsible-when-a-home-is-infested-with-pests-or-rodents/)也告诉房东，灭虫是他们的责任。',
             '租客要保持房子干净，发现严重问题就说，还要让灭虫公司进门。',
-            '这里是一般信息，不能代替法律意见。您自己的情况，请问TAL或查Éducaloi。蒙特利尔公共卫生部门另有一份[中文传单](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_DepliantPesticides_CHINOIS.pdf)，讲商店杀虫剂的风险，还有房客和业主各自的责任。',
+            '这里是一般信息，不能代替法律意见。您自己的情况，请问TAL或查Éducaloi。蒙特利尔公共卫生部门另有一份[中文传单](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_DepliantPesticides_CHINOIS.pdf)，讲商店杀虫剂的风险，还有租客和房东各自的责任。传单举的例子是给房东一周时间，下面的步骤和法文信按市政府网页写的10个工作日。',
           ],
         },
         {
@@ -768,7 +772,7 @@ const translation: Translation = {
         {
           heading: '可以复制的法文信',
           blocks: [
-            '下面是一封正式催告函（mise en demeure），用法文写，方便房东看懂。信里说您从哪天起在哪些房间看到什么，哪天已经告诉过房东。它要求房东在收信后10个工作日内，请有许可证的公司来检查和处理。您答应在房东提前24小时通知后开门，并按要求做准备。到期没有处理，您可以向市政府投诉，也可以找TAL，不再另外通知。信里写着随信附上照片，寄的时候别忘了放进去。',
+            '下面是一封正式催告函（mise en demeure），用法文写，方便房东看懂。信的开头写明用挂号信寄出。信里说您从哪天起在哪些房间看到什么，哪天已经告诉过房东。它要求房东在收信后10个工作日内，请有许可证的公司来检查和处理。您答应在房东提前24小时通知后开门，并按要求做准备。到期没有处理，您可以向市政府投诉，也可以找TAL，不再另外通知。信里写着随信附上照片，寄的时候别忘了放进去。',
             '方括号里的字要换成您自己的，按顺序是：',
             {
               list: [
@@ -778,7 +782,7 @@ const translation: Translation = {
                 '[adresse et numéro du logement]，您的地址和单元号',
                 '[date]，第一处写开始看到的日期，第二处写告诉房东的日期',
                 '[souris, coquerelles ou punaises de lit]，写您看到的那一种',
-                '[pièces]，房间：cuisine（厨房）、salle de bain（浴室）、chambre（卧室）',
+                '[pièces]，房间：la cuisine（厨房）、la salle de bain（浴室）、la chambre（卧室）',
                 '[téléphone ou texto]，电话写téléphone，短信写texto',
                 '[Nom, adresse, téléphone, courriel et signature]，您的姓名、地址、电话、电邮和签名',
               ],
@@ -802,7 +806,7 @@ const translation: Translation = {
         },
         {
           question: '因为臭虫，可以搬走或者不交房租吗？',
-          answer: '有风险。2019年的Chabot-Fournier c. Gagné一案，TAL认为有臭虫的房子还能住，房东也认真处理了，搬走的租客要付三个月房租。您可以向TAL申请减租。',
+          answer: '有风险。2019年的Chabot-Fournier c. Gagné一案，TAL认为臭虫没有让那套房子变得不能住，房东也认真处理了，搬走的租客要付三个月房租。房子真的不适合居住时可以搬走，但要在搬走前或搬走后10天内通知房东。比较稳妥的办法是向TAL申请减租。',
         },
         {
           question: '签租约前，房东要说楼里有虫吗？',
