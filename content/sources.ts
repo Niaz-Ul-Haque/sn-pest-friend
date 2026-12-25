@@ -1181,4 +1181,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Université Cornell, les insectes attirés par l'humidité (en anglais)", url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/moisture-pests' },
     en: { label: 'Cornell University, moisture pests', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/moisture-pests' },
   },
+  {
+    fr: { label: 'Alabama Extension, les mouches de drain dans la maison (en anglais)', url: 'https://www.aces.edu/blog/topics/home-family/drain-flies-in-the-home-identification-management/' },
+    en: { label: 'Alabama Extension, drain flies in the home', url: 'https://www.aces.edu/blog/topics/home-family/drain-flies-in-the-home-identification-management/' },
+  },
+  {
+    fr: { label: 'Université de Californie, les coquerelles (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/cockroaches/' },
+    en: { label: 'University of California, cockroaches', url: 'https://ipm.ucanr.edu/home-and-landscape/cockroaches/' },
+  },
 ];
