@@ -106,6 +106,14 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Souris sylvestre au dos gris-brun et au ventre blanc, avec de grandes oreilles et une longue queue', en: 'Deer mouse with a grey-brown back, a white belly, large ears and a long tail' },
     credit: { author: 'Famartin', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:2026-04-16_22_42_28_Disoriented,_lethargic_deer_mouse_(likely_due_to_ingesting_rodenticide)_on_a_driveway_at_night_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg' },
   },
+  'pharaoh-ants': {
+    alt: { fr: "Fourmis pharaon jaune orangé au bout de l'abdomen foncé, vues du dessus", en: 'Yellow-orange pharaoh ants with dark-tipped abdomens, seen from above' },
+    credit: { author: 'Землеройкин', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:M.pharaonis.jpg' },
+  },
+  'pavement-ants': {
+    alt: { fr: 'Attroupement de fourmis de pavé sur le joint entre deux pavés', en: 'Crowd of pavement ants on the joint between two paving stones' },
+    credit: { author: 'ImagePerson', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Pavement_ant_swarm_Tetramorium_immigrans_2255.jpg' },
+  },
   'red-ants': {
     alt: { fr: 'Fourmi rouge européenne sur une feuille verte', en: 'European fire ant on a green leaf' },
     credit: { author: 'Kjetil Fjellheim', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Hage-eitermaur_(Myrmica_rubra)_(4728934718).jpg' },

@@ -26,6 +26,8 @@ import houseFlies from './house-flies';
 import boxelderBugs from './boxelder-bugs';
 import termites from './termites';
 import fieldMice from './field-mice';
+import pharaohAnts from './pharaoh-ants';
+import pavementAnts from './pavement-ants';
 
 export const PESTS: Record<PestKey, Pest> = {
   'bed-bugs': bedBugs,
@@ -54,4 +56,6 @@ export const PESTS: Record<PestKey, Pest> = {
   'boxelder-bugs': boxelderBugs,
   termites,
   'field-mice': fieldMice,
+  'pharaoh-ants': pharaohAnts,
+  'pavement-ants': pavementAnts,
 };
