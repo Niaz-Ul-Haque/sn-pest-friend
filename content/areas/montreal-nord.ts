@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const montrealNord: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['cockroaches', 'mice', 'bed-bugs', 'carpenter-ants', 'wasps'],
   nearby: ['ahuntsic', 'saint-leonard', 'east-end', 'laval'],
   sources: [
@@ -36,7 +36,7 @@ const montrealNord: Area = {
                 'le nom de tout produit déjà vaporisé, parce que les coquerelles évitent le gel si on a pulvérisé autour.',
               ],
             },
-            "Pour une urgence, comptez de 2 à 4 heures. Un traitement pour les souris, les rats ou les coquerelles commence à 120 $, taxes incluses, et la [liste des prix](prices) donne le reste.",
+            "Pour une urgence, comptez de 2 à 4 heures. L'inspection et la soumission sont gratuites. Le [calculateur](quote) vous donne une estimation avant notre visite.",
           ],
         },
         {
@@ -100,7 +100,7 @@ const montrealNord: Area = {
                 'the name of anything already sprayed, because cockroaches avoid gel bait with spray around it.',
               ],
             },
-            'In an emergency, allow 2 to 4 hours. Treatment for mice, rats or cockroaches starts at $120 with taxes included, and the [price list](prices) has the rest.',
+            'In an emergency, allow 2 to 4 hours. The inspection and quote are free, and the [calculator](quote) gives you an estimate before we come.',
           ],
         },
         {

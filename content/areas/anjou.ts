@@ -36,7 +36,7 @@ const anjou: Area = {
         {
           heading: 'Anjou-sur-le-Lac : araignées au balcon, souris au garage',
           blocks: [
-            "Au nord de la rue Bombardier, ce quartier longe un lac artificiel. Le soir, une lampe de balcon près de l'eau peut attirer des moucherons, et les [araignées](pest/spiders) font leurs toiles là où il y a des insectes. Éteignez-la pendant une semaine et enlevez les toiles au balai. Si les araignées reviennent à l'intérieur, un traitement se fait à partir de 100 $.",
+            "Au nord de la rue Bombardier, ce quartier longe un lac artificiel. Le soir, une lampe de balcon près de l'eau peut attirer des moucherons, et les [araignées](pest/spiders) font leurs toiles là où il y a des insectes. Éteignez-la pendant une semaine et enlevez les toiles au balai. Si les araignées reviennent à l'intérieur, on peut les traiter.",
             "Dans une copropriété, une [souris](pest/mice) vue au garage ou dans un casier de rangement concerne tout l'immeuble. Écrivez au syndicat avec la date, l'endroit et une photo des crottes. Le guide sur [la vermine dans un condo](guide/condo-pests) explique ce qui relève de vous et ce qui relève des parties communes.",
           ],
         },
@@ -53,7 +53,7 @@ const anjou: Area = {
           blocks: [
             "Le boulevard des Galeries-d'Anjou et son centre commercial regroupent plus de 175 boutiques, restaurants et services, et le marché public Les Halles d'Anjou est dans les environs. Au nord-est, le secteur industriel couvre 40 % de l'arrondissement et compte plus de 600 entreprises.",
             "La collecte municipale prend au plus 720 litres d'ordures par établissement, l'équivalent de deux bacs de 360 litres. La même limite vaut pour un commerce de l'avenue de Chaumont ou de la rue Jarry Est, dans le Haut-Anjou. Si votre cuisine en produit davantage, les sacs qui restent dehors peuvent nourrir des souris et des rats. Réglez ça avec un conteneur fermé avant de payer pour des trappes.",
-            'Dans un bureau ou un entrepôt, on demande à voir la salle à manger des employés : sous le frigo, derrière la machine distributrice, dans le bac de canettes. Les tarifs sont sur la page [pour les commerces](commercial).',
+            'Dans un bureau ou un entrepôt, on demande à voir la salle à manger des employés : sous le frigo, derrière la machine distributrice, dans le bac de canettes. La page [pour les commerces](commercial) décrit ce service.',
           ],
         },
       ],
@@ -95,7 +95,7 @@ const anjou: Area = {
         {
           heading: 'Anjou-sur-le-Lac: spiders on the balcony, mice in the garage',
           blocks: [
-            'This neighbourhood north of rue Bombardier runs along an artificial lake. A balcony light near water can draw gnats in the evening, and [spiders](pest/spiders) spin their webs where the insects are. Leave it off for a week and sweep the webs down with a broom. If spiders keep turning up inside, treatment starts at $100.',
+            'This neighbourhood north of rue Bombardier runs along an artificial lake. A balcony light near water can draw gnats in the evening, and [spiders](pest/spiders) spin their webs where the insects are. Leave it off for a week and sweep the webs down with a broom. If spiders keep turning up inside, we can treat for them.',
             'In a condo, a [mouse](pest/mice) in the garage or in a storage locker is a problem for the whole building. Write to the syndicate with the date, the place and a photo of the droppings. Our guide to [condo pests](guide/condo-pests) explains which parts are yours to look after and which are common.',
           ],
         },
@@ -112,7 +112,7 @@ const anjou: Area = {
           blocks: [
             "Boulevard des Galeries-d'Anjou and its mall have more than 175 stores, restaurants and services, and the public market, Les Halles d'Anjou, is in the same area. To the northeast, the industrial district covers 40% of the borough and has more than 600 companies.",
             'City collection takes 720 litres of garbage per business at most, which is two 360-litre bins. The same limit applies to a shop on avenue de Chaumont or on Jarry East in Haut-Anjou. If your kitchen makes more than that, the bags left outside can feed mice and rats. Sort that out with a closed container before you pay for traps.',
-            'In an office or a warehouse, we ask to see the staff lunchroom: under the fridge, behind the vending machine, in the bin of empty cans. Rates are on the [commercial](commercial) page.',
+            'In an office or a warehouse, we ask to see the staff lunchroom: under the fridge, behind the vending machine, in the bin of empty cans. Our [commercial](commercial) page describes that service.',
           ],
         },
       ],

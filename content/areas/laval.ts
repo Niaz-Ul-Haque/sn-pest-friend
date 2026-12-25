@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const laval: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['mice', 'bed-bugs', 'carpenter-ants', 'cockroaches', 'wasps'],
   nearby: ['ahuntsic', 'montreal-nord', 'west-island'],
   sources: [
@@ -75,11 +75,11 @@ const laval: Area = {
         },
         {
           question: 'Des guêpes entrent dans mon mur. Que faire en attendant?',
-          answer: "Ne bouchez pas le trou, elles pourraient ressortir dans la maison. Fermez la pièce, éloignez les enfants et appelez-nous. Un traitement de [nid de guêpes](pest/wasps) commence à 150 $, taxes incluses.",
+          answer: "Ne bouchez pas le trou, elles pourraient ressortir dans la maison. Fermez la pièce, éloignez les enfants et appelez-nous. Le prix pour un [nid de guêpes](pest/wasps) dépend de sa hauteur et de l'accès.",
         },
         {
           question: 'En combien de temps pouvez-vous être à Laval?',
-          answer: "De 2 à 4 heures pour une urgence. Pour le reste, on fixe un rendez-vous, 7 jours sur 7. Les montants de base sont sur la page des [prix](prices).",
+          answer: 'De 2 à 4 heures pour une urgence. Pour le reste, on fixe un rendez-vous, 7 jours sur 7.',
         },
       ],
     },
@@ -148,11 +148,11 @@ const laval: Area = {
         },
         {
           question: 'Wasps are going into my wall. What do I do while I wait?',
-          answer: 'Do not plug the hole, or they may come out inside the house. Close off the room, keep children away and call us. [Wasp nest](pest/wasps) treatment starts at $150, taxes included.',
+          answer: 'Do not plug the hole, or they may come out inside the house. Close off the room, keep children away and call us. The price for a [wasp nest](pest/wasps) depends on how high it is and how we can get to it.',
         },
         {
           question: 'How soon can you be in Laval?',
-          answer: 'In 2 to 4 hours for an emergency. Otherwise we book a time with you, 7 days a week. Starting prices are on the [prices](prices) page.',
+          answer: 'In 2 to 4 hours for an emergency. Otherwise we book a time with you, 7 days a week.',
         },
       ],
     },

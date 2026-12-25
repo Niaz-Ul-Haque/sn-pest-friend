@@ -96,7 +96,7 @@ const westmount: Area = {
         },
         {
           question: "J'ai un bungalow à Côte-Saint-Luc. Par où entrent les souris?",
-          answer: "Dans les rues de bungalows et de split-levels bâtis en série, commencez par le voisin. S'il a déjà trouvé un trou chez lui, le vôtre est peut-être au même endroit. Regardez ensuite la porte de garage, la sortie de sécheuse et le passage des tuyaux dans la fondation. Pour des souris, notre prix part de 120 $, taxes incluses, et l'inspection est gratuite.",
+          answer: "Dans les rues de bungalows et de split-levels bâtis en série, commencez par le voisin. S'il a déjà trouvé un trou chez lui, le vôtre est peut-être au même endroit. Regardez ensuite la porte de garage, la sortie de sécheuse et le passage des tuyaux dans la fondation. Pour des souris, le prix dépend des entrées à boucher, et l'inspection est gratuite.",
         },
       ],
     },
@@ -182,7 +182,7 @@ const westmount: Area = {
         },
         {
           question: 'I have a bungalow in Côte-Saint-Luc. How are mice getting in?',
-          answer: 'On streets where the bungalows and split-levels were built to the same plan, ask your neighbour first. If they found a hole, yours may be in the same place. Then look at the garage door, the dryer vent, and where pipes go through the foundation. Our price for mice starts at $120, taxes included, and the inspection is free.',
+          answer: 'On streets where the bungalows and split-levels were built to the same plan, ask your neighbour first. If they found a hole, yours may be in the same place. Then look at the garage door, the dryer vent, and where pipes go through the foundation. For mice, the price depends on how many entry points need closing, and the inspection is free.',
         },
       ],
     },

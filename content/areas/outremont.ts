@@ -29,7 +29,7 @@ const outremont: Area = {
           heading: "Outremont : les immeubles de l'avenue Bernard",
           blocks: [
             "Entre Hutchison et McEachran, les trois quarts des bâtiments de l'avenue Bernard datent des années 1920. Ce sont surtout des immeubles d'appartements de trois ou quatre étages, avec des commerces au demi-sous-sol et au rez-de-chaussée. Pour les [souris](pest/mice), on commence par les ouvertures du demi-sous-sol. Si vous habitez au-dessus d'un commerce, dites-le en appelant, parce qu'il faudra peut-être inspecter le local aussi.",
-            "Pour une [coquerelle](pest/cockroaches), écrivez au propriétaire le jour même. On voudra voir les logements qui touchent au vôtre et l'endroit où l'immeuble garde ses poubelles. Si vous tenez un café ou un restaurant sur Bernard, Laurier ou Van Horne, nos tarifs sont sur la page [pour les commerces](commercial).",
+            "Pour une [coquerelle](pest/cockroaches), écrivez au propriétaire le jour même. On voudra voir les logements qui touchent au vôtre et l'endroit où l'immeuble garde ses poubelles. Si vous tenez un café ou un restaurant sur Bernard, Laurier ou Van Horne, voyez la page [pour les commerces](commercial).",
           ],
         },
         {
@@ -88,7 +88,7 @@ const outremont: Area = {
           heading: 'Outremont: the apartment blocks on Bernard',
           blocks: [
             'Between Hutchison and McEachran, three out of four buildings on avenue Bernard went up in the 1920s. Most are apartment blocks of three or four storeys, with shops in the semi-basement and on the ground floor. For [mice](pest/mice), we start with the openings at semi-basement level. If you live above a shop, tell us when you call, because we may need to inspect the shop as well.',
-            'If you see a [cockroach](pest/cockroaches), write to your landlord the same day. We will want to see the apartments that touch yours and the spot where the building keeps its garbage. If you run a café or restaurant on Bernard, Laurier or Van Horne, our rates are on the [commercial](commercial) page.',
+            'If you see a [cockroach](pest/cockroaches), write to your landlord the same day. We will want to see the apartments that touch yours and the spot where the building keeps its garbage. If you run a café or restaurant on Bernard, Laurier or Van Horne, see our [commercial](commercial) page.',
           ],
         },
         {

@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const verdun: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['cockroaches', 'mice', 'bed-bugs', 'rats', 'carpenter-ants', 'ticks'],
   nearby: ['lasalle', 'sud-ouest', 'south-shore'],
   sources: [
@@ -29,7 +29,7 @@ const verdun: Area = {
           blocks: [
             "Sur Wellington, les immeubles ont en général trois étages : un commerce en bas, des logements en haut. Si le commerce est un restaurant, sa cuisine et la vôtre peuvent se partager un passage de tuyaux. Les [coquerelles](pest/cockroaches) y trouvent la chaleur et l'eau, et elles montent.",
             "Avisez votre propriétaire en premier, parce qu'il peut faire ouvrir les deux locaux. Traiter seulement votre appartement ne suffira pas si la source est au rez-de-chaussée.",
-            "Si vous avez vu des rongeurs ou de la vermine à l'intérieur du commerce, la Ville prend ces plaintes au 514 280-4300. Pour des déchets ou des rats derrière la bâtisse, c'est plutôt le 311. Et si le commerce est à vous, on regarde la cuisine, le sous-sol et la porte de livraison pendant la même visite. Les tarifs sont sur la page [pour les commerces](commercial).",
+            "Si vous avez vu des rongeurs ou de la vermine à l'intérieur du commerce, la Ville prend ces plaintes au 514 280-4300. Pour des déchets ou des rats derrière la bâtisse, c'est plutôt le 311. Et si le commerce est à vous, on regarde la cuisine, le sous-sol et la porte de livraison pendant la même visite. Notre service aux [commerces](commercial) couvre ce genre de cas.",
           ],
         },
         {
@@ -65,7 +65,7 @@ const verdun: Area = {
         },
         {
           question: 'Est-ce plus cher pour une maison de Crawford que pour un appartement?',
-          answer: "Pour des souris, des rats ou des coquerelles, le prix de départ est le même : 120 $. Pour des punaises de lit, une maison coûte plus cher, parce qu'il faut traiter chaque pièce où quelqu'un dort. Comparez les deux colonnes sur la page des [prix](prices).",
+          answer: "Pas forcément. Le prix dépend du travail à faire, par exemple des trous à boucher pour des souris. Pour des punaises de lit, une grande maison en demande plus, parce qu'il faut traiter chaque pièce où quelqu'un dort. Le [calculateur](quote) demande le type de logement.",
         },
       ],
     },
@@ -86,7 +86,7 @@ const verdun: Area = {
           blocks: [
             'Buildings on Wellington are usually three storeys: a business at street level and apartments on top. When that business is a restaurant, its kitchen and yours may share a pipe chase. [Cockroaches](pest/cockroaches) find heat and water in there, and they climb.',
             'Tell your landlord first, since the landlord can get both spaces opened. If the source is on the ground floor, treating your apartment alone will not be enough.',
-            'If you have seen rodents or vermin inside the business itself, the city takes those complaints at 514 280-4300. For garbage or rats out behind the building, call 311 instead. If the business is yours, we check the kitchen, basement and delivery door in the same visit. Rates are on the [commercial](commercial) page.',
+            'If you have seen rodents or vermin inside the business itself, the city takes those complaints at 514 280-4300. For garbage or rats out behind the building, call 311 instead. If the business is yours, we check the kitchen, basement and delivery door in the same visit. Our [commercial](commercial) service covers cases like this.',
           ],
         },
         {
@@ -122,7 +122,7 @@ const verdun: Area = {
         },
         {
           question: 'Does a house in Crawford cost more than an apartment?',
-          answer: 'For mice, rats or cockroaches the starting price is the same, $120. Bed bugs cost more in a house, because every room where someone sleeps has to be treated. Compare the two columns on the [prices](prices) page.',
+          answer: 'Not always. The price depends on the work, such as the holes to seal for mice. Bed bugs take more work in a big house, because every room where someone sleeps has to be treated. The [calculator](quote) asks what type of home you have.',
         },
       ],
     },

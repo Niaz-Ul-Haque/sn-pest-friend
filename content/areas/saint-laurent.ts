@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const saintLaurent: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['mice', 'bed-bugs', 'cockroaches', 'rats', 'ants', 'fruit-flies'],
   nearby: ['ahuntsic', 'cdn-ndg', 'lachine', 'west-island'],
   sources: [
@@ -54,7 +54,7 @@ const saintLaurent: Area = {
           heading: 'Quais de livraison et cuisines commerciales',
           blocks: [
             "Dans un entrepôt, une souris arrive avec une palette ou passe sous une porte de quai au joint usé. On regarde ces joints, les palettes collées au mur, la salle de repos et le conteneur à déchets. On pose ensuite des pièges ou des stations verrouillées, et on bouche les trous.",
-            "Dans un restaurant, des mouches à fruits autour du bar mènent souvent à un drain encrassé ou à un tapis de caoutchouc resté humide. Le nettoyage compte alors plus que le produit. Voyez ce qu'on offre aux [commerces](commercial) et la colonne « Commerce » de nos [prix](prices).",
+            "Dans un restaurant, des mouches à fruits autour du bar mènent souvent à un drain encrassé ou à un tapis de caoutchouc resté humide. Le nettoyage compte alors plus que le produit. Voyez ce qu'on offre aux [commerces](commercial).",
           ],
         },
         {
@@ -122,7 +122,7 @@ const saintLaurent: Area = {
           heading: 'Loading docks and commercial kitchens',
           blocks: [
             'In a warehouse, a mouse rides in on a pallet or slips under a dock door with a worn seal. We look at those seals, at pallets pushed against the wall, at the lunch room and at the dumpster. Then we set traps or locked bait stations and close the holes.',
-            'In a restaurant, fruit flies around the bar often lead to a dirty drain or a rubber mat that never dries. Cleaning does more than any product there. See what we do for [businesses](commercial) and the "Business" column on our [prices](prices) page.',
+            'In a restaurant, fruit flies around the bar often lead to a dirty drain or a rubber mat that never dries. Cleaning does more than any product there. See what we do for [businesses](commercial).',
           ],
         },
         {

@@ -53,7 +53,7 @@ const saintLeonard: Area = {
           heading: 'Jean-Talon Est pendant les travaux du métro',
           blocks: [
             "La rue Jean-Talon Est compte plus de 240 commerces et entreprises. Sur la [page du projet](https://www.projetlignebleue.info/nouvelles-stations/en-details) de la ligne bleue du 23 décembre 2026, elle était fermée à la circulation à la hauteur de Viau, de Lacordaire et de Langelier. L'excavation verticale est terminée aux trois stations, et le métro doit ouvrir en 2031.",
-            "La Ville indique que des rats peuvent remonter à la surface pendant une excavation, sans dire que c'est arrivé ici. Si vous tenez un commerce et que la fermeture de la rue a déplacé vos livraisons ou vos bacs, refaites le tour du bâtiment. Regardez la fente sous la porte arrière et le carton empilé dehors. Les tarifs sont sur la page [pour les commerces](commercial).",
+            "La Ville indique que des rats peuvent remonter à la surface pendant une excavation, sans dire que c'est arrivé ici. Si vous tenez un commerce et que la fermeture de la rue a déplacé vos livraisons ou vos bacs, refaites le tour du bâtiment. Regardez la fente sous la porte arrière et le carton empilé dehors. On s'occupe aussi des [commerces](commercial).",
           ],
         },
       ],
@@ -64,7 +64,7 @@ const saintLeonard: Area = {
         },
         {
           question: 'Combien ça coûte si les deux logements du duplex sont touchés?',
-          answer: "Un traitement contre les coquerelles, les souris ou les rats se fait à partir de 120 $, taxes incluses. Pour deux logements, on vous donne le prix après l'inspection, qui est gratuite. Si vous êtes locataire, lisez d'abord [qui doit payer l'exterminateur](guide/who-pays-exterminator).",
+          answer: "Le prix dépend du travail à faire dans chaque logement. On vous le donne après l'inspection, qui est gratuite. Si vous êtes locataire, lisez d'abord [qui doit payer l'exterminateur](guide/who-pays-exterminator).",
         },
         {
           question: 'Notre immeuble a 12 logements. Avons-nous droit au bac brun?',
@@ -112,7 +112,7 @@ const saintLeonard: Area = {
           heading: 'Jean-Talon East during the metro work',
           blocks: [
             'Rue Jean-Talon Est has more than 240 shops and companies. The blue line [project page](https://www.projetlignebleue.info/nouvelles-stations/en-details) (in French) of December 23, 2026 showed it closed to traffic at Viau, Lacordaire and Langelier. Vertical digging is finished at all three stations, and the metro is due to open in 2031.',
-            'The city says rats can come to the surface during excavation, but does not say it happened here. If you run a shop and the street closure moved your deliveries or your bins, walk around the building again. Look at the gap under the back door and any cardboard piled outside. Rates are on the [commercial](commercial) page.',
+            'The city says rats can come to the surface during excavation, but does not say it happened here. If you run a shop and the street closure moved your deliveries or your bins, walk around the building again. Look at the gap under the back door and any cardboard piled outside. We also work with [businesses](commercial).',
           ],
         },
       ],
@@ -123,7 +123,7 @@ const saintLeonard: Area = {
         },
         {
           question: 'What does it cost if both units of the duplex have pests?',
-          answer: 'Treatment for cockroaches, mice or rats starts at $120, taxes included. For two units, we give you a price after the inspection, which is free. If you rent, read [who pays the exterminator](guide/who-pays-exterminator) first.',
+          answer: 'It depends on the work each unit needs. We give you the price after the inspection, which is free. If you rent, read [who pays the exterminator](guide/who-pays-exterminator) first.',
         },
         {
           question: 'Our building has 12 units. Do we get a brown bin?',

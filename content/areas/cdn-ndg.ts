@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const cdnNdg: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['cockroaches', 'mice', 'bed-bugs', 'rats', 'carpenter-ants'],
   nearby: ['westmount', 'outremont', 'sud-ouest', 'saint-laurent'],
   sources: [
@@ -63,7 +63,7 @@ const cdnNdg: Area = {
                 "S'il n'a rien fait, appelez le 311 et fournissez votre avis. Pour de l'aide avec la lettre, composez le 211.",
               ],
             },
-            "Un traitement commence à 120 $ pour les coquerelles ou les souris et à 150 $ pour les punaises de lit, taxes incluses. Les autres montants sont sur la page des [prix](prices).",
+            "Le prix d'un traitement dépend du travail à faire, et on vous le donne avant de commencer. Pour les punaises de lit, le nombre de pièces où on dort compte beaucoup.",
           ],
         },
       ],
@@ -133,7 +133,7 @@ const cdnNdg: Area = {
                 'If nothing happens, call 311 and provide your notice. For help writing it, dial 211.',
               ],
             },
-            'Treatment starts at $120 for cockroaches or mice and $150 for bed bugs, taxes included. Everything else is on the [prices](prices) page.',
+            'What a treatment costs depends on the work needed, and you hear the price before we start. For bed bugs, the number of bedrooms matters a lot.',
           ],
         },
       ],

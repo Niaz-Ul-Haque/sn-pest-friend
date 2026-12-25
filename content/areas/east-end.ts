@@ -29,7 +29,7 @@ const eastEnd: Area = {
           heading: 'Jumelés et maisons en rangée : le nid est peut-être à côté',
           blocks: [
             'Au recensement de 2016, 24 % des logements étaient des maisons jumelées ou en rangée, et 31 % de tous les logements dataient de 1981 à 1990. Après 35 à 45 ans, le scellant autour des tuyaux et des fenêtres peut avoir séché et fendu.',
-            "D'une maison à l'autre, le soffite peut être continu. Des [guêpes](pest/wasps) qui entrent au-dessus de votre porte ont donc peut-être leur nid du côté du voisin. Regardez de loin, en plein jour, et notez l'endroit exact où elles disparaissent. Laissez le trou ouvert, sinon elles risquent de sortir par l'intérieur. Le traitement d'un nid se fait à partir de 150 $.",
+            "D'une maison à l'autre, le soffite peut être continu. Des [guêpes](pest/wasps) qui entrent au-dessus de votre porte ont donc peut-être leur nid du côté du voisin. Regardez de loin, en plein jour, et notez l'endroit exact où elles disparaissent. Laissez le trou ouvert, sinon elles risquent de sortir par l'intérieur.",
             "Contre les [souris](pest/mice), faites le tour des deux maisons avec le voisin. Vérifiez la ligne où les fondations se touchent, l'entrée du gaz et les tuyaux du climatiseur. Si un seul de vous deux bouche ses trous, la souris peut passer par l'autre côté.",
           ],
         },
@@ -87,7 +87,7 @@ const eastEnd: Area = {
           heading: 'Semis and row houses: the nest may be next door',
           blocks: [
             'In the 2016 census, 24% of homes here were semi-detached or row houses, and 31% of all homes dated from 1981 to 1990. After 35 to 45 years, the caulking around pipes and windows may have dried out and cracked.',
-            "The soffit can run without a break from one house to the next. [Wasps](pest/wasps) going in above your door may have their nest on the neighbour's side. Watch from a distance in daylight and note the exact spot where they disappear. Leave the hole open, or they may come out inside. Treating a nest starts at $150.",
+            "The soffit can run without a break from one house to the next. [Wasps](pest/wasps) going in above your door may have their nest on the neighbour's side. Watch from a distance in daylight and note the exact spot where they disappear. Leave the hole open, or they may come out inside.",
             'For [mice](pest/mice), walk around both houses with your neighbour. Check the line where the foundations meet, the gas entry and the air conditioner pipes. If only one of you seals the holes, the mouse can use the other side.',
           ],
         },

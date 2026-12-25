@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const lasalle: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['mice', 'rats', 'bed-bugs', 'cockroaches', 'carpenter-ants', 'wasps'],
   nearby: ['verdun', 'lachine', 'sud-ouest'],
   sources: [
@@ -17,7 +17,7 @@ const lasalle: Area = {
       title: 'Exterminateur LaSalle, rue Lise | SN Pest Control',
       description: "Exterminateur établi au 2311, rue Lise, à LaSalle. Souris, rats, punaises de lit et coquerelles dans les plex et les maisons. Urgence : 514 582-4400.",
       heading: 'Un exterminateur établi à LaSalle',
-      summary: "Notre adresse est à LaSalle, au 2311, rue Lise. Appelez-nous au 514 582-4400 ou envoyez une photo de ce que vous avez vu. On vous dit de quel parasite il s'agit et à partir de quel prix on le traite. En cas d'urgence, on arrive en 2 à 4 heures.",
+      summary: "Notre adresse est à LaSalle, au 2311, rue Lise. Appelez-nous au 514 582-4400 ou envoyez une photo de ce que vous avez vu. On vous dit de quel parasite il s'agit et comment on le traite. En cas d'urgence, on arrive en 2 à 4 heures.",
       facts: [
         { label: 'Notre adresse', value: '2311, rue Lise, LaSalle' },
         { label: 'Bâtiments typiques', value: 'Duplex et immeubles de moins de cinq étages' },
@@ -77,7 +77,7 @@ const lasalle: Area = {
       faqs: [
         {
           question: 'Combien coûte un exterminateur à LaSalle?',
-          answer: "Le prix de départ est de 120 $ pour des souris, des rats, des coquerelles ou des fourmis, et de 150 $ pour des punaises de lit ou un nid de guêpes. Les taxes sont comprises et l'inspection est gratuite. Tous les montants sont sur la page des [prix](prices).",
+          answer: "Le prix dépend du parasite, de leur nombre et de la grandeur du logement. L'inspection est gratuite et vous connaissez le montant avant qu'on commence. Le [calculateur](quote) en donne une estimation.",
         },
         {
           question: "J'ai vu un rat au parc des Rapides. Ma maison est-elle à risque?",
@@ -89,7 +89,7 @@ const lasalle: Area = {
         },
         {
           question: 'Traitez-vous les commerces de Newman et la zone industrielle?',
-          answer: "Oui. Dans un entrepôt, on commence par les quais de chargement et le bas des portes. Dans un restaurant, par la cuisine et les drains. La page [pour les commerces](commercial) donne les prix par visite et le rabais pour un service régulier.",
+          answer: 'Oui. Dans un entrepôt, on commence par les quais de chargement et le bas des portes. Dans un restaurant, par la cuisine et les drains. La page [pour les commerces](commercial) explique aussi le service régulier.',
         },
       ],
     },
@@ -97,7 +97,7 @@ const lasalle: Area = {
       title: 'Exterminator in LaSalle, on rue Lise | SN Pest Control',
       description: 'We are the exterminator at 2311 rue Lise in LaSalle. Mice, rats, bed bugs and cockroaches in duplexes, towers and houses. Emergencies: 514 582-4400.',
       heading: 'An exterminator based in LaSalle',
-      summary: 'We are at 2311 rue Lise in LaSalle. Call 514 582-4400 or send a photo of what you found, and we will tell you which pest it is and what treatment starts at. For an emergency, expect us in 2 to 4 hours.',
+      summary: 'We are at 2311 rue Lise in LaSalle. Call 514 582-4400 or send a photo of what you found, and we will tell you which pest it is and how we treat it. For an emergency, expect us in 2 to 4 hours.',
       facts: [
         { label: 'Our address', value: '2311 rue Lise, LaSalle' },
         { label: 'Typical buildings', value: 'Duplexes and low-rises under five storeys' },
@@ -157,7 +157,7 @@ const lasalle: Area = {
       faqs: [
         {
           question: 'How much does an exterminator cost in LaSalle?',
-          answer: 'Prices start at $120 for mice, rats, cockroaches or ants, and at $150 for bed bugs or a wasp nest. Taxes are included and the inspection is free. Every amount is on our [prices](prices) page.',
+          answer: 'It depends on the pest, how many there are and the size of your home. The inspection is free and you know the price before we start. The [calculator](quote) gives an estimate.',
         },
         {
           question: 'I saw a rat in Parc des Rapides. Is my house at risk?',
@@ -169,7 +169,7 @@ const lasalle: Area = {
         },
         {
           question: 'Do you treat businesses on Newman and in the industrial area?',
-          answer: 'Yes. In a warehouse we start with the loading docks and the bottom of the doors. In a restaurant we start with the kitchen and drains. The [commercial](commercial) page has prices per visit and the discount for regular service.',
+          answer: 'Yes. In a warehouse we start with the loading docks and the bottom of the doors. In a restaurant we start with the kitchen and drains. The [commercial](commercial) page also explains regular service.',
         },
       ],
     },

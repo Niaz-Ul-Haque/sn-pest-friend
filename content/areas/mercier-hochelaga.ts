@@ -36,7 +36,7 @@ const mercierHochelaga: Area = {
                 "Laissez les divans gratuits sur le trottoir. Pour celui que vous avez déjà, voyez [les punaises dans un divan](guide/bed-bugs-in-couch).",
               ],
             },
-            "Un traitement de [punaises de lit](pest/bed-bugs) coûte à partir de 150 $, taxes incluses. S'il en faut un deuxième, il coûte 75 $.",
+            "Le prix d'un traitement de [punaises de lit](pest/bed-bugs) dépend surtout du nombre de pièces. Il peut en falloir un deuxième, alors demandez-nous s'il est compris.",
           ],
         },
         {
@@ -77,7 +77,7 @@ const mercierHochelaga: Area = {
         },
         {
           question: "J'ai vu un rat rue Notre-Dame Est, du côté du port. Qui s'en occupe?",
-          answer: "Sur le trottoir, dans une ruelle ou dans un parc, c'est le 311. Donnez l'intersection la plus proche. Sur le terrain d'une entreprise ou d'un immeuble, c'est au propriétaire d'engager un exterminateur et de faire les réparations nécessaires. Un traitement contre les [rats](pest/rats) coûte à partir de 120 $, taxes incluses.",
+          answer: "Sur le trottoir, dans une ruelle ou dans un parc, c'est le 311. Donnez l'intersection la plus proche. Sur le terrain d'une entreprise ou d'un immeuble, c'est au propriétaire d'engager un exterminateur et de faire les réparations nécessaires. On traite les [rats](pest/rats), et l'inspection et la soumission sont gratuites.",
         },
         {
           question: "J'achète un bungalow à Tétraultville. Qu'est-ce que je regarde avant de signer?",
@@ -108,7 +108,7 @@ const mercierHochelaga: Area = {
                 'Leave free couches on the sidewalk. For the one you already own, see [bed bugs in a couch](guide/bed-bugs-in-couch).',
               ],
             },
-            'A [bed bug](pest/bed-bugs) treatment costs from $150, taxes included. If you need a second one, it is $75.',
+            'The price of a [bed bug](pest/bed-bugs) treatment depends mostly on how many rooms there are. A second treatment may be needed, so ask us if it is included.',
           ],
         },
         {
@@ -149,7 +149,7 @@ const mercierHochelaga: Area = {
         },
         {
           question: 'I saw a rat on Notre-Dame East, on the port side. Who handles it?',
-          answer: 'On the sidewalk, in a lane or in a park, call 311 and give the nearest intersection. On the grounds of a business or building, the owner has to hire an exterminator and make the necessary repairs. Treatment for [rats](pest/rats) costs from $120, taxes included.',
+          answer: 'On the sidewalk, in a lane or in a park, call 311 and give the nearest intersection. On the grounds of a business or building, the owner has to hire an exterminator and make the necessary repairs. We treat [rats](pest/rats), and the inspection and quote are free.',
         },
         {
           question: 'I am buying a bungalow in Tétraultville. What should I look at before I sign?',

@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const southShore: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['rats', 'mice', 'bed-bugs', 'ants', 'wasps', 'ticks'],
   nearby: ['verdun', 'downtown'],
   sources: [
@@ -71,7 +71,7 @@ const southShore: Area = {
         },
         {
           question: 'Est-ce que vous traversez le pont la fin de semaine?',
-          answer: "Oui, on travaille 7 jours sur 7. Pour une urgence sur la Rive-Sud, prévoyez de 2 à 4 heures. L'inspection et la soumission sont gratuites, et les [prix](prices) de départ sont affichés.",
+          answer: "Oui, on travaille 7 jours sur 7. Pour une urgence sur la Rive-Sud, prévoyez de 2 à 4 heures. L'inspection et la soumission sont gratuites.",
         },
       ],
     },
@@ -134,7 +134,7 @@ const southShore: Area = {
         },
         {
           question: 'Do you cross the bridge on weekends?',
-          answer: 'Yes, we work 7 days a week. For an emergency on the South Shore, plan on 2 to 4 hours. The inspection and quote are free, and the starting [prices](prices) are posted.',
+          answer: 'Yes, we work 7 days a week. For an emergency on the South Shore, plan on 2 to 4 hours. The inspection and quote are free.',
         },
       ],
     },

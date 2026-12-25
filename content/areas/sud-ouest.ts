@@ -75,7 +75,7 @@ const sudOuest: Area = {
         },
         {
           question: 'Quel est le prix pour des souris dans un plex de Saint-Henri?',
-          answer: 'Le traitement coûte à partir de 120 $, taxes incluses. On inspecte et on fait la soumission gratuitement. Si les souris sont dans plusieurs logements du plex, dites-le en appelant pour que la soumission couvre tout le bâtiment. Les autres tarifs sont sur la page des [prix](prices).',
+          answer: 'Ça dépend surtout du nombre de logements touchés et des trous à boucher. On inspecte et on fait la soumission gratuitement. Si les souris sont dans plusieurs logements du plex, dites-le en appelant pour que la soumission couvre tout le bâtiment.',
         },
       ],
     },
@@ -141,7 +141,7 @@ const sudOuest: Area = {
         },
         {
           question: 'What does it cost to treat mice in a Saint-Henri plex?',
-          answer: 'Treatment starts at $120, taxes included. The inspection and the quote are free. If there are mice in more than one unit, tell us when you call so the quote covers the whole building. Our other rates are on the [prices](prices) page.',
+          answer: 'It depends mostly on how many units have mice and how many holes need closing. The inspection and the quote are free. If there are mice in more than one unit, tell us when you call so the quote covers the whole building.',
         },
       ],
     },
