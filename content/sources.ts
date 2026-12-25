@@ -365,4 +365,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Parcs Canada, les tiques au canal de Lachine', url: 'https://parcs.canada.ca/lhn-nhs/qc/canallachine/securite-safety/terrestre-land/tiques-lyme-ticks' },
     en: { label: 'Parks Canada, ticks at the Lachine Canal', url: 'https://parks.canada.ca/lhn-nhs/qc/canallachine/securite-safety/terrestre-land/tiques-lyme-ticks' },
   },
+  {
+    fr: { label: 'Organisation mondiale de la Santé, hantavirus des Andes, 2 juillet 2026 (en anglais)', url: 'https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611' },
+    en: { label: 'World Health Organization, Andes hantavirus, 2 July 2026', url: 'https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611' },
+  },
+  {
+    fr: { label: "Service d'information entomologique de l'Insectarium de Montréal (article scientifique, en anglais)", url: 'https://doi.org/10.3390/insects12100921' },
+    en: { label: 'Montreal Insectarium, entomological information service (research article)', url: 'https://doi.org/10.3390/insects12100921' },
+  },
+  {
+    fr: { label: "Le Manuel Merck, morsures d'araignées", url: 'https://www.merckmanuals.com/fr-ca/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/morsures-d-araign%C3%A9es' },
+    en: { label: 'Merck Manual, spider bites', url: 'https://www.merckmanuals.com/en-ca/home/injuries-and-poisoning/bites-and-stings/spider-bites' },
+  },
 ];
