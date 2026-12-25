@@ -1,0 +1,51 @@
+import { FaqList, JumpLinks, PageEnd, PageHero, PestFigure, TextSection } from '@/components/PageParts';
+import PageShell from '@/components/PageShell';
+import RelatedLinks from '@/components/RelatedLinks';
+import { GUIDES } from '@/content/guides';
+import { GUIDE_SLUGS } from '@/content/slugs';
+import type { GuideKey } from '@/content/slugs';
+import type { Language } from '@/content/types';
+import { UI } from '@/content/ui';
+import { collectionRoute } from '@/lib/collectionRoute';
+import { articleSchema } from '@/lib/schema';
+
+function GuidePage({ language, guide }: { language: Language; guide: GuideKey }) {
+  const { text: texts, photo, related, sources, published, updated } = GUIDES[guide];
+  const text = texts[language];
+  const ui = UI[language];
+  const page = `guide/${guide}` as const;
+
+  return (
+    <PageShell
+      language={language}
+      page={page}
+      crumbs={[{ label: ui.guides, page: 'guides' }, { label: text.heading, page }]}
+      schema={[articleSchema(language, page, { headline: text.heading, description: text.description, image: `/images/pests/${photo}.webp`, published, updated })]}
+    >
+      <article>
+        <PageHero
+          language={language}
+          heading={text.heading}
+          summary={text.summary}
+          figure={<PestFigure language={language} pest={photo} />}
+        />
+        <div className="container narrow">
+          <JumpLinks label={ui.pest.onThisPage} headings={text.sections.map(({ heading }) => heading)} />
+          {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
+          <FaqList language={language} faqs={text.faqs} />
+          <PageEnd language={language} sources={sources} updated={updated}>
+            <RelatedLinks language={language} pages={related} />
+          </PageEnd>
+        </div>
+      </article>
+    </PageShell>
+  );
+}
+
+export const guideRoute = collectionRoute<GuideKey>({
+  slugs: GUIDE_SLUGS,
+  pageRef: (guide) => `guide/${guide}`,
+  meta: (language, guide) => GUIDES[guide].text[language],
+  render: (language, guide) => <GuidePage language={language} guide={guide} />,
+  type: 'article',
+});
