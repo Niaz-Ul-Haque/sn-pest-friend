@@ -971,7 +971,7 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
   },
   {
     fr: { label: 'Santé publique de Montréal, coquerelles', url: 'https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes' },
-    en: { label: 'Montreal public health, cockroaches (PDF)', url: 'https://ccsmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_Coquerelles_Cockroaches.pdf' },
+    en: { label: 'Montreal public health, cockroaches (in French)', url: 'https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes' },
   },
   {
     fr: { label: 'Hydro-Québec, situations dangereuses à la maison', url: 'https://www.hydroquebec.com/securite/electricite-risques/situations-dangereuses-maison.html' },
