@@ -125,6 +125,7 @@ export const GUIDE_SLUGS = {
   'get-rid-of-clothes-moths': { fr: 'comment-se-debarrasser-des-mites-de-vetements', en: 'how-to-get-rid-of-clothes-moths' },
   'small-flies': { fr: 'petites-mouches-dans-la-maison', en: 'tiny-flies-in-house' },
   'big-flies': { fr: 'grosses-mouches-dans-la-maison', en: 'big-flies-in-house' },
+  'rat-in-toilet': { fr: 'rat-dans-la-toilette', en: 'rat-in-toilet' },
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
 } as const satisfies Record<string, Localized>;
 

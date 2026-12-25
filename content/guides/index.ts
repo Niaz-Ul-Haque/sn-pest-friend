@@ -47,6 +47,7 @@ import getRidOfPantryMoths from './get-rid-of-pantry-moths';
 import getRidOfClothesMoths from './get-rid-of-clothes-moths';
 import smallFlies from './small-flies';
 import bigFlies from './big-flies';
+import ratInToilet from './rat-in-toilet';
 import redAnts from './red-ants';
 
 export const GUIDES: Record<GuideKey, Guide> = {
@@ -97,6 +98,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-clothes-moths': getRidOfClothesMoths,
   'small-flies': smallFlies,
   'big-flies': bigFlies,
+  'rat-in-toilet': ratInToilet,
   'red-ants': redAnts,
 };
 
