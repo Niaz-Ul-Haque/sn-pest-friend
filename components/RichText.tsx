@@ -4,6 +4,7 @@ import type { Block, RichString, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
 import { LINK_PATTERN, formatNumber, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
+import Checklist from './Checklist';
 import CopyButton from './CopyButton';
 import LocalLink from './LocalLink';
 import PrintButton from './PrintButton';
@@ -60,6 +61,14 @@ export function Blocks({ language, blocks }: WithLanguage & { blocks: Block[] })
     if ('list' in block) return <RichList key={index} language={language} items={block.list} />;
     if ('steps' in block) return <RichList key={index} language={language} items={block.steps} ordered />;
     if ('letter' in block) return <Letter key={index} language={language} text={block.letter} />;
+    if ('checklist' in block) {
+      return (
+        <div key={index}>
+          <Checklist name={String(index)} items={block.checklist.map((item) => <RichText key={item} language={language} text={item} />)} />
+          <PrintButton label={UI[language].print} />
+        </div>
+      );
+    }
     if ('bars' in block) {
       const { caption, head, rows } = block.bars;
       const largest = Math.max(...rows.map(([, amount]) => amount));
