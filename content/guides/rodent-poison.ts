@@ -75,7 +75,7 @@ const rodentPoison: Guide = {
         {
           heading: "L'odeur d'un animal mort dans un mur",
           blocks: [
-            "Vous avez peut-être lu que le poison donne soif et que les souris sortent mourir dehors. L'[Université Cornell](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) dit le contraire. L'animal affaibli se cache dans un endroit protégé, comme un mur. L'odeur dure des jours pour une souris et des semaines pour un rat.",
+            "Vous avez peut-être lu que le poison donne soif et que les souris sortent mourir dehors. L'[Université Cornell](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) dit le contraire. L'animal affaibli se cache dans un endroit protégé, comme un mur. L'odeur dure de quelques jours à quelques semaines pour une souris, et des semaines pour un rat.",
             "Si vous pouvez atteindre l'animal, mettez des gants, vaporisez-le de désinfectant et attendez 10 minutes. Placez-le dans deux sacs, puis dans une poubelle à couvercle hermétique. S'il est derrière le gypse, il faut choisir entre ouvrir le mur et attendre. Des [grosses mouches](pest/house-flies) dans la pièce peuvent aider à trouver l'endroit.",
           ],
         },
@@ -175,7 +175,7 @@ const rodentPoison: Guide = {
         {
           heading: 'The smell of a dead animal in a wall',
           blocks: [
-            'You may have read that poison makes mice thirsty, so they go outside to die. [Cornell University](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) says otherwise. The weakened animal hides somewhere sheltered, such as a wall. The smell lasts for days with a mouse and for weeks with a rat.',
+            'You may have read that poison makes mice thirsty, so they go outside to die. [Cornell University](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) says otherwise. The weakened animal hides somewhere sheltered, such as a wall. The smell lasts from a few days to a few weeks with a mouse, and for weeks with a rat.',
             'If you can reach the animal, put on gloves, spray it with disinfectant and wait 10 minutes. Place it in two bags, then in a garbage can with a tight lid. If it is behind drywall, the choice is between opening the wall and waiting. [Large flies](pest/house-flies) in the room can help you find the spot.',
           ],
         },
