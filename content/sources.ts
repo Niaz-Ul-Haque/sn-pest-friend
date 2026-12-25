@@ -1297,4 +1297,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Ville de Montréal, réaménagement de l'avenue Laurier Est", url: 'https://montreal.ca/articles/reconstruction-et-reamenagement-de-lavenue-laurier-est-118140' },
     en: { label: 'City of Montreal, redevelopment of avenue Laurier Est (in French)', url: 'https://montreal.ca/articles/reconstruction-et-reamenagement-de-lavenue-laurier-est-118140' },
   },
+  {
+    fr: { label: 'Ville de Montréal, ruelles vertes dans Rosemont-La Petite-Patrie', url: 'https://montreal.ca/articles/ruelles-vertes-dans-rosemont-la-petite-patrie-65800' },
+    en: { label: 'City of Montreal, green alleys in Rosemont-La Petite-Patrie (in French)', url: 'https://montreal.ca/articles/ruelles-vertes-dans-rosemont-la-petite-patrie-65800' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Rosemont-La Petite-Patrie', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/21_evaluation_patrimoine_rose.pdf' },
+    en: { label: 'City of Montreal, heritage study of Rosemont-La Petite-Patrie (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/21_evaluation_patrimoine_rose.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, travaux dans Rosemont-La Petite-Patrie', url: 'https://montreal.ca/articles/travaux-dans-rosemont-la-petite-patrie-cette-annee-15140' },
+    en: { label: 'City of Montreal, work in Rosemont-La Petite-Patrie (in French)', url: 'https://montreal.ca/articles/travaux-dans-rosemont-la-petite-patrie-cette-annee-15140' },
+  },
 ];

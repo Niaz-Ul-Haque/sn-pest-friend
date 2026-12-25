@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const rosemont: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['rats', 'mice', 'fruit-flies', 'pantry-moths', 'carpenter-ants', 'bed-bugs'],
   nearby: ['plateau', 'villeray', 'mercier-hochelaga', 'saint-leonard'],
   sources: [
@@ -51,6 +51,13 @@ const rosemont: Area = {
           blocks: [
             "Dans le Vieux-Rosemont, des rues entières de duplex et de triplex ont été construites en série au début du 20e siècle, à l'époque où les usines Angus attiraient des milliers d'ouvriers. Si le voisin a trouvé par où passaient ses [souris](pest/mice), cherchez au même endroit chez vous, souvent derrière la cuisinière ou autour de l'arrivée d'eau.",
             "En 2016, 9 % des logements de l'arrondissement avaient besoin de réparations majeures. Si vous ouvrez un mur de cuisine, appelez-nous avant de le refermer. On voit alors par où passent les souris, et on peut fermer le tour de chaque tuyau avec du métal.",
+          ],
+        },
+        {
+          heading: 'Exterminateur dans la Petite-Italie',
+          blocks: [
+            "La Petite-Italie fait partie de l'arrondissement, et on s'y déplace. Dans ce coin et dans Saint-Édouard, l'évaluation du patrimoine de la Ville (2005) décrit des rangées de duplex et de triplex de brique, collés les uns aux autres. Si vous trouvez des crottes, demandez aux voisins des deux côtés s'ils en ont aussi. Si votre maison a un jardinet devant, cherchez des trous dans la terre au pied du mur.",
+            "Si vous tenez un commerce d'alimentation près du marché ou sur le boulevard Saint-Laurent, le guide [coquerelles ou souris au restaurant](guide/restaurant-pests) dit ce que l'inspecteur de la Ville vérifie.",
           ],
         },
         {
@@ -114,6 +121,13 @@ const rosemont: Area = {
           blocks: [
             'Whole streets of duplexes and triplexes here were built to the same plan in the early 1900s, when the Angus shops were drawing thousands of workers. If your neighbour found where the [mice](pest/mice) were getting in, look in the same place at yours. Behind the stove and around the water line are good bets.',
             'In 2016, 9% of homes in the borough needed major repairs. If you are opening up a kitchen wall, call us before you close it again. With the wall open, we can see where mice travel and close the gap around each pipe with metal.',
+          ],
+        },
+        {
+          heading: 'Exterminator in Little Italy',
+          blocks: [
+            'Little Italy is part of the borough, and we come out there. In this area and in Saint-Édouard, the city\'s 2005 heritage study describes rows of attached brick duplexes and triplexes. If you find droppings, ask the neighbours on both sides if they have them too. If your house has a small front garden, look for holes in the soil along the foot of the wall.',
+            'If you run a food business near the market or on Saint-Laurent Boulevard, our guide to [cockroaches or mice in a restaurant](guide/restaurant-pests) says what the City inspector checks.',
           ],
         },
         {
