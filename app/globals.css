@@ -384,7 +384,7 @@ main:focus {
   }
 }
 
-@media (min-width: 68.75rem) {
+@media (min-width: 75rem) {
   .menu-button {
     display: none;
   }
@@ -411,6 +411,7 @@ main:focus {
 .nav-actions {
   display: flex;
   gap: var(--space-2);
+  white-space: nowrap;
 }
 
 @media (max-width: 47.99rem) {
@@ -593,8 +594,8 @@ main:focus {
   }
 
   .picker img {
-    width: 4rem;
-    height: 4rem;
+    width: 3.25rem;
+    height: 3.25rem;
   }
 
   .picker strong {
