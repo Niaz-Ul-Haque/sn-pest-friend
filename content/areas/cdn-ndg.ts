@@ -133,7 +133,7 @@ const cdnNdg: Area = {
                 'If nothing happens, call 311 and provide your notice. For help writing it, dial 211.',
               ],
             },
-            'What a treatment costs depends on the work needed, and you hear the price before we start. For bed bugs, the number of bedrooms matters a lot.',
+            'What a treatment costs depends on the work needed, and you hear the price before we start. For bed bugs, the number of rooms people sleep in matters a lot.',
           ],
         },
       ],

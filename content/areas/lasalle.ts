@@ -77,7 +77,7 @@ const lasalle: Area = {
       faqs: [
         {
           question: 'Combien coûte un exterminateur à LaSalle?',
-          answer: "Le prix dépend du parasite, de leur nombre et de la grandeur du logement. L'inspection est gratuite et vous connaissez le montant avant qu'on commence. Le [calculateur](quote) en donne une estimation.",
+          answer: "Le prix dépend du parasite, du nombre et de la grandeur du logement. L'inspection est gratuite et vous connaissez le montant avant qu'on commence. Le [calculateur](quote) en donne une estimation.",
         },
         {
           question: "J'ai vu un rat au parc des Rapides. Ma maison est-elle à risque?",
