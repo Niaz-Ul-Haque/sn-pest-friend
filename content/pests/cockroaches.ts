@@ -108,7 +108,7 @@ const cockroaches: Pest = {
         {
           heading: 'Le voisin a des coquerelles',
           blocks: [
-            'Elles passent par les tuyaux et les fissures, et traiter un seul logement les laisse revenir. La santé publique de Montréal demande au propriétaire de faire traiter tout le bâtiment.',
+            'Elles passent par les tuyaux et les fissures, et traiter un seul logement les laisse revenir. La santé publique de Montréal demande au propriétaire de faire traiter tout le bâtiment. Le guide sur les [parasites du voisin](guide/pests-from-neighbours) dit quoi écrire et à qui.',
             {
               steps: [
                 'Avisez le propriétaire par écrit, même si vous n\'en avez vu qu\'une. Mentionnez que le voisin en a.',
@@ -248,7 +248,7 @@ const cockroaches: Pest = {
         {
           heading: 'The neighbour has cockroaches',
           blocks: [
-            'They travel through pipes and cracks, and treating a single unit lets them come back. Montreal public health tells landlords to have the whole building treated.',
+            'They travel through pipes and cracks, and treating a single unit lets them come back. Montreal public health tells landlords to have the whole building treated. Our guide to [pests from a neighbour](guide/pests-from-neighbours) covers what to write and who to send it to.',
             {
               steps: [
                 'Notify your landlord in writing, even if you have only seen one. Mention that the neighbour has them.',

@@ -65,7 +65,7 @@ const identifyCockroaches: Guide = {
           heading: 'Grosse et foncée',
           blocks: [
             "Si elle mesure 4 ou 5 cm et qu'elle est brun-rouge avec de longues ailes, c'est l'américaine. Dans les régions froides, elle vit surtout dans les grands bâtiments et près des [tunnels de vapeur](https://extension.psu.edu/american-cockroaches).",
-            "L'[orientale](https://extension.psu.edu/oriental-cockroaches) est plus courte et presque noire. Elle grimpe mal sur les surfaces lisses, alors on la trouve au sol, ou prisonnière d'une baignoire. Elle aime les endroits frais et humides. Commencez par le tour de la laveuse et le drain de plancher.",
+            "L'[orientale](https://extension.psu.edu/oriental-cockroaches) est plus courte et presque noire. Elle grimpe mal sur les surfaces lisses, alors on la trouve au sol, ou prisonnière d'une baignoire. Elle aime les endroits frais et humides. Commencez par le tour de la laveuse et le drain de plancher. Le [carabe](pest/ground-beetles), un coléoptère noir qui entre du jardin, lui ressemble.",
             "Les deux peuvent arriver par la plomberie, surtout si un tuyau est brisé ou si un siphon ne retient plus d'eau. Versez de l'eau dans le drain de plancher du sous-sol pour remplir le siphon, puis vérifiez que la grille est en place.",
           ],
         },
@@ -160,7 +160,7 @@ const identifyCockroaches: Guide = {
           heading: 'Big and dark',
           blocks: [
             'If it is 4 or 5 cm long and reddish brown with long wings, it is an American cockroach. In cold climates it lives mostly in large buildings and near [steam tunnels](https://extension.psu.edu/american-cockroaches).',
-            'The [Oriental cockroach](https://extension.psu.edu/oriental-cockroaches) is shorter and nearly black. It cannot climb smooth surfaces well, so you find it on the floor or stuck in a bathtub. It likes cool, damp places. Start with the area around the washer and the floor drain.',
+            'The [Oriental cockroach](https://extension.psu.edu/oriental-cockroaches) is shorter and nearly black. It cannot climb smooth surfaces well, so you find it on the floor or stuck in a bathtub. It likes cool, damp places. Start with the area around the washer and the floor drain. A [ground beetle](pest/ground-beetles), a black beetle that wanders in from the garden, looks similar.',
             'Both can come in through the plumbing, especially if a pipe is broken or a drain trap no longer holds water. Pour water into the basement floor drain to refill the trap, then check that the grate is in place.',
           ],
         },

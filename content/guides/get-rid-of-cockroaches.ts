@@ -24,7 +24,7 @@ const getRidOfCockroaches: Guide = {
         {
           heading: 'Avisez le propriétaire avant de traiter',
           blocks: [
-            "Si la colonie vit aussi chez le voisin, un appât dans votre cuisine ne suffira pas. La santé publique de Montréal recommande de traiter [tout le bâtiment](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), et c'est au propriétaire de faire venir une entreprise.",
+            "Si la colonie vit aussi [chez le voisin](guide/pests-from-neighbours), un appât dans votre cuisine ne suffira pas. La santé publique de Montréal recommande de traiter [tout le bâtiment](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), et c'est au propriétaire de faire venir une entreprise.",
             "Écrivez-lui le jour même, avec une photo, la date et la pièce. S'il ne répond pas, envoyez une lettre recommandée qui lui donne 10 jours ouvrables pour agir. L'étape suivante est une plainte au 311. Notre guide [qui doit payer l'exterminateur](guide/who-pays-exterminator) explique la suite.",
             "La santé publique déconseille d'appliquer soi-même des pesticides en vente libre contre les coquerelles. Les pièges et le ménage décrits plus bas n'en contiennent pas. L'appât, lui, est un pesticide. Si vous en posez un, choisissez un produit avec un numéro d'homologation de Santé Canada et suivez l'étiquette.",
           ],
@@ -138,7 +138,7 @@ const getRidOfCockroaches: Guide = {
         {
           heading: 'Tell your landlord before you treat',
           blocks: [
-            "If cockroaches are also living next door, bait in your kitchen will not be enough. Montreal's public health department recommends treating [the whole building](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), and bringing in a company is the landlord's job.",
+            "If cockroaches are also living [next door](guide/pests-from-neighbours), bait in your kitchen will not be enough. Montreal's public health department recommends treating [the whole building](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), and bringing in a company is the landlord's job.",
             'Write the same day, with a photo, the date and the room. If you hear nothing, send a registered letter that gives them 10 working days to act. After that, file a complaint with 311. Our guide on [who pays the exterminator](guide/who-pays-exterminator) covers the rest.',
             'Public health advises against applying store-bought pesticides yourself for cockroaches. The traps and cleaning below contain none. Bait is a pesticide, though. If you put some out, pick a product with a Health Canada registration number and follow the label.',
           ],
