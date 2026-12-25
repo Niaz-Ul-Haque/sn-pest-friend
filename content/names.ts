@@ -129,6 +129,12 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     ],
   },
   {
+    title: { fr: 'Animaux sauvages', en: 'Wild animals' },
+    guides: [
+      'squirrels-in-attic', 'raccoons', 'skunk-under-shed', 'bat-in-house', 'pigeons-on-balcony',
+    ],
+  },
+  {
     title: { fr: 'Payer, choisir et préparer', en: 'Paying, choosing and preparing' },
     guides: [
       'who-pays-exterminator', 'choose-exterminator', 'after-treatment', 'pests-from-neighbours', 'condo-pests',

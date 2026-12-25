@@ -61,6 +61,11 @@ import holesInWood from './holes-in-wood';
 import wormsInHouse from './worms-in-house';
 import compostBinMaggots from './compost-bin-maggots';
 import japaneseBeetles from './japanese-beetles';
+import squirrelsInAttic from './squirrels-in-attic';
+import skunkUnderShed from './skunk-under-shed';
+import raccoons from './raccoons';
+import batInHouse from './bat-in-house';
+import pigeonsOnBalcony from './pigeons-on-balcony';
 import restaurantPests from './restaurant-pests';
 import condoPests from './condo-pests';
 import buyingHousePests from './buying-house-pests';
@@ -127,6 +132,11 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'worms-in-house': wormsInHouse,
   'compost-bin-maggots': compostBinMaggots,
   'japanese-beetles': japaneseBeetles,
+  'squirrels-in-attic': squirrelsInAttic,
+  'skunk-under-shed': skunkUnderShed,
+  raccoons,
+  'bat-in-house': batInHouse,
+  'pigeons-on-balcony': pigeonsOnBalcony,
   'restaurant-pests': restaurantPests,
   'condo-pests': condoPests,
   'buying-house-pests': buyingHousePests,
