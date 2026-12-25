@@ -68,6 +68,7 @@ export const AREA_SLUGS = {
   lachine: { fr: 'lachine', en: 'lachine' },
   'sud-ouest': { fr: 'le-sud-ouest', en: 'sud-ouest' },
   downtown: { fr: 'ville-marie', en: 'downtown-montreal' },
+  westmount: { fr: 'westmount-cote-saint-luc-hampstead', en: 'westmount-cote-saint-luc-hampstead' },
   plateau: { fr: 'plateau-mont-royal', en: 'plateau-mont-royal' },
   rosemont: { fr: 'rosemont-la-petite-patrie', en: 'rosemont-la-petite-patrie' },
   'cdn-ndg': { fr: 'cote-des-neiges-notre-dame-de-grace', en: 'cote-des-neiges-ndg' },

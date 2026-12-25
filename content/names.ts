@@ -149,6 +149,7 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   lachine: { fr: 'Lachine', en: 'Lachine' },
   'sud-ouest': { fr: 'Le Sud-Ouest', en: 'Le Sud-Ouest' },
   downtown: { fr: 'Ville-Marie et centre-ville', en: 'Downtown Montreal' },
+  westmount: { fr: 'Westmount, Côte-Saint-Luc et Hampstead', en: 'Westmount, Côte-Saint-Luc and Hampstead' },
   plateau: { fr: 'Plateau-Mont-Royal', en: 'Plateau-Mont-Royal' },
   rosemont: { fr: 'Rosemont et La Petite-Patrie', en: "Rosemont and La Petite-Patrie" },
   'cdn-ndg': { fr: 'Côte-des-Neiges et NDG', en: 'Côte-des-Neiges and NDG' },

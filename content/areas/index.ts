@@ -5,6 +5,7 @@ import verdun from './verdun';
 import lachine from './lachine';
 import sudOuest from './sud-ouest';
 import downtown from './downtown';
+import westmount from './westmount';
 import plateau from './plateau';
 import rosemont from './rosemont';
 import cdnNdg from './cdn-ndg';
@@ -20,6 +21,7 @@ export const AREAS: Record<AreaKey, Area> = {
   lachine,
   'sud-ouest': sudOuest,
   downtown,
+  westmount,
   plateau,
   rosemont,
   'cdn-ndg': cdnNdg,

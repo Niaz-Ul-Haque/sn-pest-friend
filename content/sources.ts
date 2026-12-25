@@ -569,4 +569,32 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, chantiers dans Le Sud-Ouest', url: 'https://montreal.ca/articles/chantiers-dans-le-sud-ouest-27322' },
     en: { label: 'City of Montreal, worksites in the Sud-Ouest (in French)', url: 'https://montreal.ca/articles/chantiers-dans-le-sud-ouest-27322' },
   },
+  {
+    fr: { label: 'Ville de Westmount, ressources pour les locataires', url: 'https://westmount.org/fr/services/services-municipaux/ressources-pour-les-locataires' },
+    en: { label: "City of Westmount, tenants' resource guide", url: 'https://westmount.org/en/services/municipal-services/tenants-resource-guide' },
+  },
+  {
+    fr: { label: "Ville de Westmount, règlement 1648 sur l'occupation et l'entretien des immeubles", url: 'https://westmount.org/storage/app/media/ville/administration-et-finances/reglementation-municipale/1648-adoption.pdf' },
+    en: { label: 'City of Westmount, by-law 1648 on building occupancy and maintenance', url: 'https://westmount.org/storage/app/media/ville/administration-et-finances/reglementation-municipale/1648-adoption.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Westmount', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/27_evaluation_patrimoine_wes.pdf' },
+    en: { label: 'City of Montreal, heritage study of Westmount (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/27_evaluation_patrimoine_wes.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Côte-Saint-Luc, ressources pour locataires', url: 'https://cotesaintluc.org/fr/reglements-municipaux/locataires/' },
+    en: { label: 'City of Côte Saint-Luc, resources for tenants', url: 'https://cotesaintluc.org/en/by-laws/resources-for-tenants/' },
+  },
+  {
+    fr: { label: 'Ville de Côte-Saint-Luc, lutter contre les rongeurs', url: 'https://cotesaintluc.org/fr/prevention/rongeurs/' },
+    en: { label: 'City of Côte Saint-Luc, rodent control', url: 'https://cotesaintluc.org/en/prevention/rodent-control/' },
+  },
+  {
+    fr: { label: 'Ville de Hampstead, règlement 732-1 sur les pesticides', url: 'https://www.hampstead.qc.ca/wp-content/uploads/2024/08/Consolidation_732-1_Pesticides_FR-1.pdf' },
+    en: { label: 'Town of Hampstead, by-law 732-1 on pesticides', url: 'https://www.hampstead.qc.ca/wp-content/uploads/2024/08/Consolidation_732-1_Pesticides_EN-1.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Côte-Saint-Luc, Hampstead et Montréal-Ouest', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/05_evaluation_patrimoine_csl.pdf' },
+    en: { label: 'City of Montreal, heritage study of Côte-Saint-Luc, Hampstead and Montreal West (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/05_evaluation_patrimoine_csl.pdf' },
+  },
 ];
