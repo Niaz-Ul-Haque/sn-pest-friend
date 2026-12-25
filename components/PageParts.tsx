@@ -3,7 +3,8 @@ import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
 import type { AreaKey, PestKey } from '@/content/slugs';
-import type { Card, Fact, Faq, RichString, Section, Source, WithLanguage } from '@/content/types';
+import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
+import { TRANSLATED_SOURCES } from '@/content/sources';
 import { UI } from '@/content/ui';
 import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
 import { licenseLink } from '@/lib/links';
@@ -175,6 +176,10 @@ export function AreaLinks({ language, areas }: WithLanguage & { areas: AreaKey[]
   );
 }
 
+function sourceIn(language: Language, source: Source): Source {
+  return TRANSLATED_SOURCES.find(({ fr, en }) => source.url === fr.url || source.url === en.url)?.[language] ?? source;
+}
+
 export function PageEnd({ language, sources, updated, children }: WithLanguage & { sources: Source[]; updated: string; children?: ReactNode }) {
   const ui = UI[language];
   return (
@@ -183,7 +188,7 @@ export function PageEnd({ language, sources, updated, children }: WithLanguage &
       {sources.length > 0 && (
         <section className="prose">
           <h2>{ui.sources}</h2>
-          <ul className="bullets sources-list">{sources.map(({ label, url }) => <li key={url}><a href={url}>{label}</a></li>)}</ul>
+          <ul className="bullets sources-list">{sources.map((source) => sourceIn(language, source)).map(({ label, url }) => <li key={url}><a href={url}>{label}</a></li>)}</ul>
         </section>
       )}
       <p className="updated">{ui.updated} <time dateTime={updated}>{formatDate(language, updated)}</time></p>
