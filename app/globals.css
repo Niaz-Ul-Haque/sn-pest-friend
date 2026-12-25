@@ -260,6 +260,7 @@ main:focus {
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--space-3);
   min-height: var(--header-height);
@@ -272,6 +273,7 @@ main:focus {
 
 .logo-link {
   display: block;
+  flex-shrink: 0;
   margin-right: auto;
 }
 
