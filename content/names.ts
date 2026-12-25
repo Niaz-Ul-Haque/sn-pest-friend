@@ -102,8 +102,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     title: { fr: 'Punaises de lit et piqûres', en: 'Bed bugs and bites' },
     guides: [
       'get-rid-of-bed-bugs', 'bed-bug-look-alikes', 'bed-bug-bites', 'identify-bug-bites', 'bed-bug-eggs',
-      'bed-bugs-in-couch', 'hotel-bed-bugs', 'prepare-bed-bug-treatment', 'bed-bug-heat-treatment', 'moving-day',
-      'get-rid-of-fleas', 'remove-tick',
+      'bed-bugs-in-couch', 'hotel-bed-bugs', 'prepare-bed-bug-treatment', 'bed-bug-heat-treatment',
+      'bed-bugs-after-treatment', 'moving-day', 'get-rid-of-fleas', 'remove-tick',
     ],
   },
   {
@@ -130,7 +130,7 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Payer, choisir et préparer', en: 'Paying, choosing and preparing' },
     guides: [
-      'who-pays-exterminator', 'choose-exterminator',
+      'who-pays-exterminator', 'choose-exterminator', 'after-treatment',
     ],
   },
 ];

@@ -52,6 +52,8 @@ import deadMouseSmell from './dead-mouse-smell';
 import miceInCar from './mice-in-car';
 import bedBugsInCouch from './bed-bugs-in-couch';
 import hotelBedBugs from './hotel-bed-bugs';
+import bedBugsAfterTreatment from './bed-bugs-after-treatment';
+import afterTreatment from './after-treatment';
 import groundWaspNest from './ground-wasp-nest';
 import redAnts from './red-ants';
 
@@ -108,6 +110,8 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'mice-in-car': miceInCar,
   'bed-bugs-in-couch': bedBugsInCouch,
   'hotel-bed-bugs': hotelBedBugs,
+  'bed-bugs-after-treatment': bedBugsAfterTreatment,
+  'after-treatment': afterTreatment,
   'ground-wasp-nest': groundWaspNest,
   'red-ants': redAnts,
 };
