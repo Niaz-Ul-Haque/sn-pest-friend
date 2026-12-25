@@ -127,6 +127,12 @@
       "permanent": true
     }
   ],
+  "rewrites": [
+    {
+      "source": "/googled1004c921250f82c.html",
+      "destination": "/googled1004c921250f82c/"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
