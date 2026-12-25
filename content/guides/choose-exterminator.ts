@@ -97,7 +97,7 @@ const chooseExterminator: Guide = {
           blocks: [
             {
               list: [
-                "Le brumisateur, aussi appelé fogger ou bombe insecticide. Une entreprise qui vous en propose un pour votre logement ne suit pas la règle.",
+                "Le brumisateur, un appareil qui remplit la pièce d'un brouillard d'insecticide. Seule une bonbonne pressurisée à usage unique est permise.",
                 "Les produits qui contiennent du dichlorvos ou du propoxur, depuis le 6 juillet 2025.",
                 "Le poison à rongeurs laissé en vrac. L'appât doit être solide et placé dans un dispositif qui empêche les gens et les autres animaux d'y toucher.",
                 "Une application de pesticide pendant qu'un occupant ou un animal de compagnie est sur les lieux.",
@@ -228,7 +228,7 @@ const chooseExterminator: Guide = {
           blocks: [
             {
               list: [
-                'Foggers, also called bug bombs. A company that offers one for your apartment is not following the rules.',
+                'Fogging machines, which fill the room with an insecticide mist. Only a single-use pressurized can is allowed.',
                 'Products containing dichlorvos or propoxur, since July 6, 2025.',
                 'Loose rodent poison. Bait must be solid and placed in a device that keeps people and other animals from touching it.',
                 'Applying a pesticide while an occupant or a pet is still there.',

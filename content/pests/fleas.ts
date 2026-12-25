@@ -16,7 +16,7 @@ const fleas: Pest = {
       title: 'Puces à Montréal : traitement à partir de 120 $',
       description: "Puces dans le logement, avec ou sans animal : les reconnaître, quoi faire aujourd'hui et comment on les traite. Dès 120 $, taxes incluses. 514 582-4400.",
       heading: 'Puces dans la maison : comment vous en débarrasser',
-      summary: "Les puces sont de petits insectes sauteurs qui piquent surtout les chevilles et le bas des jambes. Les piqûres démangent et peuvent causer une réaction allergique. Passez l'aspirateur tous les jours, lavez les literies à l'eau chaude et faites traiter l'animal par un vétérinaire en même temps que le logement.",
+      summary: "Passez l'aspirateur tous les jours, lavez la literie à l'eau chaude et faites traiter l'animal par un vétérinaire en même temps que le logement. Les puces piquent surtout les chevilles et le bas des jambes. Les piqûres démangent et peuvent causer une réaction allergique.",
       imageCaption: "Une puce mesure de 1 à 4 mm. Son corps aplati se faufile entre les poils de l'animal.",
       facts: [
         { label: 'Taille', value: '1 à 4 mm' },
@@ -108,7 +108,7 @@ const fleas: Pest = {
           blocks: [
             {
               list: [
-                "Les bombes insecticides. Elles sont interdites dans les logements au Québec, et le produit monte dans l'air sans atteindre le fond du tapis.",
+                "Les bombes insecticides. Le produit monte dans l'air sans atteindre le fond du tapis.",
                 "Les appareils à ultrasons, les colliers aux herbes, la levure de bière et la vitamine B1. Selon l'Université de Californie, rien de tout ça ne repousse les puces.",
                 "Traiter l'animal sans le logement, ou le logement sans l'animal.",
                 "Remettre du produit après trois jours parce qu'on voit encore des puces. Elles viennent des cocons. Laissez passer les deux semaines et gardez l'aspirateur sorti.",
@@ -148,7 +148,7 @@ const fleas: Pest = {
       title: 'Flea exterminator in Montreal, from $120',
       description: 'Fleas at home, with or without a pet: how to recognize them, what to do today and how we treat them. From $120, taxes included. Call 514 582-4400.',
       heading: 'Fleas in your home: how to get rid of them',
-      summary: 'Fleas are small jumping insects that mostly bite ankles and lower legs. The bites itch and some people have an allergic reaction. Vacuum every day, wash bedding in hot water, and have a vet treat your pet at the same time as the home.',
+      summary: 'Vacuum every day, wash bedding in hot water, and have a vet treat your pet at the same time as the home. Fleas mostly bite ankles and lower legs. The bites itch and some people have an allergic reaction.',
       imageCaption: 'A flea is 1 to 4 mm long. Its narrow body slips easily between hairs.',
       facts: [
         { label: 'Size', value: '1 to 4 mm' },
@@ -165,7 +165,7 @@ const fleas: Pest = {
       ],
       actNow: [
         'Vacuum carpets, under furniture, between cushions and along baseboards. Seal the vacuum bag in a garbage bag and take it outside.',
-        "Wash your pet's bedding and your own in hot, soapy water. Lift blankets by all four corners so you don't scatter eggs on the way to the washer.",
+        "Wash your pet's bedding and your own in hot, soapy water. Lift blankets by all four corners so you do not scatter eggs on the way to the washer.",
         'Go over your pet with a flea comb, mostly at the neck and tail. Drown the fleas in hot, soapy water.',
         'Call your vet for a product that suits the species, age and weight of your pet. Anything that contains permethrin must never go on a cat.',
         'If you rent, write to your landlord before you pay for anything. Our guide explains [who pays the exterminator](guide/who-pays-exterminator).',
@@ -191,14 +191,14 @@ const fleas: Pest = {
             caption: 'Flea bites, bed bug bites and mosquito bites',
             head: ['Clue', 'Flea', 'Bed bug', 'Mosquito'],
             rows: [
-              ['Look', 'Small, hard red bump with a dot in the middle', 'Itchy bump, in a cluster or a line', 'Swollen bump, often on its own'],
+              ['Appearance', 'Small, hard red bump with a dot in the middle', 'Itchy bump, in a cluster or a line', 'Swollen bump, often on its own'],
               ['Where', 'Ankles and lower legs', 'Face, neck, arms, legs, chest', 'Skin that clothing does not cover'],
               ['When', 'Day or night', 'At night. The mark can take up to 14 days to show', 'May to September, mostly in the evening'],
               ['Check for', "Black specks in your pet's fur", 'Black spots in the mattress seams', 'Standing water and torn screens'],
             ],
           },
         },
-        'If you wake up with bites and your pet is clean, read our guide to [bed bug bites](guide/bed-bug-bites).',
+        'If you wake up with bites and your pet has no fleas, read our guide to [bed bug bites](guide/bed-bug-bites).',
       ],
       lifecycle: [
         { title: 'Egg', text: 'A female lays 20 to 50 eggs a day on your pet. They slide off the fur into the carpet and hatch in 2 to 5 days.' },
@@ -217,7 +217,7 @@ const fleas: Pest = {
       health: [
         'A flea bite can itch for several weeks. Some people are allergic to flea saliva and break out in a rash. Cats and dogs can be allergic too, and may lose fur from scratching. A heavy infestation can even make them anemic.',
         'A pet that swallows a flea while grooming can pick up a tapeworm. It happens to children too, once in a while.',
-        'Call Info-Santé 811 if a bite gets infected or the reaction is strong. If your pet is weak or losing fur, see the vet.',
+        'Call Info-Santé at 811 if a bite gets infected or the reaction is strong. If your pet is weak or losing fur, see the vet.',
       ],
       prevention: [
         { title: 'Protect your pet in season', text: 'Ask the vet for a preventive product before August, when flea numbers climb.' },
@@ -240,7 +240,7 @@ const fleas: Pest = {
           blocks: [
             {
               list: [
-                'Bug bombs. They are banned inside dwellings in Quebec, and the product goes up into the air without reaching the base of the carpet.',
+                'Bug bombs. The product goes up into the air without reaching the base of the carpet.',
                 "Ultrasonic devices, herbal collars, brewer's yeast and vitamin B1. According to the University of California, none of them keeps fleas away.",
                 'Treating the pet and skipping the home, or the reverse.',
                 'Spraying again after three days because you still see fleas. Those are coming out of cocoons. Give it the two weeks and keep the vacuum handy.',
@@ -260,7 +260,7 @@ const fleas: Pest = {
         },
         {
           question: 'How much does flea treatment cost in Montreal?',
-          answer: 'With us, from $120 for an apartment, taxes included. A heavier infestation costs more. The details are on our [prices](prices) page, and the quote is free.',
+          answer: 'It starts at $120 for an apartment, taxes included. A heavier infestation costs more. The details are on our [prices](prices) page, and the quote is free.',
         },
         {
           question: 'Do I have to leave during the treatment?',

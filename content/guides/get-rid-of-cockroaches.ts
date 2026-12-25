@@ -90,8 +90,8 @@ const getRidOfCockroaches: Guide = {
         {
           heading: "Ce qui aggrave l'infestation",
           blocks: [
-            "La bombe insecticide, ou brumisateur, est le pire achat. Des chercheurs en ont testé dans 20 logements infestés. Le nombre de coquerelles n'a pas baissé, et l'insecticide s'est déposé partout dans la cuisine. Dans 10 autres logements, un appât en gel vendu à un prix semblable a nettement réduit leur nombre ([étude de 2019](https://doi.org/10.1186/s12889-018-6371-z)). Au Québec, le brumisateur est d'ailleurs interdit à l'intérieur d'une habitation.",
-            "L'aérosol ordinaire en fait fuir une partie, parfois jusque chez le voisin. La craie insecticide contient une substance très toxique qui a valu un avis de Santé Canada. Oubliez aussi les mélanges maison à l'acide borique : Santé Canada demande de [ne pas en fabriquer](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html).",
+            "La bombe insecticide est le pire achat. Des chercheurs en ont testé dans 20 logements infestés. Le nombre de coquerelles n'a pas baissé, et l'insecticide s'est déposé partout dans la cuisine. Dans 10 autres logements, un appât en gel vendu à un prix semblable a nettement réduit leur nombre ([étude de 2019](https://doi.org/10.1186/s12889-018-6371-z)).",
+            "L'aérosol ordinaire en fait fuir une partie, parfois jusque chez le voisin. La craie insecticide contient une substance très toxique qui a valu un avis de Santé Canada. Oubliez aussi les mélanges maison à l'acide borique : Santé Canada demande de [ne pas en fabriquer](https://www.canada.ca/fr/sante-canada/services/securite-produits-et-substances-chimiques/acide-borique.html).",
           ],
         },
         {
@@ -204,7 +204,7 @@ const getRidOfCockroaches: Guide = {
         {
           heading: 'What makes it worse',
           blocks: [
-            'Bug bombs are the worst thing to buy. Researchers tested them in 20 infested homes. Cockroach numbers did not drop, and insecticide settled all over the kitchen. In 10 other homes, gel bait sold at a similar price cut the numbers sharply ([2019 study](https://doi.org/10.1186/s12889-018-6371-z)). Quebec also bans foggers inside homes.',
+            'Bug bombs are the worst thing to buy. Researchers tested them in 20 infested homes. Cockroach numbers did not drop, and insecticide settled all over the kitchen. In 10 other homes, gel bait sold at a similar price cut the numbers sharply ([2019 study](https://doi.org/10.1186/s12889-018-6371-z)).',
             'An ordinary spray can sends some of them running, sometimes into the unit next door. Insecticide chalk contains a highly toxic substance and has been the subject of a Health Canada advisory. Skip homemade boric acid mixes as well: Health Canada says [not to make them](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html).',
           ],
         },

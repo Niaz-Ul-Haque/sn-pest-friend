@@ -16,7 +16,7 @@ const rats: Pest = {
       title: 'Exterminateur de rats à Montréal | SN Pest Control',
       description: "Un rat dans le mur, au sous-sol ou dans la cour? Par où il entre, qui doit s'en occuper et comment on ferme l'accès. À partir de 120 $. 514 582-4400.",
       heading: 'Extermination de rats à Montréal',
-      summary: "Un rat vu à l'intérieur a trouvé un passage : un drain brisé, un tuyau ou une fissure de plus de 15 mm. Fermez la porte de la pièce, prenez une photo et appelez-nous. On cherche l'accès, on pose des pièges, puis on bouche le trou.",
+      summary: "Un rat vu à l'intérieur a trouvé un passage : un drain brisé, un tuyau ou une fissure de 12 mm ou plus. Fermez la porte de la pièce, prenez une photo et appelez-nous. On cherche l'accès, on pose des pièges, puis on bouche le trou.",
       imageCaption: 'Le rat surmulot a le corps trapu et une queue épaisse, un peu plus courte que le corps.',
       facts: [
         { label: 'Taille', value: "Jusqu'à 28 cm sans la queue" },
@@ -53,13 +53,13 @@ const rats: Pest = {
       actNow: [
         "Fermez la porte de la pièce et bloquez le bas avec une serviette. Gardez les enfants et les animaux ailleurs. N'essayez pas d'attraper le rat.",
         'Photographiez le rat, ou une crotte à côté d\'une pièce de monnaie, et envoyez-nous la photo par WhatsApp.',
-        'Cherchez les trous de plus de 12 mm : sous les éviers, autour du drain de plancher, le long de la fondation et sous les portes. Montrez-les au technicien.',
+        'Cherchez les trous de 12 mm ou plus : sous les éviers, autour du drain de plancher, le long de la fondation et sous les portes. Montrez-les au technicien.',
         "Enlevez ce qui les nourrit. Fermez la poubelle, mettez la nourriture pour animaux dans un contenant de métal ou de verre et ne jetez aucun reste de repas dans la toilette ou le broyeur.",
         "Si vous louez, avisez le propriétaire par écrit dès aujourd'hui et gardez une copie du message.",
       ],
       treatment: [
-        "On traite un rat dans le logement comme une urgence. Comptez de 2 à 4 heures dans le Grand Montréal. Sur place, on fait le tour du sous-sol, des tuyaux, des drains, des portes et des murs extérieurs pour trouver l'entrée. L'inspection est gratuite et vous avez le prix avant qu'on commence.",
-        "On installe des pièges à ressort le long des murs, là où il y a des crottes ou des traces de gras. Si un appât est nécessaire, il est solide et placé dans une station verrouillée. Les rats se méfient des objets nouveaux, alors un piège peut rester vide plusieurs jours. C'est une des raisons pour lesquelles un suivi peut être nécessaire.",
+        "On traite un rat dans le logement comme une urgence. Dans le Grand Montréal, comptez de 2 à 4 heures avant notre arrivée. Sur place, on fait le tour du sous-sol, des tuyaux, des drains, des portes et des murs extérieurs pour trouver l'entrée. L'inspection est gratuite et vous avez le prix avant qu'on commence.",
+        "On installe des pièges à ressort le long des murs, là où il y a des crottes ou des traces de gras. Si un appât est nécessaire, il est solide et placé dans une station verrouillée. Les rats se méfient des objets nouveaux, alors un piège peut rester vide plusieurs jours. Un suivi peut donc être nécessaire.",
         'Avant notre visite :',
         {
           list: [
@@ -84,7 +84,7 @@ const rats: Pest = {
               ['Oreilles', 'Petites', 'Grandes'],
               ['Museau', 'Arrondi', 'Pointu'],
               ['Crottes', '19 à 25 mm', '3 à 6 mm'],
-              ['Trou nécessaire pour entrer', '12 à 15 mm', '6 mm'],
+              ['Trou nécessaire pour entrer', 'Environ 12 mm', '6 mm'],
             ],
           },
         },
@@ -93,7 +93,7 @@ const rats: Pest = {
       lifecycle: [
         { title: 'Naissance', text: 'La gestation dure de 22 à 24 jours. Une portée compte environ 8 petits.' },
         { title: 'Sevrage', text: 'Les jeunes quittent le nid à 3 ou 4 semaines et cherchent leur propre nourriture.' },
-        { title: 'Maturité', text: 'Ils peuvent se reproduire vers 3 mois pour les mâles et 4 mois pour les femelles.' },
+        { title: 'Maturité', text: 'Les mâles peuvent se reproduire vers 3 mois, les femelles vers 4 mois.' },
         { title: 'Adulte', text: 'Une femelle a de 4 à 7 portées par année. En liberté, un rat vit environ 2 ans.' },
       ],
       hidingPlaces: [
@@ -117,7 +117,7 @@ const rats: Pest = {
           title: 'Protégez les drains',
           text: 'CAA-Québec suggère un clapet antiretour sur les conduits du sous-sol. Faites aussi fermer les raccords de plomberie qui ne servent plus.',
         },
-        { title: 'Vérifiez le bas des portes', text: 'Un jeune rat passe dans un espace de 13 mm. Un coupe-froid en métal le bloque.' },
+        { title: 'Vérifiez le bas des portes', text: 'Un jeune rat passe dans un espace de 12 mm. Un coupe-froid en métal le bloque.' },
         {
           title: 'Dégagez la cour',
           text: "Coupez l'herbe haute et rangez le bois à 30 cm du sol, loin de la maison. D'autres idées dans [comment éloigner les rats](guide/keep-rats-away).",
@@ -169,7 +169,7 @@ const rats: Pest = {
           heading: 'Les règles sur le poison à rats',
           blocks: [
             "Depuis 2022, la Ville de Montréal interdit aux citoyens d'acheter et d'utiliser les produits qui contiennent [six rodenticides](https://montreal.ca/sujets/utilisation-des-pesticides) : brodifacoum, bromadiolone, brométhaline, chlorophacinone, diféthialone et phosphine. Pour en appliquer dehors, un exterminateur doit avoir un permis annuel de la Ville. Elle n'en exige pas à l'intérieur ni dans les égouts.",
-            "Le Québec impose aussi ses règles aux entreprises. Le raticide doit être solide et dans un piège qu'une personne ou un animal ne peut pas ouvrir, et les occupants reçoivent [un avis écrit](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) après l'application.",
+            "Le Québec impose aussi ses règles aux entreprises. Le raticide doit être solide et placé dans [un piège qui empêche tout contact](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) avec une personne ou un animal domestique.",
             "Un raticide ne ferme pas le trou par où ils entrent. Santé Canada recommande de ne jamais s'en servir comme seule méthode.",
           ],
         },
@@ -177,7 +177,7 @@ const rats: Pest = {
       faqs: [
         {
           question: "Si je vois un rat, est-ce qu'il y en a d'autres?",
-          answer: "C'est possible, et une seule observation ne permet pas de le dire. Cherchez des crottes fraîches, des traces de gras et des bruits la nuit. S'ils continuent après une première prise, il en reste.",
+          answer: "C'est possible, mais une seule observation ne suffit pas pour le savoir. Cherchez des crottes fraîches, des traces de gras et des bruits la nuit. Si ces signes continuent après une première prise, il en reste.",
         },
         {
           question: 'Est-ce qu\'un rat peut sortir de la toilette?',
@@ -202,10 +202,10 @@ const rats: Pest = {
       ],
     },
     en: {
-      title: 'Rat Exterminator Montreal | SN Pest Control',
+      title: 'Rat exterminator in Montreal | SN Pest Control',
       description: 'Rat in the wall, the basement or the yard? See how it got in, who has to deal with it and how we close the gap. From $120, taxes included. 514 582-4400.',
       heading: 'Rat extermination in Montreal',
-      summary: 'A rat inside your home came through an opening: a broken drain, a pipe gap or a crack wider than 15 mm. Shut the door to that room, take a photo and call us. We find the way in, set traps and then close the hole.',
+      summary: 'A rat inside your home came through an opening: a broken drain, a pipe gap or a crack of 12 mm or more. Shut the door to that room, take a photo and call us. We find the way in, set traps and then close the hole.',
       imageCaption: 'The Norway rat has a stocky body and a thick tail slightly shorter than the body.',
       facts: [
         { label: 'Size', value: 'Up to 28 cm without the tail' },
@@ -242,12 +242,12 @@ const rats: Pest = {
       actNow: [
         'Close the door to the room and block the gap at the bottom with a towel. Keep children and pets out. Do not try to catch the rat.',
         'Take a photo of the rat, or of a dropping next to a coin, and send it to us on WhatsApp.',
-        'Look for holes wider than 12 mm: under sinks, around the floor drain, along the foundation and under doors. Show them to the technician.',
+        'Look for holes of 12 mm or more: under sinks, around the floor drain, along the foundation and under doors. Show them to the technician.',
         'Take away the food. Close the garbage, put pet food in a metal or glass container and keep food scraps out of the toilet and garburator.',
         'If you rent, tell your landlord in writing today and keep a copy of the message.',
       ],
       treatment: [
-        'A rat inside your home is an emergency, so expect us in 2 to 4 hours in Greater Montreal. We go over the basement, pipes, drains, doors and outside walls to find the way in. The inspection is free, and you have the price before we start.',
+        'A rat inside your home is an emergency, so expect us in 2 to 4 hours in Greater Montreal. We go over the basement, pipes, drains, doors and outside walls to find the way in. The inspection is free, and you get the price before we start.',
         'We set snap traps along the walls where there are droppings or greasy smudges. If bait is needed, it is solid and goes in a locked station. Rats are wary of new objects, so a trap can sit empty for days. That is one reason a follow-up visit may be needed.',
         'Before we arrive:',
         {
@@ -258,7 +258,7 @@ const rats: Pest = {
             'Tell us if the City or a neighbour is digging nearby.',
           ],
         },
-        'Then we close the openings with metal, hardware cloth or cement. A broken sewer pipe also needs a plumber, because rats will keep coming until it is fixed. The quote says what we seal and what is a job for another contractor.',
+        'Once the traps are set, we close the openings with metal, hardware cloth or cement. A broken sewer pipe also needs a plumber, because rats will keep coming until it is fixed. The quote says what we seal and what is a job for another contractor.',
         'Watch for fresh droppings in the following weeks. If rats return during the warranty, usually 30 to 90 days, we come back at no charge.',
       ],
       identification: [
@@ -273,7 +273,7 @@ const rats: Pest = {
               ['Ears', 'Small', 'Large'],
               ['Nose', 'Blunt', 'Pointed'],
               ['Droppings', '19 to 25 mm', '3 to 6 mm'],
-              ['Hole it needs to get in', '12 to 15 mm', '6 mm'],
+              ['Hole it needs to get in', 'About 12 mm', '6 mm'],
             ],
           },
         },
@@ -294,8 +294,8 @@ const rats: Pest = {
         'Above the ceiling tiles on the ground floor',
       ],
       health: [
-        'Rodents can spread leptospirosis, salmonellosis and rat-bite fever, according to the [CDC](https://www.cdc.gov/healthy-pets/rodent-control/index.html). People catch them from a bite, from contaminated food or from contact with droppings and urine. Rat hair and saliva also carry allergens that can [make asthma worse](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).',
-        'Do not sweep or vacuum dry droppings, because the dust gets into the air you breathe. Put on gloves, soak them with disinfectant, wait 10 minutes and pick them up with paper towels. The full steps are in [mouse or rat droppings](guide/mouse-or-rat-droppings). After a bite, call Info-Santé at 811.',
+        'Rodents can spread leptospirosis, salmonellosis and rat-bite fever, according to the US [CDC](https://www.cdc.gov/healthy-pets/rodent-control/index.html). People catch them from a bite, from contaminated food or from contact with droppings and urine. Rat hair and saliva also carry allergens that can [make asthma worse](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).',
+        'Do not sweep or vacuum dry droppings, because the dust gets into the air you breathe. Put on gloves, soak the droppings with disinfectant, wait 10 minutes and pick them up with paper towels. The full steps are in [mouse or rat droppings](guide/mouse-or-rat-droppings). After a bite, call Info-Santé at 811.',
       ],
       prevention: [
         {
@@ -306,12 +306,12 @@ const rats: Pest = {
           title: 'Protect the drains',
           text: 'CAA-Québec suggests a backwater valve on basement drain lines. Have any unused plumbing connection capped as well.',
         },
-        { title: 'Check under the doors', text: 'A young rat fits through a 13 mm gap. Metal weather stripping blocks it.' },
+        { title: 'Check under the doors', text: 'A young rat fits through a 12 mm gap. Metal weatherstripping blocks it.' },
         {
           title: 'Clear the yard',
           text: 'Cut tall grass and store firewood 30 cm off the ground, away from the house. There is more in [how to keep rats away](guide/keep-rats-away).',
         },
-        { title: 'Screen the composter', text: 'Put heavy metal mesh underneath. Keep meat, eggs and dairy out of it.' },
+        { title: 'Screen the composter', text: 'Put thick metal mesh underneath. Keep meat, eggs and dairy out of the compost.' },
         { title: 'Close the bins', text: 'A lid that fits tightly keeps rats from feeding on your garbage all week.' },
       ],
       extraSections: [
@@ -355,7 +355,7 @@ const rats: Pest = {
           heading: 'The rules on rat poison',
           blocks: [
             'Since 2022, Montreal residents cannot buy or use products that contain [six rodenticides](https://montreal.ca/en/topics/using-pesticides): brodifacoum, bromadiolone, bromethalin, chlorophacinone, difethialone and phosphine. To use rodenticide outdoors, an exterminator needs a yearly City permit. The City does not require one indoors or in sewers.',
-            'Quebec has its own rules for companies. Rodent bait has to be solid and in a device that people and pets cannot get into, and occupants must receive [a written notice](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) after it is applied.',
+            'Quebec has its own rules for companies. Rodent bait has to be solid and placed in [a device that prevents any contact](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) with people or pets.',
             'Poison does not close the hole they came in through. Health Canada says bait should never be the only method you use.',
           ],
         },
@@ -375,7 +375,7 @@ const rats: Pest = {
         },
         {
           question: 'How much does a rat exterminator cost in Montreal?',
-          answer: 'From $120 for an apartment, taxes included. A house, a heavier infestation or holes in the foundation raise the amount. See our [prices](prices) or call 514 582-4400.',
+          answer: 'From $120 for an apartment, taxes included. The price goes up for a house, a heavier infestation or holes in the foundation. See our [prices](prices) or call 514 582-4400.',
         },
         {
           question: 'Do ultrasonic devices, peppermint or a cat keep rats away?',

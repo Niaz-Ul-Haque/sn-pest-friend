@@ -97,7 +97,7 @@ const silverfish: Pest = {
         "L'humidité qui le fait vivre pose plus de problèmes. La santé publique de Montréal rappelle qu'un logement trop humide favorise les moisissures, qui peuvent aggraver l'asthme. Si vous voyez des taches de moisissure au même endroit, commencez par là.",
       ],
       prevention: [
-        { title: 'Gardez moins de 50 % en hiver', text: "C'est le maximum que recommande la santé publique de Montréal en période de chauffage, et 35 % par grand froid. Un hygromètre coûte peu." },
+        { title: "Gardez l'humidité sous 50 % en hiver", text: "C'est le maximum que recommande la santé publique de Montréal en période de chauffage, et 35 % par grand froid. Un hygromètre coûte peu." },
         { title: 'Réparez ce qui coule', text: "Une goutte sous l'évier ou un tuyau qui sue suffit à les garder. Isolez les tuyaux d'eau froide." },
         { title: 'Bouchez autour des tuyaux', text: "Ils passent d'un logement à l'autre par ces trous. Un peu de scellant ferme le chemin." },
         { title: 'Rangez le papier au sec', text: "Mettez les photos et les livres dans des bacs à couvercle, loin du mur de fondation." },
@@ -131,11 +131,11 @@ const silverfish: Pest = {
         },
         {
           question: "Un seul poisson d'argent, est-ce une infestation?",
-          answer: "Pas forcément. Posez deux ou trois pots pièges pendant une semaine. S'ils restent vides, asséchez la pièce et passez à autre chose. S'ils se remplissent, les insectes sont là depuis un bon moment, parce qu'ils se reproduisent lentement.",
+          answer: "Pas nécessairement. Posez deux ou trois pots pièges pendant une semaine. S'ils restent vides, asséchez la pièce et passez à autre chose. S'ils se remplissent, les insectes sont là depuis un bon moment, parce qu'ils se reproduisent lentement.",
         },
         {
           question: "Comment se débarrasser des poissons d'argent pour de bon?",
-          answer: "Faites baisser l'humidité, réparez les fuites, aspirez et bouchez les fentes autour des tuyaux. Un produit aide seulement ensuite. Oubliez les bombes fumigènes : l'Université de Californie les déconseille contre cet insecte, et ils sont interdits dans les logements au Québec.",
+          answer: "Faites baisser l'humidité, réparez les fuites, aspirez et bouchez les fentes autour des tuyaux. Un produit aide seulement ensuite. Oubliez les bombes insecticides, que l'Université de Californie déconseille contre cet insecte.",
         },
         {
           question: "Est-ce que les poissons d'argent viennent de la saleté?",
@@ -148,7 +148,7 @@ const silverfish: Pest = {
       ],
     },
     en: {
-      title: 'Silverfish in Montreal: How to Get Rid of Them',
+      title: 'Silverfish in Montreal: how to get rid of them',
       description: 'A silverfish in the tub will not hurt you, but it does mean the room is too damp. What to do tonight, and when treatment in Montreal is worth paying for.',
       heading: 'Silverfish in your home',
       summary: 'Silverfish do not bite or make people sick. They live in damp rooms and eat starch, paper and crumbs. Dry out the bathroom, vacuum along the baseboards and set jar traps. Pay for treatment if you still see them every week after that.',
@@ -169,7 +169,7 @@ const silverfish: Pest = {
           text: 'Silverfish hide during the day and come out at night. Disturb one and it heads for the nearest crack.',
         },
         {
-          title: 'Scraped or holed paper',
+          title: 'Paper that is scraped or full of holes',
           text: 'Their jaws are weak, so they scrape the surface. Look for ragged holes and half-missing letters in books and wallpaper.',
         },
         {
@@ -211,11 +211,11 @@ const silverfish: Pest = {
             ],
           },
         },
-        'If you see them near the furnace and never in the bathroom, think firebrat. It copes with much drier air and looks for heat, so a dehumidifier alone will not solve it.',
+        'If you see them near the furnace and never in the bathroom, they are probably firebrats. Firebrats cope with much drier air and look for heat, so a dehumidifier alone will not solve the problem.',
       ],
       lifecycle: [
         { title: 'Eggs', text: 'A clutch is about 50 eggs, tucked into a crack, cloth or dust. They hatch in 19 to 32 days.' },
-        { title: 'Young', text: 'White and plump, with no scales yet. After a few moults they look like small adults.' },
+        { title: 'Young', text: 'They are white and plump, with no scales yet. After a few moults they look like small adults.' },
         { title: 'Growth', text: 'They need about 60 days to mature above 24 °C, and up to 500 days below 10 °C.' },
         { title: 'Adults', text: 'They live about 3 years and moult all their lives. Numbers build slowly, so a lot of them means they have been there a long time.' },
       ],
@@ -251,7 +251,7 @@ const silverfish: Pest = {
           heading: 'Why a new condo can have them',
           blocks: [
             'Fresh concrete and green lumber give off moisture, and wallpaper paste is food. The University of California adds that silverfish also arrive with lumber and wallboard. Finding them in a new building does not mean your neighbours are dirty.',
-            'Air the place out and run a dehumidifier while the building dries. If several units have them, tell the condo board: they travel along pipes, and treating one apartment may not be enough.',
+            'Air the place out and run a dehumidifier while the building dries. If several units have them, tell the condo board. Silverfish travel along pipes, so treating one apartment may not be enough.',
           ],
         },
       ],
@@ -270,7 +270,7 @@ const silverfish: Pest = {
         },
         {
           question: 'How do I get rid of silverfish for good?',
-          answer: 'Lower the humidity, fix leaks, vacuum and seal the gaps around pipes. A product only helps after that. Skip the foggers: the University of California advises against them for silverfish, and they are banned inside homes in Quebec.',
+          answer: 'Lower the humidity, fix leaks, vacuum and seal the gaps around pipes. A product only helps after that. Skip the bug bombs, which the University of California advises against for silverfish.',
         },
         {
           question: 'Do silverfish mean my home is dirty?',

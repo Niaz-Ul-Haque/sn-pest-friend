@@ -39,14 +39,14 @@ const cockroaches: Pest = {
         { title: 'Odeur désagréable', text: 'Une senteur persistante dans une armoire fermée, quand il y en a beaucoup.' },
       ],
       actNow: [
-        "Attrapez-en une dans un pot ou prenez une photo nette du dos. L'espèce change tout le traitement.",
-        "Posez des pièges collants contre le mur, derrière le frigo, sous l'évier et à côté de la cuisinière. Numérotez-les et regardez le lendemain lequel est le plus rempli.",
+        "Attrapez-en une dans un pot ou prenez une photo nette du dos. Le traitement dépend de l'espèce.",
+        "Posez des pièges collants contre le mur, derrière le frigo, sous l'évier et à côté de la cuisinière. Numérotez-les et regardez le lendemain lequel en a attrapé le plus.",
         "Ce soir, lavez la vaisselle, essuyez la graisse autour de la cuisinière, sortez les déchets et rangez le bol du chat ou du chien.",
         'Réparez ou signalez les robinets et les tuyaux qui coulent.',
         "Si vous louez, avisez le propriétaire par écrit. N'utilisez ni aérosol ni bombe en attendant.",
       ],
       treatment: [
-        "On identifie l'espèce, puis on inspecte la cuisine, la salle de bain et les passages de tuyaux. Pour la coquerelle germanique, on met du gel-appât en petites gouttes dans les fissures, sur les pentures d'armoires, sous l'évier et derrière les électros. Elles sortent la nuit, mangent l'appât et en meurent.",
+        "On identifie l'espèce, puis on inspecte la cuisine, la salle de bain et les passages de tuyaux. Pour la coquerelle germanique, on met du gel-appât en petites gouttes dans les fissures, sur les pentures d'armoires, sous l'évier et derrière les électros. Les coquerelles sortent la nuit, mangent l'appât et en meurent.",
         "L'appât prend du temps. Santé Canada donne de 48 à 96 heures entre le repas et la mort, et l'Université de Californie parle de 7 jours ou plus avant de voir une vraie différence. Un suivi peut être nécessaire, parce que la femelle porte ses œufs de 20 à 30 jours et que les petits naissent après la première application.",
         'Avant notre visite :',
         {
@@ -153,7 +153,7 @@ const cockroaches: Pest = {
       ],
     },
     en: {
-      title: 'Cockroach Exterminator Montreal | SN Pest Control',
+      title: 'Cockroach exterminator in Montreal | SN Pest Control',
       description: 'Cockroaches in the kitchen? Identify the species, set sticky traps tonight and see how gel bait works. From $120, taxes included. Call 514 582-4400.',
       heading: 'Cockroach extermination in Montreal',
       summary: 'A small, light brown cockroach with two dark lines behind its head lives and breeds indoors. Take a photo, put sticky traps behind the fridge and under the sink, and leave the spray can alone. We then place gel bait where they hide.',
@@ -171,7 +171,7 @@ const cockroaches: Pest = {
         },
         { title: 'Small dark specks', text: 'Their droppings collect in cabinet corners, on hinges and along walls.' },
         { title: 'Egg cases', text: 'A beige capsule about 8 mm long, dropped behind an appliance or at the back of a drawer.' },
-        { title: 'Empty skins', text: 'Young ones molt 5 or 6 times. The skins turn up near the places where they gather.' },
+        { title: 'Empty skins', text: 'Young ones moult 5 or 6 times. The skins turn up near the places where they gather.' },
         {
           title: 'Tiny ones with no wings',
           text: 'A 3 mm cockroach has just hatched. It means they are breeding in your home or right next to it.',
@@ -187,7 +187,7 @@ const cockroaches: Pest = {
       ],
       treatment: [
         'We identify the species, then inspect the kitchen, the bathroom and the pipe openings. For German cockroaches, we put small dots of gel bait in cracks, on cabinet hinges, under the sink and behind appliances. They come out at night, eat the bait and die from it.',
-        'Bait takes time. Health Canada gives 48 to 96 hours between the meal and death, and the University of California says 7 days or longer before you see a real difference. A follow-up may be needed because a female carries her eggs for 20 to 30 days, and the young hatch after the first application.',
+        'Bait takes time. Health Canada says cockroaches die 48 to 96 hours after eating it, and the University of California says it takes 7 days or longer to see a real difference. A follow-up may be needed because a female carries her eggs for 20 to 30 days, and the young hatch after the first application.',
         'Before we arrive:',
         {
           list: [
@@ -211,15 +211,15 @@ const cockroaches: Pest = {
               ['Colour', 'Light brown, two dark lines behind the head', 'Reddish brown, pale edge behind the head', 'Almost black'],
               ['Where it lives', 'Warm kitchens and bathrooms', 'Sewers and warm, humid ground floors', 'Basements, garages and cool drains'],
               ['Egg case', 'Carried by the female until just before hatching', 'Glued in a sheltered spot', 'Left near food or in debris'],
-              ['Check first', 'Appliances and cabinets', 'Broken pipes, screens and drain traps', 'Floor drains and dampness'],
+              ['Check first', 'Appliances and cabinets', 'Broken pipes, drain covers and drain traps', 'Floor drains and damp spots'],
             ],
           },
         },
-        'A wood cockroach, which lives outdoors, is sometimes drawn to a light and wanders in by mistake. The male flies, the species does not breed indoors and it dies within a few days. Our guide to [identifying cockroaches](guide/identify-cockroaches) compares them in detail.',
+        'A wood cockroach, which lives outdoors, is sometimes drawn to a light and wanders in by mistake. The male flies. The species does not breed indoors and dies within a few days. Our guide to [identifying cockroaches](guide/identify-cockroaches) compares the species in detail.',
       ],
       lifecycle: [
         { title: 'Egg case', text: 'It holds about 40 eggs. The female carries it for 20 to 30 days.' },
-        { title: 'Young', text: 'It is 3 mm long when it hatches and becomes an adult in 40 to 60 days.' },
+        { title: 'Young cockroach', text: 'It is 3 mm long when it hatches and becomes an adult in 40 to 60 days.' },
         { title: 'Adult', text: 'A female lives 140 to 280 days, a male 90 to 140.' },
         { title: 'Population', text: 'One female produces 200 to 250 eggs. Egg to adult takes 70 to 100 days, so keep traps out for at least three months.' },
       ],
@@ -239,9 +239,9 @@ const cockroaches: Pest = {
       prevention: [
         { title: 'Nothing on the counter overnight', text: "Dirty dishes and the cat's bowl give them food and water until morning." },
         { title: 'Containers that close', text: 'Glass, or plastic with a lid. They get into cardboard and paper.' },
-        { title: 'Cut off the water', text: 'Fix leaks, wrap pipes that sweat and run the bathroom fan.' },
+        { title: 'Remove their water source', text: 'Fix leaks, wrap pipes that sweat and run the bathroom fan.' },
         { title: 'Seal around pipes', text: 'Close the gap around pipes under the sink and behind the toilet. It is a route between units.' },
-        { title: 'Check before it comes in', text: 'Open used microwaves, grocery boxes and cases of bottles, and take the cardboard out right away.' },
+        { title: 'Check what you bring home', text: 'Open used microwaves, grocery boxes and cases of bottles, and take the cardboard out right away.' },
         { title: 'Keep one sticky trap', text: 'Leave one under the sink all year. It will warn you before you see one.' },
       ],
       extraSections: [
@@ -253,7 +253,7 @@ const cockroaches: Pest = {
               steps: [
                 'Notify your landlord in writing, even if you have only seen one. Mention that the neighbour has them.',
                 'If nothing happens, send the notice again by registered mail and keep the receipt.',
-                'After a reasonable delay, up to 10 days, call 311 to file a complaint.',
+                'If nothing has changed after a reasonable time, up to 10 days, call 311 to file a complaint.',
                 'In the meantime, caulk around your pipes and put sticky traps along the shared wall.',
               ],
             },
@@ -264,7 +264,7 @@ const cockroaches: Pest = {
           heading: 'Why bug bombs and sprays fail',
           blocks: [
             'Researchers at North Carolina State University tested four bug bombs in 20 infested apartments. A month later, the number of cockroaches had not dropped. In 10 other homes treated with gel bait, it had clearly gone down. The fog lands on the middle of the floor and on counters, while the cockroaches are inside cracks.',
-            'In Quebec, a company is not allowed to [use a fogger inside a dwelling](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf). A store-bought spray kills a few and sends the rest into the walls or next door. It can also keep them away from the spots where we put bait.',
+            'In Quebec, a company is not allowed to [use a fogging machine inside a dwelling](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf). A store-bought spray kills a few and sends the rest into the walls or next door. It can also keep them away from the spots where we put bait.',
             'Avoid insecticide chalk as well. Health Canada warns that it contains a highly toxic substance. A legal product carries a registration number.',
           ],
         },
@@ -288,7 +288,7 @@ const cockroaches: Pest = {
         },
         {
           question: 'How much does a cockroach exterminator cost in Montreal?',
-          answer: 'From $120 for an apartment, taxes included. A heavy infestation or several units to treat raise the amount. See our [prices](prices) or, for a restaurant or building, the [commercial](commercial) page.',
+          answer: 'From $120 for an apartment, taxes included. The price goes up for a heavy infestation or if several units need treatment. See our [prices](prices) or, for a restaurant or building, the [commercial](commercial) page.',
         },
       ],
     },

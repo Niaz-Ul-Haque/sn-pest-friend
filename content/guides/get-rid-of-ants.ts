@@ -73,7 +73,7 @@ const getRidOfAnts: Guide = {
         {
           heading: 'Le mélange maison de sucre et de borax',
           blocks: [
-            "La recette est partout, même chez CAA-Québec. Santé Canada demande pourtant de [ne pas fabriquer de pesticide maison avec de l'acide borique](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html), et le borax peut en produire. Personne n'a vérifié le dosage de votre bol, et les enfants sont parmi les plus à risque en cas de surexposition.",
+            "La recette est partout, même chez CAA-Québec. Santé Canada demande pourtant de [ne pas fabriquer de pesticide maison avec de l'acide borique](https://www.canada.ca/fr/sante-canada/services/securite-produits-et-substances-chimiques/acide-borique.html), et le borax peut en produire. Personne n'a vérifié le dosage de votre bol, et les enfants sont parmi les plus à risque en cas de surexposition.",
             "Certains appâts du commerce contiennent déjà de l'acide borique, à une dose fixée et dans une station fermée. Si quelqu'un en avale, appelez le Centre antipoison du Québec au 1 800 463-5060.",
           ],
         },
@@ -87,7 +87,7 @@ const getRidOfAnts: Guide = {
                 "Versez de l'eau bouillante et du détergent dans le trou. La colonie diminue pour un temps, mais elle s'en remet. Portez des souliers fermés.",
               ],
             },
-            "Avant de mettre un insecticide sur le terrain, lisez l'étiquette. La Ville de Montréal [interdit 33 ingrédients de pesticides](https://montreal.ca/en/topics/pesticide-use) depuis 2022, et une amende est possible.",
+            "Avant de mettre un insecticide sur le terrain, lisez l'étiquette. La Ville de Montréal [interdit 33 ingrédients de pesticides](https://montreal.ca/sujets/utilisation-des-pesticides) depuis 2022, et une amende est possible.",
             "Pour qu'elles ne trouvent plus le chemin de la cuisine, éloignez le composteur et le bois de chauffage du mur, et coupez les branches qui touchent la maison.",
           ],
         },

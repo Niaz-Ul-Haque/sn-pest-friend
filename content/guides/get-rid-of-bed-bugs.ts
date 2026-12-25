@@ -77,7 +77,7 @@ const getRidOfBedBugs: Guide = {
             {
               list: [
                 "Les insecticides du commerce. Mal utilisés, ils peuvent nuire à la santé et rendre les punaises plus résistantes, selon le [gouvernement du Québec](https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/proceder-a-l-extermination-de-punaises-de-lit).",
-                "Les bombes insecticides. Le produit n'entre pas dans les fentes, et elles sont interdites dans les logements au Québec.",
+                "Les bombes insecticides. Le produit n'entre pas dans les fentes où les punaises se cachent.",
                 "L'alcool à friction, le kérosène et l'essence. Une étincelle ou une cigarette suffit pour mettre le feu.",
                 "Les générateurs d'ozone. [Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/punaises-lit-comment-debarrasser.html) dit de ne pas s'en servir : aucun n'est approuvé contre les punaises, et le gaz irrite les yeux et la gorge.",
                 "Monter le thermostat ou brancher des chaufferettes. L'air n'atteint pas la température qui tue, et le risque d'incendie est réel.",
@@ -189,7 +189,7 @@ const getRidOfBedBugs: Guide = {
             {
               list: [
                 'Store-bought insecticide. Used the wrong way, it can harm your health and make bed bugs more resistant, according to the [Quebec government](https://www.quebec.ca/en/housing-territory/healthy-living-environment/exterminating-bed-bugs).',
-                'Foggers, or bug bombs. The spray does not get into the cracks, and they are banned inside dwellings in Quebec.',
+                'Bug bombs. The spray does not get into the cracks where bed bugs hide.',
                 'Rubbing alcohol, kerosene and gasoline. A spark or a cigarette is enough to start a fire.',
                 'Ozone generators. [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/bedbugs-how-do-i-get-rid-them.html) says not to use them: none is approved for bed bugs, and the gas irritates the eyes and throat.',
                 'Turning up the thermostat or plugging in heaters. The air never gets hot enough to kill them, and the fire risk is real.',
