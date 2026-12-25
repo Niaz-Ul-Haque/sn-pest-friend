@@ -15,14 +15,14 @@ registerHooks({
 const files = process.argv.length > 2 ? process.argv.slice(2) : globSync('content/**/*.ts');
 let problemCount = 0;
 
-for (const file of files.filter((name) => !/(index|slugs|types)\.ts$/.test(name))) {
+for (const file of files.filter((name) => !/[\\/](index|slugs|types)\.ts$/.test(name))) {
   const { default: content, ...namedContent } = await import(pathToFileURL(file).href);
   const problems = [content, ...Object.values(namedContent)].flatMap(problemsIn);
-  const startingPrice = (PRICES.apartment as Record<string, number>)[basename(file, '.ts')];
-  if (startingPrice) {
-    for (const [path, text] of textsIn(content.text)) {
-      if (!text.includes('](pest/') && quotedPrices(text).some((price) => price !== startingPrice)) problems.push(`text.${path.join('.')}: starting price is $${startingPrice}`);
-    }
+  for (const [path, text] of textsIn(content?.text)) {
+    const pests = [basename(file, '.ts'), ...[...text.matchAll(/\]\(pest\/([^)]+)\)/g)].map(([, pest]) => pest)];
+    const allowed = pests.flatMap((pest) => Object.values(PRICES).map((prices) => (prices as Record<string, number>)[pest]).filter(Boolean));
+    const wrongPrice = allowed.length > 0 && quotedPrices(text).find((price) => !allowed.includes(price));
+    if (wrongPrice) problems.push(`text.${path.join('.')}: $${wrongPrice} is not a price for ${pests.join(', ')}`);
   }
   for (const problem of problems) {
     problemCount += 1;

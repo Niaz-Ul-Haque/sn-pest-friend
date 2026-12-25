@@ -60,7 +60,7 @@ for (const [path, html] of pages) {
 
   if (/<th[^>]*><\/th>/.test(html)) report('empty table heading');
   if (!html.includes(`href="${PHONE_LINK}"`)) report('no phone link');
-  for (const link of all(html, /href="(tel:[^"]*)"/g)) if (link !== PHONE_LINK && !html.includes('sources-list')) report(`other phone link ${link}`);
+  for (const link of all(html, /href="(tel:[^"]*)"/g)) if (link !== PHONE_LINK) report(`other phone link ${link}`);
   for (const [image] of html.matchAll(/<img [^>]*>/g)) if (!/\salt="/.test(image)) report(`image without alt ${image.slice(0, 80)}`);
   if (/<figure[^>]*><img [^>]*\salt=""/.test(html)) report('photo without a description');
   const ids = new Set(all(html, /\sid="([^"]*)"/g));

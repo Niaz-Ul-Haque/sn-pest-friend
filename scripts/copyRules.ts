@@ -38,7 +38,7 @@ const FRENCH: [RegExp, string][] = [
 ];
 
 const LISTED_PRICES = new Set(Object.values(PRICES).flatMap((prices) => Object.values(prices)));
-const QUOTED_PRICE = /(?:partir de|commence(?:nt)? à|dès|from|starts? at) (?:\$(\d+)|(\d+)\s\$)/gi;
+const QUOTED_PRICE = /(?:partir de|commence(?:nt)? à|dès|prix de départ(?: est de| de| :)|from|starts? at|starting price (?:is|of)) (?:\$(\d+)|(\d+)\s\$)/gi;
 
 export function quotedPrices(prose: string): number[] {
   return [...prose.matchAll(QUOTED_PRICE)].map(([, before, after]) => Number(before ?? after));
