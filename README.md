@@ -32,16 +32,16 @@ Tests and checks need Node.js 24, because Node runs the TypeScript files directl
 ## Common edits
 
 - Phone number, hours or Google review count: `constants/contact.ts`, plus the matching text in `content/ui.ts` and `content/pages/home.ts`.
-- Prices: `lib/quote.ts`. The pest pages, the price page and the calculator all read from it. Some descriptions also quote a starting price; `npm test` lists the ones that no longer match, except in a text that names several pests. Check those by hand.
+- Prices: `lib/quote.ts`. Only the calculator shows them, as an estimate. Every other page says that the price depends on the work needed, and `npm test` fails if a text gives a starting price.
 - Text of a pest, area or guide: the file with its name in `content/pests`, `content/areas` or `content/guides`. Change `updated` when the facts change.
 - Figures in a guide with a `dataset` field: change `public/data/<guide>.csv` too. `npm test` compares it with the charts.
 - New pest, area or guide: add its web address to `content/slugs.ts`, create the content file, and add it to the `index.ts` beside it. A pest or guide also needs a place in the groups in `content/names.ts`. A pest also needs its line in `content/traits.ts`, which the page that identifies an insect filters on. TypeScript or the build lists anything that is missing.
-- Text in Spanish, Arabic or Chinese: `content/translations`. When a fact or a price rule changes on the English page, change it there too. The price table reads `lib/quote.ts`.
+- Text in Spanish, Arabic or Chinese: `content/translations`. When a fact or a price rule changes on the English page, change it there too.
 - Photo of a pest: `public/images/pests/<name>.webp` at 1200 by 800, plus the same photo ending in `-800`, `-480` and `-112` (112 by 112). Credit it in `content/photos.ts`, then run the share image command.
 - English and French versions of an official page: `content/sources.ts`. The site then links the right one in each language.
 
 ## What the checks catch
 
-`npm test` fails if any text breaks the writing rules in `scripts/copyRules.ts`: long dashes, emojis, filler words, claims a pest control company cannot make in Quebec, French spacing, a price that is not in the price list, or a section that exists in only one language.
+`npm test` fails if any text breaks the writing rules in `scripts/copyRules.ts`: long dashes, emojis, filler words, claims a pest control company cannot make in Quebec, French spacing, a starting price outside the calculator, or a section that exists in only one language.
 
 `npm run build` fails if a page has a broken link, a missing image, a duplicate title, a wrong language link, a source listed twice, an official page in the other language when `content/sources.ts` has the right one, or a page its index does not list. It also fails if two area pages share too much text.

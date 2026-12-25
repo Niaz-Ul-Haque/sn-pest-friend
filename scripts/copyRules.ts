@@ -1,6 +1,5 @@
 import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
 import type { SiteLanguage } from '../content/types.ts';
-import { PRICES } from '../lib/quote.ts';
 
 const PAGE_REFS = new Set([
   'whatsapp',
@@ -16,6 +15,7 @@ const ANY_LANGUAGE: [RegExp, string][] = [
   [/(?![\u00a9\u00ae\u2122])\p{Extended_Pictographic}/u, 'emoji'],
   [/#1\b|\b100 ?%/, 'unprovable claim'],
   [/\*\*|<\/?[a-z]+>/, 'markup in text'],
+  [/(?:partir de|commence(?:nt)? à|dès|from|starts? at|starting at|desde|من|仅需) (?:\$\d|\d+\s\$)|prix de départ|starting price|precio inicial|起价|السعر الابتدائي/iu, 'price outside the calculator'],
 ];
 
 const ENGLISH: [RegExp, string][] = [
@@ -45,22 +45,13 @@ const SPANISH: [RegExp, string][] = [
   [/(^|[^\p{L}])no solo(?=$|[^\p{L}])/iu, 'not X but Y'],
 ];
 
-const LISTED_PRICES = new Set(Object.values(PRICES).flatMap((prices) => Object.values(prices)));
-const QUOTED_PRICE = /(?:partir de|commence(?:nt)? à|dès|prix de départ(?: est de| de| :)|from|starts? at|starting price (?:is|of)) (?:\$(\d+)|(\d+)\s\$)/gi;
-
-export function quotedPrices(prose: string): number[] {
-  return [...prose.matchAll(QUOTED_PRICE)].map(([, before, after]) => Number(before ?? after));
-}
-
 const RULES: Record<SiteLanguage, [RegExp, string][]> = { fr: FRENCH, en: ENGLISH, es: SPANISH, ar: [], zh: [] };
 
 export function proseProblems(language: SiteLanguage, prose: string): string[] {
-  const brokenRules = [...ANY_LANGUAGE, ...RULES[language]].flatMap(([pattern, reason]) => {
+  return [...ANY_LANGUAGE, ...RULES[language]].flatMap(([pattern, reason]) => {
     const match = pattern.exec(prose);
     return match ? [`${reason} "${prose.slice(Math.max(0, match.index - 25), match.index + match[0].length + 25).trim()}"`] : [];
   });
-  const stalePrices = quotedPrices(prose).filter((price) => !LISTED_PRICES.has(price)).map((price) => `$${price} is not in lib/quote.ts`);
-  return [...brokenRules, ...stalePrices];
 }
 
 export function overlapBetween(first: string, second: string): number {
