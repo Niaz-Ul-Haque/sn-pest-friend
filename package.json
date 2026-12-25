@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/check-site.ts",
+    "indexnow": "node scripts/submit-indexnow.ts",
     "start": "npx serve out",
     "test": "node --test lib/*.test.ts && node scripts/check-copy.ts && tsc --noEmit --noUnusedLocals"
   },
