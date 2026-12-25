@@ -1,4 +1,4 @@
-import type { Language, RichString } from '@/content/types';
+import type { Language } from '@/content/types';
 import { LOCALES } from './locales';
 
 export function formatPrice(language: Language, amount: number): string {

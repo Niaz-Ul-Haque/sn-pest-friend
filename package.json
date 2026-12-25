@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build && node scripts/check-site.ts",
     "start": "npx serve out",
-    "test": "node --test lib/*.test.ts && node scripts/check-copy.ts && tsc --noEmit"
+    "test": "node --test lib/*.test.ts && node scripts/check-copy.ts && tsc --noEmit --noUnusedLocals"
   },
   "dependencies": {
     "next": "^15.1.0",

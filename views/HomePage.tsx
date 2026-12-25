@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import ContactActions from '@/components/ContactActions';
 import ContactDetails from '@/components/ContactDetails';
 import GuideCards from '@/components/GuideCards';
@@ -6,7 +5,6 @@ import { CheckIcon } from '@/components/icons';
 import LocalLink from '@/components/LocalLink';
 import { AreaLinks, FaqList, GoogleRating, PestPhoto, PriceFrom } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
-import { RichText } from '@/components/RichText';
 import { GOOGLE_PROFILE } from '@/constants/contact';
 import { PEST_NAMES } from '@/content/names';
 import { FEATURED_GUIDES, HOME, PICKER_PESTS } from '@/content/pages/home';

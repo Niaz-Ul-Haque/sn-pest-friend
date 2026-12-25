@@ -1,5 +1,5 @@
 import type { PageRef } from '@/content/slugs';
-import type { Block, Language, RichString, WithLanguage } from '@/content/types';
+import type { Block, RichString, WithLanguage } from '@/content/types';
 import { LINK_PATTERN, typeset } from '@/lib/format';
 import LocalLink from './LocalLink';
 

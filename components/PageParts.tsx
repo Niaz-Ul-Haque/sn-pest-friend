@@ -3,7 +3,7 @@ import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
 import type { AreaKey, PestKey } from '@/content/slugs';
-import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
+import type { Card, Fact, Faq, RichString, Section, Source, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
 import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
 import { licenseLink } from '@/lib/links';
