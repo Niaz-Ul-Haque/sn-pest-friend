@@ -141,6 +141,8 @@ const sitemap = new Set(all(readFileSync('out/sitemap.xml', 'utf8'), /<loc>([^<]
 for (const path of pages.keys()) if (!sitemap.has(SITE_URL + path)) problems.push(`${path} missing from sitemap`);
 if (sitemap.size !== pages.size) problems.push(`sitemap has ${sitemap.size} pages, build has ${pages.size}`);
 
+for (const [entry] of readFileSync('out/sitemap.xml', 'utf8').matchAll(/<url>.*?<\/url>/gs)) if (!entry.includes('<lastmod>')) problems.push(`sitemap entry without a date ${entry.slice(0, 120)}`);
+
 const hosting = readFileSync('vercel.json', 'utf8');
 const { redirects } = JSON.parse(hosting) as { redirects: { source: string; destination: string; permanent: boolean }[] };
 if (/noindex/i.test(hosting)) problems.push('vercel.json sends noindex');
