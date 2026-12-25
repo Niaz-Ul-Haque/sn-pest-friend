@@ -170,7 +170,7 @@ main:focus {
 .skip-link {
   position: absolute;
   top: 0;
-  left: 1rem;
+  inset-inline-start: 1rem;
   z-index: 30;
   padding: var(--space-3) var(--space-5);
   background: var(--white);
@@ -274,7 +274,7 @@ main:focus {
 .logo-link {
   display: block;
   flex-shrink: 0;
-  margin-right: auto;
+  margin-inline-end: auto;
 }
 
 .menu-button {
@@ -473,7 +473,7 @@ main:focus {
 }
 
 .price-line strong {
-  margin-right: var(--space-2);
+  margin-inline-end: var(--space-2);
   color: var(--forest);
   font-size: var(--text-lg);
 }
@@ -687,8 +687,8 @@ main:focus {
 .stats div {
   display: flex;
   flex-direction: column-reverse;
-  padding-left: var(--space-4);
-  border-left: 3px solid var(--sage);
+  padding-inline-start: var(--space-4);
+  border-inline-start: 3px solid var(--sage);
 }
 
 .stats dt {
@@ -736,7 +736,7 @@ main:focus {
 .steps {
   display: grid;
   gap: var(--space-2);
-  padding-left: 1.4em;
+  padding-inline-start: 1.4em;
 }
 
 .bullets {
@@ -748,7 +748,7 @@ main:focus {
 }
 
 .steps li {
-  padding-left: var(--space-1);
+  padding-inline-start: var(--space-1);
 }
 
 .bullets ::marker,
@@ -1202,8 +1202,8 @@ fieldset > .hint {
 .severity {
   display: grid;
   gap: var(--space-3);
-  padding-left: var(--space-4);
-  border-left: 3px solid var(--sage);
+  padding-inline-start: var(--space-4);
+  border-inline-start: 3px solid var(--sage);
 }
 
 .promo {
@@ -1449,7 +1449,7 @@ fieldset > .hint {
 }
 
 .call-bar a + a {
-  border-left: 1px solid rgb(255 255 255 / 0.35);
+  border-inline-start: 1px solid rgb(255 255 255 / 0.35);
 }
 
 .call-bar a:focus-visible {
