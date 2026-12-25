@@ -118,6 +118,8 @@ export const GUIDE_SLUGS = {
   'mice-in-walls': { fr: 'souris-dans-les-murs', en: 'mice-in-walls' },
   'rodent-repellents': { fr: 'ultrasons-et-menthe-contre-les-souris', en: 'do-mouse-repellents-work' },
   hantavirus: { fr: 'hantavirus-au-quebec', en: 'hantavirus-in-quebec' },
+  'small-flies': { fr: 'petites-mouches-dans-la-maison', en: 'tiny-flies-in-house' },
+  'big-flies': { fr: 'grosses-mouches-dans-la-maison', en: 'big-flies-in-house' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;

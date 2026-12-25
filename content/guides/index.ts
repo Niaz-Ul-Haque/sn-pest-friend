@@ -40,6 +40,8 @@ import sealOutMice from './seal-out-mice';
 import miceInWalls from './mice-in-walls';
 import rodentRepellents from './rodent-repellents';
 import hantavirus from './hantavirus';
+import smallFlies from './small-flies';
+import bigFlies from './big-flies';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -82,6 +84,8 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'mice-in-walls': miceInWalls,
   'rodent-repellents': rodentRepellents,
   hantavirus,
+  'small-flies': smallFlies,
+  'big-flies': bigFlies,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));
