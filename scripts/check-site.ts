@@ -6,6 +6,7 @@ import { overlapBetween, proseProblems } from './copyRules.ts';
 
 const SITE_URL = 'https://www.silvernestpestcontrol.com';
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#x27': "'", nbsp: '\u00a0' };
+const POISON_CONTROL_LINK = 'tel:+18004635060';
 const MAX_AREA_OVERLAP = 0.12;
 const MIN_WORDS = 80;
 const OLD_PESTS = 'ants bed-bugs boxelder-bugs carpet-beetles centipedes cockroaches drain-flies earwigs fleas fruit-flies hornets house-flies mice mosquitoes moths rats silverfish spiders termites ticks wasps';
@@ -74,7 +75,7 @@ for (const [path, html] of pages) {
 
   if (/<th[^>]*><\/th>/.test(html)) report('empty table heading');
   if (!html.includes(`href="${PHONE_LINK}"`)) report('no phone link');
-  for (const link of all(html, /href="(tel:[^"]*)"/g)) if (link !== PHONE_LINK) report(`other phone link ${link}`);
+  for (const link of all(html, /href="(tel:[^"]*)"/g)) if (link !== PHONE_LINK && link !== POISON_CONTROL_LINK) report(`other phone link ${link}`);
   for (const [image] of html.matchAll(/<img [^>]*>/g)) if (!/\salt="/.test(image)) report(`image without alt ${image.slice(0, 80)}`);
   if (/<figure[^>]*><img [^>]*\salt=""/.test(html)) report('photo without a description');
   const citedSources = all(/sources-list">(.*?)<\/ul>/s.exec(html)?.[1] ?? '', /href="([^"]*)"/g);
