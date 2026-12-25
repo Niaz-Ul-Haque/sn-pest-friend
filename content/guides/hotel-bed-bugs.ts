@@ -19,7 +19,7 @@ const hotelBedBugs: Guide = {
       description: "Où regarder avant de défaire la valise, quoi dire à la réception si vous en trouvez, et comment traiter vos bagages au retour : 30 minutes de sécheuse.",
       cardText: "La vérification à l'arrivée, quoi faire si vous en trouvez et comment défaire la valise au retour.",
       heading: "Punaises de lit à l'hôtel : quoi vérifier à l'arrivée et au retour",
-      summary: "Laissez les valises dans la salle de bain et éclairez les coins du matelas, le sommier et l'arrière de la tête de lit. Si vous voyez des traces, demandez une chambre loin de celle-là ou changez d'hôtel. Au retour, videz la valise sur un plancher dur et passez tout à la sécheuse 30 minutes.",
+      summary: "Laissez les valises dans la salle de bain et éclairez les coins du matelas, le sommier et l'arrière de la tête de lit. Si vous voyez des traces, demandez une chambre loin de celle-là ou changez d'hôtel. Au retour, videz la valise sur un plancher dur et passez les vêtements à la sécheuse 30 minutes.",
       sections: [
         {
           heading: 'Avant de partir',
@@ -125,7 +125,7 @@ const hotelBedBugs: Guide = {
       description: 'Where to look before you unpack, what to tell the front desk if you find bed bugs, and how to treat your luggage at home with 30 minutes in the dryer.',
       cardText: 'The check on arrival, what to do if you find them and how to unpack when you get home.',
       heading: 'Bed bugs in a hotel: what to check when you arrive and when you get home',
-      summary: 'Leave your luggage in the bathroom and shine a light on the mattress corners, the box spring and behind the headboard. If you see signs, ask for a room far from that one or change hotels. Back home, unpack on a hard floor and run everything through the dryer for 30 minutes.',
+      summary: 'Leave your luggage in the bathroom and shine a light on the mattress corners, the box spring and behind the headboard. If you see signs, ask for a room far from that one or change hotels. Back home, unpack on a hard floor and run your clothes through the dryer for 30 minutes.',
       sections: [
         {
           heading: 'Before you leave',
