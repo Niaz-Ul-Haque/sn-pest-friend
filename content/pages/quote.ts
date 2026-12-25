@@ -1,5 +1,5 @@
-import { formatPrice } from '@/lib/format';
-import { SECOND_BED_BUG_TREATMENT } from '@/lib/quote';
+import { formatPercent, formatPrice } from '@/lib/format';
+import { FREQUENCY_DISCOUNTS, SECOND_BED_BUG_TREATMENT } from '@/lib/quote';
 import type { Frequency, PackageId, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
 import type { Localized, PageMeta } from '../types';
 
@@ -78,7 +78,7 @@ export const QUOTE: Localized<QuoteText> = {
       'general-guard': 'Fourmis, araignées et souris',
     },
     frequencyTitle: 'Fréquence',
-    frequencies: { 'one-time': 'Une seule fois', seasonal: 'Chaque saison (20 % de rabais)', monthly: 'Chaque mois (30 % de rabais)' },
+    frequencies: { 'one-time': 'Une seule fois', seasonal: `Chaque saison (${formatPercent('fr', FREQUENCY_DISCOUNTS.seasonal)} de rabais)`, monthly: `Chaque mois (${formatPercent('fr', FREQUENCY_DISCOUNTS.monthly)} de rabais)` },
     protectionTitle: 'Plan de protection',
     protectionHint: 'Disponible seulement avec un service régulier.',
     protections: { none: 'Aucun', '4-month': '4 mois', '6-month': '6 mois', '1-year': '1 an' },
@@ -100,9 +100,9 @@ export const QUOTE: Localized<QuoteText> = {
     messageIntro: "Bonjour, j'aimerais confirmer cette estimation :",
   },
   en: {
-    title: 'Pest Control Quote Montreal: See Your Price Online',
+    title: 'Pest control quote in Montreal: see your price online',
     description: 'Pick your type of home and the pest to see an estimate right away, taxes included. No address needed. Then send it to us on WhatsApp or by email.',
-    heading: 'Get your price online',
+    heading: 'Estimate your price online',
     summary: 'Pick your type of home and what you saw. The price shows up right away, taxes included. We confirm it after the inspection.',
     propertyTitle: 'Your home',
     properties: {
@@ -136,7 +136,7 @@ export const QUOTE: Localized<QuoteText> = {
       'general-guard': 'Ants, spiders and mice',
     },
     frequencyTitle: 'How often',
-    frequencies: { 'one-time': 'One time', seasonal: 'Every season (20% off)', monthly: 'Every month (30% off)' },
+    frequencies: { 'one-time': 'One time', seasonal: `Every season (${formatPercent('en', FREQUENCY_DISCOUNTS.seasonal)} off)`, monthly: `Every month (${formatPercent('en', FREQUENCY_DISCOUNTS.monthly)} off)` },
     protectionTitle: 'Protection plan',
     protectionHint: 'Available with regular service.',
     protections: { none: 'None', '4-month': '4 months', '6-month': '6 months', '1-year': '1 year' },
@@ -154,7 +154,7 @@ export const QUOTE: Localized<QuoteText> = {
     sendEmail: 'Send by email',
     copy: 'Copy the estimate',
     copied: 'Estimate copied.',
-    copyFailed: 'Copying did not work. Select the text by hand.',
+    copyFailed: 'Could not copy. Select the text and copy it yourself.',
     messageIntro: 'Hi, I would like to confirm this estimate:',
   },
 };

@@ -25,3 +25,5 @@ export function typeset(language: Language, text: string): string {
 export function headingId(heading: string): string {
   return heading.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
+
+export const formatPercent = (language: Language, ratio: number) => `${Math.round(ratio * 100)}${language === 'fr' ? ' %' : '%'}`;

@@ -1,11 +1,15 @@
+import { formatPercent } from '@/lib/format';
+import { FREQUENCY_DISCOUNTS } from '@/lib/quote';
 import type { Localized, PageText, PageMeta } from '../types';
+
+const { seasonal, monthly } = FREQUENCY_DISCOUNTS;
 
 export const COMMERCIAL: Localized<PageText> = {
   fr: {
     title: 'Exterminateur commercial Montréal : restos, plex',
     description: 'Gestion parasitaire pour restaurants, commerces, bureaux et immeubles à logements à Montréal. À partir de 69 $ par visite, rabais pour un service régulier.',
     heading: 'Extermination pour commerces et immeubles',
-    summary: "On traite les restaurants, les commerces, les bureaux et les immeubles à logements du Grand Montréal. Une visite commence à 69 $, taxes incluses, et un service mensuel réduit le prix de 30 %.",
+    summary: `On traite les restaurants, les commerces, les bureaux et les immeubles à logements du Grand Montréal. Une visite commence à 69 $, taxes incluses, et un service mensuel réduit le prix de ${formatPercent('fr', monthly)}.`,
     sections: [
       {
         heading: 'Restaurants et commerces alimentaires',
@@ -30,7 +34,7 @@ export const COMMERCIAL: Localized<PageText> = {
       {
         heading: 'Service régulier',
         blocks: [
-          "Une visite par saison coûte 20 % de moins qu'une visite unique, et une visite par mois 30 % de moins. On vérifie les mêmes points à chaque passage pour repérer un problème avant qu'il grossisse.",
+          `Une visite par saison coûte ${formatPercent('fr', seasonal)} de moins qu'une visite unique, et une visite par mois ${formatPercent('fr', monthly)} de moins. On vérifie les mêmes points à chaque passage pour repérer un problème avant qu'il grossisse.`,
           'Voyez les [prix pour les commerces](prices) ou [demandez une soumission](quote).',
         ],
       },
@@ -38,7 +42,7 @@ export const COMMERCIAL: Localized<PageText> = {
     faqs: [
       {
         question: 'Pouvez-vous venir le soir ou la fin de semaine?',
-        answer: 'Oui. On est ouverts sept jours sur sept, et la ligne pour les urgences répond 24 heures sur 24.',
+        answer: 'Oui, la fin de semaine de 8 h à 19 h. En semaine, on est ouverts de 8 h à 18 h. Pour une urgence le soir ou la nuit, la ligne répond 24 heures sur 24.',
       },
       {
         question: 'Doit-on fermer pendant le traitement?',
@@ -51,10 +55,10 @@ export const COMMERCIAL: Localized<PageText> = {
     ],
   },
   en: {
-    title: 'Commercial Pest Control Montreal: Restaurants, Plexes',
+    title: 'Commercial pest control in Montreal: restaurants, plexes',
     description: 'Pest control for restaurants, shops, offices and apartment buildings in Montreal. From $69 per visit, with a discount for regular service.',
     heading: 'Pest control for businesses and buildings',
-    summary: 'We treat restaurants, shops, offices and apartment buildings across Greater Montreal. A visit starts at $69, taxes included, and monthly service takes 30% off.',
+    summary: `We treat restaurants, shops, offices and apartment buildings across Greater Montreal. A visit starts at $69, taxes included, and monthly service takes ${formatPercent('en', monthly)} off.`,
     sections: [
       {
         heading: 'Restaurants and food shops',
@@ -66,7 +70,7 @@ export const COMMERCIAL: Localized<PageText> = {
       {
         heading: 'Apartment buildings',
         blocks: [
-          'Bed bugs and cockroaches move between units through walls and pipes, so treating one unit is not always enough. We also check the units beside, above and below.',
+          'Bed bugs and cockroaches move between units through walls and along pipes, so treating one unit is not always enough. We also check the units beside, above and below.',
           'In Quebec, the landlord is responsible by default when a unit is infested. Our guide on [who pays the exterminator](guide/who-pays-exterminator) sums up the rules for landlords and tenants.',
         ],
       },
@@ -79,7 +83,7 @@ export const COMMERCIAL: Localized<PageText> = {
       {
         heading: 'Regular service',
         blocks: [
-          'One visit per season costs 20% less than a single visit, and one visit per month costs 30% less. We check the same points each time so we can catch a problem while it is small.',
+          `Compared with a one-time visit, each visit costs ${formatPercent('en', seasonal)} less on a seasonal plan and ${formatPercent('en', monthly)} less on a monthly plan. We check the same points each time so we can catch a problem while it is small.`,
           'See [prices for businesses](prices) or [get a quote](quote).',
         ],
       },
@@ -87,7 +91,7 @@ export const COMMERCIAL: Localized<PageText> = {
     faqs: [
       {
         question: 'Can you come in the evening or on weekends?',
-        answer: 'Yes. We are open seven days a week, and the emergency line answers 24 hours a day.',
+        answer: 'Yes, on weekends from 8 a.m. to 7 p.m. On weekdays we are open from 8 a.m. to 6 p.m. For an emergency in the evening or at night, the line answers 24 hours a day.',
       },
       {
         question: 'Do we have to close during treatment?',
@@ -95,7 +99,7 @@ export const COMMERCIAL: Localized<PageText> = {
       },
       {
         question: 'How much does a maintenance contract cost?',
-        answer: 'Starting prices run from $69 to $100 per pest and per visit, before the discount for regular service. The size of the space and the number of pests change the amount.',
+        answer: 'Starting prices run from $69 to $100 per pest, per visit, before the discount for regular service. The size of the space and the number of pests change the amount.',
       },
     ],
   },
@@ -111,7 +115,7 @@ export const ABOUT: Localized<PageText> = {
       {
         heading: 'Qui vient chez vous',
         blocks: [
-          "Dans leurs avis Google, plusieurs clients nomment Anwar Hossain. C'est avec Anwar que vous avez de bonnes chances de parler quand vous appelez.",
+          "Vous verrez Anwar Hossain ou quelqu'un de son équipe. Plusieurs clients nomment Anwar dans leurs avis Google.",
         ],
       },
       {
@@ -147,15 +151,15 @@ export const ABOUT: Localized<PageText> = {
     ],
   },
   en: {
-    title: 'About SN Pest Control, Exterminator in LaSalle',
-    description: 'SN Pest Control, also known as SilverNest, is an exterminator based in LaSalle since 2020. Who we are, how we work and where to find us.',
+    title: 'About SN Pest Control, exterminator in LaSalle',
+    description: 'SN Pest Control, also known as SilverNest, has been an exterminator in LaSalle since 2020. Who we are, how we work and where to find us.',
     heading: 'About SN Pest Control',
-    summary: 'SN Pest Control is a small extermination company based in LaSalle since 2020. You will also see us as SilverNest, the name of our website. It is the same team and the same phone number.',
+    summary: 'SN Pest Control is a small extermination company that has been based in LaSalle since 2020. You will also see the name SilverNest, which we use for our website. It is the same team and the same phone number.',
     sections: [
       {
         heading: 'Who comes to your home',
         blocks: [
-          'Several customers mention Anwar Hossain by name in their Google reviews. There is a good chance you will speak with Anwar when you call.',
+          'You will meet Anwar Hossain or someone from the team. Several customers mention Anwar by name in their Google reviews.',
         ],
       },
       {
@@ -163,13 +167,13 @@ export const ABOUT: Localized<PageText> = {
         blocks: [
           'We look for the source first. Killing the mice in the kitchen fixes nothing if they still get in through the hole behind the stove.',
           'You know the price before treatment starts. Starting prices are [posted on the site](prices), taxes included.',
-          'We use products registered by Health Canada and follow their labels. The technician tells you how long to stay out and how to air the place when you return.',
+          'We use products registered by Health Canada and follow their labels. The technician tells you how long to stay out and how to air out your home when you return.',
         ],
       },
       {
         heading: 'Our warranty',
         blocks: [
-          'If the pest comes back during the warranty, we return at no charge. It usually runs 30 to 90 days depending on the pest. The [terms](terms) explain what it covers.',
+          'If the pest comes back during the warranty, we return at no charge. The warranty usually runs 30 to 90 days, depending on the pest. The [terms](terms) explain what it covers.',
         ],
       },
       {
@@ -186,7 +190,7 @@ export const ABOUT: Localized<PageText> = {
       },
       {
         question: 'Are you insured?',
-        answer: 'Yes. Ask us for the permit number and proof of insurance when you call, and compare them with what other companies give you.',
+        answer: 'Yes. Ask us for our permit number and proof of insurance when you call, and compare them with what other companies give you.',
       },
     ],
   },
@@ -213,7 +217,7 @@ export const CONTACT: Localized<ContactText> = {
     ],
   },
   en: {
-    title: 'Contact and Hours | SN Pest Control, LaSalle',
+    title: 'Contact and hours | SN Pest Control, LaSalle',
     description: 'Call 514 582-4400, message us on WhatsApp or send an email. Open 7 days, emergencies 24 hours a day. 2311 rue Lise, LaSalle (Montreal).',
     heading: 'Contact us',
     summary: 'For an emergency, call. To identify an insect or ask for a price, a photo on WhatsApp is often faster.',
@@ -221,7 +225,7 @@ export const CONTACT: Localized<ContactText> = {
     photoSteps: [
       'Put a coin beside the insect or droppings to show the size.',
       'Take one photo up close and another of the spot where you found it.',
-      'Tell us which room it is and how long you have been seeing them.',
+      'Tell us which room and how long you have been seeing them.',
     ],
   },
 };

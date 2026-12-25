@@ -1,4 +1,4 @@
-import { formatPrice } from '@/lib/format';
+import { formatPercent, formatPrice } from '@/lib/format';
 import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, SECOND_BED_BUG_TREATMENT, SERVICE_IDS, SEVERITY_MULTIPLIERS, keysOf } from '@/lib/quote';
 import type { PackageId, PropertyType, ServiceId } from '@/lib/quote';
 import { PEST_NAMES } from '../names';
@@ -6,7 +6,6 @@ import type { Block, Language, Localized, PageText } from '../types';
 import { QUOTE } from './quote';
 
 const { spiders, mice, wasps } = PRICES.apartment;
-const percent = (language: Language, ratio: number) => `${Math.round(ratio * 100)}${language === 'fr' ? ' %' : '%'}`;
 
 function pestTable(language: Language, caption: string, head: string[]): Block {
   const cell = (property: PropertyType, service: ServiceId) => formatPrice(language, PRICES[property][service]);
@@ -33,7 +32,7 @@ function packageTable(language: Language, caption: string, head: string[]): Bloc
   };
 }
 
-const extra = (language: Language, severity: 'medium' | 'high') => percent(language, SEVERITY_MULTIPLIERS[severity] - 1);
+const extra = (language: Language, severity: 'medium' | 'high') => formatPercent(language, SEVERITY_MULTIPLIERS[severity] - 1);
 const secondTreatment = (language: Language) => formatPrice(language, SECOND_BED_BUG_TREATMENT);
 
 export const PRICES_PAGE: Localized<PageText> = {
@@ -55,7 +54,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         heading: 'Forfaits pour plusieurs parasites',
         blocks: [
           packageTable('fr', 'Prix de départ des forfaits, taxes incluses', ['Forfait', 'Résidentiel', 'Commerce']),
-          `Un service régulier coûte aussi moins cher par visite : ${percent('fr', FREQUENCY_DISCOUNTS.seasonal)} de moins pour une visite par saison et ${percent('fr', FREQUENCY_DISCOUNTS.monthly)} de moins pour une visite par mois.`,
+          `Un service régulier coûte aussi moins cher par visite : ${formatPercent('fr', FREQUENCY_DISCOUNTS.seasonal)} de moins pour une visite par saison et ${formatPercent('fr', FREQUENCY_DISCOUNTS.monthly)} de moins pour une visite par mois.`,
         ],
       },
       {
@@ -99,7 +98,7 @@ export const PRICES_PAGE: Localized<PageText> = {
     ],
   },
   en: {
-    title: 'Exterminator Cost in Montreal, Pest by Pest',
+    title: 'Exterminator cost in Montreal, pest by pest',
     description: 'Mice, rats, bed bugs, cockroaches, ants: our starting prices with taxes included, and what pushes them up. Free quote by phone at 514 582-4400.',
     heading: 'What an exterminator costs in Montreal',
     summary: `An apartment treatment starts at ${formatPrice('en', spiders)} or ${formatPrice('en', mice)} for most pests and ${formatPrice('en', wasps)} for bed bugs or wasps. These prices include taxes. We confirm the amount after the inspection, before we start.`,
@@ -108,7 +107,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         heading: 'Starting prices by pest',
         blocks: [
           pestTable('en', 'Starting prices, taxes included', ['Pest', 'Apartment or condo', 'House', 'Business']),
-          `For bed bugs, a townhouse starts at ${formatPrice('en', PRICES.townhouse['bed-bugs'])}. If a second treatment is needed, it costs ${secondTreatment('en')}.`,
+          `Bed bug treatment in a townhouse starts at ${formatPrice('en', PRICES.townhouse['bed-bugs'])}. If a second treatment is needed, it costs ${secondTreatment('en')}.`,
           'If your pest is not in the table, call us or send a photo and we will give you a price.',
         ],
       },
@@ -116,7 +115,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         heading: 'Packages for more than one pest',
         blocks: [
           packageTable('en', 'Starting prices for packages, taxes included', ['Package', 'Residential', 'Business']),
-          `Regular service also costs less per visit: ${percent('en', FREQUENCY_DISCOUNTS.seasonal)} off for one visit per season and ${percent('en', FREQUENCY_DISCOUNTS.monthly)} off for one visit per month.`,
+          `Regular service also costs less per visit: ${formatPercent('en', FREQUENCY_DISCOUNTS.seasonal)} off for one visit per season and ${formatPercent('en', FREQUENCY_DISCOUNTS.monthly)} off for one visit per month.`,
         ],
       },
       {
@@ -135,7 +134,7 @@ export const PRICES_PAGE: Localized<PageText> = {
       {
         heading: 'How to compare two quotes',
         blocks: [
-          'Ask each company how many visits are included, whether taxes are, what the warranty covers and how long it lasts. A low price that covers only one visit can end up costing more.',
+          'Ask each company how many visits the price covers, whether it includes taxes, what the warranty covers and how long it lasts. A low price that covers only one visit can end up costing more.',
           'Ask for the permit number too. Our guide explains [how to choose an exterminator](guide/choose-exterminator) and where to check a permit in Quebec.',
         ],
       },
@@ -151,7 +150,7 @@ export const PRICES_PAGE: Localized<PageText> = {
       },
       {
         question: 'How can I pay?',
-        answer: 'Cash, credit card, debit card or bank transfer. Payment is due when the service is done.',
+        answer: 'Cash, credit card, debit card or electronic transfer. Payment is due when the service is done.',
       },
       {
         question: 'Should my landlord pay?',
