@@ -118,6 +118,7 @@ export const GUIDE_SLUGS = {
   'mice-in-walls': { fr: 'souris-dans-les-murs', en: 'mice-in-walls' },
   'rodent-repellents': { fr: 'ultrasons-et-menthe-contre-les-souris', en: 'do-mouse-repellents-work' },
   hantavirus: { fr: 'hantavirus-au-quebec', en: 'hantavirus-in-quebec' },
+  'remove-tick': { fr: 'comment-enlever-une-tique', en: 'how-to-remove-a-tick' },
   'small-flies': { fr: 'petites-mouches-dans-la-maison', en: 'tiny-flies-in-house' },
   'big-flies': { fr: 'grosses-mouches-dans-la-maison', en: 'big-flies-in-house' },
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
