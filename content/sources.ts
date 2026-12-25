@@ -1369,4 +1369,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Gouvernement du Québec, contrôler les organismes indésirables en garderie et à l'école (PDF)", url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/controler-organismes-indesirables.pdf' },
     en: { label: 'Quebec government, pest control in daycares and schools (PDF, in French)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/controler-organismes-indesirables.pdf' },
   },
+  {
+    fr: { label: 'LégisQuébec, règlement sur les permis et les certificats de pesticides', url: 'https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%202' },
+    en: { label: 'LégisQuébec, regulation on pesticide permits and certificates', url: 'https://www.legisquebec.gouv.qc.ca/en/document/cr/P-9.3,%20r.%202' },
+  },
+  {
+    fr: { label: 'Santé Canada, biocides', url: 'https://www.canada.ca/fr/sante-canada/services/medicaments-produits-sante/biocides.html' },
+    en: { label: 'Health Canada, biocides', url: 'https://www.canada.ca/en/health-canada/services/drugs-health-products/biocides.html' },
+  },
+  {
+    fr: { label: 'Office québécois de la langue française, extermination', url: 'https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17566057/extermination' },
+    en: { label: 'Office québécois de la langue française, extermination (in French)', url: 'https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17566057/extermination' },
+  },
+  {
+    fr: { label: 'National Pesticide Information Center, fiche sur le méthoprène (en anglais)', url: 'https://npic.orst.edu/factsheets/methogen.html' },
+    en: { label: 'National Pesticide Information Center, methoprene fact sheet', url: 'https://npic.orst.edu/factsheets/methogen.html' },
+  },
 ];

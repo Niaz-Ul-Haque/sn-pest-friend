@@ -99,6 +99,7 @@ import waspInWinter from './wasp-in-winter';
 import tickLookAlikes from './tick-look-alikes';
 import christmasTreeBugs from './christmas-tree-bugs';
 import howUrgent from './how-urgent';
+import pestControlWords from './pest-control-words';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -200,6 +201,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'tick-look-alikes': tickLookAlikes,
   'christmas-tree-bugs': christmasTreeBugs,
   'how-urgent': howUrgent,
+  'pest-control-words': pestControlWords,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));

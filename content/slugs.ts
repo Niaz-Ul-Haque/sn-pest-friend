@@ -193,6 +193,7 @@ export const GUIDE_SLUGS = {
   'tick-look-alikes': { fr: 'insectes-qui-ressemblent-a-une-tique', en: 'bugs-that-look-like-ticks' },
   'christmas-tree-bugs': { fr: 'insectes-dans-le-sapin-de-noel', en: 'bugs-in-christmas-tree-and-firewood' },
   'how-urgent': { fr: 'parasites-est-ce-une-urgence', en: 'is-my-pest-problem-urgent' },
+  'pest-control-words': { fr: 'extermination-fumigation-ou-gestion-parasitaire', en: 'extermination-fumigation-or-pest-control' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
