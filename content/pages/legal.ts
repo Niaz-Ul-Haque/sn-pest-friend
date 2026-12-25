@@ -41,7 +41,7 @@ export const PRIVACY: LegalPage = {
           heading: 'Renseignements recueillis par le site',
           blocks: [
             "Le serveur qui héberge le site peut enregistrer votre adresse IP, votre type de navigateur, votre système d'exploitation, les pages vues et le moment de la visite.",
-            "Le calculateur de prix fonctionne dans votre navigateur. Vos choix ne nous sont pas envoyés, sauf si vous nous transmettez l'estimation par WhatsApp ou par courriel.",
+            "Le calculateur de prix fonctionne dans votre navigateur. Il garde vos choix jusqu'à ce que vous fermiez l'onglet. Ils ne nous sont pas envoyés, sauf si vous nous transmettez l'estimation par WhatsApp ou par courriel.",
             "Si vous nous écrivez sur WhatsApp ou si vous ouvrez notre fiche Google, les politiques de ces entreprises s'appliquent aussi.",
           ],
         },
@@ -114,7 +114,7 @@ export const PRIVACY: LegalPage = {
           heading: 'Information the site collects',
           blocks: [
             'The server that hosts the site may record your IP address, browser type, operating system, the pages you view and the time of your visit.',
-            'The price calculator runs in your browser. Your choices are not sent to us unless you send us the estimate by WhatsApp or email.',
+            'The price calculator runs in your browser. It keeps your choices until you close the tab. They are not sent to us unless you send us the estimate by WhatsApp or email.',
             'If you write to us on WhatsApp or open our Google listing, those companies\' policies also apply.',
           ],
         },

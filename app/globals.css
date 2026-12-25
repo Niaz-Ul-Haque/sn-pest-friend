@@ -1182,6 +1182,22 @@ fieldset > .hint {
   gap: var(--space-2);
 }
 
+.estimate-jump {
+  position: sticky;
+  bottom: 4.5rem;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3rem;
+  padding-inline: var(--space-5);
+  border-radius: var(--radius-full);
+  background: var(--forest-deep);
+  box-shadow: var(--shadow-lg);
+  color: var(--white);
+  text-decoration: none;
+}
+
 .estimate-total strong {
   color: var(--forest);
   font-family: var(--font-display);
@@ -1198,6 +1214,10 @@ fieldset > .hint {
 @media (min-width: 62rem) {
   .quote {
     grid-template-columns: 1fr 22rem;
+  }
+
+  .estimate-jump {
+    display: none;
   }
 
   .estimate {

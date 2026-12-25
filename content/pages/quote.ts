@@ -14,6 +14,8 @@ export interface QuoteText extends PageMeta {
   severities: Record<Severity, string>;
   tips: Partial<Record<ServiceId, string>>;
   optionsTitle: string;
+  from: string;
+  notListed: string;
   packageLabel: string;
   packages: Record<PackageId, string>;
   frequencyTitle: string;
@@ -30,6 +32,7 @@ export interface QuoteText extends PageMeta {
   severeDiscount: string;
   promoDiscount: string;
   total: string;
+  totalPerVisit: string;
   disclaimer: string;
   sendWhatsapp: string;
   sendEmail: string;
@@ -54,7 +57,7 @@ export const QUOTE: Localized<QuoteText> = {
       commercial: 'Commerce',
     },
     pestsTitle: "Ce que vous avez vu",
-    pestsHint: "Vous pouvez choisir plus d'un parasite. Le prix d'un forfait s'applique tout seul quand il y en a un.",
+    pestsHint: "Vous pouvez choisir plus d'un parasite. Si vos choix forment un forfait, son prix reste le même, peu importe combien vous en voyez.",
     severityLabel: 'Combien en voyez-vous?',
     severities: { low: 'Un ou deux', medium: 'Plusieurs', high: 'Tous les jours, partout', 'no-idea': 'Je ne sais pas' },
     tips: {
@@ -69,7 +72,9 @@ export const QUOTE: Localized<QuoteText> = {
       'carpenter-ants': 'Cherchez de la fine sciure près des fenêtres et des poutres.',
     },
     optionsTitle: 'Service régulier et code promo',
-    packageLabel: 'forfait',
+    from: 'dès',
+    notListed: "Votre parasite n'est pas dans la liste? Appelez-nous pour un prix :",
+    packageLabel: 'Forfait :',
     packages: {
       'rodent-family': 'Souris et rats',
       'crawling-defense': 'Fourmis, araignées et coquerelles',
@@ -89,6 +94,7 @@ export const QUOTE: Localized<QuoteText> = {
     severeDiscount: 'Rabais pour plusieurs infestations graves',
     promoDiscount: 'Code promo',
     total: 'Total, taxes incluses',
+    totalPerVisit: 'Total par visite, taxes incluses',
     disclaimer: "Estimation en dollars canadiens. La TPS et la TVQ sont comprises. Le prix final est confirmé après l'inspection.",
     sendWhatsapp: 'Envoyer par WhatsApp',
     sendEmail: 'Envoyer par courriel',
@@ -111,7 +117,7 @@ export const QUOTE: Localized<QuoteText> = {
       commercial: 'Business',
     },
     pestsTitle: 'What you saw',
-    pestsHint: 'You can pick more than one pest. The package price applies by itself when there is one.',
+    pestsHint: 'You can pick more than one pest. If your picks make up a package, its price stays the same however many you see.',
     severityLabel: 'How many do you see?',
     severities: { low: 'One or two', medium: 'Several', high: 'Every day, everywhere', 'no-idea': 'Not sure' },
     tips: {
@@ -126,7 +132,9 @@ export const QUOTE: Localized<QuoteText> = {
       'carpenter-ants': 'Look for fine sawdust near windows and beams.',
     },
     optionsTitle: 'Regular service and promo code',
-    packageLabel: 'package',
+    from: 'from',
+    notListed: 'Is your pest not listed? Call us for a price:',
+    packageLabel: 'Package:',
     packages: {
       'rodent-family': 'Mice and rats',
       'crawling-defense': 'Ants, spiders and cockroaches',
@@ -146,6 +154,7 @@ export const QUOTE: Localized<QuoteText> = {
     severeDiscount: 'Discount for several heavy infestations',
     promoDiscount: 'Promo code',
     total: 'Total, taxes included',
+    totalPerVisit: 'Total per visit, taxes included',
     disclaimer: 'Estimate in Canadian dollars. GST and QST are included. The final price is confirmed after the inspection.',
     sendWhatsapp: 'Send on WhatsApp',
     sendEmail: 'Send by email',

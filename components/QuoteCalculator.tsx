@@ -1,13 +1,13 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import { BUSINESS_NAME, EMAIL_LINK, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
 import type { QuoteText } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
-import { FREQUENCY_DISCOUNTS, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, keysOf, toggleService } from '@/lib/quote';
+import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, keysOf, toggleService } from '@/lib/quote';
 import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import { ChevronDownIcon } from './icons';
 
@@ -46,21 +46,45 @@ interface QuoteCalculatorProps {
 
 const EMPTY_REQUEST: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
 
+const STORAGE_KEY = 'quote-request';
+
+function savedRequest(): QuoteRequest | null {
+  try {
+    return JSON.parse(sessionStorage.getItem(STORAGE_KEY) ?? 'null');
+  } catch {
+    return null;
+  }
+}
+
+function saveRequest(request: QuoteRequest) {
+  try {
+    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(request));
+  } catch {
+    // Browsers that block storage only lose the saved choices.
+  }
+}
+
 export default function QuoteCalculator({ language, text, serviceNames }: QuoteCalculatorProps) {
   const [request, setRequest] = useState(EMPTY_REQUEST);
   const [promoStatus, setPromoStatus] = useState('');
   const [copyStatus, setCopyStatus] = useState('');
+  useEffect(() => setRequest((initial) => savedRequest() ?? initial), []);
   const quote = calculateQuote(request);
+  const totalLabel = request.frequency === 'one-time' ? text.total : text.totalPerVisit;
   const change = (changes: Partial<QuoteRequest>) => {
-    setRequest({ ...request, ...changes });
+    const changed = { ...request, ...changes };
+    setRequest(changed);
+    saveRequest(changed);
     setCopyStatus('');
   };
   const price = (amount: number) => formatPrice(language, amount);
 
+  const serviceLabel = (service: ServiceId, severity: Severity) => `${serviceNames[service]} (${text.severities[severity].toLowerCase()})`;
+
   function lineLabel(line: QuoteLine): string {
     switch (line.kind) {
-      case 'package': return `${text.packages[line.id]} (${text.packageLabel})`;
-      case 'service': return `${serviceNames[line.id]} (${text.severities[line.severity].toLowerCase()})`;
+      case 'package': return `${text.packageLabel} ${PACKAGES[line.id].map((service) => serviceLabel(service, request.services[service]!)).join(', ')}`;
+      case 'service': return serviceLabel(line.id, line.severity);
       case 'protection': return `${text.protectionTitle} (${text.protections[line.id]})`;
       case 'severe': return text.severeDiscount;
       case 'promo': return `${text.promoDiscount} ${line.code}`;
@@ -79,7 +103,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     text.messageIntro,
     text.properties[request.property],
     ...quote.lines.map((line) => `- ${lineLabel(line)} ${price(line.amount)}`),
-    `${text.total} ${price(quote.total)}`,
+    `${totalLabel} ${price(quote.total)}`,
   ].join('\n');
 
   async function copyEstimate() {
@@ -105,10 +129,11 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
             {keysOf(serviceNames).map((service) => (
               <label key={service} className="choice">
                 <input type="checkbox" checked={Boolean(request.services[service])} onChange={() => change({ services: toggleService(request.services, service) })} />
-                <span>{serviceNames[service]} <small>{price(PRICES[request.property][service])}</small></span>
+                <span>{serviceNames[service]} <small>{text.from} {price(PRICES[request.property][service])}</small></span>
               </label>
             ))}
           </div>
+          <p className="hint">{text.notListed} <a href={PHONE_LINK}>{PHONE_NUMBER}</a></p>
         </fieldset>
         {keysOf(request.services).map((service) => (
           <div key={service} className="severity">
@@ -134,11 +159,12 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
           )}
           <form className="promo" onSubmit={applyPromo}>
             <label htmlFor="promo">{text.promoLabel}</label>
-            <input id="promo" name="promo" autoComplete="off" autoCapitalize="characters" aria-describedby="promo-status" />
+            <input id="promo" name="promo" defaultValue={request.promoCode} autoComplete="off" autoCapitalize="characters" aria-describedby="promo-status" />
             <button type="submit" className="btn btn-secondary btn-small">{text.promoApply}</button>
             <p id="promo-status" role="status">{promoStatus}</p>
           </form>
         </details>
+        {quote && <a className="estimate-jump" href="#estimate-title">{text.estimateTitle} <strong>{price(quote.total)}</strong></a>}
       </div>
       <section className="estimate" aria-labelledby="estimate-title">
         <h2 id="estimate-title">{text.estimateTitle}</h2>
@@ -146,7 +172,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
           {quote?.lines.map((line) => <li key={lineLabel(line)}><span>{lineLabel(line)}</span><span>{price(line.amount)}</span></li>)}
         </ul>
         <p className="estimate-total" role="status">
-          {quote ? <><span>{text.total}</span> <strong>{price(quote.total)}</strong></> : text.emptyEstimate}
+          {quote ? <><span>{totalLabel}</span> <strong>{price(quote.total)}</strong></> : text.emptyEstimate}
         </p>
         {message && (
           <div className="estimate-actions">
