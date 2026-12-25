@@ -4,7 +4,8 @@ import { PEST_GROUPS, PEST_NAMES } from '@/content/names';
 import type { PageRef } from '@/content/slugs';
 import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
-import { LOCALES, otherLanguage, pathTo } from '@/lib/routes';
+import { LOCALES } from '@/lib/locales';
+import { otherLanguage, pathTo } from '@/lib/routes';
 import Disclosure from './Disclosure';
 import { ChevronDownIcon, PhoneIcon } from './icons';
 import LocalLink from './LocalLink';
@@ -61,7 +62,7 @@ export default function SiteHeader({ language, page }: { language: Language; pag
             </a>
           </Disclosure>
           <div className="nav-actions">
-            <a href={PHONE_LINK} className="btn btn-secondary btn-small nav-phone"><PhoneIcon size={16} />{PHONE_NUMBER}</a>
+            <a href={PHONE_LINK} className="btn btn-secondary btn-small"><PhoneIcon size={16} />{PHONE_NUMBER}</a>
             <LocalLink language={language} to="quote" className="btn btn-primary btn-small">{ui.quote}</LocalLink>
           </div>
         </nav>

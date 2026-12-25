@@ -2,7 +2,8 @@ import { ADDRESS, BUSINESS_NAME, EMAIL, FOUNDING_YEAR, GOOGLE_PROFILE, OPENING_H
 import { AREA_NAMES } from '@/content/names';
 import type { PageRef } from '@/content/slugs';
 import type { Language } from '@/content/types';
-import { LOCALES, SITE_URL, urlTo } from './routes';
+import { LOCALES } from './locales';
+import { SITE_URL, urlTo } from './routes';
 
 export type SchemaNode = Record<string, unknown>;
 
@@ -16,7 +17,7 @@ export function businessSchema(language: Language): SchemaNode {
     '@id': BUSINESS_ID,
     name: BUSINESS_NAME,
     alternateName: ['SilverNest Pest Control', 'SN Pestcontrol'],
-    url: urlTo(language, 'home'),
+    url: `${SITE_URL}/`,
     telephone: PHONE_E164,
     email: EMAIL,
     logo: `${SITE_URL}/images/logo.png`,
@@ -110,7 +111,7 @@ interface ArticleDetails {
 }
 
 export function articleSchema(language: Language, page: PageRef, { headline, description, image, published, updated }: ArticleDetails): SchemaNode {
-  const business = { '@type': 'Organization', '@id': BUSINESS_ID, name: BUSINESS_NAME, url: urlTo(language, 'about') };
+  const business = { '@type': 'Organization', '@id': BUSINESS_ID, name: BUSINESS_NAME, url: `${SITE_URL}/` };
   return {
     '@type': 'Article',
     headline,

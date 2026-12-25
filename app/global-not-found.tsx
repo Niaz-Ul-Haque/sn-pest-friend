@@ -3,7 +3,8 @@ import LocalLink from '@/components/LocalLink';
 import RootDocument from '@/components/RootDocument';
 import { PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
 import type { Language } from '@/content/types';
-import { LANGUAGES, LOCALES } from '@/lib/routes';
+import { LOCALES } from '@/lib/locales';
+import { LANGUAGES } from '@/lib/routes';
 
 export const metadata: Metadata = { title: 'Page introuvable / Page not found | SN Pest Control', robots: { index: false } };
 

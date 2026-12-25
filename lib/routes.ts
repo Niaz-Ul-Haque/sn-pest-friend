@@ -4,7 +4,6 @@ import type { Language, Localized } from '@/content/types';
 
 export const SITE_URL = 'https://www.silvernestpestcontrol.com';
 export const LANGUAGES: Language[] = ['fr', 'en'];
-export const LOCALES: Localized = { fr: 'fr-CA', en: 'en-CA' };
 
 const COLLECTIONS: Record<string, { section: SectionKey; slugs: Record<string, Localized> }> = {
   pest: { section: 'pests', slugs: PEST_SLUGS },

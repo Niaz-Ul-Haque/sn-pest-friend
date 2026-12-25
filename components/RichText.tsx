@@ -1,11 +1,7 @@
 import type { PageRef } from '@/content/slugs';
-import type { Block, Language, RichString } from '@/content/types';
+import type { Block, Language, RichString, WithLanguage } from '@/content/types';
 import { LINK_PATTERN, typeset } from '@/lib/format';
 import LocalLink from './LocalLink';
-
-interface WithLanguage {
-  language: Language;
-}
 
 export function RichText({ language, text }: WithLanguage & { text: RichString }) {
   return typeset(language, text)

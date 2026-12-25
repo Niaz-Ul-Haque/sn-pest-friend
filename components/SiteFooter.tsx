@@ -44,7 +44,7 @@ export default function SiteFooter({ language }: { language: Language }) {
           {column(ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['commercial', ui.commercial], ['guides', ui.guides], ['contact', ui.contact]])}
         </div>
         <div className="footer-bottom">
-          <p>{`© ${new Date().getFullYear()} ${BUSINESS_NAME}. ${ui.rights}`}</p>
+          <p>{`© ${BUSINESS_NAME}. ${ui.rights}`}</p>
           <ul>
             <li><LocalLink language={language} to="privacy">{ui.privacy}</LocalLink></li>
             <li><LocalLink language={language} to="terms">{ui.terms}</LocalLink></li>

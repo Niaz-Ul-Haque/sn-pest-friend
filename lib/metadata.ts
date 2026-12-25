@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import type { Language, PageMeta } from '@/content/types';
 import type { PageRef } from '@/content/slugs';
 import { BUSINESS_NAME } from '@/constants/contact';
-import { LOCALES, SITE_URL, otherLanguage, urlTo } from './routes';
+import { LOCALES } from './locales';
+import { SITE_URL, otherLanguage, urlTo } from './routes';
 
 export function languageAlternates(page: PageRef) {
   return { [LOCALES.fr]: urlTo('fr', page), [LOCALES.en]: urlTo('en', page), 'x-default': urlTo('fr', page) };

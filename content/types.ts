@@ -108,3 +108,6 @@ export interface Guide {
   text: Localized<GuideText>;
 }
 
+export interface WithLanguage {
+  language: Language;
+}

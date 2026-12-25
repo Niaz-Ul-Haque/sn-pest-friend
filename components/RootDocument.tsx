@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import '@/app/globals.css';
 import type { Language } from '@/content/types';
 import { fontVariables } from '@/lib/fonts';
-import { LOCALES } from '@/lib/routes';
+import { LOCALES } from '@/lib/locales';
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#056838' };
 
