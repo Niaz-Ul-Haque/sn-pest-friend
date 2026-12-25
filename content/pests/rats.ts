@@ -182,7 +182,7 @@ const rats: Pest = {
         },
         {
           question: 'Est-ce qu\'un rat peut sortir de la toilette?',
-          answer: "Oui. Le rat surmulot nage très bien et peut remonter par un égout ou un tuyau brisé. Fermez le couvercle et la porte, puis appelez-nous. Il faut ensuite faire vérifier le raccordement à l'égout, qui relève du propriétaire.",
+          answer: "Oui. Le rat surmulot nage très bien et peut remonter par un égout ou un tuyau brisé. [Fermez le couvercle et la porte](guide/rat-in-toilet), puis appelez-nous. Il faut ensuite faire vérifier le raccordement à l'égout, qui relève du propriétaire.",
         },
         {
           question: 'Combien de temps faut-il pour se débarrasser des rats?',
@@ -368,7 +368,7 @@ const rats: Pest = {
         },
         {
           question: 'Can a rat come up through the toilet?',
-          answer: 'Yes. Norway rats are strong swimmers and can come up through a sewer or a broken pipe. Close the lid and the door, then call us. After that, have the sewer connection checked, which is the owner\'s responsibility.',
+          answer: 'Yes. Norway rats are strong swimmers and can come up through a sewer or a broken pipe. [Close the lid and the door](guide/rat-in-toilet), then call us. After that, have the sewer connection checked, which is the owner\'s responsibility.',
         },
         {
           question: 'How long does it take to get rid of rats?',

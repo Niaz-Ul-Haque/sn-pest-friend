@@ -64,7 +64,7 @@ const mice: Pest = {
         "Dans un immeuble, on peut recommander de vérifier aussi les logements voisins. Si les souris reviennent pendant la garantie, en général de 30 à 90 jours, on retourne sur place sans frais.",
       ],
       identification: [
-        "En ville, c'est presque toujours la souris commune. La souris sylvestre vit surtout dehors, près des champs et des boisés, et entre dans les bâtiments de l'automne au printemps. Pour les distinguer, regardez le ventre et les pattes.",
+        "En ville, c'est presque toujours la souris commune. La [souris sylvestre](pest/field-mice), qu'on appelle souvent mulot, vit surtout dehors, près des champs et des boisés, et entre dans les bâtiments de l'automne au printemps. Pour les distinguer, regardez le ventre et les pattes.",
         {
           table: {
             caption: 'Souris commune, souris sylvestre ou rat',
@@ -92,6 +92,7 @@ const mice: Pest = {
         'Sous les armoires de cuisine, derrière la plinthe',
         'Dans un tiroir ou une boîte peu utilisés',
         'Au garage, dans un tas de bois ou une pile de cartons',
+        "Dans une [voiture](guide/mice-in-car) qui ne roule pas de l'hiver",
       ],
       health: [
         "Pour la plupart des gens, le risque est faible. Les souris salissent la nourriture avec leur urine et leurs crottes, et leurs allergènes peuvent [aggraver l'asthme](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).",
@@ -223,7 +224,7 @@ const mice: Pest = {
         'In a multi-unit building, we may recommend checking the neighbouring units as well. If mice return during the warranty, usually 30 to 90 days, we come back at no charge.',
       ],
       identification: [
-        'In the city it is almost always the house mouse. The deer mouse lives mostly outside, near fields and woods, and comes into buildings from fall to spring. To tell them apart, look at the belly and feet.',
+        'In the city it is almost always the house mouse. The [deer mouse](pest/field-mice), one of our field mice, lives mostly outside, near fields and woods, and comes into buildings from fall to spring. To tell them apart, look at the belly and feet.',
         {
           table: {
             caption: 'House mouse, deer mouse or rat',
@@ -251,6 +252,7 @@ const mice: Pest = {
         'Under kitchen cabinets, behind the kickplate',
         'In a drawer or box nobody opens',
         'In the garage, in a woodpile or a stack of cardboard',
+        'In a [car](guide/mice-in-car) that sits all winter',
       ],
       health: [
         'For most people the risk is low. Mice foul food with urine and droppings, and their allergens can [make asthma worse](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).',

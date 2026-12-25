@@ -38,8 +38,8 @@ const miceInWalls: Guide = {
               },
             },
             "Le bruit donne un indice, mais il ne permet pas d'identifier l'animal avec certitude, rappelle [CAA-Québec](https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat).",
-            "On ne s'occupe pas des écureuils ni des chauves-souris. Appelez une entreprise spécialisée en faune, car [la Ville de Montréal](https://montreal.ca/sujets/oiseaux-et-autres-animaux-sauvages) interdit de capturer, de déplacer ou de tuer un animal sauvage. Pour des chauves-souris, le [gouvernement du Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/quoi-faire-en-presence-de-chauves-souris-dans-un-batiment) recommande de les faire sortir entre octobre et mai. Ne bouchez pas leurs accès en été, parce que les petits mourraient à l'intérieur.",
-            "Les chauves-souris sont protégées, et certaines ont la rage. N'en touchez jamais une à mains nues. Si l'une d'elles vous a mordu, griffé ou touché, lavez la peau à l'eau et au savon de 10 à 15 minutes, puis [appelez Info-Santé au 811](https://www.quebec.ca/sante/problemes-de-sante/a-z/rage-chez-humain/a-propos) sans attendre.",
+            "On ne s'occupe pas des [écureuils](guide/squirrels-in-attic) ni des [chauves-souris](guide/bat-in-house). Appelez une entreprise spécialisée en faune, car [la Ville de Montréal](https://montreal.ca/sujets/oiseaux-et-autres-animaux-sauvages) interdit de capturer, de déplacer ou de tuer un animal sauvage. Pour des chauves-souris, le [gouvernement du Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/quoi-faire-en-presence-de-chauves-souris-dans-un-batiment) recommande de les faire sortir entre octobre et mai. Ne bouchez pas leurs accès en été, parce que les petits mourraient à l'intérieur.",
+            "Les chauves-souris sont protégées, et certaines ont la rage. N'en touchez jamais une à mains nues. Si l'une d'elles vous a mordu, griffé ou touché, lavez la peau [15 minutes à l'eau et au savon](https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/prevenir-les-problemes-de-sante-causes-par-les-chauves-souris), puis [appelez Info-Santé au 811](https://www.quebec.ca/sante/problemes-de-sante/a-z/rage-chez-humain/a-propos) sans attendre.",
           ],
         },
         {
@@ -80,7 +80,7 @@ const miceInWalls: Guide = {
         {
           heading: "L'odeur de souris morte dans un mur",
           blocks: [
-            "L'odeur rappelle la viande pourrie et ne part pas quand on aère. L'[Université Cornell](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) parle de jours pour une souris et de semaines pour un rat. L'[Université McGill](https://www.mcgill.ca/oss/article/environment-you-asked/can-you-remove-dead-mouse-smell-without-putting-holes-your-walls) compte plutôt quelques semaines pour une souris, le temps que la carcasse sèche.",
+            "L'[odeur](guide/dead-mouse-smell) rappelle la viande pourrie et ne part pas quand on aère. L'[Université Cornell](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) parle de jours pour une souris et de semaines pour un rat. L'[Université McGill](https://www.mcgill.ca/oss/article/environment-you-asked/can-you-remove-dead-mouse-smell-without-putting-holes-your-walls) compte plutôt quelques semaines pour une souris, le temps que la carcasse sèche.",
             {
               list: [
                 "Trouvez l'endroit où ça sent le plus fort. Vérifiez ensuite l'entretoit, le sous-sol et le vide sanitaire, car la souris est peut-être à portée de main.",
@@ -144,8 +144,8 @@ const miceInWalls: Guide = {
               },
             },
             'Noise is a clue, but it cannot identify the animal for certain, says [CAA-Québec](https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-animal-pests/mice-and-rats).',
-            'We do not handle squirrels or bats. Call a company that specializes in wildlife, because [the City of Montreal](https://montreal.ca/en/topics/birds-and-other-wild-animals) prohibits capturing, relocating or killing a wild animal. For bats, the [Quebec government](https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/what-to-do-when-bats-are-found-in-a-building) recommends getting them out between October and May. Do not close off their way in during the summer, because the young would die inside.',
-            'Bats are protected, and some carry rabies. Never touch one with bare hands. If one has bitten, scratched or touched you, wash the skin with soap and water for 10 to 15 minutes, then [call Info-Santé at 811](https://www.quebec.ca/en/health/health-issues/a-z/rabies-in-humans/about) right away.',
+            'We do not handle [squirrels](guide/squirrels-in-attic) or [bats](guide/bat-in-house). Call a company that specializes in wildlife, because [the City of Montreal](https://montreal.ca/en/topics/birds-and-other-wild-animals) prohibits capturing, relocating or killing a wild animal. For bats, the [Quebec government](https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/what-to-do-when-bats-are-found-in-a-building) recommends getting them out between October and May. Do not close off their way in during the summer, because the young would die inside.',
+            'Bats are protected, and some carry rabies. Never touch one with bare hands. If one has bitten, scratched or touched you, wash the skin [with soap and water for 15 minutes](https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/preventing-health-problems-caused-by-bats), then [call Info-Santé at 811](https://www.quebec.ca/en/health/health-issues/a-z/rabies-in-humans/about) right away.',
           ],
         },
         {
@@ -186,7 +186,7 @@ const miceInWalls: Guide = {
         {
           heading: 'Dead mouse smell in a wall',
           blocks: [
-            'It smells like rotting meat and does not leave when you air out the room. [Cornell University](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) talks about days for a mouse and weeks for a rat. [McGill University](https://www.mcgill.ca/oss/article/environment-you-asked/can-you-remove-dead-mouse-smell-without-putting-holes-your-walls) expects a few weeks for a mouse, the time it takes the carcass to dry out.',
+            '[It smells](guide/dead-mouse-smell) like rotting meat and does not leave when you air out the room. [Cornell University](https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats) talks about days for a mouse and weeks for a rat. [McGill University](https://www.mcgill.ca/oss/article/environment-you-asked/can-you-remove-dead-mouse-smell-without-putting-holes-your-walls) expects a few weeks for a mouse, the time it takes the carcass to dry out.',
             {
               list: [
                 'Find where the smell is strongest. Then check the attic, basement and crawl space, because the mouse may be within reach.',

@@ -104,7 +104,7 @@ const ratOrMouse: Guide = {
         },
         {
           question: "Et si ce n'est ni l'un ni l'autre?",
-          answer: "Un petit rongeur trapu à la queue courte et aux oreilles presque cachées dans le poil est un campagnol. Il vit dehors et trace des sentiers dans le gazon. Si le ventre et les pattes sont blancs, c'est plutôt une souris sylvestre, plus courante près des boisés.",
+          answer: "Un petit rongeur trapu à la queue courte et aux oreilles presque cachées dans le poil est un campagnol. Il vit dehors et trace des sentiers dans le gazon. Si le ventre et les pattes sont blancs, c'est plutôt une [souris sylvestre](pest/field-mice), plus courante près des boisés.",
         },
         {
           question: 'Est-ce que ça coûte plus cher de traiter des rats?',
@@ -202,7 +202,7 @@ const ratOrMouse: Guide = {
         },
         {
           question: 'What if it is neither one?',
-          answer: 'A stocky little rodent with a short tail and ears almost hidden in its fur is a vole. It lives outdoors and leaves runways in the lawn. If the belly and feet are white, it is more likely a deer mouse, which is more common near woods.',
+          answer: 'A stocky little rodent with a short tail and ears almost hidden in its fur is a vole. It lives outdoors and leaves runways in the lawn. If the belly and feet are white, it is more likely a [deer mouse](pest/field-mice), which is more common near woods.',
         },
         {
           question: 'Does it cost more to treat rats?',

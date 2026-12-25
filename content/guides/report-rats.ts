@@ -220,7 +220,7 @@ const reportRats: Guide = {
         },
         {
           question: 'Who picks up a dead rat in the alley?',
-          answer: 'For a dead animal in a public space, the City advises keeping your distance and [calling Proanima](https://montreal.ca/signaler-un-animal-mort) at 514 379-2525. On your own land, put on gloves, place it in a closed plastic bag and put it in the garbage. Burying an animal in your yard is illegal in Quebec.',
+          answer: 'For a dead animal in a public space, the City advises keeping your distance and [calling Proanima](https://montreal.ca/en/report-dead-animal) at 514 379-2525. On your own land, put on gloves, place it in a closed plastic bag and put it in the garbage. Burying an animal in your yard is illegal in Quebec.',
         },
         {
           question: 'What if I live in Laval or Longueuil?',

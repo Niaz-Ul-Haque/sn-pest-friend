@@ -16,8 +16,8 @@ const ratBurrows: Guide = {
   text: {
     fr: {
       title: 'Trou de rat dans la cour : le reconnaître et agir',
-      description: "Un trou de rat a de 5 à 10 cm de large et un bord lisse. Comparez-le à celui d'un écureuil ou d'une moufette, puis voyez quoi faire sous un cabanon.",
-      cardText: "Comparer un terrier de rat au trou d'un écureuil, d'une moufette ou d'une taupe, et quoi faire sous un cabanon.",
+      description: "Un trou de rat a de 5 à 10 cm de large et un bord lisse. Comparez-le à celui d'un écureuil ou d'une mouffette, puis voyez quoi faire sous un cabanon.",
+      cardText: "Comparer un terrier de rat au trou d'un écureuil, d'une mouffette ou d'une taupe, et quoi faire sous un cabanon.",
       heading: 'Est-ce un trou de rat?',
       summary: "Un trou de rat a de 5 à 10 cm de large et un bord lisse en terre tassée. Il se trouve souvent contre un mur ou sous une dalle. Bouchez-le avec du papier journal froissé. S'il est rouvert deux jours plus tard, un animal s'en sert.",
       sections: [
@@ -42,13 +42,13 @@ const ratBurrows: Guide = {
                   ['Tamia', 'Environ 5 cm', "Trou net, souvent près d'une fondation. L'animal sort en plein jour"],
                   ['Campagnol', 'Environ 2,5 cm', "Plusieurs trous, reliés par des sentiers dans l'herbe"],
                   ['Taupe', 'Caché sous une butte', "Buttes de terre et bandes de gazon soulevées"],
-                  ['Moufette', '10 cm ou plus', 'Sous un cabanon ou une galerie'],
+                  ['Mouffette', '10 cm ou plus', 'Sous un cabanon ou une galerie'],
                   ['Marmotte', '[20 à 30 cm](https://extension.umd.edu/resource/animals-digging-lawns)', "Gros tas de terre devant, de 2 à 5 entrées"],
                 ],
               },
             },
             "Le tamia est le plus difficile à écarter, parce que son trou a la même taille et se trouve aux mêmes endroits. Cherchez des [crottes de 13 à 20 mm](guide/mouse-or-rat-droppings) près de l'entrée.",
-            "Ne bouchez pas un trou de plus de 10 cm sans vérifier qu'il est vide. Sous une galerie, c'est souvent celui d'une moufette, selon [Wildlife Illinois](https://wildlifeillinois.org/solve-wildlife-problems/wildlife-burrows/). Le [gouvernement du Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/animaux-sauvages-quebec/fiches-especes-fauniques/mouffette-rayee) suggère de mettre de la farine devant la sortie pour voir les pistes. Au printemps, attendez que les petites moufettes aient quitté le terrier. Elles commencent à en sortir au début de juillet.",
+            "Ne bouchez pas un trou de plus de 10 cm sans vérifier qu'il est vide. Sous une galerie, c'est souvent celui d'une [mouffette](guide/skunk-under-shed), selon [Wildlife Illinois](https://wildlifeillinois.org/solve-wildlife-problems/wildlife-burrows/). Le [gouvernement du Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/animaux-sauvages-quebec/fiches-especes-fauniques/mouffette-rayee) suggère de mettre de la farine devant la sortie pour voir les pistes. De mai à la fin de l'été, laissez le trou ouvert, car il peut y avoir des petits.",
           ],
         },
         {
@@ -71,7 +71,7 @@ const ratBurrows: Guide = {
                 "Remettez la terre et couvrez d'une bande de pierre concassée, sur 60 cm de large et 8 cm d'épaisseur.",
               ],
             },
-            "Un rat peut creuser tout droit sur au moins 90 cm, selon l'Université du Nebraska. Le repli vers l'extérieur sert à l'arrêter au pied du mur. Le [service public du comté d'Orange](https://www.ocvector.org/prevent-burrowing-animals), en Californie, donne les mêmes dimensions contre les moufettes.",
+            "Un rat peut creuser tout droit sur au moins 90 cm, selon l'Université du Nebraska. Le repli vers l'extérieur sert à l'arrêter au pied du mur. Le [service public du comté d'Orange](https://www.ocvector.org/prevent-burrowing-animals), en Californie, donne les mêmes dimensions contre les mouffettes.",
             "Sous une dalle ou un escalier de béton, les tunnels laissent un vide. Faites-le remplir avant de refermer, parce que des terriers peuvent miner une dalle ou une fondation.",
           ],
         },
@@ -112,7 +112,7 @@ const ratBurrows: Guide = {
         },
         {
           question: "Est-ce que vous venez pour un trou dans la cour?",
-          answer: "Oui, si c'est un rat. Envoyez-nous une photo avec un objet pour l'échelle. L'[inspection est gratuite](quote). Pour une moufette ou une marmotte, consultez les [fiches du gouvernement du Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/animaux-sauvages-quebec/fiches-especes-fauniques).",
+          answer: "Oui, si c'est un rat. Envoyez-nous une photo avec un objet pour l'échelle. L'[inspection est gratuite](quote). Pour une [mouffette](guide/skunk-under-shed) ou une marmotte, consultez les [fiches du gouvernement du Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/animaux-sauvages-quebec/fiches-especes-fauniques).",
         },
       ],
     },
@@ -150,7 +150,7 @@ const ratBurrows: Guide = {
               },
             },
             'Chipmunks are the hardest to rule out, because their holes are the same size and in the same places. Check for [droppings 13 to 20 mm long](guide/mouse-or-rat-droppings) near the entrance.',
-            'Do not close a hole wider than 10 cm until you know it is empty. Under a porch it often belongs to a skunk, according to [Wildlife Illinois](https://wildlifeillinois.org/solve-wildlife-problems/wildlife-burrows/). The [Quebec government](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/animaux-sauvages-quebec/fiches-especes-fauniques/mouffette-rayee) suggests spreading flour in front of the exit to show tracks. In spring, wait until the young skunks have left the den. They start coming out in early July.',
+            'Do not close a hole wider than 10 cm until you know it is empty. Under a porch it often belongs to a [skunk](guide/skunk-under-shed), according to [Wildlife Illinois](https://wildlifeillinois.org/solve-wildlife-problems/wildlife-burrows/). The [Quebec government](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/animaux-sauvages-quebec/fiches-especes-fauniques/mouffette-rayee) suggests spreading flour in front of the exit to show tracks. From May to the end of summer, leave the hole open because there may be young inside.',
           ],
         },
         {
@@ -214,7 +214,7 @@ const ratBurrows: Guide = {
         },
         {
           question: 'Do you come out for a hole in the yard?',
-          answer: "Yes, if it is a rat. Send us a photo with something in it for scale. The [inspection is free](quote). For a skunk or groundhog, see the Quebec government's [wild animal pages](https://www.quebec.ca/en/agriculture-environment-and-natural-resources/wildlife/living-with-wildlife/wild-animals-on-your-property).",
+          answer: "Yes, if it is a rat. Send us a photo with something in it for scale. The [inspection is free](quote). For a [skunk](guide/skunk-under-shed) or groundhog, see the Quebec government's [wild animal pages](https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/wild-animals-on-your-property).",
         },
       ],
     },

@@ -113,7 +113,7 @@ const getRidOfRats: Guide = {
       faqs: [
         {
           question: 'Il y a un rat dans ma toilette, quoi faire?',
-          answer: "Gardez le couvercle fermé. Le service de santé publique du [comté de King](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/keep-rats-out-of-toilet-sewer), à Seattle, conseille d'ajouter du savon à vaisselle liquide dans l'eau, puis de tirer la chasse, plusieurs fois au besoin. S'il sort, fermez la porte de la salle de bain et posez une trappe. Faites ensuite inspecter l'égout.",
+          answer: "Gardez le couvercle fermé. Le service de santé publique du [comté de King](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/keep-rats-out-of-toilet-sewer), à Seattle, conseille d'ajouter du savon à vaisselle liquide dans l'eau, puis de tirer la chasse, plusieurs fois au besoin. S'il sort, fermez la porte de la salle de bain et posez une trappe. Faites ensuite inspecter l'égout. Les étapes sont dans le guide sur le [rat dans la toilette](guide/rat-in-toilet).",
         },
         {
           question: "Combien de temps dure l'odeur d'un rat mort dans un mur?",
@@ -228,7 +228,7 @@ const getRidOfRats: Guide = {
       faqs: [
         {
           question: 'There is a rat in my toilet. What do I do?',
-          answer: "Keep the lid down. The public health department in [King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/keep-rats-out-of-toilet-sewer), which includes Seattle, says to squirt liquid dish soap into the water and flush, more than once if needed. If the rat gets out, close the bathroom door and set a trap. Have the sewer connection inspected afterwards.",
+          answer: "Keep the lid down. The public health department in [King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/keep-rats-out-of-toilet-sewer), which includes Seattle, says to squirt liquid dish soap into the water and flush, more than once if needed. If the rat gets out, close the bathroom door and set a trap. Have the sewer connection inspected afterwards. The steps are in our guide to a [rat in the toilet](guide/rat-in-toilet).",
         },
         {
           question: 'How long does a dead rat smell in a wall?',
