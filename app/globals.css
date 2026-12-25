@@ -952,6 +952,23 @@ tbody tr:last-child > * {
   print-color-adjust: exact;
 }
 
+.letter {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.letter-text {
+  padding: var(--space-5);
+  border: var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  white-space: pre-line;
+}
+
+.letter .actions {
+  align-items: center;
+}
+
 .faq-item {
   border-bottom: var(--line);
 }

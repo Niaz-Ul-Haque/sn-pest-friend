@@ -4,7 +4,9 @@ import type { Block, RichString, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
 import { LINK_PATTERN, formatNumber, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
+import CopyButton from './CopyButton';
 import LocalLink from './LocalLink';
+import PrintButton from './PrintButton';
 
 export function RichText({ language, text }: WithLanguage & { text: RichString }) {
   return typeset(language, text)
@@ -39,11 +41,25 @@ function DataTable({ caption, head, children }: { caption: string; head: string[
   );
 }
 
+function Letter({ language, text }: WithLanguage & { text: string }) {
+  const { copyText, copied, copyFailed, print } = UI[language];
+  return (
+    <div className="letter">
+      <div className="letter-text">{typeset(language, text)}</div>
+      <div className="actions">
+        <CopyButton text={text} label={copyText} copied={copied} copyFailed={copyFailed} />
+        <PrintButton label={print} />
+      </div>
+    </div>
+  );
+}
+
 export function Blocks({ language, blocks }: WithLanguage & { blocks: Block[] }) {
   return blocks.map((block, index) => {
     if (typeof block === 'string') return <p key={index}><RichText language={language} text={block} /></p>;
     if ('list' in block) return <RichList key={index} language={language} items={block.list} />;
     if ('steps' in block) return <RichList key={index} language={language} items={block.steps} ordered />;
+    if ('letter' in block) return <Letter key={index} language={language} text={block.letter} />;
     if ('bars' in block) {
       const { caption, head, rows } = block.bars;
       const largest = Math.max(...rows.map(([, amount]) => amount));

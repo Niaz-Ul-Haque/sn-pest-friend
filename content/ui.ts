@@ -56,6 +56,10 @@ export const UI = {
     phone: 'Téléphone',
     email: 'Courriel',
     seeMap: 'Voir sur la carte',
+    print: 'Imprimer cette page',
+    copyText: 'Copier le texte',
+    copied: 'Texte copié.',
+    copyFailed: "La copie n'a pas fonctionné. Sélectionnez le texte à la main.",
     pest: {
       actNow: "Quoi faire aujourd'hui",
       signs: "Les signes d'une infestation",
@@ -125,6 +129,10 @@ export const UI = {
     phone: 'Phone',
     email: 'Email',
     seeMap: 'View on the map',
+    print: 'Print this page',
+    copyText: 'Copy the text',
+    copied: 'Text copied.',
+    copyFailed: 'Could not copy. Select the text and copy it yourself.',
     pest: {
       actNow: 'What to do today',
       signs: 'Signs of an infestation',
