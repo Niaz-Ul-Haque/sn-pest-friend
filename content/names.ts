@@ -53,7 +53,7 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     guides: [
       'get-rid-of-rats', 'get-rid-of-mice', 'rat-or-mouse', 'mouse-or-rat-droppings', 'keep-rats-away',
       'seal-out-mice', 'mice-in-walls', 'rat-burrows', 'mouse-traps', 'rodent-poison', 'rodent-repellents',
-      'report-rats',
+      'report-rats', 'hantavirus',
     ],
   },
   {
