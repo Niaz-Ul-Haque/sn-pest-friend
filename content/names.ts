@@ -57,7 +57,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Punaises de lit et piqûres', en: 'Bed bugs and bites' },
     guides: [
-      'get-rid-of-bed-bugs', 'bed-bug-bites', 'bed-bug-eggs', 'prepare-bed-bug-treatment', 'moving-day',
+      'get-rid-of-bed-bugs', 'bed-bug-look-alikes', 'bed-bug-bites', 'identify-bug-bites', 'bed-bug-eggs',
+      'prepare-bed-bug-treatment', 'moving-day',
     ],
   },
   {
@@ -70,7 +71,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
     guides: [
-      'get-rid-of-fruit-flies', 'wasp-nest', 'diatomaceous-earth', 'pest-calendar',
+      'small-bugs', 'bugs-in-food', 'get-rid-of-fruit-flies', 'winter-insects', 'wasp-nest', 'diatomaceous-earth',
+      'pest-calendar',
     ],
   },
   { title: { fr: 'Choisir et payer un exterminateur', en: 'Choosing and paying an exterminator' }, guides: ['who-pays-exterminator', 'choose-exterminator'] },
