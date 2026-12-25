@@ -3,6 +3,7 @@ import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
 import { Blocks, RichList } from '@/components/RichText';
 import LocalLink from '@/components/LocalLink';
+import { guidesAbout } from '@/content/guides';
 import { PEST_NAMES } from '@/content/names';
 import { PESTS } from '@/content/pests';
 import { AREA_SLUGS, PEST_SLUGS } from '@/content/slugs';
@@ -73,7 +74,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
           </section>
           <FaqList language={language} faqs={text.faqs} />
           <PageEnd language={language} sources={sources} updated={updated}>
-            <RelatedLinks language={language} pages={related} />
+            <RelatedLinks language={language} pages={[...new Set([...related, ...guidesAbout(pest).map((guide) => `guide/${guide}` as const)])]} />
             <section>
               <h2>{labels.nearYou}</h2>
               <AreaLinks language={language} areas={Object.keys(AREA_SLUGS) as AreaKey[]} />

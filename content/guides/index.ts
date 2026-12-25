@@ -1,4 +1,4 @@
-import type { GuideKey } from '../slugs';
+import type { GuideKey, PestKey } from '../slugs';
 import type { Guide } from '../types';
 import getRidOfRats from './get-rid-of-rats';
 import keepRatsAway from './keep-rats-away';
@@ -39,3 +39,5 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'pest-calendar': pestCalendar,
   'moving-day': movingDay,
 };
+
+export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest);
