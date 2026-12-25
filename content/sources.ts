@@ -705,4 +705,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Projet ligne bleue, nouvelles stations', url: 'https://www.projetlignebleue.info/nouvelles-stations' },
     en: { label: 'Blue line project, new stations (in French)', url: 'https://www.projetlignebleue.info/nouvelles-stations' },
   },
+  {
+    fr: { label: 'Ville de Montréal, Anjou', url: 'https://montreal.ca/apropos/anjou' },
+    en: { label: 'City of Montreal, Anjou (in French)', url: 'https://montreal.ca/apropos/anjou' },
+  },
+  {
+    fr: { label: "Ville de Montréal, profil sociodémographique 2016 d'Anjou", url: 'https://ville.montreal.qc.ca/pls/portal/url/item/5383BC14CE396000E0530A9301326000' },
+    en: { label: 'City of Montreal, 2016 census profile of Anjou (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/5383BC14CE396000E0530A9301326000' },
+  },
+  {
+    fr: { label: "Ville de Montréal, évaluation du patrimoine urbain d'Anjou", url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/02_evaluation_patrimoine_anj.pdf' },
+    en: { label: 'City of Montreal, heritage study of Anjou (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/02_evaluation_patrimoine_anj.pdf' },
+  },
 ];
