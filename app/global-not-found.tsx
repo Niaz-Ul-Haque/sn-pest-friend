@@ -13,18 +13,17 @@ import { whatsappFrom } from '@/lib/whatsapp';
 
 export const metadata: Metadata = { title: 'Page introuvable / Page not found | SN Pest Control', robots: { index: false } };
 
-const TEXT: Record<Language, { heading: string; text: string }> = {
-  fr: { heading: 'Page introuvable', text: "Cette page a changé d'adresse ou n'existe plus. Choisissez un parasite, ou écrivez-nous ce que vous cherchez." },
-  en: { heading: 'Page not found', text: 'This page has moved or no longer exists. Pick a pest, or tell us what you were looking for.' },
+const HEADINGS: Record<Language, string> = { fr: 'Page introuvable', en: 'Page not found' };
+const TEXT: Record<Language, string> = {
+  fr: "Cette page a changé d'adresse ou n'existe plus. Choisissez un parasite, ou écrivez-nous ce que vous cherchez.",
+  en: 'This page has moved or no longer exists. Pick a pest, or tell us what you were looking for.',
 };
 
 function NotFoundText({ language }: { language: Language }) {
   const ui = UI[language];
-  const { heading, text } = TEXT[language];
   return (
     <>
-      <h1>{heading}</h1>
-      <p>{text}</p>
+      <p>{TEXT[language]}</p>
       <ul className="pill-links">
         {PICKER_PESTS.map((pest) => <li key={pest}><LocalLink language={language} to={`pest/${pest}`}>{PEST_NAMES[pest][language]}</LocalLink></li>)}
         <li><LocalLink language={language} to="pests">{ui.allPests}</LocalLink></li>
@@ -48,7 +47,7 @@ export default function NotFound() {
         </div>
       </header>
       <main className="container narrow not-found">
-        <NotFoundSections sections={{ fr: <NotFoundText language="fr" />, en: <NotFoundText language="en" /> }} />
+        <NotFoundSections headings={HEADINGS} sections={{ fr: <NotFoundText language="fr" />, en: <NotFoundText language="en" /> }} />
       </main>
     </RootDocument>
   );
