@@ -15,14 +15,22 @@ const CONTACT_FR = 'Écrivez à [snpest20@gmail.com](mailto:snpest20@gmail.com) 
 const CONTACT_EN = 'Write to [snpest20@gmail.com](mailto:snpest20@gmail.com) or call [514 582-4400](tel:+15145824400). Our address is 2311 rue Lise, Montréal, Quebec H8N 1M7.';
 
 export const PRIVACY: LegalPage = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   text: {
     fr: {
       title: 'Politique de confidentialité | SN Pest Control',
-      description: 'Quels renseignements personnels SN Pest Control recueille, pourquoi, et comment en demander une copie, la correction ou la suppression.',
+      description: 'Quels renseignements personnels SN Pest Control recueille, pourquoi, qui les reçoit, et comment en demander une copie, la correction ou la suppression.',
       heading: 'Politique de confidentialité',
-      summary: "SN Pest Control (« nous ») protège vos renseignements personnels selon la Loi 25 du Québec et la loi fédérale (LPRPDE). Cette page explique ce que nous recueillons, pourquoi, et quels sont vos droits.",
+      summary: "SN Pest Control (« nous ») protège vos renseignements personnels selon la Loi 25 du Québec et, quand ils sortent de la province, selon la loi fédérale (LPRPDE). Cette page explique ce que nous recueillons, pourquoi, et quels sont vos droits.",
       sections: [
+        {
+          heading: 'Personne responsable et coordonnées',
+          blocks: [
+            "La personne qui dirige SN Pest Control est responsable de la protection de vos renseignements personnels. La Loi 25 confie ce rôle à [la personne qui a la plus haute autorité dans l'entreprise](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/responsable-protection-renseignements-personnels-entreprise).",
+            'Pour une question, une plainte ou une demande au sujet de cette politique :',
+            CONTACT_FR,
+          ],
+        },
         {
           heading: 'Renseignements que vous nous donnez',
           blocks: [
@@ -30,19 +38,25 @@ export const PRIVACY: LegalPage = {
             {
               list: [
                 'vos coordonnées : nom, adresse, courriel et téléphone;',
-                "des détails sur le bâtiment : type, taille et emplacement;",
+                'des détails sur le bâtiment : type, taille et emplacement;',
                 'des détails sur le service : demandes, historique des traitements et préférences;',
+                "ce que vous nous dites des occupants : allergie, problème de santé, présence d'enfants, d'animaux ou de personnes vulnérables;",
+                'les messages et les photos que vous nous envoyez;',
                 'les renseignements de paiement : adresse de facturation et mode de paiement. Un fournisseur de paiement externe traite les paiements par carte.',
               ],
             },
+            'Un renseignement sur la santé est sensible. Donnez-nous seulement ce qui sert à préparer le traitement et à fixer le délai de retour.',
+            "Vous pouvez refuser de nous donner un renseignement. Sans coordonnées ni adresse, par contre, nous ne pouvons pas fixer de rendez-vous.",
           ],
         },
         {
           heading: 'Renseignements recueillis par le site',
           blocks: [
-            "Le serveur qui héberge le site peut enregistrer votre adresse IP, votre type de navigateur, votre système d'exploitation, les pages vues et le moment de la visite.",
+            "Le site n'a pas de formulaire de contact, de compte client ni de paiement en ligne.",
+            "Le serveur de [Vercel](https://vercel.com/legal/privacy-notice), qui héberge le site, peut enregistrer votre adresse IP, la ville et le pays qui y correspondent, votre type de navigateur, votre système d'exploitation, les pages vues et le moment de la visite.",
             "Le calculateur de prix fonctionne dans votre navigateur. Il garde vos choix jusqu'à ce que vous fermiez l'onglet. Ils ne nous sont pas envoyés, sauf si vous nous transmettez l'estimation par WhatsApp ou par courriel.",
-            "Si vous nous écrivez sur WhatsApp ou si vous ouvrez notre fiche Google, les politiques de ces entreprises s'appliquent aussi.",
+            "Le site ne dépose pas de témoins (cookies). Il n'a ni outil de statistiques ni publicité.",
+            "Si vous nous écrivez sur WhatsApp ou si vous ouvrez notre fiche Google, les politiques de [WhatsApp](https://www.whatsapp.com/legal/privacy-policy?lang=fr) et de [Google](https://policies.google.com/privacy?hl=fr-CA) s'appliquent aussi.",
           ],
         },
         {
@@ -56,46 +70,112 @@ export const PRIVACY: LegalPage = {
                 'Respecter les lois, les règlements et les exigences de nos permis.',
               ],
             },
+            'Pour une autre utilisation, comme publier une photo de votre logement, la loi exige en général votre consentement. Elle exige aussi [votre consentement](https://ised-isde.canada.ca/site/loi-canadienne-anti-pourriel/fr/obtenir-consentement-pour-envoyer-courriels) pour un courriel ou un texto publicitaire. Vous pouvez nous dire en tout temps de ne pas utiliser vos renseignements pour de la publicité.',
+          ],
+        },
+        {
+          heading: 'Qui reçoit ces renseignements',
+          blocks: [
+            "Dans l'entreprise, la loi réserve l'accès à vos renseignements aux personnes qui en ont besoin pour leur travail. À l'extérieur, certains renseignements passent par :",
+            {
+              list: [
+                "Vercel, l'hébergeur du site, pour les données techniques de votre visite;",
+                'Google, pour les courriels envoyés à notre adresse Gmail;',
+                'WhatsApp, si vous choisissez de nous y écrire;',
+                'le fournisseur externe qui traite les paiements par carte;',
+                "les autorités, quand la loi l'exige.",
+              ],
+            },
+            "Par exemple, à Montréal, un exterminateur doit [déclarer à la Ville](https://montreal.ca/demarches/declarer-une-intervention-dextermination-de-punaises-de-lit) chaque intervention contre les punaises de lit dans un délai de 5 jours.",
+          ],
+        },
+        {
+          heading: "Renseignements à l'extérieur du Québec",
+          blocks: [
+            "Google, WhatsApp et Vercel peuvent traiter ou garder vos courriels, vos messages et les données techniques de votre visite dans d'autres pays, comme les États-Unis. D'autres lois s'y appliquent.",
+            'Pour nous joindre sans courriel ni WhatsApp, appelez le [514 582-4400](tel:+15145824400).',
+          ],
+        },
+        {
+          heading: 'Combien de temps nous les gardons',
+          blocks: [
+            "Une entreprise doit [détruire ou anonymiser un renseignement personnel](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/conservation-destruction-renseignements-personnels) quand il ne sert plus aux fins prévues, sauf si une loi fixe une durée de conservation. Deux durées s'appliquent à nous :",
+            {
+              list: [
+                "les factures et les pièces comptables, en général [six ans](https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tenue-registres-comptables/conserver-vos-registres-pendant-combien-temps-comment-obtenir-permission-detruire-avant-fin-delai-conservation.html) après la fin de l'année d'imposition visée;",
+                "les registres d'achat et d'utilisation des pesticides, [cinq ans](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf).",
+              ],
+            },
+            'Vous pouvez nous demander combien de temps nous gardons le reste, comme vos messages et vos photos.',
           ],
         },
         {
           heading: 'Vos droits',
           blocks: [
-            'Selon la Loi 25 et la LPRPDE, vous pouvez :',
+            'Vous pouvez :',
             {
               list: [
                 'demander une copie des renseignements que nous avons sur vous;',
                 'faire corriger un renseignement inexact ou incomplet;',
                 'demander la suppression de vos renseignements, sauf de ceux que la loi nous oblige à garder;',
-                "retirer votre consentement quand l'utilisation de vos renseignements en dépend.",
+                "retirer votre consentement quand l'utilisation de vos renseignements en dépend;",
+                "recevoir dans un format informatique courant les renseignements informatisés que vous nous avez donnés, ou les faire envoyer à une autre organisation autorisée à les recueillir;",
+                "demander qu'un renseignement ne soit plus diffusé, ou qu'un lien qui y mène soit retiré, si sa diffusion est illégale ou vous cause un préjudice grave.",
               ],
             },
-            'Pour exercer un de ces droits, écrivez-nous ou appelez-nous aux coordonnées ci-dessous.',
           ],
         },
         {
-          heading: 'Sécurité',
+          heading: 'Comment faire une demande',
+          blocks: [
+            "Écrivez à la personne responsable aux coordonnées données au début de cette page et dites ce que vous voulez obtenir ou corriger. Nous devrons vérifier votre identité. Vous pouvez aussi nous appeler, mais il faut une demande écrite pour avoir un recours devant la Commission d'accès à l'information.",
+            "La loi nous donne [30 jours pour répondre](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/acces-et-protection-renseignements-personnels). Une absence de réponse équivaut à un refus, et un refus doit être expliqué.",
+            "L'accès est gratuit en principe. S'il y a des frais de transcription, de reproduction ou d'envoi, nous devons vous en donner le montant approximatif avant.",
+          ],
+        },
+        {
+          heading: 'Sécurité et incidents',
           blocks: [
             'Nous prenons des mesures techniques et administratives pour protéger vos renseignements :',
             {
               list: [
                 'chiffrement des données pendant leur transmission et leur stockage;',
                 'paiements traités par des fournisseurs conformes à la norme PCI-DSS;',
-                "contrôle des accès et authentification;",
+                'contrôle des accès et authentification;',
                 'vérifications et mises à jour régulières.',
               ],
             },
+            "Aucune mesure n'élimine tous les risques. Si un incident touche vos renseignements et risque de vous causer un préjudice sérieux, la loi nous oblige à [vous aviser et à aviser la Commission](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/incidents-confidentialite-mesures-securite-entreprises).",
           ],
         },
-        { heading: 'Nous joindre', blocks: ['Pour une question, une plainte ou une demande au sujet de cette politique :', CONTACT_FR] },
+        {
+          heading: 'Porter plainte',
+          blocks: [
+            "Vous pouvez nous écrire d'abord. Vous pouvez aussi porter plainte par écrit à la [Commission d'accès à l'information du Québec](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/recours-devant-commission).",
+            'Si nous refusons votre demande ou si nous ne répondons pas à temps, vous avez 30 jours pour demander à la Commission d\'examiner le désaccord.',
+            "Quand des renseignements ont traversé une frontière, [la loi fédérale](https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/lois-sur-la-protection-des-renseignements-personnels-au-canada/la-loi-sur-la-protection-des-renseignements-personnels-et-les-documents-electroniques-lprpde/r_o_p/prov-lprpde/) peut s'appliquer. C'est le Commissariat à la protection de la vie privée du Canada qui s'en occupe.",
+          ],
+        },
+        {
+          heading: 'Changements à cette politique',
+          blocks: ['La loi nous oblige à vous aviser quand cette politique change. La date de la dernière mise à jour est indiquée au bas de la page.'],
+        },
       ],
     },
     en: {
       title: 'Privacy policy | SN Pest Control Montreal',
-      description: 'What personal information SN Pest Control collects, why we collect it, and how to ask for a copy, a correction or its deletion.',
+      description: 'What personal information SN Pest Control collects, why, who receives it, and how to ask for a copy, a correction or its deletion.',
       heading: 'Privacy policy',
-      summary: 'SN Pest Control ("we") protects your personal information under Quebec\'s Law 25 and the federal privacy law (PIPEDA). This page explains what we collect, why we collect it and what rights you have.',
+      summary: 'SN Pest Control ("we") protects your personal information under Quebec\'s Law 25 and, when it leaves the province, under the federal privacy law (PIPEDA). This page explains what we collect, why we collect it and what rights you have.',
       sections: [
+        {
+          heading: 'Person in charge and contact details',
+          blocks: [
+            'The person who runs SN Pest Control is responsible for protecting your personal information. Law 25 gives this role to [the person with the highest authority in the business](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/responsable-protection-renseignements-personnels-entreprise) (page in French).',
+            'For a question, a complaint or a request about this policy:',
+            CONTACT_EN,
+          ],
+        },
         {
           heading: 'Information you give us',
           blocks: [
@@ -105,17 +185,23 @@ export const PRIVACY: LegalPage = {
                 'your contact details: name, address, email and phone number;',
                 'details about the property: type, size and location;',
                 'details about the service: requests, treatment history and preferences;',
+                'what you tell us about the people in the home: allergies, health conditions, and whether there are children, pets or vulnerable people;',
+                'the messages and photos you send us;',
                 'payment information: billing address and payment method. An outside payment provider processes card payments.',
               ],
             },
+            'Health information is sensitive. Give us only what we need to prepare the treatment and set the return time.',
+            'You can refuse to give us information. Without contact details and an address, though, we cannot book an appointment.',
           ],
         },
         {
           heading: 'Information the site collects',
           blocks: [
-            'The server that hosts the site may record your IP address, browser type, operating system, the pages you view and the time of your visit.',
+            'The site has no contact form, customer account or online payment.',
+            'The server of [Vercel](https://vercel.com/legal/privacy-notice), which hosts the site, may record your IP address, the city and country it points to, your browser type, operating system, the pages you view and the time of your visit.',
             'The price calculator runs in your browser. It keeps your choices until you close the tab. They are not sent to us unless you send us the estimate by WhatsApp or email.',
-            'If you write to us on WhatsApp or open our Google listing, those companies\' policies also apply.',
+            'The site does not set cookies. It has no analytics tools and no advertising.',
+            'If you write to us on WhatsApp or open our Google listing, the policies of [WhatsApp](https://www.whatsapp.com/legal/privacy-policy?lang=en) and [Google](https://policies.google.com/privacy?hl=en-CA) also apply.',
           ],
         },
         {
@@ -129,25 +215,71 @@ export const PRIVACY: LegalPage = {
                 'To comply with laws, regulations and the requirements of our permits.',
               ],
             },
+            'For any other use, such as publishing a photo of your home, the law generally requires your consent. It also requires [your consent](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email) for advertising sent by email or text. You can tell us at any time not to use your information for advertising.',
+          ],
+        },
+        {
+          heading: 'Who receives this information',
+          blocks: [
+            'Inside the business, the law limits access to your information to the people who need it for their work. Outside, some information goes through:',
+            {
+              list: [
+                'Vercel, which hosts the site, for the technical data about your visit;',
+                'Google, for emails sent to our Gmail address;',
+                'WhatsApp, if you choose to write to us there;',
+                'the outside provider that processes card payments;',
+                'the authorities, when the law requires it.',
+              ],
+            },
+            'For example, an exterminator in Montreal must [declare every bed bug treatment to the city](https://montreal.ca/en/declare-bedbug-extermination-work) within 5 days.',
+          ],
+        },
+        {
+          heading: 'Information outside Quebec',
+          blocks: [
+            'Google, WhatsApp and Vercel may process or keep your emails, your messages and the technical data about your visit in other countries, such as the United States. Other laws apply there.',
+            'To reach us without email or WhatsApp, call [514 582-4400](tel:+15145824400).',
+          ],
+        },
+        {
+          heading: 'How long we keep it',
+          blocks: [
+            'A business must [destroy or anonymize personal information](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/conservation-destruction-renseignements-personnels) (page in French) once it is no longer needed for its purpose, unless a law sets a retention period. Two periods apply to us:',
+            {
+              list: [
+                'invoices and accounting records, generally [six years](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/where-keep-your-records-long-request-permission-destroy-them-early.html) after the end of the tax year they relate to;',
+                'records of pesticide purchases and use, [five years](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) (document in French).',
+              ],
+            },
+            'You can ask us how long we keep the rest, such as your messages and photos.',
           ],
         },
         {
           heading: 'Your rights',
           blocks: [
-            'Under Law 25 and PIPEDA, you can:',
+            'You can:',
             {
               list: [
                 'ask for a copy of the information we hold about you;',
                 'have inaccurate or incomplete information corrected;',
                 'ask us to delete it, except what the law requires us to keep;',
-                'withdraw your consent where we rely on it.',
+                'withdraw your consent where we rely on it;',
+                'receive the computerized information you gave us in a commonly used digital format, or have it sent to another organization that is allowed to collect it;',
+                'ask that information no longer be published, or that a link to it be removed, if publishing it is illegal or causes you serious harm.',
               ],
             },
-            'To use any of these rights, write to us or call us at the contact details below.',
           ],
         },
         {
-          heading: 'Security',
+          heading: 'How to make a request',
+          blocks: [
+            'Write to the person in charge at the contact details at the top of this page and say what you want to receive or correct. We will need to verify your identity. You can also call us, but only a written request can be taken to the Commission d\'accès à l\'information, Quebec\'s privacy regulator.',
+            'The law gives us [30 days to answer](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/acces-et-protection-renseignements-personnels) (page in French). No answer counts as a refusal, and a refusal must be explained.',
+            'Access is free in principle. If there are transcription, copying or sending costs, we must tell you the approximate amount first.',
+          ],
+        },
+        {
+          heading: 'Security and incidents',
           blocks: [
             'We use technical and administrative measures to protect your information:',
             {
@@ -158,9 +290,21 @@ export const PRIVACY: LegalPage = {
                 'regular checks and updates.',
               ],
             },
+            'No measure removes every risk. If an incident affects your information and could cause you serious harm, the law requires us to [notify you and the Commission](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/incidents-confidentialite-mesures-securite-entreprises) (page in French).',
           ],
         },
-        { heading: 'Contact us', blocks: ['For a question, a complaint or a request about this policy:', CONTACT_EN] },
+        {
+          heading: 'Making a complaint',
+          blocks: [
+            'You can write to us first. You can also file a written complaint with the [Commission d\'accès à l\'information du Québec](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/recours-devant-commission) (page in French).',
+            'If we refuse your request or do not answer in time, you have 30 days to ask the Commission to examine the disagreement. It has a [form in English](https://www.cai.gouv.qc.ca/english) for this.',
+            'When information has crossed a border, [the federal law](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/prov-pipeda/) may apply. The Office of the Privacy Commissioner of Canada oversees it.',
+          ],
+        },
+        {
+          heading: 'Changes to this policy',
+          blocks: ['The law requires us to notify you when this policy changes. The date of the last update is at the bottom of the page.'],
+        },
       ],
     },
   },
