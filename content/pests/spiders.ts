@@ -50,7 +50,7 @@ const spiders: Pest = {
         "Éteignez les lumières extérieures la nuit. Elles attirent les insectes, et les araignées tissent là où il y en a.",
       ],
       treatment: [
-        "[Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/araignees.html) déconseille d'éliminer toutes les araignées avec des produits chimiques, parce qu'elles mangent d'autres insectes. Pour une araignée loup égarée ou deux toiles au sous-sol, vous n'avez pas besoin de nous.",
+        "[Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/araignees.html) déconseille d'éliminer toutes les araignées avec des produits chimiques, parce qu'elles mangent des insectes. Pour une araignée loup égarée ou deux toiles au sous-sol, vous n'avez pas besoin de nous.",
         "Un traitement se justifie quand les toiles reviennent chaque semaine dans plusieurs pièces, quand un hall d'immeuble ou un commerce en est couvert, ou quand quelqu'un chez vous en a une peur qui l'empêche de dormir. On cherche d'abord ce qu'elles mangent et par où elles entrent. Au besoin, on applique un produit homologué par Santé Canada le long des plinthes, dans les fissures et autour des cadres de portes et de fenêtres. Tout le monde sort pendant l'application, animaux compris, et le technicien vous dit quand rentrer.",
         'Avant la visite :',
         {
@@ -186,7 +186,7 @@ const spiders: Pest = {
         'Turn off outdoor lights at night. They draw insects, and spiders build where the insects are.',
       ],
       treatment: [
-        '[Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/spiders.html) advises against trying to wipe out spiders with chemicals, since they eat other insects. For one lost wolf spider or a couple of webs in the basement, you do not need us.',
+        '[Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/spiders.html) advises against trying to wipe out spiders with chemicals, since they eat insects. For one lost wolf spider or a couple of webs in the basement, you do not need us.',
         'Treatment makes sense when webs return every week in several rooms, when a building lobby or a business is covered in them, or when someone at home is scared enough to lose sleep. We start by finding what the spiders eat and how they get in. If a product is needed, we apply one registered by Health Canada along baseboards, in cracks and around door and window frames. Everyone leaves during the application, pets included, and the technician tells you when you can go back in.',
         'Before the visit:',
         {
