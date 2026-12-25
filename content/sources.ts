@@ -1265,4 +1265,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Penn State, l'hippobosque du cerf (en anglais)", url: 'https://extension.psu.edu/deer-keds' },
     en: { label: 'Penn State, deer keds', url: 'https://extension.psu.edu/deer-keds' },
   },
+  {
+    fr: { label: 'Penn State, insectes des sapins de Noël naturels (en anglais)', url: 'https://extension.psu.edu/insects-on-real-christmas-trees' },
+    en: { label: 'Penn State, insects on real Christmas trees', url: 'https://extension.psu.edu/insects-on-real-christmas-trees' },
+  },
+  {
+    fr: { label: "Université de l'Illinois, passagers du sapin de Noël (en anglais)", url: 'https://extension.illinois.edu/blogs/good-growing/2026-12-04-christmas-tree-hitchhikers' },
+    en: { label: 'University of Illinois, Christmas tree hitchhikers', url: 'https://extension.illinois.edu/blogs/good-growing/2026-12-04-christmas-tree-hitchhikers' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, décorations de Noël et incendies', url: 'https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/decorations-de-noel' },
+    en: { label: 'Quebec government, Christmas decorations and fire', url: 'https://www.quebec.ca/en/public-safety-emergencies/fire-safety/fire-prevention/christmas-holiday-decorations' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, collecte des arbres de Noël', url: 'https://montreal.ca/demarches/connaitre-les-modalites-de-la-collecte-des-arbres-de-noel' },
+    en: { label: 'City of Montreal, Christmas tree collection', url: 'https://montreal.ca/en/how-to/get-details-about-christmas-trees-collections' },
+  },
 ];

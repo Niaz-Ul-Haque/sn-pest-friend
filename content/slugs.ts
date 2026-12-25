@@ -190,6 +190,7 @@ export const GUIDE_SLUGS = {
   'buzzing-in-wall': { fr: 'bourdonnement-dans-un-mur', en: 'buzzing-in-wall' },
   'wasp-in-winter': { fr: 'guepe-dans-la-maison-en-hiver', en: 'wasp-in-house-in-winter' },
   'tick-look-alikes': { fr: 'insectes-qui-ressemblent-a-une-tique', en: 'bugs-that-look-like-ticks' },
+  'christmas-tree-bugs': { fr: 'insectes-dans-le-sapin-de-noel', en: 'bugs-in-christmas-tree-and-firewood' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
