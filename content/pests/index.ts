@@ -44,6 +44,7 @@ import stinkBugs from './stink-bugs';
 import cloverMites from './clover-mites';
 import birdMites from './bird-mites';
 import odorousHouseAnts from './odorous-house-ants';
+import bitingMidges from './biting-midges';
 
 export const PESTS: Record<PestKey, Pest> = {
   'bed-bugs': bedBugs,
@@ -90,4 +91,5 @@ export const PESTS: Record<PestKey, Pest> = {
   'clover-mites': cloverMites,
   'bird-mites': birdMites,
   'odorous-house-ants': odorousHouseAnts,
+  'biting-midges': bitingMidges,
 };

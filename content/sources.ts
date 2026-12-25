@@ -1069,4 +1069,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université du Kentucky, contrôle des fourmis à la maison (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef619' },
     en: { label: 'University of Kentucky, ant control for householders', url: 'https://entomology.mgcafe.uky.edu/ef619' },
   },
+  {
+    fr: { label: 'Santé Canada, décision de réévaluation du DEET, 2026', url: 'https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/rapports-publications/pesticides-lutte-antiparasitaire/decisions-mises-jour/decision-reevaluation/2026/deet-autres-toluamides-actifs-apparentes.html' },
+    en: { label: 'Health Canada, re-evaluation decision on DEET, 2026', url: 'https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/pesticides-pest-management/decisions-updates/reevaluation-decision/2026/deet-plus-related-active-toluamides.html' },
+  },
+  {
+    fr: { label: "L'Encyclopédie canadienne, moucheron", url: 'https://thecanadianencyclopedia.ca/fr/article/moucheron' },
+    en: { label: 'The Canadian Encyclopedia, midge', url: 'https://thecanadianencyclopedia.ca/en/article/midge' },
+  },
+  {
+    fr: { label: 'Université de Floride, brûlots (PDF, en anglais)', url: 'https://ask.ifas.ufl.edu/publication/IN626/pdf' },
+    en: { label: 'University of Florida, biting midges, no-see-ums (PDF)', url: 'https://ask.ifas.ufl.edu/publication/IN626/pdf' },
+  },
+  {
+    fr: { label: 'Université de la Saskatchewan, brûlots du genre Culicoides (en anglais)', url: 'https://wcvm.usask.ca/learnaboutparasites/parasites/culicoides-species-biting-midges-or-no-see-ums.php' },
+    en: { label: 'University of Saskatchewan, Culicoides species, biting midges or no-see-ums', url: 'https://wcvm.usask.ca/learnaboutparasites/parasites/culicoides-species-biting-midges-or-no-see-ums.php' },
+  },
+  {
+    fr: { label: "Parasites & Vectors, Culicoides dans le sud de l'Ontario, 2023 (en anglais)", url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10268357/' },
+    en: { label: 'Parasites & Vectors, Culicoides in southern Ontario, 2023', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10268357/' },
+  },
+  {
+    fr: { label: "Université de l'Arizona, brûlots (PDF, en anglais)", url: 'https://extension.arizona.edu/sites/extension.arizona.edu/files/barnesm/No-See-Um.pdf' },
+    en: { label: 'University of Arizona, no-see-um biting flies (PDF)', url: 'https://extension.arizona.edu/sites/extension.arizona.edu/files/barnesm/No-See-Um.pdf' },
+  },
 ];

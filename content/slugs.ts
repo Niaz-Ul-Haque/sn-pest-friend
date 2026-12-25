@@ -61,6 +61,7 @@ export const PEST_SLUGS = {
   'clover-mites': { fr: 'acariens-du-trefle', en: 'clover-mites' },
   'bird-mites': { fr: 'acariens-d-oiseaux', en: 'bird-mites' },
   'odorous-house-ants': { fr: 'fourmis-odorantes', en: 'odorous-house-ants' },
+  'biting-midges': { fr: 'brulots', en: 'biting-midges' },
 } as const satisfies Record<string, Localized>;
 
 export const AREA_SLUGS = {

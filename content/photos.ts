@@ -206,4 +206,8 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Petite fourmi odorante noire aux pattes brunes sur du béton', en: 'Small black odorous house ant with brown legs on concrete' },
     credit: { author: 'Jake N.', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Tapinoma_sessile_248007299.jpg' },
   },
+  'biting-midges': {
+    alt: { fr: 'Brûlot aux ailes tachetées posé sur la peau, en très gros plan', en: 'Close-up of a biting midge with spotted wings on skin' },
+    credit: { author: 'CSIRO', license: 'CC BY 3.0', url: 'https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_11052_Biting_midge_on_human_skin.jpg' },
+  },
 };
