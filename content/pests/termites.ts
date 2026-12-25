@@ -83,7 +83,7 @@ const termites: Pest = {
             ],
           },
         },
-        "Des insectes ailés dans la maison en hiver sont presque sûrement des fourmis charpentières qui nichent dans le bâtiment. Si elles sont petites et sortent d'une fente du plancher au rez-de-chaussée, voyez la page sur les [fourmis](pest/ants).",
+        "De gros insectes ailés dans la maison en hiver sont probablement des fourmis charpentières qui nichent dans le bâtiment. S'ils sont petits et sortent d'une fente du plancher au rez-de-chaussée, voyez la page sur les [fourmis](pest/ants).",
       ],
       lifecycle: [
         {
@@ -244,7 +244,7 @@ const termites: Pest = {
             ],
           },
         },
-        'Winged insects indoors in winter are almost certainly carpenter ants with a nest in the building. If they are small and come up through a gap in the ground floor, see our [ants](pest/ants) page.',
+        'Large winged insects indoors in winter are probably carpenter ants with a nest in the building. If they are small and come up through a gap in the ground floor, see our [ants](pest/ants) page.',
       ],
       lifecycle: [
         {
