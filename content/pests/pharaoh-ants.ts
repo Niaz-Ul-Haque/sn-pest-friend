@@ -43,7 +43,7 @@ const pharaohAnts: Pest = {
         },
       ],
       actNow: [
-        "Rangez l'aérosol. Oubliez aussi les fumigènes, qui n'atteignent pas le nid.",
+        "Rangez l'aérosol. Oubliez aussi les [bombes insecticides](guide/bug-bombs). Elles n'atteignent pas le nid, et Santé Canada a révoqué l'homologation de celles qui étaient vendues pour la maison.",
         "Collez trois ou quatre fourmis sur du ruban transparent et prenez une photo de très près, avec une règle à côté.",
         "Écrivez au propriétaire le jour même. Dites-lui que ce sont peut-être des fourmis pharaon et que personne ne doit vaporiser.",
         "Demandez aux voisins d'à côté, d'en haut et d'en bas s'ils en voient.",
@@ -172,7 +172,7 @@ const pharaohAnts: Pest = {
         },
       ],
       actNow: [
-        'Put the spray away. Skip foggers too, because they do not reach the nest.',
+        'Put the spray away. Skip [bug bombs](guide/bug-bombs) too. They do not reach the nest, and Health Canada has cancelled the registration of the ones sold for home use.',
         'Stick three or four ants to clear tape and take a photo from very close, with a ruler beside them.',
         'Write to your landlord the same day. Say they may be pharaoh ants and that nobody should spray.',
         'Ask the neighbours beside, above and below you if they see any.',
