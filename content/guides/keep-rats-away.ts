@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const keepRatsAway: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'rats',
   related: ['pest/rats', 'guide/get-rid-of-rats', 'guide/report-rats', 'guide/pest-calendar', 'quote'],
   sources: [
@@ -12,6 +12,7 @@ const keepRatsAway: Guide = {
     { label: 'CAA-Québec, souris ou rat dans la maison', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat' },
     { label: 'University of California IPM, Rats', url: 'https://ipm.ucanr.edu/home-and-landscape/rats/' },
     { label: 'CDC, How to Seal Up to Prevent Rodents', url: 'https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html' },
+    { label: 'Ville de Montréal, faire réparer un bac brun', url: 'https://montreal.ca/demarches/faire-reparer-un-bac-brun' },
   ],
   text: {
     fr: {
@@ -86,6 +87,14 @@ const keepRatsAway: Guide = {
                 "Gardez l'herbe courte et taillez les arbustes à 60 cm de la maison. Coupez les branches à moins de 2 m du toit.",
               ],
             },
+          ],
+        },
+        {
+          heading: 'Un bac brisé se répare par le 311',
+          blocks: [
+            "Un couvercle fendu ou une cuve grugée laisse passer les rongeurs. Si la Ville vous a fourni le bac, appelez le 311. Elle répare chez vous un couvercle, un loquet ou un essieu, le plus souvent en 10 jours ouvrables. Quand la cuve ou les poignées sont fendues ou grugées, elle peut remplacer le bac.",
+            "La Ville ne répare pas les bacs achetés en magasin, et plusieurs arrondissements ne fournissent pas de bac à ordures. Choisissez le vôtre sur la page du [bac brun](https://montreal.ca/demarches/faire-reparer-un-bac-brun) ou du [bac à ordures](https://montreal.ca/demarches/faire-reparer-un-bac-ordures-menageres) pour voir ce qui s'applique chez vous.",
+            "L'heure de sortie des bacs dépend de votre adresse. Vérifiez-la dans [Info-Collectes](https://montreal.ca/info-collectes), parce que vous pourriez avoir [une amende](https://montreal.ca/demarches/connaitre-les-modalites-de-la-collecte-des-ordures-menageres) si vous ne la respectez pas. La Ville conseille aussi de sortir le bac brun chaque semaine, [même s'il n'est pas plein](https://montreal.ca/articles/bac-brun-trucs-et-astuces-pour-eviter-les-odeurs-et-les-animaux-indesirables-20724).",
           ],
         },
         {
@@ -220,6 +229,14 @@ const keepRatsAway: Guide = {
                 'Keep the grass short and trim shrubs back 60 cm from the house. Cut branches that come within 2 m of the roof.',
               ],
             },
+          ],
+        },
+        {
+          heading: 'Call 311 to get a broken bin repaired',
+          blocks: [
+            'A cracked lid or a chewed bin lets rodents in. If the City gave you the bin, call 311. It repairs a lid, a catch or an axle at your home, usually within 10 business days. When the body or the handles are cracked or chewed, it can replace the bin.',
+            'The City does not repair bins bought in a store, and several boroughs do not supply garbage bins. Pick your borough on the [brown bin](https://montreal.ca/en/how-to/get-brown-bin-repaired) or [garbage bin](https://montreal.ca/en/how-to/have-household-garbage-bin-repaired) page to see what applies to you.',
+            'The time to put bins out depends on your address. Check it in [Info-Collectes](https://montreal.ca/info-collectes) (in French), because you could be [fined](https://montreal.ca/en/how-to/get-details-about-household-waste-collections) for putting them out at the wrong time. The City also advises putting the brown bin out every week, [even if it is not full](https://montreal.ca/en/articles/brown-bin-tips-and-tricks-to-avoid-bad-smells-and-unwanted-animals-20724).',
           ],
         },
         {

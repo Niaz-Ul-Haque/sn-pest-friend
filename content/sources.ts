@@ -1321,4 +1321,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Pest Management Science, odeurs de chat et souris (en anglais)', url: 'https://agris.fao.org/search/en/records/65de4e6ab766d82b18fd1188' },
     en: { label: 'Pest Management Science, cat odours and mice', url: 'https://agris.fao.org/search/en/records/65de4e6ab766d82b18fd1188' },
   },
+  {
+    fr: { label: 'Université de Californie, rats (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/rats/' },
+    en: { label: 'University of California IPM, Rats', url: 'https://ipm.ucanr.edu/home-and-landscape/rats/' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, faire réparer un bac brun', url: 'https://montreal.ca/demarches/faire-reparer-un-bac-brun' },
+    en: { label: 'City of Montreal, get your brown bin repaired', url: 'https://montreal.ca/en/how-to/get-brown-bin-repaired' },
+  },
 ];
