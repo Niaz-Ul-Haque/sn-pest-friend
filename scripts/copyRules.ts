@@ -38,16 +38,18 @@ const FRENCH: [RegExp, string][] = [
 ];
 
 const LISTED_PRICES = new Set(Object.values(PRICES).flatMap((prices) => Object.values(prices)));
-const QUOTED_PRICE = /(?:partir de|dès|from|starts? at) (?:\$(\d+)|(\d+)\s\$)/gi;
+const QUOTED_PRICE = /(?:partir de|commence(?:nt)? à|dès|from|starts? at) (?:\$(\d+)|(\d+)\s\$)/gi;
+
+export function quotedPrices(prose: string): number[] {
+  return [...prose.matchAll(QUOTED_PRICE)].map(([, before, after]) => Number(before ?? after));
+}
 
 export function proseProblems(language: 'fr' | 'en', prose: string): string[] {
   const brokenRules = [...ANY_LANGUAGE, ...(language === 'fr' ? FRENCH : ENGLISH)].flatMap(([pattern, reason]) => {
     const match = pattern.exec(prose);
     return match ? [`${reason} "${prose.slice(Math.max(0, match.index - 25), match.index + match[0].length + 25).trim()}"`] : [];
   });
-  const stalePrices = [...prose.matchAll(QUOTED_PRICE)]
-    .filter(([, before, after]) => !LISTED_PRICES.has(Number(before ?? after)))
-    .map(([quote]) => `price not in lib/quote.ts "${quote}"`);
+  const stalePrices = quotedPrices(prose).filter((price) => !LISTED_PRICES.has(price)).map((price) => `$${price} is not in lib/quote.ts`);
   return [...brokenRules, ...stalePrices];
 }
 
