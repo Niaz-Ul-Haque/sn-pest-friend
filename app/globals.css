@@ -713,7 +713,7 @@ main:focus {
 .narrow > section,
 .narrow > article,
 .page-end > section,
-.listing > section {
+.listing section {
   margin-block: var(--space-8);
 }
 
@@ -1212,7 +1212,20 @@ fieldset > .hint {
   width: 10rem;
 }
 
-:is(.promo, .details) input {
+.filter {
+  display: grid;
+  gap: var(--space-1);
+  max-width: 30rem;
+  font-weight: 600;
+}
+
+.filter p {
+  min-height: 1.5em;
+  color: var(--slate);
+  font-size: var(--text-sm);
+}
+
+:is(.promo, .details, .filter) input {
   min-height: 2.75rem;
   padding: var(--space-2) var(--space-3);
   border: 1px solid #7a8a80;
@@ -1465,6 +1478,10 @@ fieldset > .hint {
   * {
     transition: none !important;
   }
+}
+
+[hidden] {
+  display: none !important;
 }
 
 @media print {
