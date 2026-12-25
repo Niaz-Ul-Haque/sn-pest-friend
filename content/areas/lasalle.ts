@@ -16,7 +16,7 @@ const lasalle: Area = {
       title: 'Exterminateur LaSalle, rue Lise | SN Pest Control',
       description: "Exterminateur établi au 2311, rue Lise, à LaSalle. Souris, rats, punaises de lit et coquerelles dans les plex et les maisons. Urgence : 514 582-4400.",
       heading: 'Un exterminateur établi à LaSalle',
-      summary: "Notre adresse est à LaSalle, au 2311, rue Lise. Appelez au 514 582-4400 ou envoyez une photo de ce que vous avez vu. On vous dit de quel parasite il s'agit et à partir de quel prix on le traite. En cas d'urgence, on arrive en 2 à 4 heures.",
+      summary: "Notre adresse est à LaSalle, au 2311, rue Lise. Appelez-nous au 514 582-4400 ou envoyez une photo de ce que vous avez vu. On vous dit de quel parasite il s'agit et à partir de quel prix on le traite. En cas d'urgence, on arrive en 2 à 4 heures.",
       facts: [
         { label: 'Notre adresse', value: '2311, rue Lise, LaSalle' },
         { label: 'Bâtiments typiques', value: 'Duplex et immeubles de moins de cinq étages' },
@@ -34,7 +34,7 @@ const lasalle: Area = {
                 head: ['Secteur', 'Bâtiments', "À vérifier d'abord"],
                 rows: [
                   ['Village des Rapides (le Bronx)', 'Plex en rangée de deux étages, surtout des années 1920 à 1950', 'Le tour des tuyaux de cuisine et les murs partagés, pour les [souris](pest/mice)'],
-                  ['Highlands', 'Maisons détachées du début du 20e siècle, en bois ou en brique, sur des rues boisées', 'Le bois humide du toit et de la galerie, pour les [fourmis charpentières](pest/carpenter-ants)'],
+                  ['Highlands', 'Maisons individuelles du début du 20e siècle, en bois ou en brique, sur des rues boisées', 'Le bois humide du toit et de la galerie, pour les [fourmis charpentières](pest/carpenter-ants)'],
                   ['Saints-Anges', "Maisons de 1920 à 1950, près des usines et de la voie ferrée", 'La fondation et le drain du sous-sol, pour les [rats](pest/rats)'],
                   ['Angrignon Est', "Tours d'habitation", 'La tête de lit et le mur du voisin, pour les [punaises de lit](pest/bed-bugs)'],
                 ],
@@ -54,7 +54,7 @@ const lasalle: Area = {
           heading: 'Rats et travaux autour de Jean-Milot et de Newman',
           blocks: [
             "La Ville a prévu, de juin 2025 à octobre 2026, la pose d'une grosse conduite d'eau sous Jean-Milot, Clément, Saint-Patrick, Louis-Fortier, la 90e Avenue et une partie de Newman. La 6e Avenue, entre Champlain et le boulevard LaSalle, devait être refaite de mai à octobre 2026.",
-            "Selon la Ville, des rats peuvent sortir quand on creuse ou quand un égout est endommagé. Si vous en voyez depuis un de ces chantiers, notez la date et l'adresse la plus proche, puis [signalez-les au 311](guide/report-rats).",
+            "Selon la Ville, des rats peuvent sortir quand on creuse ou quand un égout est endommagé. Si vous en voyez depuis le début d'un de ces chantiers, notez la date et l'adresse la plus proche, puis [signalez-les au 311](guide/report-rats).",
             "Pour un rat dans la maison, la Ville renvoie au propriétaire, parce que le problème vient en général du raccordement à l'égout. On cherche le passage et on pose des pièges. Si un tuyau est brisé, il faudra aussi un plombier, et on vous le dit dans la soumission.",
           ],
         },
@@ -80,7 +80,7 @@ const lasalle: Area = {
         },
         {
           question: "J'ai vu un rat au parc des Rapides. Ma maison est-elle à risque?",
-          answer: "Signalez-le au 311, qui s'occupe des parcs. Chez vous, faites le tour de la fondation et cherchez une fissure de plus de 15 mm, la largeur que la Ville donne comme porte d'entrée. Regardez aussi au sous-sol : des crottes de 19 mm ou plus voudraient dire qu'il y en a déjà un.",
+          answer: "Signalez-le au 311, qui s'occupe des parcs. Chez vous, faites le tour de la fondation et cherchez les fissures de plus de 15 mm. Selon la Ville, un rat peut entrer par là. Regardez aussi au sous-sol : des crottes de 19 mm ou plus voudraient dire qu'il y en a déjà un.",
         },
         {
           question: "Puis-je vous appeler le soir si j'habite à côté?",
@@ -88,7 +88,7 @@ const lasalle: Area = {
         },
         {
           question: 'Traitez-vous les commerces de Newman et la zone industrielle?',
-          answer: "Oui. Dans un entrepôt, on commence par les quais de chargement et le bas des portes. Dans un restaurant, par la cuisine et les drains. La page [commerciale](commercial) donne les prix par visite et le rabais pour un service régulier.",
+          answer: "Oui. Dans un entrepôt, on commence par les quais de chargement et le bas des portes. Dans un restaurant, par la cuisine et les drains. La page [pour les commerces](commercial) donne les prix par visite et le rabais pour un service régulier.",
         },
       ],
     },

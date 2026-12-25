@@ -23,7 +23,7 @@ const getRidOfFruitFlies: Guide = {
         {
           heading: 'Où chercher la source',
           blocks: [
-            "Les larves vivent à la surface de tout ce qui fermente et reste humide. Une seule pomme de terre pourrie au fond d'un sac suffit pour en élever beaucoup. Faites le tour de la cuisine et finissez par le drain.",
+            "Les larves vivent à la surface de tout ce qui fermente et reste humide. Une seule pomme de terre pourrie au fond d'un sac suffit pour en nourrir beaucoup. Faites le tour de la cuisine et finissez par le drain.",
             {
               list: [
                 'Le bol à fruits et les tomates qui mûrissent sur le comptoir',

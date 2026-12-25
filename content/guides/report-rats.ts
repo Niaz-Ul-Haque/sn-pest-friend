@@ -47,8 +47,8 @@ const reportRats: Guide = {
               steps: [
                 "Notez l'adresse la plus proche et le côté de la ruelle.",
                 "Écrivez ce que vous avez vu et à quelle heure : un rat, un terrier, des sacs éventrés.",
-                "Appelez le 311. On répond de 8 h 30 à 20 h 30 en semaine, et de 9 h à 17 h la fin de semaine et les jours fériés. De l'extérieur de Montréal, composez le 514 872-0311.",
-                'Demandez un numéro de demande et gardez-le.',
+                "Appelez le 311. Le service répond de 8 h 30 à 20 h 30 en semaine, et de 9 h à 17 h la fin de semaine et les jours fériés. De l'extérieur de Montréal, composez le 514 872-0311.",
+                'Demandez le numéro de votre requête et gardez-le.',
                 'Si les rats sont toujours là, rappelez avec ce numéro.',
               ],
             },
@@ -92,8 +92,8 @@ const reportRats: Guide = {
           heading: "Propriétaire : le branchement d'égout est à vous",
           blocks: [
             "La Ville relie les rats trouvés dans une maison ou un commerce à l'égout qui part du bâtiment. Vous êtes [responsable de ce branchement](https://montreal.ca/demarches/demander-la-reparation-dun-branchement-degout) jusqu'à la conduite municipale, sous la rue.",
-            "Faites passer une caméra par une entreprise de plomberie membre de la CMMTQ, avec une licence RBQ. Gardez la vidéo et le rapport. Si le tuyau est brisé sous le terrain public, l'arrondissement peut faire les travaux, à certaines conditions, et il vous les demandera. Ces travaux se font en général de mai à novembre, sauf en cas d'urgence.",
-            "D'ici là, [trappez les rats qui sont en dedans](guide/get-rid-of-rats). On peut aussi venir voir : l'[inspection est gratuite](quote) et la page [extermination de rats](pest/rats) explique le traitement.",
+            "Faites passer une caméra par une entreprise de plomberie membre de la CMMTQ, avec une licence RBQ. Gardez la vidéo et le rapport. Si le tuyau est brisé sous le terrain public, l'arrondissement peut faire les travaux, à certaines conditions, et il vous demandera ces documents. Ces travaux se font en général de mai à novembre, sauf en cas d'urgence.",
+            "D'ici là, [attrapez les rats déjà à l'intérieur](guide/get-rid-of-rats). On peut aussi venir voir : l'[inspection est gratuite](quote) et la page [extermination de rats](pest/rats) explique le traitement.",
           ],
         },
         {

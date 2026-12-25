@@ -16,7 +16,7 @@ const verdun: Area = {
       title: 'Exterminateur Verdun : plex, Wellington, Île-des-Sœurs',
       description: "Coquerelles au-dessus d'un resto de Wellington, souris dans un plex, punaises dans une tour de L'Île-des-Sœurs : on vient à Verdun. 514 582-4400.",
       heading: "Exterminateur à Verdun et à L'Île-des-Sœurs",
-      summary: "On part de LaSalle, l'arrondissement voisin : environ 6 km jusqu'au métro De l'Église et 12 km jusqu'à L'Île-des-Sœurs. Appelez au 514 582-4400 et dites-nous s'il y a un commerce sous votre logement. Ça change l'endroit où on commence à chercher.",
+      summary: "On part de LaSalle, l'arrondissement voisin : environ 6 km jusqu'au métro De l'Église et 12 km jusqu'à L'Île-des-Sœurs. Appelez-nous au 514 582-4400 et dites-nous s'il y a un commerce sous votre logement. Ça change l'endroit où on commence à chercher.",
       facts: [
         { label: 'Distance', value: "Environ 6 km de LaSalle au métro De l'Église" },
         { label: 'Bâtiments typiques', value: 'Plex de brique, petits immeubles et tours' },
@@ -28,8 +28,8 @@ const verdun: Area = {
           heading: "Au-dessus d'un commerce de la Well",
           blocks: [
             "Sur Wellington, les immeubles ont en général trois étages : un commerce en bas, des logements en haut. Si le commerce est un restaurant, sa cuisine et la vôtre peuvent se partager un passage de tuyaux. Les [coquerelles](pest/cockroaches) y trouvent la chaleur et l'eau, et elles montent.",
-            "Avisez votre propriétaire en premier, parce qu'il peut faire ouvrir les deux locaux. Traiter votre appartement seul ne suffira pas si la source est au rez-de-chaussée.",
-            "Si vous avez vu des rongeurs ou de la vermine à l'intérieur du commerce, la Ville prend ces plaintes au 514 280-4300. Pour des déchets ou des rats derrière la bâtisse, c'est plutôt le 311. Et si le commerce est à vous, on regarde la cuisine, le sous-sol et la porte de livraison pendant la même visite. Les tarifs sont sur la page [commerciale](commercial).",
+            "Avisez votre propriétaire en premier, parce qu'il peut faire ouvrir les deux locaux. Traiter seulement votre appartement ne suffira pas si la source est au rez-de-chaussée.",
+            "Si vous avez vu des rongeurs ou de la vermine à l'intérieur du commerce, la Ville prend ces plaintes au 514 280-4300. Pour des déchets ou des rats derrière la bâtisse, c'est plutôt le 311. Et si le commerce est à vous, on regarde la cuisine, le sous-sol et la porte de livraison pendant la même visite. Les tarifs sont sur la page [pour les commerces](commercial).",
           ],
         },
         {
@@ -57,7 +57,7 @@ const verdun: Area = {
       faqs: [
         {
           question: 'Mon propriétaire exige une lettre recommandée. A-t-il raison?',
-          answer: "Pour la Ville, non. Sa [page sur les inspections](https://montreal.ca/demander-une-inspection-dans-un-logement) accepte aussi, à Verdun, un texto, un courriel, une remise en main propre avec signature ou témoin, ou un huissier. Par contre, elle décrit la lettre recommandée comme une preuve essentielle au Tribunal administratif du logement. Envoyez un texto ce soir et la lettre ensuite. La suite est dans [qui doit payer l'exterminateur](guide/who-pays-exterminator).",
+          answer: "Pour la Ville, non. Sa [page sur les inspections](https://montreal.ca/demander-une-inspection-dans-un-logement) accepte aussi, à Verdun, un texto, un courriel, une remise en main propre avec signature ou témoin, ou un huissier. Par contre, elle décrit la lettre recommandée comme une preuve essentielle au Tribunal administratif du logement. Envoyez un texto ce soir et la lettre ensuite. Les étapes suivantes sont dans [qui doit payer l'exterminateur](guide/who-pays-exterminator).",
         },
         {
           question: 'Les travaux du boulevard LaSalle sont finis. Les rats vont-ils partir?',

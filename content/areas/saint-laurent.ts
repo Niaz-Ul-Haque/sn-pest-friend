@@ -19,8 +19,8 @@ const saintLaurent: Area = {
       summary: "Dans une tour, on cherche les punaises de lit et les coquerelles jusque dans les logements voisins. Dans une maison ou un commerce, on regarde d'abord la fondation et les portes. Notre adresse est à LaSalle, à environ 14 km du métro Côte-Vertu.",
       facts: [
         { label: 'Distance', value: 'Environ 14 km du métro Côte-Vertu' },
-        { label: 'Logements', value: '37 % en petits immeubles, 30 % dans 5 étages ou plus (2016)' },
-        { label: 'Commerces', value: '4 500 entreprises, 70 % du territoire' },
+        { label: 'Logements', value: '37 % en petit immeuble, 30 % en immeuble de 5 étages ou plus (2016)' },
+        { label: 'Commerces', value: '4 500 entreprises, sur 70 % du territoire' },
         { label: 'Lieux publics', value: '311 pour un rat au parc ou dans la ruelle' },
       ],
       sections: [
@@ -46,7 +46,7 @@ const saintLaurent: Area = {
         {
           heading: 'Punaises de lit dans une tour',
           blocks: [
-            "En 2017, 6,3 % des ménages montréalais installés dans un immeuble de 12 logements ou plus ont signalé des [punaises de lit](pest/bed-bugs) dans l'année, contre 1,9 % dans les immeubles de 5 logements ou moins, selon la santé publique. À Saint-Laurent, près de 30 % des logements étaient dans un immeuble de cinq étages ou plus au recensement de 2016. Si on traite une seule unité, on peut passer à côté du point de départ. On demande donc à voir les unités d'à côté, d'en haut et d'en bas.",
+            "En 2017, 6,3 % des ménages montréalais installés dans un immeuble de 12 logements ou plus ont signalé des [punaises de lit](pest/bed-bugs) dans l'année, contre 1,9 % dans les immeubles de 5 logements ou moins, selon la santé publique. À Saint-Laurent, près de 30 % des logements étaient dans un immeuble de cinq étages ou plus au recensement de 2016. Si on traite un seul logement, on peut passer à côté du point de départ. On demande donc à voir les logements d'à côté, d'en haut et d'en bas.",
             "Si le condo est à vous, écrivez au syndicat le jour même, pour qu'il donne accès aux espaces communs. Attendez aussi l'inspection avant de jeter votre matelas. S'il doit partir, l'écocentre de Saint-Laurent est le seul à Montréal qui recycle les matelas, dans un projet pilote. Demandez d'abord au 311 s'il en accepte un infesté.",
           ],
         },
@@ -67,7 +67,7 @@ const saintLaurent: Area = {
       ],
       faqs: [
         {
-          question: 'Je loue à Saint-Laurent et mon propriétaire ne répond pas. Et maintenant?',
+          question: 'Je loue à Saint-Laurent et mon propriétaire ne répond pas. Que faire?',
           answer: "La Ville conseille de lui donner 10 jours ouvrables. Passé ce délai, appelez le 311, ou le 514 872-0311 si vous êtes à l'extérieur de Montréal. Faites votre demande par écrit, parce que le Tribunal administratif du logement exige une preuve de l'avis. Notre guide sur [qui paie l'exterminateur](guide/who-pays-exterminator) explique la suite.",
         },
         {

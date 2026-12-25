@@ -25,7 +25,7 @@ const getRidOfCockroaches: Guide = {
           heading: 'Avisez le propriétaire avant de traiter',
           blocks: [
             "Si la colonie vit aussi chez le voisin, un appât dans votre cuisine ne suffira pas. La santé publique de Montréal recommande de traiter [tout le bâtiment](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), et c'est au propriétaire de faire venir une entreprise.",
-            "Écrivez-lui le jour même, avec une photo, la date et la pièce. S'il ne répond pas, envoyez une lettre recommandée qui fixe un délai, par exemple une semaine après la réception. L'étape suivante est une plainte au 311. Notre guide [qui doit payer l'exterminateur](guide/who-pays-exterminator) explique la suite.",
+            "Écrivez-lui le jour même, avec une photo, la date et la pièce. S'il ne répond pas, envoyez une lettre recommandée qui lui donne 10 jours ouvrables pour agir. L'étape suivante est une plainte au 311. Notre guide [qui doit payer l'exterminateur](guide/who-pays-exterminator) explique la suite.",
             "La santé publique déconseille d'appliquer soi-même des pesticides en vente libre contre les coquerelles. Les pièges et le ménage décrits plus bas n'en contiennent pas. L'appât, lui, est un pesticide. Si vous en posez un, choisissez un produit avec un numéro d'homologation de Santé Canada et suivez l'étiquette.",
           ],
         },
@@ -35,14 +35,14 @@ const getRidOfCockroaches: Guide = {
             {
               steps: [
                 'Achetez assez de pièges collants pour chaque coin de la cuisine et pour la salle de bain.',
-                "Posez-les au sol, collés au mur : derrière le frigo, à côté de la cuisinière, sous l'évier. Mettez-en aussi dans les armoires.",
+                "Posez-les au sol, contre le mur : derrière le frigo, à côté de la cuisinière, sous l'évier. Mettez-en aussi dans les armoires.",
                 'Numérotez-les pour savoir lequel se remplit.',
                 'Regardez-les chaque jour pendant quelques jours. Beaucoup de coquerelles se font prendre dans les 24 premières heures.',
                 "Notez les deux ou trois pièges les plus pleins. L'appât ira là.",
               ],
             },
             "Cherchez aussi de petites taches foncées derrière les tiroirs, sous le comptoir et au fond des armoires. Ce sont des excréments. Leur odeur attire les autres coquerelles, alors l'endroit est bon pour un appât.",
-            "Un bocal peut remplacer le piège du commerce. Santé Canada suggère de coller du ruban à masquer à l'extérieur pour qu'elles grimpent, d'enduire l'intérieur de gelée de pétrole et de mettre un morceau de pain au fond. Noyez les prises dans l'eau savonneuse ou congelez le bocal au moins 24 heures.",
+            "Un bocal peut remplacer le piège du commerce. Santé Canada suggère de coller du ruban à masquer à l'extérieur pour qu'elles grimpent, d'enduire l'intérieur de vaseline et de mettre un morceau de pain au fond. Noyez les prises dans l'eau savonneuse ou congelez le bocal au moins 24 heures.",
           ],
         },
         {
@@ -79,7 +79,7 @@ const getRidOfCockroaches: Guide = {
                 rows: [
                   ['2 à 4 jours', 'Les premières coquerelles mortes', "Passez l'aspirateur, sans toucher à l'appât"],
                   ['Après 7 jours', 'Moins de captures dans les pièges', 'Remplacez le gel durci'],
-                  ['3 à 4 semaines', "Des petites sans ailes, d'environ 3 mm", "Des œufs ont éclos : gardez de l'appât frais"],
+                  ['3 à 4 semaines', "De petites coquerelles sans ailes, d'environ 3 mm", "Des œufs ont éclos : gardez de l'appât frais"],
                   ['3 mois', 'Des pièges qui restent vides', 'Vous pouvez arrêter'],
                 ],
               },
@@ -91,7 +91,7 @@ const getRidOfCockroaches: Guide = {
           heading: "Ce qui aggrave l'infestation",
           blocks: [
             "La bombe insecticide est le pire achat. Des chercheurs en ont testé dans 20 logements infestés. Le nombre de coquerelles n'a pas baissé, et l'insecticide s'est déposé partout dans la cuisine. Dans 10 autres logements, un appât en gel vendu à un prix semblable a nettement réduit leur nombre ([étude de 2019](https://doi.org/10.1186/s12889-018-6371-z)).",
-            "L'aérosol ordinaire en fait fuir une partie, parfois jusque chez le voisin. La craie insecticide contient une substance très toxique qui a valu un avis de Santé Canada. Oubliez aussi les mélanges maison à l'acide borique : Santé Canada demande de [ne pas en fabriquer](https://www.canada.ca/fr/sante-canada/services/securite-produits-et-substances-chimiques/acide-borique.html).",
+            "L'aérosol ordinaire en fait fuir une partie, parfois jusque chez le voisin. La craie insecticide contient une substance très toxique, et Santé Canada a publié un avis à son sujet. Oubliez aussi les mélanges maison à l'acide borique : Santé Canada demande de [ne pas en fabriquer](https://www.canada.ca/fr/sante-canada/services/securite-produits-et-substances-chimiques/acide-borique.html).",
           ],
         },
         {
@@ -139,7 +139,7 @@ const getRidOfCockroaches: Guide = {
           heading: 'Tell your landlord before you treat',
           blocks: [
             "If cockroaches are also living next door, bait in your kitchen will not be enough. Montreal's public health department recommends treating [the whole building](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), and bringing in a company is the landlord's job.",
-            'Write the same day, with a photo, the date and the room. If you hear nothing, send a registered letter that sets a deadline, for example one week after it is received. After that, file a complaint with 311. Our guide on [who pays the exterminator](guide/who-pays-exterminator) covers the rest.',
+            'Write the same day, with a photo, the date and the room. If you hear nothing, send a registered letter that gives them 10 working days to act. After that, file a complaint with 311. Our guide on [who pays the exterminator](guide/who-pays-exterminator) covers the rest.',
             'Public health advises against applying store-bought pesticides yourself for cockroaches. The traps and cleaning below contain none. Bait is a pesticide, though. If you put some out, pick a product with a Health Canada PCP number and follow the label.',
           ],
         },

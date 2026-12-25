@@ -17,7 +17,7 @@ const laval: Area = {
       summary: "La Ville de Laval a ses propres règles : un locataire qui trouve des punaises de lit avise son propriétaire sans délai, et celui-ci a 7 jours pour mandater un exterminateur certifié. Si la maison est à vous, appelez-nous directement. On est à environ 23 km du métro Montmorency.",
       facts: [
         { label: 'Distance', value: 'Environ 23 km du métro Montmorency' },
-        { label: 'Maisons', value: '47 % détachées, 69 % des ménages propriétaires (2016)' },
+        { label: 'Maisons', value: '47 % individuelles, 69 % des ménages propriétaires (2016)' },
         { label: 'La Ville', value: '311 ou 450 978-8000' },
         { label: 'À surveiller', value: "Souris dès les premiers froids de l'automne" },
       ],
@@ -47,7 +47,7 @@ const laval: Area = {
                 ],
               },
             },
-            "Profitez de la semaine entre la signature et le traitement pour [préparer le logement](guide/prepare-bed-bug-treatment). La Ville demande au locataire comme au propriétaire de ne jamais traiter eux-mêmes. Si vous habitez votre propre maison, demandez au 311 si la déclaration s'applique à vous.",
+            "Profitez de la semaine entre la signature et le traitement pour [préparer le logement](guide/prepare-bed-bug-treatment). La Ville demande aux locataires comme aux propriétaires de ne jamais traiter eux-mêmes. Si vous habitez votre propre maison, demandez au 311 si la déclaration s'applique à vous.",
           ],
         },
         {

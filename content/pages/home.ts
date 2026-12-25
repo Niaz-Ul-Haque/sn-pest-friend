@@ -37,13 +37,13 @@ export const HOME: Localized<HomeText> = {
     description: 'Exterminateur établi à LaSalle. Punaises de lit, souris, rats, coquerelles et fourmis. Prix affichés, taxes incluses. Soumission gratuite : 514 582-4400.',
     heading: ['Votre', 'exterminateur', 'à Montréal'],
     lead: "Dites-nous ce que vous avez vu. On identifie le parasite, on vous donne le prix, puis on traite.",
-    badges: ['Licencié et assuré', 'Urgences 24 h sur 24', 'Depuis 2020'],
+    badges: ['Permis et assurances', 'Urgences 24 h sur 24', 'Depuis 2020'],
     pickerTitle: "Qu'avez-vous vu?",
     pickerNote: 'Prix de départ pour un logement, taxes incluses.',
     services: {
       eyebrow: 'Services',
       title: 'Ce que nous traitons',
-      text: "Chaque parasite demande sa propre méthode. Voici comment on s'y prend pour ceux qu'on voit le plus souvent.",
+      text: "Voici comment on s'y prend avec les parasites qu'on voit le plus souvent.",
       items: [
         {
           title: 'Punaises de lit',
@@ -71,8 +71,8 @@ export const HOME: Localized<HomeText> = {
           pests: ['wasps', 'hornets'],
         },
         {
-          title: 'Puces, araignées et autres insectes',
-          text: "Un insecte que vous ne reconnaissez pas? Envoyez-nous une photo par WhatsApp et on vous dira ce que c'est.",
+          title: "Puces, araignées et poissons d'argent",
+          text: "Si vous ne reconnaissez pas ce que vous avez vu, envoyez-nous une photo par WhatsApp. On vous dira ce que c'est.",
           pests: ['fleas', 'spiders', 'silverfish'],
         },
       ],
@@ -82,7 +82,7 @@ export const HOME: Localized<HomeText> = {
       title: 'De votre appel au suivi',
       text: 'Vous connaissez le prix avant que le traitement commence.',
       steps: [
-        { title: 'Vous nous écrivez', text: 'Par téléphone ou par WhatsApp. Une photo aide beaucoup.' },
+        { title: 'Vous nous contactez', text: 'Par téléphone ou par WhatsApp. Une photo aide beaucoup.' },
         { title: 'On inspecte', text: "On confirme l'espèce, on cherche d'où elle vient et on vous donne le prix." },
         { title: 'On traite', text: "On vous dit quoi préparer et combien de temps rester à l'extérieur." },
         { title: 'On fait le suivi', text: 'Si les parasites reviennent pendant la garantie, on revient sans frais.' },
@@ -113,7 +113,7 @@ export const HOME: Localized<HomeText> = {
     guides: {
       eyebrow: 'Guides',
       title: 'Avant de nous appeler',
-      text: 'Des réponses précises, avec les sources officielles à la fin de chaque guide.',
+      text: 'Quoi faire vous-même, quand appeler et qui paie. Les sources sont à la fin de chaque guide.',
     },
     contact: {
       eyebrow: 'Contact',
@@ -135,7 +135,7 @@ export const HOME: Localized<HomeText> = {
       },
       {
         question: 'Faut-il quitter le logement pendant le traitement?',
-        answer: "Oui, si on applique un pesticide. Au Québec, les personnes et les animaux doivent être à l'extérieur pendant l'application. On vous dit à quelle heure vous pouvez rentrer. Un piège ou un trou à boucher ne demande pas de sortir.",
+        answer: "Oui, si on applique un pesticide. Au Québec, les personnes et les animaux doivent être à l'extérieur pendant l'application. On vous dit à quelle heure vous pouvez rentrer. Pour poser un piège ou boucher un trou, vous n'avez pas à sortir.",
       },
       {
         question: 'Vos traitements sont-ils garantis?',

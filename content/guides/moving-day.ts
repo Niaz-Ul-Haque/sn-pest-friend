@@ -17,7 +17,7 @@ const movingDay: Guide = {
     fr: {
       title: 'Déménagement et punaises de lit : quoi vérifier',
       description: "Avant le 1er juillet : quoi demander au propriétaire, comment inspecter le logement et le camion, et quels meubles usagés laisser sur le trottoir.",
-      heading: 'Comment déménager sans rapporter de punaises de lit',
+      heading: 'Comment déménager sans apporter de punaises de lit',
       cardText: 'Le logement, le camion, les boîtes et les meubles usagés à vérifier avant le 1er juillet.',
       summary: "Inspectez le nouveau logement à la lampe de poche avant d'y entrer un seul meuble. Vérifiez le camion et ses couvertures, et emballez le linge, les matelas et les divans dans du plastique fermé. Si vous avez déjà des punaises, faites traiter avant de partir, sinon elles déménagent avec vous.",
       sections: [
@@ -25,7 +25,7 @@ const movingDay: Guide = {
           heading: 'Avant de signer le bail',
           blocks: [
             "Demandez par écrit s'il y a eu des punaises de lit dans le logement ou dans l'immeuble, et ce qui a été fait. Dans une [décision de 2019](https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement), le tribunal du logement a conclu qu'un propriétaire qui ne pouvait pas ignorer la présence de punaises dans son immeuble devait le dire aux locataires à la signature du bail.",
-            "La Ville publie aussi les [déclarations d'extermination de punaises de lit](https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit). Pour protéger la vie privée, chaque cas est placé à une intersection voisine, et la Ville précise qu'elle ne valide pas ces données. Vous y verrez si le secteur est touché, sans savoir pour votre immeuble.",
+            "La Ville publie aussi les [déclarations d'extermination de punaises de lit](https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit). Pour protéger la vie privée, chaque cas est placé à une intersection voisine, et la Ville précise qu'elle ne valide pas ces données. Vous y verrez si le secteur est touché, mais pas si votre immeuble l'est.",
           ],
         },
         {

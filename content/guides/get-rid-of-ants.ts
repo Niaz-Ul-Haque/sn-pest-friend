@@ -51,7 +51,7 @@ const getRidOfAnts: Guide = {
                 'Posez plusieurs stations sur leur trajet, près de la fissure, hors de portée des enfants et des animaux.',
                 'Regardez laquelle les attire et ajoutez-en de cette sorte.',
                 'Laissez-les en place au moins deux semaines. Remplacez une station vide ou un appât séché.',
-                "Quand plus rien ne passe, lavez la piste à l'eau savonneuse et bouchez la fissure avec du scellant.",
+                "Quand plus rien ne passe, lavez la piste à l'eau savonneuse et bouchez la fissure avec du calfeutrant.",
               ],
             },
             "L'appât est lent exprès. L'ouvrière doit rester en vie assez longtemps pour le rapporter et nourrir les autres. Pour une grosse colonie, comptez plusieurs semaines.",
@@ -113,14 +113,14 @@ const getRidOfAnts: Guide = {
         },
         {
           question: "Comment sortir les fourmis d'un pot de plante?",
-          answer: "Sortez la plante dehors et plongez le pot dans de l'eau mélangée à du savon insecticide. L'Université de Californie suggère de 1 à 2 cuillères à soupe par pinte américaine, soit environ 15 à 30 ml par litre. Si l'étiquette de votre produit donne une autre dose, suivez l'étiquette.",
+          answer: "Sortez la plante dehors et plongez le pot dans de l'eau mélangée à du savon insecticide. L'Université de Californie suggère environ 15 à 30 ml par litre d'eau, soit 1 ou 2 cuillères à soupe. Si l'étiquette de votre produit donne une autre dose, suivez l'étiquette.",
         },
         {
           question: 'Pourquoi les fourmis reviennent-elles chaque printemps?',
           answer: "Parce que le nid dehors est resté en place et que la fissure est toujours ouverte. Les éclaireuses repassent au même endroit. Bouchez l'ouverture à la fin du traitement, puis vérifiez-la en avril.",
         },
         {
-          question: 'La terre de diatomée fonctionne-t-elle?',
+          question: 'La terre de diatomées fonctionne-t-elle?',
           answer: "Oui, dans une fissure sèche où la poudre ne sera pas dérangée. Elle dessèche les insectes qui la traversent et perd son effet une fois mouillée. Achetez un produit homologué et ne respirez pas la poussière.",
         },
       ],

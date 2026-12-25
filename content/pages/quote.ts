@@ -43,10 +43,10 @@ export interface QuoteText extends PageMeta {
 export const QUOTE: Localized<QuoteText> = {
   fr: {
     title: 'Soumission exterminateur Montréal : prix en ligne',
-    description: "Choisissez votre logement et le parasite, et voyez une estimation tout de suite, taxes incluses. Aucune adresse à donner. Envoyez-la ensuite par WhatsApp.",
+    description: "Choisissez votre logement et le parasite pour voir tout de suite une estimation, taxes incluses, sans donner votre adresse. Envoyez-la ensuite par WhatsApp.",
     heading: 'Estimez votre prix en ligne',
     summary: "Choisissez votre logement et ce que vous avez vu. Le prix s'affiche tout de suite, taxes incluses. On le confirme après l'inspection.",
-    propertyTitle: 'Votre logement',
+    propertyTitle: 'Votre logement ou commerce',
     properties: {
       apartment: 'Appartement ou condo',
       townhouse: 'Maison de ville',
@@ -61,7 +61,7 @@ export const QUOTE: Localized<QuoteText> = {
     tips: {
       mice: "Mettez la nourriture dans des contenants rigides en attendant notre visite.",
       rats: "Notez l'endroit où vous l'avez vu. Un rat au sous-sol peut venir de l'égout.",
-      ants: "N'arrosez pas la piste avant notre visite. On la suit jusqu'au nid.",
+      ants: "Ne touchez pas à la piste avant notre visite. On la suit jusqu'au nid.",
       cockroaches: "N'utilisez pas d'aérosol. Il les disperse et nuit au gel-appât.",
       wasps: "Laissez le trou d'entrée ouvert et tenez les enfants loin du nid.",
       'bed-bugs': `Ne déplacez pas le matelas dans une autre pièce. Si un deuxième traitement est nécessaire, il coûte ${formatPrice('fr', SECOND_BED_BUG_TREATMENT)}.`,
@@ -80,7 +80,7 @@ export const QUOTE: Localized<QuoteText> = {
     frequencyTitle: 'Fréquence',
     frequencies: { 'one-time': 'Une seule fois', seasonal: 'Chaque saison (20 % de rabais)', monthly: 'Chaque mois (30 % de rabais)' },
     protectionTitle: 'Plan de protection',
-    protectionHint: 'Offert avec un service régulier.',
+    protectionHint: 'Disponible seulement avec un service régulier.',
     protections: { none: 'Aucun', '4-month': '4 mois', '6-month': '6 mois', '1-year': '1 an' },
     promoLabel: 'Code promo',
     promoApply: 'Appliquer',

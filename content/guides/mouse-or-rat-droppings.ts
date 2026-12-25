@@ -31,7 +31,7 @@ const mouseOrRatDroppings: Guide = {
                   ['Souris', '3 à 6 mm', 'Foncée, en grain de riz', "Tiroirs, dessous d'évier, derrière la cuisinière"],
                   ['Rat surmulot', '19 à 25 mm', "Foncée et cylindrique, comme un noyau d'olive", 'Sous-sol, bas des murs, près des drains'],
                   ['Coquerelle', 'Des points', 'Points foncés ou taches étalées', 'Derrière les tiroirs, sous le comptoir, au fond des armoires'],
-                  ['Chauve-souris', 'Comme une souris', "Luisante, s'émiette facilement, sent mauvais", "En tas, sous l'endroit où elle dort ou entre"],
+                  ['Chauve-souris', 'Comme celle de la souris', "Luisante, s'émiette facilement, sent mauvais", "En tas, sous l'endroit où elle dort ou entre"],
                 ],
               },
             },
@@ -44,7 +44,7 @@ const mouseOrRatDroppings: Guide = {
           blocks: [
             {
               list: [
-                "Leur nombre trompe. Une seule souris en laisse de 50 à 60 par jour, et un rat de 40 à 50.",
+                "Ne vous fiez pas à leur nombre. Une seule souris en laisse de 50 à 60 par jour, et un rat de 40 à 50.",
                 "Des grosses et des très petites au même endroit indiquent des adultes et des jeunes.",
                 "Une crotte verte ou rouge peut venir d'un rongeur qui a mangé du poison.",
                 "Un tas dans l'entretoit, sous une fente du toit, fait penser à des chauves-souris.",
@@ -102,7 +102,7 @@ const mouseOrRatDroppings: Guide = {
         {
           heading: 'Après le nettoyage',
           blocks: [
-            "Vous savez maintenant quel animal vous avez. Suivez les étapes pour [se débarrasser des souris](guide/get-rid-of-mice) ou pour [se débarrasser des rats](guide/get-rid-of-rats), car les trappes ne sont pas les mêmes.",
+            "Suivez les étapes pour [se débarrasser des souris](guide/get-rid-of-mice) ou pour [se débarrasser des rats](guide/get-rid-of-rats), car les trappes ne sont pas les mêmes.",
             "Appelez-nous si les crottes reviennent après deux semaines de trappes ou si ce sont des crottes de rat. L'[inspection est gratuite](quote). Le traitement commence à 120 $ pour les [souris](pest/mice) comme pour les [rats](pest/rats), taxes incluses.",
           ],
         },

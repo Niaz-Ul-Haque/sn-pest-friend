@@ -89,7 +89,7 @@ const whoPaysExterminator: Guide = {
                 ],
               },
             },
-            "Les règles de Laval viennent du [règlement L-12519](https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf), dans sa version codifiée de janvier 2019. Celles de Longueuil viennent d'un [dépliant de 2024](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/depliant-trajectoire-logement-insalubre.pdf). À Longueuil, il peut s'écouler plusieurs semaines entre deux étapes après l'appel au 311.",
+            "Les règles de Laval viennent du [règlement L-12519](https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf), dans sa version codifiée de janvier 2019. Celles de Longueuil viennent d'un [dépliant de Santé Montérégie](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/depliant-trajectoire-logement-insalubre.pdf). À Longueuil, il peut s'écouler plusieurs semaines entre deux étapes après l'appel au 311.",
           ],
         },
         {
@@ -112,7 +112,7 @@ const whoPaysExterminator: Guide = {
         },
         {
           question: 'Des souris rendent-elles un logement insalubre?',
-          answer: "Le TAL les cite parmi ses exemples, mais il distingue un logement en mauvais état d'un logement impropre à l'habitation. En 2018, dans Mabrouki c. Assad, des rats et des souris menaçaient sérieusement la santé et la sécurité des occupants. Le bail a pris fin et les locataires ont été dédommagés.",
+          answer: "Parfois. Le TAL les cite parmi ses exemples d'insalubrité, mais il distingue un logement en mauvais état d'un logement impropre à l'habitation. En 2018, dans Mabrouki c. Assad, des rats et des souris menaçaient sérieusement la santé et la sécurité des occupants. Le bail a pris fin et les locataires ont été dédommagés.",
         },
         {
           question: "Le propriétaire doit-il déclarer une infestation avant la signature du bail?",
@@ -195,7 +195,7 @@ const whoPaysExterminator: Guide = {
                 ],
               },
             },
-            'The Laval rules come from [by-law L-12519](https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf), in the version consolidated in January 2019. The Longueuil ones come from a [2024 leaflet](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/depliant-trajectoire-logement-insalubre.pdf). Both are in French. In Longueuil, several weeks can pass between steps once you have called 311.',
+            'The Laval rules come from [by-law L-12519](https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf), in the version consolidated in January 2019. The Longueuil ones come from a [Santé Montérégie leaflet](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/depliant-trajectoire-logement-insalubre.pdf). Both are in French. In Longueuil, several weeks can pass between steps once you have called 311.',
           ],
         },
         {

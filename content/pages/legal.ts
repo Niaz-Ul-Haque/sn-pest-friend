@@ -19,9 +19,9 @@ export const PRIVACY: LegalPage = {
   text: {
     fr: {
       title: 'Politique de confidentialité | SN Pest Control',
-      description: 'Quels renseignements personnels SN Pest Control recueille, pourquoi, et comment demander une copie, une correction ou leur suppression.',
+      description: 'Quels renseignements personnels SN Pest Control recueille, pourquoi, et comment en demander une copie, la correction ou la suppression.',
       heading: 'Politique de confidentialité',
-      summary: "SN Pest Control (« nous ») protège vos renseignements personnels selon la Loi 25 du Québec et la loi fédérale (LPRPDE). Cette page explique ce qu'on recueille, pourquoi, et quels sont vos droits.",
+      summary: "SN Pest Control (« nous ») protège vos renseignements personnels selon la Loi 25 du Québec et la loi fédérale (LPRPDE). Cette page explique ce que nous recueillons, pourquoi, et quels sont vos droits.",
       sections: [
         {
           heading: 'Renseignements que vous nous donnez',
@@ -50,7 +50,7 @@ export const PRIVACY: LegalPage = {
           blocks: [
             {
               list: [
-                'Donner le service : fixer les rendez-vous et faire les traitements.',
+                'Fournir le service : fixer les rendez-vous et faire les traitements.',
                 'Communiquer avec vous : répondre à vos questions, préparer une soumission et envoyer des rappels.',
                 'Facturer et tenir les registres de paiement.',
                 'Respecter les lois, les règlements et les exigences de nos permis.',
@@ -66,8 +66,8 @@ export const PRIVACY: LegalPage = {
               list: [
                 'demander une copie des renseignements que nous avons sur vous;',
                 'faire corriger un renseignement inexact ou incomplet;',
-                'demander leur suppression, sauf ceux que la loi nous oblige à garder;',
-                'retirer votre consentement quand un traitement en dépend.',
+                'demander la suppression de vos renseignements, sauf de ceux que la loi nous oblige à garder;',
+                "retirer votre consentement quand l'utilisation de vos renseignements en dépend.",
               ],
             },
             'Pour exercer un de ces droits, écrivez-nous ou appelez-nous aux coordonnées ci-dessous.',
@@ -170,10 +170,10 @@ export const TERMS: LegalPage = {
   updated: '2026-12-24',
   text: {
     fr: {
-      title: "Conditions d'utilisation et garantie | SN Pest Control",
+      title: 'Conditions de service et garantie | SN Pest Control',
       description: 'Soumissions, annulations, préparation, paiement, garantie de 30 à 90 jours et responsabilité : les conditions des services de SN Pest Control à Montréal.',
       heading: 'Conditions de service',
-      summary: "Ces conditions s'appliquent aux services d'extermination de SN Pest Control (« nous ») offerts au client (« vous »). En retenant nos services, vous les acceptez.",
+      summary: "Ces conditions s'appliquent aux services d'extermination de SN Pest Control (« nous ») offerts au client (« vous »). En retenant nos services, vous acceptez ces conditions.",
       sections: [
         {
           heading: 'Services offerts',
@@ -188,7 +188,7 @@ export const TERMS: LegalPage = {
                 'Suivis et surveillance',
               ],
             },
-            'Nous servons Montréal, Laval, Longueuil et les environs, dans un rayon de 50 km du centre-ville de Montréal.',
+            'Nous desservons Montréal, Laval, Longueuil et les environs, dans un rayon de 50 km du centre-ville de Montréal.',
           ],
         },
         {
@@ -405,7 +405,7 @@ export const ACCESSIBILITY: LegalPage = {
                 'Le texte peut être agrandi à 200 % sans perdre de contenu.',
                 "Les textes et les boutons ont un contraste d'au moins 4,5 pour 1.",
                 'Les photos utiles ont une description pour les lecteurs d\'écran.',
-                "Les animations s'arrêtent si votre appareil demande moins de mouvement.",
+                "Les animations s'arrêtent si votre appareil est réglé pour les réduire.",
               ],
             },
           ],

@@ -31,7 +31,7 @@ export const PEST_NAMES: Record<PestKey, Localized> = {
 
 export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
   { title: { fr: 'Rongeurs', en: 'Rodents' }, pests: ['rats', 'mice'] },
-  { title: { fr: 'Insectes qui piquent', en: 'Biting insects' }, pests: ['bed-bugs', 'fleas', 'ticks', 'mosquitoes'] },
+  { title: { fr: 'Parasites qui piquent', en: 'Biting insects' }, pests: ['bed-bugs', 'fleas', 'ticks', 'mosquitoes'] },
   {
     title: { fr: 'Dans la cuisine', en: 'In the kitchen' },
     pests: ['cockroaches', 'ants', 'pantry-moths', 'fruit-flies', 'drain-flies', 'house-flies'],

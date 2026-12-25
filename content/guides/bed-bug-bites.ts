@@ -18,7 +18,7 @@ const bedBugBites: Guide = {
       title: 'Piqûre de punaise de lit : comment la reconnaître',
       description: "Une piqûre de punaise de lit ressemble à celle d'un moustique. Comparez-la aux piqûres de puces, puis cherchez la preuve dans les coutures du matelas.",
       heading: 'À quoi ressemble une piqûre de punaise de lit?',
-      cardText: 'Les distinguer des piqûres de puces et de moustiques, et quoi chercher dans le lit.',
+      cardText: 'Comment les distinguer des piqûres de puces et de moustiques, et quoi chercher dans le lit.',
       summary: "Une piqûre de punaise de lit est une bosse rouge qui démange, comme celle d'un moustique, souvent en groupe ou en ligne sur la peau découverte la nuit. La marque seule ne prouve rien. Cherchez un insecte, une peau vide, un œuf ou des points noirs dans les coutures du matelas.",
       sections: [
         {
@@ -45,7 +45,7 @@ const bedBugBites: Guide = {
               },
             },
             "Servez-vous du tableau pour décider où regarder en premier. L'eczéma et l'urticaire peuvent laisser des marques semblables, et l'[EPA](https://www.epa.gov/bedbugs/how-find-bed-bugs), l'agence américaine de l'environnement, classe les piqûres parmi les mauvais indices d'infestation.",
-            "Vous avez un animal? Marchez en chaussettes blanches là où il dort. S'il y a des puces, vous les verrez sauter dessus, alors qu'une punaise de lit ne saute jamais. Notre page sur les [puces](pest/fleas) explique quoi faire ensuite.",
+            "Si vous avez un animal, marchez en chaussettes blanches là où il dort. S'il y a des puces, vous les verrez sauter dessus, alors qu'une punaise de lit ne saute jamais. Notre page sur les [puces](pest/fleas) explique quoi faire ensuite.",
           ],
         },
         {
@@ -75,8 +75,8 @@ const bedBugBites: Guide = {
             {
               list: [
                 'une réaction allergique ou des cloques',
-                'une peau qui enfle ou devient très rouge',
-                'une peau chaude et douloureuse',
+                'la peau qui enfle ou devient très rouge',
+                'la peau chaude et douloureuse',
                 'une démangeaison qui vous dérange beaucoup',
               ],
             },
@@ -87,7 +87,7 @@ const bedBugBites: Guide = {
         {
           heading: 'Vous avez trouvé un signe',
           blocks: [
-            "Ne vaporisez rien et gardez votre chambre. Un insecticide en vente libre peut rendre les punaises plus difficiles à éliminer, et elles peuvent vous suivre si vous allez dormir au salon.",
+            "Ne vaporisez rien et continuez de dormir dans votre chambre. Un insecticide en vente libre peut rendre les punaises plus difficiles à éliminer, et elles peuvent vous suivre si vous allez dormir au salon.",
             "À Montréal, un locataire doit aviser son propriétaire tout de suite, et c'est au propriétaire d'appeler un exterminateur. S'il ne fait rien, appelez le 311. Notre guide explique [qui paie l'exterminateur](guide/who-pays-exterminator).",
             "Passez ensuite aux étapes pour [se débarrasser des punaises de lit](guide/get-rid-of-bed-bugs), en commençant par le linge. Pour le traitement, voyez notre page sur les [punaises de lit](pest/bed-bugs). L'inspection est gratuite, et le traitement d'un logement commence à 150 $, taxes incluses.",
           ],
@@ -107,7 +107,7 @@ const bedBugBites: Guide = {
           answer: "Non, selon la [Cleveland Clinic](https://health.clevelandclinic.org/need-know-bed-bugs). Elles visent la peau nue. Un pyjama long protège les bras et les jambes, mais il reste le visage, le cou et les mains.",
         },
         {
-          question: 'Dormir avec la lumière allumée les empêche-t-il de piquer?',
+          question: 'Est-ce que dormir avec la lumière allumée les empêche de piquer?',
           answer: "Non. Elles préfèrent le noir, mais l'[EPA](https://www.epa.gov/bedbugs/bed-bug-myths) précise qu'une lumière allumée la nuit ne les arrête pas.",
         },
         {

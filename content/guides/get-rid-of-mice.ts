@@ -15,7 +15,7 @@ const getRidOfMice: Guide = {
   text: {
     fr: {
       title: 'Comment se débarrasser des souris à Montréal',
-      description: "Une trappe par mètre de mur là où il y a des crottes, un trou bouché à la laine d'acier, une vérification chaque matin. Le plan sur cinq semaines.",
+      description: "Posez une trappe par mètre de mur là où il y a des crottes, bouchez les trous à la laine d'acier et vérifiez chaque matin. Le plan sur cinq semaines.",
       cardText: 'Combien de trappes poser, où les mettre et quoi faire semaine après semaine.',
       heading: 'Comment se débarrasser des souris?',
       summary: "Posez une trappe par mètre le long des murs où vous voyez des crottes, avec très peu de beurre d'arachide. Vérifiez-les chaque matin et bouchez tout trou de 6 mm ou plus. Après une semaine sans prise ni nouvelle crotte, elles sont probablement parties.",
@@ -86,7 +86,7 @@ const getRidOfMice: Guide = {
         {
           heading: 'Si vous êtes locataire',
           blocks: [
-            "Écrivez au propriétaire avant de dépenser. La Ville de Montréal dit aux locataires de ne pas régler un problème de vermine eux-mêmes, et c'est au propriétaire de faire venir l'exterminateur. L'avis de notre guide pour [signaler des rats](guide/report-rats) convient aussi pour des souris.",
+            "Écrivez au propriétaire avant de dépenser, parce que c'est à lui de faire venir l'exterminateur. La Ville de Montréal demande d'ailleurs aux locataires de ne pas traiter eux-mêmes. Le modèle d'avis de notre guide pour [signaler des rats](guide/report-rats) convient aussi pour des souris.",
             "Les souris passent d'un logement à l'autre par les murs. Demandez aux voisins s'ils en voient et dites-le dans votre avis. Traiter un seul logement ne suffit pas toujours.",
           ],
         },
@@ -115,7 +115,7 @@ const getRidOfMice: Guide = {
                 "Les trappes ne sont pas possibles à cause de jeunes enfants ou d'animaux.",
               ],
             },
-            "On inspecte gratuitement et on bouche les accès. Le [prix](prices) commence à 120 $, taxes incluses. [Demandez une soumission](quote) ou appelez au 514 582-4400.",
+            "On inspecte gratuitement et on bouche les accès. Le [prix](prices) commence à 120 $, taxes incluses. [Demandez une soumission](quote) ou appelez-nous au 514 582-4400.",
           ],
         },
       ],

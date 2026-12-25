@@ -27,7 +27,7 @@ const rosemont: Area = {
         {
           heading: 'Un rat dans la ruelle ou dans la cour',
           blocks: [
-            "L'arrondissement compte plus de 150 ruelles vertes (Ville, juillet 2026), et ce sont les riverains qui entretiennent les plates-bandes. Un bac bien garni contre une clôture fait une bonne cachette. Taillez le bas des plantes pour voir le sol, et ramassez les tomates et les pommettes tombées.",
+            "L'arrondissement comptait plus de 150 ruelles vertes en juillet 2026, selon la Ville, et ce sont les riverains qui entretiennent les plates-bandes. Un bac bien garni contre une clôture fait une bonne cachette. Taillez le bas des plantes pour voir le sol, et ramassez les tomates et les pommettes tombées.",
             "De votre côté de la clôture, commencez par ceci :",
             {
               list: [
@@ -49,7 +49,7 @@ const rosemont: Area = {
         {
           heading: 'Vieux-Rosemont : vos voisins ont la même cuisine',
           blocks: [
-            "Des rues entières de duplex et de triplex y ont été construites en série au début du 20e siècle, à l'époque où les usines Angus attiraient des milliers d'ouvriers. Si le voisin a trouvé par où passaient ses [souris](pest/mice), cherchez au même endroit chez vous, souvent derrière la cuisinière ou autour de l'arrivée d'eau.",
+            "Dans le Vieux-Rosemont, des rues entières de duplex et de triplex ont été construites en série au début du 20e siècle, à l'époque où les usines Angus attiraient des milliers d'ouvriers. Si le voisin a trouvé par où passaient ses [souris](pest/mice), cherchez au même endroit chez vous, souvent derrière la cuisinière ou autour de l'arrivée d'eau.",
             "En 2016, 9 % des logements de l'arrondissement avaient besoin de réparations majeures. Si vous ouvrez un mur de cuisine, appelez-nous avant de le refermer. On voit alors par où passent les souris, et on peut fermer le tour de chaque tuyau avec du métal.",
           ],
         },

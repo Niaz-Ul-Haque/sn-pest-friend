@@ -48,7 +48,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         blocks: [
           pestTable('fr', 'Prix de départ, taxes incluses', ['Parasite', 'Appartement ou condo', 'Maison', 'Commerce']),
           `Pour les punaises de lit, une maison de ville commence à ${formatPrice('fr', PRICES.townhouse['bed-bugs'])}. Si un deuxième traitement est nécessaire, il coûte ${secondTreatment('fr')}.`,
-          "Votre parasite n'est pas dans le tableau? Appelez-nous ou envoyez une photo, et on vous donne un prix.",
+          "Si votre parasite n'est pas dans le tableau, appelez-nous ou envoyez une photo. On vous donnera un prix.",
         ],
       },
       {

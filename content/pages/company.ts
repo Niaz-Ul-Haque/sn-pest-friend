@@ -5,12 +5,12 @@ export const COMMERCIAL: Localized<PageText> = {
     title: 'Exterminateur commercial Montréal : restos, plex',
     description: 'Gestion parasitaire pour restaurants, commerces, bureaux et immeubles à logements à Montréal. À partir de 69 $ par visite, rabais pour un service régulier.',
     heading: 'Extermination pour commerces et immeubles',
-    summary: "Nous traitons les restaurants, les commerces, les bureaux et les immeubles à logements du Grand Montréal. Une visite commence à 69 $, taxes incluses, et un service mensuel réduit le prix de 30 %.",
+    summary: "On traite les restaurants, les commerces, les bureaux et les immeubles à logements du Grand Montréal. Une visite commence à 69 $, taxes incluses, et un service mensuel réduit le prix de 30 %.",
     sections: [
       {
         heading: 'Restaurants et commerces alimentaires',
         blocks: [
-          "Les coquerelles, les souris et les mouches cherchent la même chose : de la chaleur, de l'eau et des miettes. On inspecte derrière les électros, sous les éviers, autour des drains et à la porte de livraison.",
+          "Les coquerelles, les souris et les mouches cherchent de la chaleur, de l'eau et des miettes. On inspecte derrière les électros, sous les éviers, autour des drains et à la porte de livraison.",
           "On travaille en dehors de vos heures d'ouverture quand c'est possible. Dites-nous vos heures quand vous appelez.",
         ],
       },
@@ -30,7 +30,7 @@ export const COMMERCIAL: Localized<PageText> = {
       {
         heading: 'Service régulier',
         blocks: [
-          "Une visite par saison coûte 20 % de moins qu'une visite unique, et une visite par mois 30 % de moins. On suit les mêmes points à chaque passage pour repérer un problème avant qu'il grossisse.",
+          "Une visite par saison coûte 20 % de moins qu'une visite unique, et une visite par mois 30 % de moins. On vérifie les mêmes points à chaque passage pour repérer un problème avant qu'il grossisse.",
           'Voyez les [prix pour les commerces](prices) ou [demandez une soumission](quote).',
         ],
       },
@@ -38,7 +38,7 @@ export const COMMERCIAL: Localized<PageText> = {
     faqs: [
       {
         question: 'Pouvez-vous venir le soir ou la fin de semaine?',
-        answer: 'Oui. Nous sommes ouverts sept jours sur sept, et la ligne pour les urgences répond 24 heures sur 24.',
+        answer: 'Oui. On est ouverts sept jours sur sept, et la ligne pour les urgences répond 24 heures sur 24.',
       },
       {
         question: 'Doit-on fermer pendant le traitement?',
@@ -131,13 +131,13 @@ export const ABOUT: Localized<PageText> = {
       {
         heading: 'Où nous trouver',
         blocks: [
-          "Notre adresse est le 2311, rue Lise, à LaSalle. On sert toute l'île de Montréal, Laval et la Rive-Sud, jusqu'à 50 km du centre-ville. Consultez la liste des [secteurs](areas).",
+          "Notre adresse est le 2311, rue Lise, à LaSalle. On dessert toute l'île de Montréal, Laval et la Rive-Sud, jusqu'à 50 km du centre-ville. Consultez la liste des [secteurs](areas).",
         ],
       },
     ],
     faqs: [
       {
-        question: 'Servez-vous les clients en français et en anglais?',
+        question: 'Offrez-vous le service en français et en anglais?',
         answer: 'Oui, au téléphone, par écrit et sur place.',
       },
       {
@@ -201,7 +201,7 @@ interface ContactText extends PageMeta {
 
 export const CONTACT: Localized<ContactText> = {
   fr: {
-    title: 'Contact et heures | SN Pest Control, LaSalle',
+    title: "Contact et heures d'ouverture | SN Pest Control, LaSalle",
     description: 'Appelez le 514 582-4400, écrivez sur WhatsApp ou par courriel. Ouvert 7 jours, urgences 24 h sur 24. 2311, rue Lise, LaSalle (Montréal).',
     heading: 'Contactez-nous',
     summary: "Pour une urgence, appelez. Pour identifier un insecte ou demander un prix, une photo par WhatsApp est souvent plus rapide.",

@@ -19,7 +19,7 @@ const getRidOfBedBugs: Guide = {
       description: "Sécheuse au plus chaud pendant 30 minutes, lit isolé, aucun insecticide du commerce : les étapes dans l'ordre et le moment d'appeler un exterminateur.",
       heading: 'Comment se débarrasser des punaises de lit',
       cardText: "Les étapes dans l'ordre, les bons réglages et ce qui empire la situation.",
-      summary: "Avisez votre propriétaire, passez le linge à la sécheuse au cycle le plus chaud pendant au moins 30 minutes et gardez-le dans des sacs fermés. Aspirez le lit et isolez-le du mur et du plancher. Ne vaporisez rien : Santé Canada recommande fortement de confier le traitement à une entreprise licenciée.",
+      summary: "Avisez votre propriétaire, passez le linge à la sécheuse au cycle le plus chaud pendant au moins 30 minutes et gardez-le dans des sacs fermés. Aspirez le lit et isolez-le du mur et du plancher. Ne vaporisez rien : Santé Canada recommande fortement de confier le traitement à une entreprise titulaire d'un permis.",
       sections: [
         {
           heading: "Quoi faire aujourd'hui, dans l'ordre",
@@ -28,7 +28,7 @@ const getRidOfBedBugs: Guide = {
               steps: [
                 "Confirmez que c'est bien une punaise de lit. Une piqûre ne suffit pas. Notre guide sur les [piqûres](guide/bed-bug-bites) montre où chercher l'insecte et ses traces.",
                 "Écrivez à votre propriétaire, avec une photo et la date. La [Ville de Montréal](https://montreal.ca/articles/comment-se-debarrasser-des-punaises-de-lit-98709) demande au locataire de l'aviser immédiatement et de ne pas régler le problème seul.",
-                "Gardez la même chambre. Si vous allez dormir au salon, des punaises peuvent vous suivre.",
+                "Continuez de dormir dans la même chambre. Si vous allez dormir au salon, des punaises peuvent vous suivre.",
                 "Laissez les objets dans la pièce touchée. Ce qui doit en sortir part dans un sac de plastique fermé.",
                 'Passez à la sécheuse les draps, les oreillers, les rideaux et les vêtements qui traînent au sol.',
                 "Dégagez le dessous du lit. Mettez les boîtes de carton dans un sac fermé avant de les jeter, car les punaises s'y cachent.",
@@ -110,14 +110,14 @@ const getRidOfBedBugs: Guide = {
         },
         {
           question: 'Faut-il jeter son matelas?',
-          answer: "Rarement. Un matelas en bon état se traite à la vapeur, puis on le met dans une housse. Santé Canada suggère de jeter le lit si les punaises sont dans le sommier ou dans des trous du tissu. Demandez l'avis de l'exterminateur avant. S'il faut le jeter, emballez-le, déchirez-le et écrivez « punaises » dessus.",
+          answer: "Rarement. Un matelas en bon état se traite à la vapeur, puis on le met dans une housse. Santé Canada suggère de jeter le lit si les punaises sont dans le sommier ou dans des trous du tissu. Demandez l'avis de l'exterminateur avant. S'il faut le jeter, emballez-le avant de le sortir. Une fois dehors, déchirez le tissu et écrivez « punaises » dessus.",
         },
         {
           question: 'Est-ce que les punaises de lit partent toutes seules?',
           answer: "Non. Tant que quelqu'un dort là, elles se nourrissent et pondent. Dans une pièce à plus de 21 °C, leur nombre peut doubler tous les 16 jours, selon [Virginia Tech](https://www.pubs.ext.vt.edu/ENTO/ENTO-8/ENTO-8.html).",
         },
         {
-          question: 'La terre de diatomée fonctionne-t-elle contre les punaises de lit?',
+          question: 'La terre de diatomées fonctionne-t-elle contre les punaises de lit?',
           answer: "Rarement, selon l'[Université du Kentucky](https://entomology.mgcafe.uky.edu/ef636), qui la juge salissante et peu utile contre une infestation. Celle qu'on vend pour les piscines ou l'alimentation est mauvaise à respirer. Peu importe le produit, cherchez le numéro d'homologation de Santé Canada sur l'étiquette.",
         },
         {

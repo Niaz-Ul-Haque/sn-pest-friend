@@ -36,11 +36,11 @@ const identifyCockroaches: Guide = {
                 ],
               },
             },
-            "Sans règle, servez-vous de votre monnaie. Une germanique adulte est plus courte qu'un dix cents (18 mm). Une américaine dépasse largement un deux dollars (28 mm).",
+            "Sans règle, servez-vous de votre monnaie. Une germanique adulte est plus courte qu'une pièce de 10 cents (18 mm). Une américaine dépasse largement une pièce de 2 $ (28 mm).",
           ],
         },
         {
-          heading: 'Cinq minutes pour identifier la vôtre',
+          heading: 'Comment identifier la vôtre',
           blocks: [
             {
               steps: [

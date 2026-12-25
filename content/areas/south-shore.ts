@@ -27,14 +27,14 @@ const southShore: Area = {
         {
           heading: 'Longueuil : écrivez dès le premier jour',
           blocks: [
-            "Au recensement de 2016, 48 % des logements de Longueuil étaient dans un immeuble de moins de cinq étages. À LeMoyne et à Greenfield Park, un résident sur deux vit dans un bâtiment d'avant 1971, contre un sur cinq à Saint-Hubert (2021). Dans le premier cas, on cherche les [souris](pest/mice) autour des tuyaux et dans les murs partagés. Dans une maison de Saint-Hubert, on commence dehors, par le bas du revêtement.",
-            "Un locataire parle d'abord au propriétaire. S'il ne se passe rien, envoyez une mise en demeure avec preuve de réception. Donnez-lui 10 jours. Sans réponse, composez le 311 (450 463-7311 de l'extérieur) pour demander un inspecteur. Le dépliant local prévient qu'il peut s'écouler plusieurs semaines entre chaque étape, alors n'attendez pas pour écrire. Le Comité logement Rive-Sud, au 450 699-3060, peut vous aider.",
+            "Au recensement de 2016, 48 % des logements de Longueuil étaient dans un immeuble de moins de cinq étages. À LeMoyne et à Greenfield Park, un résident sur deux vit dans un bâtiment d'avant 1971, contre un sur cinq à Saint-Hubert (2021). Dans ces vieux bâtiments, on cherche les [souris](pest/mice) autour des tuyaux et dans les murs partagés. Dans une maison de Saint-Hubert, on commence dehors, par le bas du revêtement.",
+            "Un locataire parle d'abord au propriétaire. S'il ne se passe rien, envoyez-lui une mise en demeure avec preuve de réception et donnez-lui 10 jours. S'il ne répond toujours pas, composez le 311 (450 463-7311 de l'extérieur) pour demander un inspecteur. Le dépliant local prévient qu'il peut s'écouler plusieurs semaines entre chaque étape, alors n'attendez pas pour écrire. Le Comité logement Rive-Sud, au 450 699-3060, peut vous aider.",
           ],
         },
         {
           heading: "Brossard : la Grande Allée en chantier jusqu'en 2028",
           blocks: [
-            "La Grande Allée est refaite avec ses conduites souterraines entre les rues Bellevue et Jonergin, jusqu'en novembre 2028. Quand on creuse près d'un égout, des rats peuvent changer de place. Des deux côtés de la rue, à Brossard comme à Longueuil, gardez les bacs fermés et ne laissez pas de moulée d'oiseaux au sol. Le guide pour [éloigner les rats](guide/keep-rats-away) couvre la cour et le sous-sol.",
+            "La Grande Allée est refaite avec ses conduites souterraines entre les rues Bellevue et Jonergin, jusqu'en novembre 2028. Quand on creuse près d'un égout, des rats peuvent se déplacer. Des deux côtés de la rue, à Brossard comme à Longueuil, gardez les bacs fermés et ne laissez pas de graines d'oiseaux au sol. Le guide pour [éloigner les rats](guide/keep-rats-away) couvre la cour et le sous-sol.",
             "Une maison neuve a aussi ses parasites. À Brossard, environ 42 % des logements datent de 2000 ou après, selon le [portrait de 2021](https://observatoire.cmm.qc.ca/pdf/portraits/Portrait_58007.pdf) de la Communauté métropolitaine de Montréal. Autour de ces maisons, les [fourmis](pest/ants) de pavé s'installent sous l'entrée et font de petits volcans de sable entre les pierres. Elles ne mangent pas la structure. On traite si elles entrent dans la cuisine.",
           ],
         },
@@ -56,14 +56,14 @@ const southShore: Area = {
           heading: 'Un permis pour traiter dans la cour',
           blocks: [
             "À Longueuil et à Brossard, un pesticide autre qu'à faible impact exige un permis dès qu'on travaille dehors. Il est valide 10 jours, il est gratuit à Brossard, et il faut d'abord démontrer qu'il s'agit d'une infestation et que les autres méthodes ont échoué. À Saint-Lambert, posez la question au 450 672-4444.",
-            "Un [nid de guêpes](pest/wasps) loin des portes peut donc rester en place jusqu'à ce que la colonie meure, à la fin de l'automne. À côté de l'entrée ou d'une cour d'école, appelez-nous tôt pour prévoir le temps du permis.",
+            "Un [nid de guêpes](pest/wasps) loin des portes peut donc rester en place jusqu'à ce que la colonie meure, à la fin de l'automne. S'il est à côté de l'entrée ou d'une cour d'école, appelez-nous tôt, parce que la demande de permis prend du temps.",
           ],
         },
       ],
       faqs: [
         {
           question: 'Qui paie pour des punaises de lit dans un appartement de Longueuil?',
-          answer: "Le propriétaire, selon le dépliant de la région de Longueuil sur les logements insalubres (2021). C'est lui qui fait venir un exterminateur certifié. Des exceptions existent si le locataire a causé le problème, et on les explique dans [qui paie l'exterminateur](guide/who-pays-exterminator).",
+          answer: "Le propriétaire, selon le dépliant de Santé Montérégie sur les logements insalubres. C'est lui qui fait venir un exterminateur certifié. Des exceptions existent si le locataire a causé le problème, et on les explique dans [qui paie l'exterminateur](guide/who-pays-exterminator).",
         },
         {
           question: 'Y a-t-il des tiques au parc Michel-Chartrand?',
@@ -126,7 +126,7 @@ const southShore: Area = {
       faqs: [
         {
           question: 'Who pays for bed bugs in a Longueuil apartment?',
-          answer: 'The landlord, according to the Longueuil-area leaflet on unfit housing (2021), and the exterminator must be certified. There are exceptions if the tenant caused the problem. We explain them in [who pays the exterminator](guide/who-pays-exterminator).',
+          answer: 'The landlord, according to the Santé Montérégie leaflet on unfit housing, and the exterminator must be certified. There are exceptions if the tenant caused the problem. We explain them in [who pays the exterminator](guide/who-pays-exterminator).',
         },
         {
           question: 'Are there ticks in Parc Michel-Chartrand?',

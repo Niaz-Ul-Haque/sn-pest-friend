@@ -9,9 +9,9 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
   pests: {
     fr: {
       title: 'Parasites à Montréal : identifiez le vôtre en photo',
-      description: 'Vingt-cinq insectes et rongeurs trouvés dans les maisons de Montréal, avec photo, prix de départ et conseils. Trouvez le vôtre en quelques secondes.',
+      description: 'Vingt-cinq parasites en photo, avec des conseils pour chacun et un prix de départ pour les plus courants. Trouvez le vôtre en quelques secondes.',
       heading: 'Quel parasite avez-vous vu?',
-      summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui et combien coûte un traitement. Si vous hésitez, envoyez-nous votre photo par WhatsApp.",
+      summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui. Pour les parasites les plus courants, vous y trouverez aussi le prix de départ. Si vous hésitez, envoyez-nous votre photo par WhatsApp.",
     },
     en: {
       title: 'Montreal Pests: Identify Yours by Photo',
@@ -23,7 +23,7 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
   areas: {
     fr: {
       title: 'Exterminateur près de chez vous, Grand Montréal',
-      description: "Nous partons de LaSalle et nous nous déplaçons dans toute l'île de Montréal, à Laval et sur la Rive-Sud. Trouvez votre arrondissement.",
+      description: "On part de LaSalle et on se déplace dans toute l'île de Montréal, à Laval et sur la Rive-Sud. Trouvez votre arrondissement ou votre ville.",
       heading: 'Où nous travaillons',
       summary: "Notre adresse est au 2311, rue Lise, à LaSalle. On se déplace jusqu'à 50 km du centre-ville. Les pages ci-dessous parlent des bâtiments et des parasites propres à chaque secteur.",
     },

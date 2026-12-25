@@ -57,7 +57,7 @@ const plateau: Area = {
                 'le grillage du drain de plancher',
               ],
             },
-            "D'autres points à vérifier sont dans [comment éloigner les rats](guide/keep-rats-away).",
+            "Le guide [comment éloigner les rats](guide/keep-rats-away) donne d'autres points à vérifier.",
           ],
         },
       ],
@@ -68,7 +68,7 @@ const plateau: Area = {
         },
         {
           question: 'Il y a un nid de guêpes près de ma terrasse. Qui appeler?',
-          answer: "Pour un nid dans un arbre de rue, un parc ou une ruelle, appelez le 311. S'il est sur votre bâtiment ou dans votre cour, c'est à vous de faire venir une entreprise. Éloignez les tables et gardez les poubelles fermées d'ici là. Le guide [nid de guêpes](guide/wasp-nest) dit quand on peut simplement attendre le gel.",
+          answer: "Pour un nid dans un arbre de rue, un parc ou une ruelle, appelez le 311. S'il est sur votre bâtiment ou dans votre cour, c'est à vous de faire venir une entreprise, ou à votre propriétaire si vous louez. Éloignez les tables et gardez les poubelles fermées d'ici là. Le guide [nid de guêpes](guide/wasp-nest) dit quand on peut simplement attendre le gel.",
         },
         {
           question: 'Puis-je ramasser un meuble sur le trottoir le 1er juillet?',
@@ -132,7 +132,7 @@ const plateau: Area = {
         },
         {
           question: 'There is a wasp nest near my terrace. Who do I call?',
-          answer: 'For a nest in a street tree, park or lane, call 311. If it is on your building or in your yard, hiring a company is up to you. Until then, move the tables away and keep garbage closed. The [wasp nest](guide/wasp-nest) guide says when you can simply wait for the frost.',
+          answer: 'For a nest in a street tree, park or lane, call 311. If it is on your building or in your yard, hiring a company is up to you, or to your landlord if you rent. Until then, move the tables away and keep garbage closed. The [wasp nest](guide/wasp-nest) guide says when you can simply wait for the frost.',
         },
         {
           question: 'Can I pick up furniture from the sidewalk on July 1?',

@@ -19,7 +19,7 @@ const keepRatsAway: Guide = {
       description: "Quels trous boucher et avec quoi, quoi vérifier du côté de l'égout, quoi enlever dans la cour. La liste complète pour une maison ou un plex de Montréal.",
       cardText: "Quels trous boucher, quoi vérifier du côté de l'égout et quoi enlever dans la cour.",
       heading: 'Comment éloigner les rats de chez vous?',
-      summary: "Bouchez au métal ou au ciment toute ouverture de plus de 6 mm, puis faites vérifier le drain et le clapet du sous-sol. Dans la cour, enlevez ce qui les nourrit et ce qui les cache. Les odeurs et les ultrasons ne les retiennent pas longtemps.",
+      summary: "Bouchez au métal ou au ciment toute ouverture de plus de 6 mm, puis faites vérifier le drain et le clapet du sous-sol. Dans la cour, enlevez ce qui les nourrit et ce qui les cache. Les odeurs et les ultrasons ne les éloignent pas longtemps.",
       sections: [
         {
           heading: 'Faites le tour de la maison avec un crayon',
@@ -65,7 +65,7 @@ const keepRatsAway: Guide = {
               list: [
                 "Faites fermer par un plombier tout raccord qui ne sert plus, par exemple celui d'une ancienne toilette.",
                 'Faites réparer un tuyau fissuré ou un drain brisé.',
-                "Vérifiez le clapet antiretour deux fois par année. La Ville prévient que [des rats peuvent les gruger](https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249).",
+                "Vérifiez le clapet antiretour deux fois par année. La Ville prévient que [des rats peuvent le gruger](https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249).",
                 'Ne jetez pas de restes de repas dans la toilette ni dans le broyeur.',
               ],
             },

@@ -122,7 +122,7 @@ const chooseExterminator: Guide = {
                 ],
               },
             },
-            "Pour comparer avec nous : nos [prix de départ](prices) sont affichés avec les taxes, l'inspection est gratuite et la garantie dure en général de 30 à 90 jours selon le parasite. Ce qu'elle couvre est écrit dans nos [conditions](terms).",
+            "Chez nous, les [prix de départ](prices) sont affichés avec les taxes, l'inspection est gratuite et la garantie dure en général de 30 à 90 jours selon le parasite. Ce qu'elle couvre est écrit dans nos [conditions](terms).",
           ],
         },
       ],

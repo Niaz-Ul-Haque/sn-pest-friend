@@ -16,11 +16,11 @@ const lachine: Area = {
       title: 'Exterminateur à Lachine : punaises, rats, souris, fourmis',
       description: "À Lachine, le Bureau Accès Montréal a des sacs pour les matelas infestés. Punaises, rats, souris, fourmis : quoi faire et qui appeler. 514 582-4400.",
       heading: 'Exterminateur à Lachine et à Saint-Pierre',
-      summary: "N'apportez pas encore le matelas au chemin. L'inspection est gratuite et on vous dira s'il peut être traité. On vient de LaSalle, à environ 7 km du marché de Lachine, pour les punaises de lit comme pour les rats, les souris et les fourmis.",
+      summary: "On vient de LaSalle, à environ 7 km du marché de Lachine, pour les punaises de lit, les rats, les souris et les fourmis. L'inspection est gratuite. Avant de mettre un matelas au chemin, attendez qu'on vous dise s'il peut être traité.",
       facts: [
         { label: 'Distance', value: 'Environ 7 km de LaSalle au marché de Lachine' },
         { label: 'Sacs pour matelas infestés', value: 'Bureau Accès Montréal de Lachine' },
-        { label: 'Bâtiments typiques', value: 'Petits immeubles, duplex, maisons détachées' },
+        { label: 'Bâtiments typiques', value: 'Petits immeubles, duplex, maisons individuelles' },
         { label: 'Avis au propriétaire', value: 'Courrier recommandé, 10 jours ouvrables' },
       ],
       sections: [
@@ -30,7 +30,7 @@ const lachine: Area = {
             {
               steps: [
                 "Attendez l'inspection. Un matelas en bon état se traite, puis se ferme dans une housse.",
-                "S'il est fini, demandez un sac au Bureau Accès Montréal de Lachine. Il en garde pour les matelas et les sommiers infestés. Appelez le 311 avant de vous déplacer.",
+                "S'il est irrécupérable, demandez un sac au Bureau Accès Montréal de Lachine. Il en garde pour les matelas et les sommiers infestés. Appelez le 311 avant de vous déplacer.",
                 "Mettez-le dans le sac dans la chambre et fermez l'ouverture avec du ruban. Écrivez « punaises » dessus.",
                 'Sortez-le avec les ordures. À Lachine, les divans et les fauteuils rembourrés partent aussi dans cette collecte.',
               ],
@@ -63,7 +63,7 @@ const lachine: Area = {
         {
           heading: 'Entrepôts et ateliers du parc industriel',
           blocks: [
-            "Laissez un passage libre entre les palettes et le mur. Sans lui, on ne peut ni voir les crottes ni poser une station au bon endroit. Vérifiez ensuite les joints des quais de chargement, le soir, avec la lumière allumée à l'intérieur : de dehors, vous verrez chaque fente. La page [commerciale](commercial) explique les visites régulières.",
+            "Laissez un passage libre entre les palettes et le mur. Sans lui, on ne peut ni voir les crottes ni poser une station au bon endroit. Vérifiez ensuite les joints des quais de chargement, le soir, avec la lumière allumée à l'intérieur : de dehors, vous verrez chaque fente. La page [pour les commerces](commercial) explique les visites régulières.",
           ],
         },
       ],
@@ -74,7 +74,7 @@ const lachine: Area = {
         },
         {
           question: 'Un courriel à mon propriétaire suffit-il, à Lachine?',
-          answer: "Pour l'informer vite, oui. Pour que la Ville s'en mêle, sa [page sur les inspections](https://montreal.ca/demander-une-inspection-dans-un-logement) demande une lettre recommandée. Votre lettre doit lui laisser 10 jours ouvrables. Conservez le reçu de la poste, parce qu'on vous le demandera. Lisez aussi [qui doit payer l'exterminateur](guide/who-pays-exterminator).",
+          answer: "Pour l'informer vite, oui. Mais avant de s'en mêler, la Ville demande une lettre recommandée, selon sa [page sur les inspections](https://montreal.ca/demander-une-inspection-dans-un-logement). Votre lettre doit laisser 10 jours ouvrables au propriétaire. Conservez le reçu de la poste, parce qu'on vous le demandera. Lisez aussi [qui doit payer l'exterminateur](guide/who-pays-exterminator).",
         },
         {
           question: 'Venez-vous à Saint-Pierre?',

@@ -17,7 +17,7 @@ const waspNest: Guide = {
     fr: {
       title: "Nid de guêpes : que faire et quand l'enlever",
       description: "Laisser le nid, l'enlever soi-même ou appeler? Un tableau pour décider, les étapes pour un petit nid et quoi faire s'il est dans un mur ou dans le sol.",
-      cardText: "Quand laisser le nid, quand l'enlever et pourquoi ne jamais boucher le trou.",
+      cardText: "Quand laisser le nid, quand l'enlever et pourquoi laisser le trou ouvert.",
       heading: "J'ai trouvé un nid de guêpes, que faire?",
       summary: "Si personne ne passe près du nid, laissez-le. Il sera vide en novembre ou en décembre et s'enlèvera alors sans grand risque. Appelez s'il est dans un mur, dans le sol ou près d'une porte, ou si quelqu'un chez vous est allergique. Ne bouchez pas le trou d'entrée.",
       sections: [
@@ -49,7 +49,7 @@ const waspNest: Guide = {
                 "Verser de l'essence dans un nid. Elle s'enflamme, ses vapeurs sont dangereuses et le risque de piqûre augmente.",
                 "Tondre le gazon ou creuser près d'un nid au sol.",
                 "Arroser d'insecticide l'extérieur d'un gros nid fermé. Le produit reste en surface et les guêpes sortent.",
-                "Écraser une guêpe près du nid. Elle libère une alarme chimique qui en appelle d'autres.",
+                "Écraser une guêpe près du nid. Elle dégage une odeur d'alarme qui en attire d'autres.",
                 "Braquer une lumière blanche sur le nid le soir.",
               ],
             },
@@ -68,7 +68,7 @@ const waspNest: Guide = {
                 "Enveloppez tout le nid dans un sac de plastique solide, puis détachez la tige.",
                 'Fermez le sac aussitôt et glissez-le dans un deuxième.',
                 'Mettez le tout au congélateur au moins 48 heures avant de le jeter.',
-                "Retournez voir le lendemain, de loin. S'il reste un va-et-vient, arrêtez là et appelez.",
+                "Retournez voir le lendemain, de loin. S'il y a encore du va-et-vient, arrêtez là et appelez.",
               ],
             },
             "Pour un très petit nid, CAA-Québec propose de vaporiser 1 part de savon à vaisselle dans 3 parts d'eau. Si les guêpes se mettent à piquer pendant que vous travaillez, éloignez-vous le plus vite possible.",
@@ -108,7 +108,7 @@ const waspNest: Guide = {
       faqs: [
         {
           question: 'Quel est le meilleur moment pour enlever un nid?',
-          answer: "Le printemps ou le début de l'été, quand le nid est petit, ou l'hiver, quand il est vide. La fin de l'été est la pire période : les guêpes sont alors les plus actives. Dans la journée, choisissez le début de la soirée.",
+          answer: "Le printemps ou le début de l'été, quand le nid est petit, ou l'hiver, quand il est vide. La fin de l'été est la pire période : les guêpes sont alors les plus actives. Peu importe la saison, faites-le en début de soirée.",
         },
         {
           question: 'Est-ce que les guêpes reviennent dans le même nid?',

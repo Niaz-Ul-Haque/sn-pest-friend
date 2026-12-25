@@ -62,7 +62,7 @@ const getRidOfRats: Guide = {
         {
           heading: 'Vérifiez tous les matins',
           blocks: [
-            "Mettez des gants. Mouillez le rat et la trappe avec un désinfectant et attendez 10 minutes. Le rat va dans deux sacs de plastique fermés, puis dans une poubelle à couvercle. Rincez la trappe, elle peut resservir.",
+            "Mettez des gants. Mouillez le rat et la trappe avec un désinfectant et attendez 10 minutes. Mettez le rat dans deux sacs de plastique fermés, puis dans une poubelle à couvercle. Rincez la trappe, elle peut resservir.",
             {
               table: {
                 caption: 'Ce que vos trappes vous disent',

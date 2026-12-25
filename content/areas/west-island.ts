@@ -19,13 +19,13 @@ const westIsland: Area = {
       summary: "Si le problème est dans la maison, appelez-nous. S'il est dans la cour, vérifiez d'abord la règle de votre ville, parce que plusieurs exigent un permis pour la plupart des traitements extérieurs. Depuis LaSalle, la route fait 14 km jusqu'à Dorval et de 22 à 25 km pour les autres villes.",
       facts: [
         { label: 'Distance', value: '14 km (Dorval) à 25 km (Pierrefonds)' },
-        { label: 'Maisons', value: 'Détachées à 87 % à Kirkland, à 51 % à Pierrefonds (2016)' },
+        { label: 'Maisons', value: 'Individuelles à 87 % à Kirkland, à 51 % à Pierrefonds (2016)' },
         { label: 'Qui appeler', value: '311 à Pierrefonds-Roxboro, votre ville ailleurs' },
         { label: 'À surveiller', value: 'Fourmis charpentières et guêpes en été' },
       ],
       sections: [
         {
-          heading: 'Une ville, un numéro, une règle pour la cour',
+          heading: 'Traiter dans la cour : la règle de chaque ville',
           blocks: [
             "Pierrefonds-Roxboro est un arrondissement de Montréal. Les cinq autres municipalités du tableau ont chacune leur hôtel de ville et leur règlement, et un permis obtenu à Pointe-Claire ne vaut rien à Beaconsfield.",
             {
@@ -56,13 +56,13 @@ const westIsland: Area = {
           heading: 'La porte de garage des maisons de 1950 à 1990',
           blocks: [
             "À Beaconsfield, 57 % des logements datent de 1950 à 1969. À Kirkland, 69 % ont été construits dans les années 1970 et 1980, selon la Communauté métropolitaine de Montréal (2021). Si votre garage communique avec la maison, commencez par là : le caoutchouc du bas de la porte durcit, puis il fend dans les coins.",
-            "Fermez la porte en plein jour, éteignez la lumière et regardez au ras du sol. Là où le jour passe sur plus de 6 mm, une souris passe aussi. Changez le joint, bourrez les autres trous de laine d'acier et finissez au calfeutrant. La mousse isolante seule se fait gruger. Notre guide pour [se débarrasser des souris](guide/get-rid-of-mice) donne l'ordre des étapes.",
+            "Fermez la porte en plein jour, éteignez la lumière et regardez au ras du sol. Là où le jour passe sur plus de 6 mm, une souris passe aussi. Changez le joint, bourrez les autres trous de laine d'acier et finissez avec du calfeutrant. La mousse isolante seule se fait gruger. Notre guide pour [se débarrasser des souris](guide/get-rid-of-mice) donne l'ordre des étapes.",
           ],
         },
         {
           heading: 'Un rat au sous-sol : cherchez du côté du tuyau',
           blocks: [
-            "Un [rat](pest/rats) qui apparaît dans un sous-sol fini peut venir d'un raccord brisé sous la dalle. À Dollard-des-Ormeaux, pour un égout bloqué, la Ville demande de faire passer une caméra par un plombier. Si le bris est du côté privé, la réparation est à vos frais. S'il est du côté public, envoyez-lui la vidéo et le rapport du plombier. Pendant ce temps, on pose les pièges et on ferme les ouvertures autour des tuyaux.",
+            "Un [rat](pest/rats) qui apparaît dans un sous-sol fini peut venir d'un raccord brisé sous la dalle. À Dollard-des-Ormeaux, pour un égout bloqué, la Ville demande de faire passer une caméra par un plombier. Si le bris est du côté privé, la réparation est à vos frais. S'il est du côté public, envoyez la vidéo et le rapport du plombier à la Ville. Pendant ce temps, on pose les pièges et on ferme les ouvertures autour des tuyaux.",
           ],
         },
       ],
