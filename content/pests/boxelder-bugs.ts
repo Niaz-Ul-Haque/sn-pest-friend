@@ -56,7 +56,7 @@ const boxelderBugs: Pest = {
             ],
           },
         },
-        "La punaise marbrée entre dans les maisons à la même période. La Ville de Montréal conseille de sceller les fissures, de réparer les moustiquaires et de passer l'aspirateur, comme pour la punaise de l'érable. Si vous voyez plutôt de grosses mouches lentes près des fenêtres, lisez notre page sur les [mouches](pest/house-flies).",
+        "La [punaise marbrée](pest/stink-bugs) entre dans les maisons à la même période. La Ville de Montréal conseille de sceller les fissures, de réparer les moustiquaires et de passer l'aspirateur, comme pour la punaise de l'érable. Si vous voyez plutôt de grosses mouches lentes près des fenêtres, lisez notre page sur les [mouches de grenier](pest/cluster-flies).",
       ],
       lifecycle: [
         { title: 'Printemps', text: "Les adultes sortent des murs et des greniers et retournent aux arbres. Les œufs, pondus sur l'écorce et les feuilles, éclosent en 11 à 14 jours." },
@@ -164,7 +164,7 @@ const boxelderBugs: Pest = {
             ],
           },
         },
-        'Stink bugs come indoors at the same time of year. The City of Montreal recommends sealing cracks, repairing screens and using a vacuum, as you would for boxelder bugs. If you are seeing big, slow flies near the windows instead, read our page on [flies](pest/house-flies).',
+        '[Stink bugs](pest/stink-bugs) come indoors at the same time of year. The City of Montreal recommends sealing cracks, repairing screens and using a vacuum, as you would for boxelder bugs. If you are seeing big, slow flies near the windows instead, read our page on [cluster flies](pest/cluster-flies).',
       ],
       lifecycle: [
         { title: 'Spring', text: 'Adults leave walls and attics and go back to the trees. Their eggs, laid on bark and leaves, hatch in 11 to 14 days.' },

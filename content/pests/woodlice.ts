@@ -62,7 +62,7 @@ const woodlice: Pest = {
             rows: [
               ['Cloporte commun', 'Non', 'Deux petites pointes visibles', 'Gris clair à ardoise, plutôt plat'],
               ['Cloporte vulgaire', 'Oui, en boule serrée', 'Lisse, sans pointes', 'Gris foncé à noir, bombé'],
-              ['Mille-pattes du jardin', "S'enroule en spirale", 'Rond', 'Corps long, deux paires de pattes par segment'],
+              ['[Mille-pattes du jardin](pest/millipedes)', "S'enroule en spirale", 'Rond', 'Corps long, deux paires de pattes par segment'],
               ['[Scutigère](pest/centipedes)', 'Non', 'Deux pattes arrière très longues', 'Corps plat, 15 paires de longues pattes'],
             ],
           },
@@ -130,7 +130,7 @@ const woodlice: Pest = {
         },
         {
           question: 'Est-ce que les cloportes mangent le bois de la maison?',
-          answer: "Ils mangent du bois déjà pourri et laissent le bois sain. Le dégât vient de l'eau. Si vous trouvez de la sciure ou des trous dans une poutre, pensez plutôt aux [fourmis charpentières](pest/carpenter-ants) et appelez-nous.",
+          answer: "Ils mangent du bois déjà pourri et laissent le bois sain. Le dégât vient de l'eau. Si vous trouvez de la sciure ou des trous dans une poutre, regardez [quel insecte fait ces trous](guide/holes-in-wood). C'est souvent la [fourmi charpentière](pest/carpenter-ants).",
         },
         {
           question: 'Comment se débarrasser des cloportes naturellement?',
@@ -193,7 +193,7 @@ const woodlice: Pest = {
             rows: [
               ['Sowbug', 'No', 'Two small points you can see', 'Light grey to slate, fairly flat'],
               ['Pillbug', 'Yes, a tight ball', 'Smooth, no points', 'Dark grey to black, domed'],
-              ['Millipede', 'Coils into a spiral', 'Round', 'Long body, two pairs of legs per segment'],
+              ['[Millipede](pest/millipedes)', 'Coils into a spiral', 'Round', 'Long body, two pairs of legs per segment'],
               ['[House centipede](pest/centipedes)', 'No', 'Two very long back legs', 'Flat body, 15 pairs of long legs'],
             ],
           },
@@ -261,7 +261,7 @@ const woodlice: Pest = {
         },
         {
           question: 'Do woodlice eat the wood in my house?',
-          answer: 'They eat wood that is already rotten and leave sound wood alone. The water did the damage. If you find sawdust or holes in a beam, it may be [carpenter ants](pest/carpenter-ants), so call us.',
+          answer: 'They eat wood that is already rotten and leave sound wood alone. The water did the damage. If you find sawdust or holes in a beam, check [which insect makes that kind of hole](guide/holes-in-wood). It is often [carpenter ants](pest/carpenter-ants).',
         },
         {
           question: 'How do I get rid of woodlice naturally?',

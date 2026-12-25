@@ -34,10 +34,11 @@ const smallBugs: Guide = {
                   ['Cuisine, en file', '1 à 4 mm, jaune, brun ou noir', 'Non', '[Petite fourmi](guide/tiny-ants)'],
                   ['Autour des fruits', '3 mm, brun pâle, yeux rouges', 'Vole', '[Mouche à fruits](pest/fruit-flies)'],
                   ['Salle de bain, sur le mur', '3 à 5 mm, gris, duveteux', 'Vole mal', '[Mouche de drain](pest/drain-flies)'],
-                  ['Lavabo, bain ou sous-sol humide', '1 à 2 mm, gris à noir, parfois blanchâtre', 'Saute', 'Collembole'],
+                  ['Lavabo, bain ou sous-sol humide', '1 à 2 mm, gris à noir, parfois blanchâtre', 'Saute', '[Collembole](pest/springtails)'],
                   ['Sous-sol, livres, fenêtre humide', '1 à 2 mm, beige', 'Non', '[Psoque](pest/booklice)'],
                   ['Bord de fenêtre', '2,5 mm, rond et tacheté, ou ovale et noir, un peu plus gros', 'Vole', '[Anthrène](pest/carpet-beetles)'],
-                  ['Plantes', '3 mm, noir ou brun foncé, frêle', 'Vole', 'Mouche du terreau'],
+                  ['Fenêtre au soleil, au printemps', 'Environ 0,75 mm, rouge', 'Non', '[Acarien du trèfle](pest/clover-mites)'],
+                  ['Plantes', '3 mm, noir ou brun foncé, frêle', 'Vole', '[Mouche de terreau](pest/fungus-gnats)'],
                   ['Lit', '1 à 7 mm, plat, pâle à brun', 'Non', '[Punaise de lit ou sosie](guide/bed-bug-look-alikes)'],
                   ['Tapis, coussin du chien', '1 à 4 mm, brun foncé', "Saute jusqu'à 20 cm", '[Puce](pest/fleas)'],
                 ],
@@ -57,7 +58,7 @@ const smallBugs: Guide = {
         {
           heading: 'Les petites mouches noires dans les plantes',
           blocks: [
-            "Ce sont des mouches du terreau, aussi appelées sciarides. Les larves vivent dans la terre humide du pot. L'[Université du Wisconsin](https://hort.extension.wisc.edu/articles/fungus-gnats-on-houseplants) compte de trois à quatre semaines entre l'œuf et l'adulte, alors ne lâchez pas après quelques jours.",
+            "Ce sont des [mouches de terreau](pest/fungus-gnats), aussi appelées sciarides. Les larves vivent dans la terre humide du pot. L'[Université du Wisconsin](https://hort.extension.wisc.edu/articles/fungus-gnats-on-houseplants) compte de trois à quatre semaines entre l'œuf et l'adulte, alors ne lâchez pas après quelques jours.",
             {
               steps: [
                 'Posez une tranche de patate crue sur la terre de chaque pot pendant trois ou quatre jours. Les larves se rassemblent dessous et vous montrent quelle plante est touchée.',
@@ -110,16 +111,16 @@ const smallBugs: Guide = {
           answer: "Si les points ne bougent pas et tachent comme de l'encre, ce sont peut-être des excréments de punaises de lit. Vérifiez les coutures du matelas avec une lampe de poche avant de laver les draps.",
         },
         {
-          question: 'Un piège au vinaigre attrape-t-il les mouches du terreau?',
+          question: 'Un piège au vinaigre attrape-t-il les mouches de terreau?',
           answer: "Non. Le vinaigre attire les mouches à fruits. C'est d'ailleurs un bon test : si le piège reste vide et que les mouches continuent de tourner autour des plantes, regardez le terreau.",
         },
         {
           question: "Dois-je vaporiser en attendant de savoir ce que c'est?",
-          answer: "Attendez un peu. Un insecticide ne règle ni une fuite ni un sac de farine infesté, et il peut éparpiller des fourmis pharaons. Gardez un spécimen, nettoyez et posez un piège collant.",
+          answer: "Attendez un peu. Un insecticide ne règle ni une fuite ni un sac de farine infesté, et il peut éparpiller des fourmis pharaon. Gardez un spécimen, nettoyez et posez un piège collant.",
         },
         {
           question: 'Combien de bibittes avant de s\'inquiéter?',
-          answer: "Pour une coquerelle, une punaise de lit ou une puce, une seule suffit pour agir. Pour un collembole, un psoque ou une mouche du terreau, vous avez le temps de trouver l'humidité.",
+          answer: "Pour une coquerelle, une punaise de lit ou une puce, une seule suffit pour agir. Pour un collembole, un psoque ou une mouche de terreau, vous avez le temps de trouver l'humidité.",
         },
       ],
     },
@@ -143,10 +144,11 @@ const smallBugs: Guide = {
                   ['Kitchen, in a line', '1 to 4 mm, yellow, brown or black', 'No', '[Tiny ant](guide/tiny-ants)'],
                   ['Around fruit', '3 mm, light brown, red eyes', 'Flies', '[Fruit fly](pest/fruit-flies)'],
                   ['Bathroom wall', '3 to 5 mm, grey, fuzzy', 'Flies badly', '[Drain fly](pest/drain-flies)'],
-                  ['Sink, tub or damp basement', '1 to 2 mm, grey to black, sometimes whitish', 'Jumps', 'Springtail'],
+                  ['Sink, tub or damp basement', '1 to 2 mm, grey to black, sometimes whitish', 'Jumps', '[Springtail](pest/springtails)'],
                   ['Basement, books, damp window', '1 to 2 mm, tan', 'No', '[Booklouse](pest/booklice)'],
                   ['Windowsill', '2.5 mm, round and speckled, or a bit bigger, oval and black', 'Flies', '[Carpet beetle](pest/carpet-beetles)'],
-                  ['Houseplants', '3 mm, black or dark brown, delicate', 'Flies', 'Fungus gnat'],
+                  ['Sunny window in spring', 'About 0.75 mm, red', 'No', '[Clover mite](pest/clover-mites)'],
+                  ['Houseplants', '3 mm, black or dark brown, delicate', 'Flies', '[Fungus gnat](pest/fungus-gnats)'],
                   ['Bed', '1 to 7 mm, flat, pale to brown', 'No', '[Bed bug or look-alike](guide/bed-bug-look-alikes)'],
                   ["Carpet, the dog's bed", '1 to 4 mm, dark brown', 'Jumps up to 20 cm', '[Flea](pest/fleas)'],
                 ],
@@ -158,7 +160,7 @@ const smallBugs: Guide = {
         {
           heading: 'Springtails, the ones that jump in the bathroom',
           blocks: [
-            'A springtail is 1 to 2 mm long and can leap several inches with a small fork folded under its belly. People take it for a flea. The [University of California](https://ipm.ucanr.edu/home-and-landscape/springtails/) says springtails do not bite or spread disease.',
+            'A springtail is 1 to 2 mm long and can leap several centimetres with a small fork folded under its belly. People take it for a flea. The [University of California](https://ipm.ucanr.edu/home-and-landscape/springtails/) says springtails do not bite or spread disease.',
             'They live on mould and moisture, so if you see them, something nearby is wet. Look around the tub, under the sink, in a floor drain or in the soil of a houseplant. Penn State also finds them in the walls of new homes where there is mould.',
             'Dry the place out and leave the spray on the shelf. Fix the leak, run the fan or a dehumidifier, and vacuum up the ones you see. Insecticide does not remove the water, so they would be back.',
           ],
@@ -166,7 +168,7 @@ const smallBugs: Guide = {
         {
           heading: 'Small black flies in your plants',
           blocks: [
-            'These are fungus gnats. The larvae live in the damp soil of the pot. The [University of Wisconsin](https://hort.extension.wisc.edu/articles/fungus-gnats-on-houseplants) puts egg to adult at three to four weeks, so do not give up after a few days.',
+            'These are [fungus gnats](pest/fungus-gnats). The larvae live in the damp soil of the pot. The [University of Wisconsin](https://hort.extension.wisc.edu/articles/fungus-gnats-on-houseplants) puts egg to adult at three to four weeks, so do not give up after a few days.',
             {
               steps: [
                 'Lay a slice of raw potato on the soil of each pot for three or four days. Larvae gather under it and show you which plant has them.',

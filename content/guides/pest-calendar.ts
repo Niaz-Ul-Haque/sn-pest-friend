@@ -30,7 +30,7 @@ const pestCalendar: Guide = {
                 head: ['Mois', 'Ce que vous voyez', 'Où regarder', 'Quoi faire'],
                 rows: [
                   ['Janvier et février', 'Des [fourmis](pest/ants) dans la maison', 'Cuisine, salle de bain, boiseries', "Faites chercher le nid, il est probablement à l'intérieur"],
-                  ['Mars', 'De grosses [mouches lentes](pest/house-flies)', 'Fenêtres et grenier', "Passez l'aspirateur et jetez le sac"],
+                  ['Mars', 'De grosses [mouches lentes](pest/cluster-flies)', 'Fenêtres et grenier', "Passez l'aspirateur et jetez le sac"],
                   ['Avril et mai', 'Des [fourmis charpentières](pest/carpenter-ants) ailées et les premières [tiques](pest/ticks)', 'Fenêtres et bois humide, herbes hautes', 'Cherchez de la sciure. Examinez votre peau après une sortie'],
                   ['Juin', 'De petits nids de [guêpes](pest/wasps) et des [perce-oreilles](pest/earwigs)', 'Avant-toit, cabanon, pots de fleurs', 'Faites le tour de la maison'],
                   ['Juillet', 'Des [moustiques](pest/mosquitoes), et des [punaises de lit](pest/bed-bugs) après un déménagement', 'Eau stagnante, boîtes, meubles usagés', "Videz l'eau et inspectez les meubles avant de les entrer"],
@@ -127,7 +127,7 @@ const pestCalendar: Guide = {
                 head: ['Month', 'What you see', 'Where to look', 'What to do'],
                 rows: [
                   ['January and February', '[Ants](pest/ants) in the house', 'Kitchen, bathroom, woodwork', 'Have someone find the nest, since it is probably indoors'],
-                  ['March', 'Large, [slow flies](pest/house-flies)', 'Windows and attic', 'Vacuum them up and throw out the bag'],
+                  ['March', 'Large, [slow flies](pest/cluster-flies)', 'Windows and attic', 'Vacuum them up and throw out the bag'],
                   ['April and May', 'Winged [carpenter ants](pest/carpenter-ants) and the first [ticks](pest/ticks)', 'Windows and damp wood, tall grass', 'Look for sawdust. Check your skin after time outside'],
                   ['June', 'Small [wasp](pest/wasps) nests and [earwigs](pest/earwigs)', 'Eaves, shed, flower pots', 'Walk around the house to look for them'],
                   ['July', '[Mosquitoes](pest/mosquitoes), and [bed bugs](pest/bed-bugs) after a move', 'Standing water, boxes, used furniture', 'Empty the water and check furniture before it comes in'],

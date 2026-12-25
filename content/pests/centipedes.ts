@@ -53,7 +53,7 @@ const centipedes: Pest = {
         "Avant notre passage, dégagez les murs du sous-sol et le tour du drain, gardez vos pièges collants pour qu'on les examine, et dites-nous où l'eau s'infiltre quand il pleut.",
       ],
       identification: [
-        "La scutigère a le corps plat, jaune sale, avec trois lignes foncées sur le dos. Avec les pattes et les antennes, elle paraît faire 8 à 10 cm. En français, « mille-pattes » désigne plutôt une autre bête, lente et ronde, qui arrive du jardin.",
+        "La scutigère a le corps plat, jaune sale, avec trois lignes foncées sur le dos. Avec les pattes et les antennes, elle paraît faire 8 à 10 cm. En français, « mille-pattes » désigne plutôt [une autre bête](pest/millipedes), lente et ronde, qui arrive du jardin.",
         {
           table: {
             caption: "Scutigère, mille-pattes, poisson d'argent ou cloporte",
@@ -185,7 +185,7 @@ const centipedes: Pest = {
         'Before we come, clear the basement walls and the area around the drain, keep your sticky traps so we can look at them, and tell us where water gets in when it rains.',
       ],
       identification: [
-        'A house centipede has a flat, dirty yellow body with three dark lines down the back. Counting legs and antennae, it looks 8 to 10 cm long. Its cousin the millipede is slow, round and usually wanders in from the garden.',
+        'A house centipede has a flat, dirty yellow body with three dark lines down the back. Counting legs and antennae, it looks 8 to 10 cm long. Its cousin the [millipede](pest/millipedes) is slow, round and usually wanders in from the garden.',
         {
           table: {
             caption: 'House centipede, millipede, silverfish or woodlouse',

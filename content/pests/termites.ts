@@ -26,7 +26,7 @@ const termites: Pest = {
       signs: [
         {
           title: 'De petits tas de sciure',
-          text: "Pensez aux fourmis charpentières. Elles creusent le bois et poussent les débris dehors. Les termites mangent le bois et ne laissent pas de tas de sciure.",
+          text: "Pensez aux fourmis charpentières. Elles creusent le bois et poussent les débris dehors. Les termites mangent le bois et ne laissent pas de tas de sciure. Une poudre fine comme du talc vient plutôt des [lyctes](pest/powderpost-beetles).",
         },
         {
           title: 'Des insectes ailés à la fenêtre',
@@ -160,7 +160,7 @@ const termites: Pest = {
         },
         {
           question: 'Que faire si je trouve de la sciure près d\'un mur?',
-          answer: "Prenez une photo, balayez, puis regardez au même endroit le lendemain. Un tas qui revient indique une galerie active, le plus souvent de fourmis charpentières. Cherchez une fente juste au-dessus et une source d'eau tout près.",
+          answer: "Prenez une photo, balayez, puis regardez au même endroit le lendemain. Un tas qui revient indique une galerie active, le plus souvent de fourmis charpentières. Cherchez une fente juste au-dessus et une source d'eau tout près. Comparez aussi les [trous dans le bois](guide/holes-in-wood).",
         },
         {
           question: 'Ai-je besoin d\'une inspection annuelle pour les termites?',
@@ -187,7 +187,7 @@ const termites: Pest = {
       signs: [
         {
           title: 'Small piles of sawdust',
-          text: 'This usually means carpenter ants. They dig into wood and push the debris out. Termites eat the wood and do not leave piles of sawdust.',
+          text: 'This usually means carpenter ants. They dig into wood and push the debris out. Termites eat the wood and do not leave piles of sawdust. Powder as fine as talc points to [powderpost beetles](pest/powderpost-beetles).',
         },
         {
           title: 'Winged insects at the window',
@@ -321,7 +321,7 @@ const termites: Pest = {
         },
         {
           question: 'What if I find sawdust near a wall?',
-          answer: 'Take a photo, sweep it up and check the same spot the next day. A pile that comes back means an active tunnel, usually made by carpenter ants. Look for a slit just above it and a source of water close by.',
+          answer: 'Take a photo, sweep it up and check the same spot the next day. A pile that comes back means an active tunnel, usually made by carpenter ants. Look for a slit just above it and a source of water close by. Compare the [holes in the wood](guide/holes-in-wood) as well.',
         },
         {
           question: 'Do I need a yearly termite inspection?',

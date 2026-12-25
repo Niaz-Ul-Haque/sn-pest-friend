@@ -7,7 +7,7 @@ const earwigs: Pest = {
     { label: 'Espace pour la vie, perce-oreilles', url: 'https://espacepourlavie.ca/insectes-arthropodes/perce-oreilles' },
     { label: 'Santé Canada, perce-oreilles', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/perce-oreilles.html' },
     { label: 'Penn State Extension, European earwigs', url: 'https://extension.psu.edu/european-earwigs' },
-    { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/pesticide-use' },
+    { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/using-pesticides' },
   ],
   text: {
     fr: {
@@ -182,7 +182,7 @@ const earwigs: Pest = {
       treatment: [
         'A few earwigs in June are not worth a treatment. They came in by mistake. Health Canada recommends dealing with the source outside because that is the fix that lasts.',
         'Call us if you find them every day despite the traps, in several rooms or in the beds. We walk around the foundation, find the openings and the damp spots, then apply a product registered by Health Canada along baseboards and pipes if it is needed. Everyone leaves during the application. June and early July are the best time, while the earwigs are young. Later in the summer it works less well.',
-        'Outdoors, the [City of Montreal](https://montreal.ca/en/topics/pesticide-use) regulates pesticides and bans several of them, so we start with traps and cleanup. For the visit, clear a path along the walls inside and out, and take photos of where you find them.',
+        'Outdoors, the [City of Montreal](https://montreal.ca/en/topics/using-pesticides) regulates pesticides and bans several of them, so we start with traps and cleanup. For the visit, clear a path along the walls inside and out, and take photos of where you find them.',
       ],
       identification: [
         'Earwigs are reddish brown, shiny and flat, with yellowish legs. Their antennae are about half as long as the body. They have wings but rarely fly.',

@@ -5,7 +5,7 @@ const silverfish: Pest = {
   related: ['pest/booklice', 'pest/centipedes', 'pest/carpet-beetles', 'pest/cockroaches'],
   sources: [
     { label: "Santé Canada, lépisme argenté (poisson d'argent) et thermobie", url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/lepisme-argente-et-thermobie.html' },
-    { label: 'University of California IPM, silverfish and firebrats', url: 'https://ipm.ucanr.edu/PMG/PESTNOTES/pn7475.html' },
+    { label: 'University of California IPM, silverfish and firebrats', url: 'https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/' },
     { label: 'Virginia Tech, silverfish and firebrats (PDF)', url: 'https://accomack.ext.vt.edu/content/dam/pubs_ext_vt_edu/ENTO/ENTO-24/ENTO-537.pdf' },
     { label: 'Penn State Extension, bristletails: silverfish and firebrats', url: 'https://extension.psu.edu/bristletails-silverfish-and-firebrats' },
     { label: 'Santé publique de Montréal, humidité et santé respiratoire', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf' },
@@ -49,7 +49,7 @@ const silverfish: Pest = {
         "Cherchez une fuite sous l'évier, derrière la toilette et autour du chauffe-eau.",
       ],
       treatment: [
-        "Pour un insecte de temps en temps, gardez votre argent. L'[Université de Californie](https://ipm.ucanr.edu/PMG/PESTNOTES/pn7475.html) réserve les insecticides aux grosses infestations et rappelle qu'ils ne donnent rien si l'eau et les cachettes restent en place.",
+        "Pour un insecte de temps en temps, gardez votre argent. L'[Université de Californie](https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/) réserve les insecticides aux grosses infestations et rappelle qu'ils ne donnent rien si l'eau et les cachettes restent en place.",
         "Un traitement vaut la peine si vous en voyez dans plusieurs pièces, si vos pièges se remplissent encore une fois la pièce asséchée, ou si des livres et des papiers importants sont touchés. On trouve la source d'humidité, puis on applique un produit homologué par Santé Canada dans les fentes, derrière les plinthes et autour des tuyaux. Les insectes cachés dans les murs doivent sortir et toucher le produit, donc vous pouvez en voir encore pendant 10 à 14 jours, selon Santé Canada.",
         'Pour préparer la visite :',
         {
@@ -134,11 +134,11 @@ const silverfish: Pest = {
         },
         {
           question: "Comment se débarrasser des poissons d'argent pour de bon?",
-          answer: "Faites baisser l'humidité, réparez les fuites, aspirez et bouchez les fentes autour des tuyaux. Un produit aide seulement ensuite. Oubliez les bombes insecticides, que l'Université de Californie déconseille contre cet insecte.",
+          answer: "Faites baisser l'humidité, réparez les fuites, aspirez et bouchez les fentes autour des tuyaux. Un produit aide seulement ensuite. Oubliez les bombes insecticides, que l'Université de Californie déconseille contre cet insecte. On détaille le tout [pièce par pièce](guide/get-rid-of-silverfish).",
         },
         {
           question: "Est-ce que les poissons d'argent viennent de la saleté?",
-          answer: "L'humidité compte plus que le ménage. Un logement impeccable avec une fuite derrière le bain peut très bien en avoir. L'aspirateur aide quand même, parce que la poussière et les miettes les nourrissent.",
+          answer: "Pas forcément. Un logement impeccable avec une fuite derrière le bain peut très bien en avoir. Le ménage compte quand même beaucoup : Santé Canada en fait la mesure la plus importante, parce que l'aspirateur enlève les miettes et les œufs.",
         },
         {
           question: "Combien coûte un traitement contre les poissons d'argent?",
@@ -184,7 +184,7 @@ const silverfish: Pest = {
         'Check for a leak under the sink, behind the toilet and around the water heater.',
       ],
       treatment: [
-        'If you see one now and then, keep your money. The [University of California](https://ipm.ucanr.edu/PMG/PESTNOTES/pn7475.html) reserves insecticide for large infestations and says it will not work while the water and hiding places are still there.',
+        'If you see one now and then, keep your money. The [University of California](https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/) reserves insecticide for large infestations and says it will not work while the water and hiding places are still there.',
         'Treatment is worth it if you see them in several rooms, if your traps keep filling after the room has dried out, or if books and papers you care about are being damaged. We find where the moisture comes from, then apply a product registered by Health Canada in cracks, behind baseboards and around pipes. Insects hiding in the walls have to come out and touch it, so Health Canada says to expect results in 10 to 14 days.',
         'To get ready:',
         {
@@ -269,11 +269,11 @@ const silverfish: Pest = {
         },
         {
           question: 'How do I get rid of silverfish for good?',
-          answer: 'Lower the humidity, fix leaks, vacuum and seal the gaps around pipes. A product only helps after that. Skip the bug bombs, which the University of California advises against for silverfish.',
+          answer: 'Lower the humidity, fix leaks, vacuum and seal the gaps around pipes. A product only helps after that. Skip the bug bombs, which the University of California advises against for silverfish. Our guide goes [room by room](guide/get-rid-of-silverfish).',
         },
         {
           question: 'Do silverfish mean my home is dirty?',
-          answer: 'Humidity matters more than housekeeping. A spotless apartment with a leak behind the tub can easily have them. Vacuuming still helps, since dust and crumbs feed them.',
+          answer: 'Not necessarily. A spotless apartment with a leak behind the tub can easily have them. Cleaning still matters a lot. Health Canada calls it the most important part of control, because the vacuum takes away crumbs and eggs.',
         },
         {
           question: 'How much does silverfish treatment cost?',

@@ -29,9 +29,9 @@ const winterInsects: Guide = {
                 caption: "Cinq insectes qui passent l'hiver dans les murs",
                 head: ['Insecte', 'Taille', 'À quoi on le reconnaît', "Si on l'écrase ou le dérange"],
                 rows: [
-                  ['[Pollénie](pest/house-flies)', '8 à 10 mm', "Grosse mouche gris foncé, lente, ailes repliées une sur l'autre", 'Elle sent mauvais et tache'],
-                  ['Coccinelle asiatique', '6 à 10 mm', 'Jaune moutarde à rouge orangé, marque en M derrière la tête', 'Liquide orangé qui tache en jaune'],
-                  ['Punaise marbrée', '12 à 17 mm', 'Brun marbré, en forme de bouclier, bandes pâles sur les antennes', 'Forte odeur'],
+                  ['[Mouche de grenier](pest/cluster-flies) (pollénie)', '8 à 10 mm', "Grosse mouche gris foncé, lente, ailes repliées une sur l'autre", 'Elle sent mauvais et tache'],
+                  ['[Coccinelle asiatique](pest/ladybugs)', '6 à 10 mm', 'Jaune moutarde à rouge orangé, marque en M derrière la tête', 'Liquide orangé qui tache en jaune'],
+                  ['[Punaise marbrée](pest/stink-bugs)', '12 à 17 mm', 'Brun marbré, en forme de bouclier, bandes pâles sur les antennes', 'Forte odeur'],
                   ['Punaise occidentale des cônes', 'Environ 19 mm', 'Brun-roux, allongée, pattes arrière élargies comme une feuille', '[Odeur de pin](https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/western-conifer-seed-bug)'],
                   ["[Punaise de l'érable](pest/boxelder-bugs)", 'Environ 13 mm', 'Noire à lignes rouges', 'Tache rouge'],
                 ],
@@ -68,7 +68,7 @@ const winterInsects: Guide = {
           heading: "Pourquoi l'insecticide règle peu de chose à l'intérieur",
           blocks: [
             "Le produit tue les insectes posés sur le mur, et ceux qui dorment derrière sortent ensuite. [Penn State](https://extension.psu.edu/brown-marmorated-stink-bug) l'explique pour la punaise marbrée. Une bombe insecticide tue celles qui sont dans la pièce, puis d'autres arrivent peu après l'aération. Vaporiser les fissures ne les arrête pas non plus.",
-            "Traiter l'intérieur du mur peut créer un autre problème. Des [anthrènes](pest/carpet-beetles) viennent parfois manger les insectes morts, puis s'attaquent aux lainages.",
+            "Traiter l'intérieur du mur peut créer un autre problème. Des [anthrènes](pest/carpet-beetles) et des [dermestes](pest/larder-beetles) viennent parfois manger les insectes morts. Les anthrènes s'attaquent ensuite aux lainages.",
             "Quelques insecticides nomment la coccinelle asiatique dans le [registre des étiquettes de Santé Canada](https://pr-rp.hc-sc.gc.ca/ls-re/index-fra.php). En aérosol domestique, ils tuent seulement celles que le jet touche, et l'aspirateur les ramasse aussi bien. Il existe aussi des produits contre les pollénies, pour les infestations graves. Avant d'acheter, vérifiez que l'étiquette porte un numéro d'homologation et nomme l'insecte.",
           ],
         },
@@ -109,7 +109,7 @@ const winterInsects: Guide = {
         },
         {
           question: 'Mon chat a mangé une coccinelle, est-ce grave?',
-          answer: "Une seule, probablement pas. CAA-Québec dit que cette coccinelle n'est généralement pas toxique pour les animaux, mais qu'une grande quantité peut irriter le système digestif. Passez l'aspirateur avant qu'il en mange d'autres, et appelez le vétérinaire s'il bave, vomit ou refuse de manger.",
+          answer: "Une seule, probablement pas, mais regardez dans sa gueule. Le liquide de la coccinelle asiatique peut y laisser une brûlure, selon [Penn State](https://extension.psu.edu/multicolored-asian-lady-beetle), et le [MAPAQ](https://www.quebec.ca/blogue/details/coccinelles-asiatiques-quand-malheur-uns-fait-bonheur-autres) écrit que les coccinelles sont toxiques pour les animaux qui les avalent. Appelez le vétérinaire si vous en voyez une collée au palais, ou si le chat bave, vomit ou refuse de manger. Passez l'aspirateur avant qu'il en mange d'autres.",
         },
         {
           question: "L'huile de menthe poivrée les éloigne-t-elle?",
@@ -132,9 +132,9 @@ const winterInsects: Guide = {
                 caption: 'Five insects that spend the winter in walls',
                 head: ['Insect', 'Size', 'How to recognize it', 'If you crush or bother it'],
                 rows: [
-                  ['[Cluster fly](pest/house-flies)', '8 to 10 mm', 'Big, slow, dark grey fly with wings folded one over the other', 'It smells and stains'],
-                  ['Asian lady beetle', '6 to 10 mm', 'Mustard yellow to reddish orange, with an M behind the head', 'Orange liquid that leaves yellow stains'],
-                  ['Brown marmorated stink bug', '12 to 17 mm', 'Marbled brown, shaped like a shield, pale bands on the antennae', 'Strong smell'],
+                  ['[Cluster fly](pest/cluster-flies)', '8 to 10 mm', 'Big, slow, dark grey fly with wings folded one over the other', 'It smells and stains'],
+                  ['[Asian lady beetle](pest/ladybugs)', '6 to 10 mm', 'Mustard yellow to reddish orange, with an M behind the head', 'Orange liquid that leaves yellow stains'],
+                  ['[Brown marmorated stink bug](pest/stink-bugs)', '12 to 17 mm', 'Marbled brown, shaped like a shield, pale bands on the antennae', 'Strong smell'],
                   ['Western conifer seed bug', 'About 19 mm', 'Reddish brown and long, back legs flared like a leaf', '[Smells like pine](https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/western-conifer-seed-bug)'],
                   ['[Boxelder bug](pest/boxelder-bugs)', 'About 13 mm', 'Black with red lines', 'Red stain'],
                 ],
@@ -171,7 +171,7 @@ const winterInsects: Guide = {
           heading: 'Why spraying indoors does little',
           blocks: [
             'The spray kills the bugs sitting on the wall, and the ones asleep behind it come out later. [Penn State](https://extension.psu.edu/brown-marmorated-stink-bug) explains it for stink bugs. A fogger kills the ones in the room, then more come out soon after you air it. Spraying into the cracks does not stop them either.',
-            'Treating inside the wall can create a second problem. [Carpet beetles](pest/carpet-beetles) sometimes come to feed on the dead insects and then move on to your woollens.',
+            'Treating inside the wall can create a second problem. [Carpet beetles](pest/carpet-beetles) and [larder beetles](pest/larder-beetles) sometimes come to feed on the dead insects. Carpet beetles then move on to your woollens.',
             "A few insecticides name the Asian lady beetle in [Health Canada's label registry](https://pr-rp.hc-sc.gc.ca/ls-re/index-eng.php). The household spray cans only kill the ones the spray hits, and a vacuum picks those up as well. There are also products for severe cluster fly infestations. Before you buy one, check that the label has a registration (PCP) number and names the insect.",
           ],
         },
@@ -212,7 +212,7 @@ const winterInsects: Guide = {
         },
         {
           question: 'My cat ate a ladybug. Is that serious?',
-          answer: 'One is probably nothing to worry about. CAA-Québec says this ladybug is generally not toxic to pets, but a large amount can irritate the digestive system. Vacuum up the rest before the cat eats more, and call the vet if it drools, vomits or stops eating.',
+          answer: 'One is probably nothing to worry about, but look inside its mouth. The fluid from an Asian lady beetle can leave a burn there, according to [Penn State](https://extension.psu.edu/multicolored-asian-lady-beetle), and the Quebec agriculture ministry, [MAPAQ](https://www.quebec.ca/blogue/details/coccinelles-asiatiques-quand-malheur-uns-fait-bonheur-autres) (page in French), says ladybugs are toxic to animals that swallow them. Call the vet if you see one stuck to the roof of its mouth, or if the cat drools, vomits or stops eating. Vacuum up the rest before it eats more.',
         },
         {
           question: 'Does peppermint oil keep them away?',
