@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const rodentRepellents: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['guide/mouse-traps', 'guide/seal-out-mice', 'guide/get-rid-of-mice', 'guide/keep-rats-away', 'pest/mice'],
   sources: [
@@ -17,17 +17,17 @@ const rodentRepellents: Guide = {
     fr: {
       title: 'Ultrasons et menthe contre les souris : est-ce utile?',
       description: "Ultrasons, huile de menthe, assouplissant, boules à mites, odeur de chat : ce que disent Santé Canada et les universités, et quoi acheter à la place.",
-      cardText: "Six répulsifs vérifiés un par un, et quoi acheter avec le même argent.",
+      cardText: "Onze répulsifs et remèdes maison vérifiés, et quoi acheter avec le même argent.",
       heading: 'Les ultrasons et la menthe éloignent-ils les souris?',
       summary: "Aucun répulsif ne règle un problème de souris. Elles s'habituent aux ultrasons, et l'odeur de menthe s'évapore vite. Les boules à mites sont interdites pour cet usage et nocives à respirer. Achetez plutôt des trappes à ressort, de la laine d'acier et du calfeutrant.",
       sections: [
         {
-          heading: 'Ce que valent six répulsifs',
+          heading: 'Ce que valent onze répulsifs et remèdes maison',
           blocks: [
             {
               table: {
-                caption: 'Répulsifs à souris : ce que disent les sources',
-                head: ['Répulsif', 'Verdict', 'Pourquoi'],
+                caption: 'Répulsifs et remèdes maison contre les souris : ce que disent les sources',
+                head: ['Produit', 'Verdict', 'Pourquoi'],
                 rows: [
                   ['Appareil à ultrasons', 'Ne chasse pas des souris installées', "Elles s'habituent, et le son ne passe pas derrière les meubles"],
                   ['Huile de menthe poivrée', 'Pas fiable', "S'évapore vite et peut nuire à vos trappes"],
@@ -35,10 +35,16 @@ const rodentRepellents: Guide = {
                   ["Feuilles d'assouplissant", 'Aucune preuve trouvée', "On n'a trouvé aucun essai gouvernemental ou universitaire"],
                   ['Boules à mites', 'Interdit et nocif', 'Pesticide homologué contre les mites de vêtements'],
                   ['Odeur ou litière de chat', 'Résultats contradictoires', 'Des souris sauvages ne l\'ont pas évitée'],
+                  ['Vinaigre', 'Pas fiable', "L'[Université d'État de la Caroline du Nord](https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-rats) le compte parmi les répulsifs peu fiables contre les rats"],
+                  ['Bicarbonate de soude', 'Aucune preuve trouvée', "On n'a trouvé aucun essai indépendant contre les souris"],
+                  ['Plâtre de Paris', 'Tue très peu', "En laboratoire, des [appâts au plâtre](https://doi.org/10.1111/j.1749-4877.2010.00191.x) donnés comme seule nourriture n'ont tué qu'une souris sur 20 et aucun des 8 rats"],
+                  ['Clou de girofle', 'A plutôt attiré des souris', "Dans des entrepôts, des souris sauvages ont mangé plus d'un [appât à l'huile de clou de girofle](https://doi.org/10.2298/pif1802137j) que d'un appât sans huile pendant la première semaine"],
+                  ['Piment fort', 'Testé seulement dans la nourriture', "Dans des fermes avicoles, rats et souris ont mangé de 55 à 98 % moins d'une [moulée traitée à la capsaïcine](https://doi.org/10.1002/ps.705), qui donne le piquant au piment. L'essai n'a pas vérifié si le piment les éloigne d'une pièce"],
                 ],
               },
             },
             "Santé Canada mentionne aussi des répulsifs pour protéger les jeunes arbres, les bâtiments et les sacs de déchets, mais n'en nomme aucun.",
+            "Mêler du bicarbonate ou du plâtre à de la farine pour tuer des souris revient à fabriquer un pesticide. Santé Canada écrit que les pesticides faits maison [ne font l'objet d'aucune évaluation scientifique](https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/pesticides-lutte-antiparasitaire/foire-questions.html) et n'ont pas de mode d'emploi.",
           ],
         },
         {
@@ -84,7 +90,7 @@ const rodentRepellents: Guide = {
               ],
             },
             "Le [plan sur cinq semaines](guide/get-rid-of-mice) explique dans quel ordre s'en servir. Si vous avez des rats, lisez plutôt [comment les éloigner](guide/keep-rats-away).",
-            "Avant d'acheter un deuxième appareil, faites venir quelqu'un pour trouver le trou. Notre [inspection est gratuite](quote), et le traitement des [souris](pest/mice) commence à 120 $, taxes incluses.",
+            "Avant d'acheter un deuxième appareil, faites venir quelqu'un pour trouver le trou. L'inspection est gratuite, et le prix du traitement des [souris](pest/mice) dépend du travail à faire. Notre [calculateur](quote) vous donne une estimation.",
           ],
         },
       ],
@@ -110,17 +116,17 @@ const rodentRepellents: Guide = {
     en: {
       title: 'Do ultrasonic repellers and peppermint oil stop mice?',
       description: 'Ultrasonic plug-ins, peppermint oil, dryer sheets, mothballs, cat smell: what Health Canada and universities say about each, and what to buy instead.',
-      cardText: 'Six repellents checked one by one, and what to buy with the same money.',
+      cardText: 'Eleven repellents and home remedies checked, and what to buy with the same money.',
       heading: 'Do mouse repellents work?',
       summary: 'No repellent solves a mouse problem. Mice get used to ultrasound, and the smell of peppermint fades quickly. Mothballs are illegal to use this way and harmful to breathe. Buy snap traps, steel wool and caulk instead.',
       sections: [
         {
-          heading: 'How six repellents hold up',
+          heading: 'How eleven repellents and home remedies hold up',
           blocks: [
             {
               table: {
-                caption: 'Mouse repellents: what the sources say',
-                head: ['Repellent', 'Verdict', 'Why'],
+                caption: 'Mouse repellents and home remedies: what the sources say',
+                head: ['Product', 'Verdict', 'Why'],
                 rows: [
                   ['Ultrasonic device', 'Will not drive out mice that have moved in', 'They get used to it, and the sound does not reach behind furniture'],
                   ['Peppermint oil', 'Not reliable', 'Evaporates quickly and can interfere with your traps'],
@@ -128,10 +134,16 @@ const rodentRepellents: Guide = {
                   ['Dryer sheets', 'No evidence found', 'We found no government or university test'],
                   ['Mothballs', 'Illegal and harmful', 'A pesticide registered against clothes moths'],
                   ['Cat smell or litter', 'Mixed results', 'Wild mice did not avoid it'],
+                  ['Vinegar', 'Not reliable', '[North Carolina State University](https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-rats) counts it among the unreliable repellents for rats'],
+                  ['Baking soda', 'No evidence found', 'We found no independent test against mice'],
+                  ['Plaster of Paris', 'Kills very few', 'In a lab, [plaster baits](https://doi.org/10.1111/j.1749-4877.2010.00191.x) given as the only food killed one mouse out of 20 and none of 8 rats'],
+                  ['Cloves', 'Drew mice in a trial', 'In storage buildings, wild mice ate more of a [bait with clove oil](https://doi.org/10.2298/pif1802137j) than of one without it during the first week'],
+                  ['Hot pepper', 'Tested only in food', 'On poultry farms, rats and mice ate 55% to 98% less of a [feed treated with capsaicin](https://doi.org/10.1002/ps.705), the hot part of chillies. The trial did not check whether pepper keeps them out of a room'],
                 ],
               },
             },
             'Health Canada also mentions repellents to protect young trees, buildings and garbage bags, but does not name any.',
+            'Mixing baking soda or plaster with flour to kill mice amounts to making a pesticide. Health Canada says homemade pesticides [do not undergo any scientific evaluation](https://www.canada.ca/en/health-canada/services/consumer-product-safety/pesticides-pest-management/frequently-asked-questions.html) and have no label directions.',
           ],
         },
         {
@@ -177,7 +189,7 @@ const rodentRepellents: Guide = {
               ],
             },
             'The [five-week plan](guide/get-rid-of-mice) explains the order to use them in. If you have rats, read [how to keep them away](guide/keep-rats-away) instead.',
-            'Before you buy a second device, have someone find the hole. Our [inspection is free](quote), and treatment for [mice](pest/mice) starts at $120, taxes included.',
+            'Before you buy a second device, have someone find the hole. The inspection is free, and the price of treating [mice](pest/mice) depends on the work your home needs. Our [calculator](quote) gives you an estimate.',
           ],
         },
       ],

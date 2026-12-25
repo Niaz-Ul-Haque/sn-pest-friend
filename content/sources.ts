@@ -1309,4 +1309,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, travaux dans Rosemont-La Petite-Patrie', url: 'https://montreal.ca/articles/travaux-dans-rosemont-la-petite-patrie-cette-annee-15140' },
     en: { label: 'City of Montreal, work in Rosemont-La Petite-Patrie (in French)', url: 'https://montreal.ca/articles/travaux-dans-rosemont-la-petite-patrie-cette-annee-15140' },
   },
+  {
+    fr: { label: "Université d'État de la Caroline du Nord, souris dans les bâtiments (en anglais)", url: 'https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice' },
+    en: { label: 'NC State Extension, Management of Structure-Invading Mice', url: 'https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice' },
+  },
+  {
+    fr: { label: 'INSPQ, exposition chronique au naphtalène', url: 'https://www.inspq.qc.ca/toxicologie-clinique/exposition-chronique-au-naphtalene' },
+    en: { label: 'INSPQ, chronic exposure to naphthalene (in French)', url: 'https://www.inspq.qc.ca/toxicologie-clinique/exposition-chronique-au-naphtalene' },
+  },
+  {
+    fr: { label: 'Pest Management Science, odeurs de chat et souris (en anglais)', url: 'https://agris.fao.org/search/en/records/65de4e6ab766d82b18fd1188' },
+    en: { label: 'Pest Management Science, cat odours and mice', url: 'https://agris.fao.org/search/en/records/65de4e6ab766d82b18fd1188' },
+  },
 ];
