@@ -661,4 +661,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, travaux du boulevard Henri-Bourassa', url: 'https://montreal.ca/articles/le-boulevard-henri-bourassa-un-corridor-de-mobilite-durable-69003' },
     en: { label: 'City of Montreal, work on boulevard Henri-Bourassa (in French)', url: 'https://montreal.ca/articles/le-boulevard-henri-bourassa-un-corridor-de-mobilite-durable-69003' },
   },
+  {
+    fr: { label: "Ville de Montréal, profil du district d'Hochelaga, recensement de 2021 (PDF)", url: 'https://ville.montreal.qc.ca/pls/portal/url/item/3905C0D298BDD040E0630A930132D040' },
+    en: { label: 'City of Montreal, Hochelaga district profile, 2021 census (PDF, in French)', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/3905C0D298BDD040E0630A930132D040' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (Mercier et Hochelaga-Maisonneuve)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=MHM' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, ménages et logements de Mercier et Hochelaga-Maisonneuve en 2021', url: 'https://donnees.montreal.ca/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/3746ecc2-5144-4c8e-9167-eaad3e85d1fb/download/mercier-hochelaga-maisonneuve.html' },
+    en: { label: 'City of Montreal, households and housing in Mercier and Hochelaga-Maisonneuve in 2021 (in French)', url: 'https://donnees.montreal.ca/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/3746ecc2-5144-4c8e-9167-eaad3e85d1fb/download/mercier-hochelaga-maisonneuve.html' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Mercier et Hochelaga-Maisonneuve', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/14_evaluation_patrimoine_mercier.pdf' },
+    en: { label: 'City of Montreal, heritage study of Mercier and Hochelaga-Maisonneuve (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/14_evaluation_patrimoine_mercier.pdf' },
+  },
+  {
+    fr: { label: "Ville de Montréal, travaux dans l'arrondissement en 2026", url: 'https://montreal.ca/articles/travaux-dans-larrondissement-de-mercier-hochelaga-maisonneuve-cette-annee-115279' },
+    en: { label: 'City of Montreal, work in the borough in 2026 (in French)', url: 'https://montreal.ca/articles/travaux-dans-larrondissement-de-mercier-hochelaga-maisonneuve-cette-annee-115279' },
+  },
 ];

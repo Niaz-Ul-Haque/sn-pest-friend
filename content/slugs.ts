@@ -76,6 +76,7 @@ export const AREA_SLUGS = {
   ahuntsic: { fr: 'ahuntsic-cartierville', en: 'ahuntsic-cartierville' },
   'cdn-ndg': { fr: 'cote-des-neiges-notre-dame-de-grace', en: 'cote-des-neiges-ndg' },
   'saint-laurent': { fr: 'saint-laurent', en: 'saint-laurent' },
+  'mercier-hochelaga': { fr: 'mercier-hochelaga-maisonneuve', en: 'mercier-hochelaga-maisonneuve' },
   'montreal-nord': { fr: 'montreal-nord', en: 'montreal-nord' },
   'west-island': { fr: 'ouest-de-l-ile', en: 'west-island' },
   laval: { fr: 'laval', en: 'laval' },
