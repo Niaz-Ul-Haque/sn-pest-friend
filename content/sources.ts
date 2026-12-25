@@ -1241,4 +1241,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université du Maryland, les guêpes sociales (en anglais)', url: 'https://extension.umd.edu/resource/social-wasps-yellowjackets-hornets-and-paper-wasps' },
     en: { label: 'University of Maryland, social wasps', url: 'https://extension.umd.edu/resource/social-wasps-yellowjackets-hornets-and-paper-wasps' },
   },
+  {
+    fr: { label: "INSPQ, guide d'identification des tiques du Québec", url: 'https://www.inspq.qc.ca/guide-d-identification-des-tiques-du-quebec/est-tique' },
+    en: { label: 'INSPQ, identification guide to ticks found in Quebec', url: 'https://www.inspq.qc.ca/en/identification-guide-ticks-found-quebec/it-tick' },
+  },
+  {
+    fr: { label: 'Insectarium de Montréal, apprendre à reconnaître les tiques', url: 'https://www.espacepourlavie.ca/blogue/apprendre-a-reconnaitre-les-tiques' },
+    en: { label: 'Montreal Insectarium, how to recognize ticks (in French)', url: 'https://www.espacepourlavie.ca/blogue/apprendre-a-reconnaitre-les-tiques' },
+  },
+  {
+    fr: { label: 'eTick, questions fréquentes', url: 'https://www.etick.ca/fr/content/faqs' },
+    en: { label: 'eTick, frequently asked questions', url: 'https://www.etick.ca/en/content/faqs' },
+  },
+  {
+    fr: { label: 'INSPQ, municipalités à risque pour la maladie de Lyme, juin 2026 (PDF)', url: 'https://www.inspq.qc.ca/sites/default/files/2026-06/Liste_Lyme.pdf' },
+    en: { label: 'INSPQ, municipalities at risk for Lyme disease, June 2026 (PDF, in French)', url: 'https://www.inspq.qc.ca/sites/default/files/2026-06/Liste_Lyme.pdf' },
+  },
+  {
+    fr: { label: 'Université du Rhode Island, est-ce une tique? (en anglais)', url: 'https://web.uri.edu/tickencounter/fieldguide/is-it-a-tick/' },
+    en: { label: 'University of Rhode Island, is it a tick?', url: 'https://web.uri.edu/tickencounter/fieldguide/is-it-a-tick/' },
+  },
+  {
+    fr: { label: "Penn State, l'hippobosque du cerf (en anglais)", url: 'https://extension.psu.edu/deer-keds' },
+    en: { label: 'Penn State, deer keds', url: 'https://extension.psu.edu/deer-keds' },
+  },
 ];

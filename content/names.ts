@@ -112,7 +112,7 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
       'identify-bug-bites', 'bites-on-dark-skin', 'scabies-or-bed-bugs', 'bed-bug-eggs', 'bed-bugs-in-couch',
       'hotel-bed-bugs', 'bed-bugs-airbnb', 'bed-bugs-transit', 'bed-bugs-in-numbers',
       'prepare-bed-bug-treatment', 'bed-bug-heat-treatment', 'bed-bugs-after-treatment',
-      'bed-bugs-older-parent', 'moving-day', 'get-rid-of-fleas', 'remove-tick',
+      'bed-bugs-older-parent', 'moving-day', 'get-rid-of-fleas', 'remove-tick', 'tick-look-alikes',
     ],
   },
   {

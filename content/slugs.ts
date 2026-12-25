@@ -189,6 +189,7 @@ export const GUIDE_SLUGS = {
   'bugs-by-colour': { fr: 'bibittes-noires-brunes-ou-rouges', en: 'black-brown-and-red-bugs' },
   'buzzing-in-wall': { fr: 'bourdonnement-dans-un-mur', en: 'buzzing-in-wall' },
   'wasp-in-winter': { fr: 'guepe-dans-la-maison-en-hiver', en: 'wasp-in-house-in-winter' },
+  'tick-look-alikes': { fr: 'insectes-qui-ressemblent-a-une-tique', en: 'bugs-that-look-like-ticks' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
