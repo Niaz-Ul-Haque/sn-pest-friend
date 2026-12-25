@@ -1,72 +1,81 @@
-import { formatPercent, formatPrice } from '@/lib/format';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, SECOND_BED_BUG_TREATMENT, SERVICE_IDS, SEVERITY_MULTIPLIERS, keysOf } from '@/lib/quote';
-import type { PackageId, PropertyType, ServiceId } from '@/lib/quote';
+import type { ServiceId } from '@/lib/quote';
 import { PEST_NAMES } from '../names';
 import type { Block, Language, Localized, PageText } from '../types';
-import { QUOTE } from './quote';
 
-const { spiders, mice, wasps } = PRICES.apartment;
+const WORK_BY_PEST: Localized<[ServiceId, string][]> = {
+  fr: [
+    ['bed-bugs', "Le nombre de pièces où quelqu'un dort, la préparation du logement et les traitements à prévoir"],
+    ['mice', "Les ouvertures à trouver et à boucher, puis les visites pour vérifier les pièges"],
+    ['rats', "L'endroit d'où ils viennent : une fondation, un vide sanitaire ou l'égout"],
+    ['cockroaches', "Le nombre de pièces ou de logements touchés et les visites de suivi"],
+    ['ants', "La distance entre la piste et le nid, et l'endroit où il se trouve"],
+    ['carpenter-ants', "L'accès au nid, souvent dans du bois humide derrière un mur ou près d'une fenêtre"],
+    ['wasps', "La hauteur du nid et sa place : sous un balcon, dans un mur ou dans la terre"],
+    ['fleas', "La surface à traiter, surtout les tapis et les endroits où dort l'animal"],
+  ],
+  en: [
+    ['bed-bugs', 'How many rooms people sleep in, how the home is prepared and how many treatments to plan for'],
+    ['mice', 'The openings to find and close, then the visits to check the traps'],
+    ['rats', 'Where they come from: a foundation, a crawl space or the sewer'],
+    ['cockroaches', 'How many rooms or units are affected, and the follow-up visits'],
+    ['ants', 'How far the trail runs to the nest, and where the nest is'],
+    ['carpenter-ants', 'Access to the nest, often in damp wood behind a wall or near a window'],
+    ['wasps', 'How high the nest is and where it sits: under a balcony, inside a wall or in the ground'],
+    ['fleas', 'The area to treat, mostly carpets and the places where the pet sleeps'],
+  ],
+};
 
-const PRICED_PROPERTIES: PropertyType[] = ['apartment', 'detached-small', 'commercial'];
-
-export function pestTable(language: Language, caption: string, head: string[], services: readonly ServiceId[] = SERVICE_IDS, properties = PRICED_PROPERTIES): Block {
+export function workTable(language: Language, caption: string, head: [string, string]): Block {
   return {
-    table: {
-      caption,
-      head,
-      rows: services.map((service) => [
-        `[${PEST_NAMES[service][language]}](pest/${service})`, ...properties.map((property) => formatPrice(language, PRICES[property][service])),
-      ]),
-    },
+    table: { caption, head, rows: WORK_BY_PEST[language].map(([pest, work]) => [`[${PEST_NAMES[pest][language]}](pest/${pest})`, work]) },
   };
 }
-
-function packageTable(language: Language, caption: string, head: string[]): Block {
-  return {
-    table: {
-      caption,
-      head,
-      rows: keysOf<PackageId>(PACKAGES).map((id) => [
-        QUOTE[language].packages[id], formatPrice(language, PRICES.apartment[id]), formatPrice(language, PRICES.commercial[id]),
-      ]),
-    },
-  };
-}
-
-const extra = (language: Language, severity: 'medium' | 'high') => formatPercent(language, SEVERITY_MULTIPLIERS[severity] - 1);
-const secondTreatment = (language: Language) => formatPrice(language, SECOND_BED_BUG_TREATMENT);
 
 export const PRICES_PAGE: Localized<PageText> = {
   fr: {
-    title: "Prix d'un exterminateur à Montréal, par parasite",
-    description: 'Souris, rats, punaises de lit, coquerelles, fourmis : nos prix de départ, taxes incluses, et ce qui les fait monter. Soumission gratuite au 514 582-4400.',
+    title: "Prix d'un exterminateur à Montréal : ce qui le change",
+    description: "Combien coûte un exterminateur à Montréal? Le prix dépend du travail à faire. Voyez ce qui le change pour chaque parasite et comment obtenir une soumission.",
     heading: "Prix d'un exterminateur à Montréal",
-    summary: `Un traitement en logement commence à ${formatPrice('fr', spiders)} ou ${formatPrice('fr', mice)} pour la plupart des parasites et à ${formatPrice('fr', wasps)} pour les punaises de lit ou les guêpes. Ces prix comprennent les taxes. On confirme le montant après l'inspection, avant de commencer.`,
+    summary: "Le prix est à déterminer selon le travail à faire. On inspecte gratuitement, on vous donne le prix, et le traitement commence seulement si vous l'acceptez.",
     sections: [
       {
-        heading: 'Prix de départ par parasite',
+        heading: "Pourquoi cette page n'a pas de liste de prix",
         blocks: [
-          pestTable('fr', 'Prix de départ, taxes incluses', ['Parasite', 'Appartement ou condo', 'Maison', 'Commerce']),
-          `Pour les punaises de lit, une maison de ville commence à ${formatPrice('fr', PRICES.townhouse['bed-bugs'])}. Si un deuxième traitement est nécessaire, il coûte ${secondTreatment('fr')}.`,
-          "Si votre parasite n'est pas dans le tableau, appelez-nous ou envoyez une photo. On vous donnera un prix.",
+          "Deux logements avec des souris peuvent demander un travail très différent. Dans l'un, elles entrent par un seul trou sous l'évier. Dans l'autre, elles passent par la fondation et le mur du voisin, et il faut plusieurs visites. Un montant affiché ici vous donnerait une fausse idée du vôtre.",
+          "Notre [calculateur](quote) donne une estimation à partir de vos réponses. C'est un point de départ. Le vrai prix peut être plus bas ou plus haut, parce qu'il dépend entièrement du travail à faire.",
         ],
       },
       {
-        heading: 'Forfaits pour plusieurs parasites',
+        heading: 'Ce qui change le prix, par parasite',
         blocks: [
-          packageTable('fr', 'Prix des forfaits, taxes incluses', ['Forfait', 'Résidentiel', 'Commerce']),
-          `Un service régulier coûte aussi moins cher par visite : ${formatPercent('fr', FREQUENCY_DISCOUNTS.seasonal)} de moins pour une visite par saison et ${formatPercent('fr', FREQUENCY_DISCOUNTS.monthly)} de moins pour une visite par mois.`,
+          workTable('fr', "Ce qu'on regarde avant de fixer le prix", ['Parasite', 'Ce qui change le travail']),
+          "Si votre parasite n'est pas dans le tableau, décrivez-le au téléphone ou envoyez une photo [par WhatsApp](whatsapp).",
         ],
       },
       {
-        heading: 'Ce qui fait monter le prix',
+        heading: 'Ce qui le fait monter ou descendre partout',
         blocks: [
           {
             list: [
-              `Le nombre de parasites. Notre calculateur ajoute environ ${extra('fr', 'medium')} quand vous en voyez plusieurs et ${extra('fr', 'high')} quand vous en voyez tous les jours. Le prix d'un forfait ne change pas.`,
+              "Le nombre de parasites. Un problème pris tôt demande moins de travail que des parasites qu'on voit tous les jours.",
               'La taille du logement, surtout pour les punaises de lit, parce que chaque pièce où on dort doit être traitée.',
               "L'accès. Un nid de guêpes au troisième étage ou un vide sanitaire demande plus de temps.",
               "Les trous à boucher. Fermer l'espace autour d'un tuyau va vite, mais une fondation fissurée est un travail à part. On vous le dit dans la soumission.",
+              'Le nombre de parasites différents. Des souris et des rats traités à la même visite coûtent moins cher que deux traitements séparés.',
+              'Le service régulier. Chaque visite coûte moins cher quand on passe chaque saison ou chaque mois.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Comment obtenir votre prix',
+        blocks: [
+          {
+            steps: [
+              "Dites-nous ce que vous avez vu, dans quelle pièce et depuis quand. Une photo nous aide à reconnaître le parasite.",
+              "On inspecte le logement. L'inspection et la soumission sont gratuites.",
+              "On vous donne le prix. Demandez-nous combien de visites il comprend et ce que couvre la garantie.",
+              "Vous décidez. Rien ne commence avant que vous ayez accepté.",
             ],
           },
         ],
@@ -81,12 +90,20 @@ export const PRICES_PAGE: Localized<PageText> = {
     ],
     faqs: [
       {
+        question: 'Combien coûte un exterminateur à Montréal?',
+        answer: "Ça dépend du travail à faire : le parasite, le nombre, la taille du logement, l'accès et les visites. Le [calculateur](quote) vous donne une estimation, et on confirme le prix après l'inspection.",
+      },
+      {
         question: "L'inspection est-elle gratuite?",
         answer: "Oui, l'inspection et la soumission sont gratuites. Vous n'êtes pas obligé d'accepter le prix.",
       },
       {
-        question: 'Le prix en ligne est-il le prix final?',
+        question: 'Le montant du calculateur est-il le prix final?',
         answer: "C'est une estimation basée sur vos réponses. On confirme le prix après avoir vu le logement, et le traitement commence seulement si vous l'acceptez.",
+      },
+      {
+        question: 'Pouvez-vous me donner un prix au téléphone?',
+        answer: "On peut vous donner une idée si vous décrivez ce que vous avez vu. Le prix se fixe après l'inspection, quand on connaît le travail à faire.",
       },
       {
         question: 'Quels modes de paiement acceptez-vous?',
@@ -99,35 +116,49 @@ export const PRICES_PAGE: Localized<PageText> = {
     ],
   },
   en: {
-    title: 'Exterminator cost in Montreal, pest by pest',
-    description: 'Mice, rats, bed bugs, cockroaches, ants: our starting prices with taxes included, and what pushes them up. Free quote by phone at 514 582-4400.',
+    title: 'Exterminator cost in Montreal: what changes the price',
+    description: 'What does an exterminator cost in Montreal? The price depends on the work needed. See what changes it for each pest and how to get a free quote from us.',
     heading: 'What an exterminator costs in Montreal',
-    summary: `An apartment treatment starts at ${formatPrice('en', spiders)} or ${formatPrice('en', mice)} for most pests and ${formatPrice('en', wasps)} for bed bugs or wasps. These prices include taxes. We confirm the amount after the inspection, before we start.`,
+    summary: 'The price is to be determined by the work needed. We inspect for free, give you the price, and treatment starts only if you accept it.',
     sections: [
       {
-        heading: 'Starting prices by pest',
+        heading: 'Why this page has no price list',
         blocks: [
-          pestTable('en', 'Starting prices, taxes included', ['Pest', 'Apartment or condo', 'House', 'Business']),
-          `Bed bug treatment in a townhouse starts at ${formatPrice('en', PRICES.townhouse['bed-bugs'])}. If a second treatment is needed, it costs ${secondTreatment('en')}.`,
-          'If your pest is not in the table, call us or send a photo and we will give you a price.',
+          'Two homes with mice can need very different work. In one, they come in through a single hole under the sink. In the other, they use the foundation and the wall shared with a neighbour, and it takes several visits. An amount posted here would give you the wrong idea about yours.',
+          'Our [calculator](quote) gives an estimate from your answers. It is a starting point. The real price can be lower or higher, because it depends entirely on the work needed.',
         ],
       },
       {
-        heading: 'Packages for more than one pest',
+        heading: 'What changes the price, pest by pest',
         blocks: [
-          packageTable('en', 'Package prices, taxes included', ['Package', 'Residential', 'Business']),
-          `Regular service also costs less per visit: ${formatPercent('en', FREQUENCY_DISCOUNTS.seasonal)} off for one visit per season and ${formatPercent('en', FREQUENCY_DISCOUNTS.monthly)} off for one visit per month.`,
+          workTable('en', 'What we look at before we set the price', ['Pest', 'What changes the work']),
+          'If your pest is not in the table, describe it on the phone or send a photo [on WhatsApp](whatsapp).',
         ],
       },
       {
-        heading: 'What pushes the price up',
+        heading: 'What moves it up or down everywhere',
         blocks: [
           {
             list: [
-              `How many pests there are. Our calculator adds about ${extra('en', 'medium')} when you see several and ${extra('en', 'high')} when you see them every day. Package prices stay the same.`,
+              'How many pests there are. A problem caught early takes less work than pests you see every day.',
               'The size of the home, mostly for bed bugs, because every room where someone sleeps has to be treated.',
               'Access. A wasp nest on the third floor or a crawl space takes more time.',
               'Gaps to seal. Closing the space around a pipe is quick, but a cracked foundation is a separate job. We say so in the quote.',
+              'How many kinds of pests you have. Treating mice and rats on the same visit costs less than two separate treatments.',
+              'Regular service. Each visit costs less when we come every season or every month.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'How to get your price',
+        blocks: [
+          {
+            steps: [
+              'Tell us what you saw, in which room and since when. A photo helps us recognize the pest.',
+              'We inspect the home. The inspection and the quote are free.',
+              'We give you the price. Ask us how many visits it includes and what the warranty covers.',
+              'You decide. Nothing starts before you accept.',
             ],
           },
         ],
@@ -142,12 +173,20 @@ export const PRICES_PAGE: Localized<PageText> = {
     ],
     faqs: [
       {
+        question: 'How much does an exterminator cost in Montreal?',
+        answer: 'It depends on the work needed: the pest, how many there are, the size of the home, access and the number of visits. The [calculator](quote) gives you an estimate, and we confirm the price after the inspection.',
+      },
+      {
         question: 'Is the inspection free?',
         answer: 'Yes, the inspection and the quote are free. You do not have to accept the price.',
       },
       {
-        question: 'Is the online price the final price?',
+        question: 'Is the calculator amount the final price?',
         answer: 'It is an estimate based on your answers. We confirm the price after seeing the home, and treatment starts only if you accept it.',
+      },
+      {
+        question: 'Can you give me a price over the phone?',
+        answer: 'We can give you an idea if you describe what you saw. The price is set after the inspection, once we know the work needed.',
       },
       {
         question: 'How can I pay?',

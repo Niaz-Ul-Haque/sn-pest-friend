@@ -1,9 +1,8 @@
 import type { Answers } from '@/lib/identify';
-import type { ServiceId } from '@/lib/quote';
 import { PEST_SLUGS } from '../slugs';
 import type { Localized, PageMeta, RichString, Section } from '../types';
 import { UI } from '../ui';
-import { pestTable } from './prices';
+import { workTable } from './prices';
 
 interface IndexText extends PageMeta {
   heading: string;
@@ -26,21 +25,20 @@ export interface FinderText {
 }
 
 const PEST_COUNT = Object.keys(PEST_SLUGS).length;
-const COMMON_PESTS: ServiceId[] = ['rats', 'mice', 'bed-bugs', 'cockroaches', 'ants', 'wasps'];
 
 export const INDEXES: Record<'pests' | 'areas' | 'guides' | 'identify', Localized<IndexText>> = {
   pests: {
     fr: {
       title: 'Parasites à Montréal : identifiez le vôtre en photo',
-      description: `${PEST_COUNT} parasites en photo, avec des conseils pour chacun et un prix de départ pour les plus courants. Trouvez le vôtre en quelques secondes.`,
+      description: `${PEST_COUNT} parasites en photo, avec les signes à chercher et quoi faire aujourd'hui pour chacun. Trouvez le vôtre en quelques secondes.`,
       heading: 'Quel parasite avez-vous vu?',
-      summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui. Pour les parasites les plus courants, vous y trouverez aussi le prix de départ. Si vous hésitez, [triez-les par couleur, grosseur et pièce](identify) ou envoyez-nous votre photo [par WhatsApp](whatsapp).",
+      summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui et comment on traite. Si vous hésitez, [triez-les par couleur, grosseur et pièce](identify) ou envoyez-nous votre photo [par WhatsApp](whatsapp).",
     },
     en: {
       title: 'Montreal pests: identify yours by photo',
-      description: `${PEST_COUNT} pests found in Montreal, with a photo of each, advice on what to do today and starting prices for the most common ones. Find yours.`,
+      description: `${PEST_COUNT} pests found in Montreal, with a photo of each, the signs to look for and advice on what to do today. Find yours in a few seconds.`,
       heading: 'Which pest did you see?',
-      summary: 'Find the photo that looks like what you saw. Each page tells you what to do today, and the most common pests have a starting price. If you are not sure, [sort them by colour, size and room](identify) or send us your photo [on WhatsApp](whatsapp).',
+      summary: 'Find the photo that looks like what you saw. Each page tells you what to do today and how we treat it. If you are not sure, [sort them by colour, size and room](identify) or send us your photo [on WhatsApp](whatsapp).',
     },
   },
   areas: {
@@ -60,8 +58,9 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides' | 'identify', Localize
         {
           heading: 'Combien ça coûte',
           blocks: [
-            pestTable('fr', 'Prix de départ en appartement, taxes incluses', ['Parasite', 'À partir de'], COMMON_PESTS, ['apartment']),
-            "L'inspection et la soumission sont gratuites. Pour une maison ou un commerce, consultez les [prix](prices) ou faites une [estimation en ligne](quote).",
+            "On fixe le prix de la même façon partout dans le Grand Montréal, selon le travail à faire.",
+            workTable('fr', 'Ce qui change le prix selon le parasite', ['Parasite', 'Ce qui change le travail']),
+            "L'inspection et la soumission sont gratuites. Pour une idée tout de suite, faites une [estimation en ligne](quote) ou lisez [comment on fixe le prix](prices).",
           ],
         },
         {
@@ -99,8 +98,9 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides' | 'identify', Localize
         {
           heading: 'What it costs',
           blocks: [
-            pestTable('en', 'Starting prices for an apartment, taxes included', ['Pest', 'From'], COMMON_PESTS, ['apartment']),
-            'The inspection and quote are free. For a house or a business, see our [prices](prices) or get an [online estimate](quote).',
+            'We work out the price the same way across Greater Montreal: it depends on the work needed.',
+            workTable('en', 'What changes the price for each pest', ['Pest', 'What changes the work']),
+            'The inspection and quote are free. For an idea right away, get an [online estimate](quote) or read [how we set the price](prices).',
           ],
         },
         {
