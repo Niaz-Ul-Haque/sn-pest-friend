@@ -44,3 +44,6 @@ next-env.d.ts
 *.swp
 *.swo
 .claude/
+
+# Social media posts
+social media uploads/
