@@ -70,7 +70,7 @@ const bedBugs: Pest = {
             caption: 'Punaise de lit, puce ou anthrène',
             head: ['Ce que vous regardez', 'Punaise de lit', 'Puce', 'Anthrène'],
             rows: [
-              ['Taille', '4 à 7 mm', '1 à 4 mm', 'Environ 3 mm'],
+              ['Taille', '4 à 7 mm', '1 à 4 mm', 'Environ 2,5 mm'],
               ['Forme', 'Ovale et plate', 'Plate, sans ailes', 'Ronde, comme une mini-coccinelle'],
               ['Couleur', 'Brune, rouge après un repas', 'Brun foncé à brun rouge', 'Noire ou tachetée de blanc et de brun'],
               ['Déplacement', 'Marche', "Saute jusqu'à 20 cm de haut", 'Marche, souvent au bord des fenêtres'],
@@ -231,7 +231,7 @@ const bedBugs: Pest = {
             caption: 'Bed bug, flea or carpet beetle',
             head: ['What to look at', 'Bed bug', 'Flea', 'Carpet beetle'],
             rows: [
-              ['Size', '4 to 7 mm', '1 to 4 mm', 'About 3 mm'],
+              ['Size', '4 to 7 mm', '1 to 4 mm', 'About 2.5 mm'],
               ['Shape', 'Oval and flat', 'Flat, wingless', 'Round, like a tiny ladybug'],
               ['Colour', 'Brown, red after a meal', 'Dark brown to reddish brown', 'Black, or patchy white and brown'],
               ['Movement', 'Walks', 'Jumps up to 20 cm high', 'Walks, often along windowsills'],
