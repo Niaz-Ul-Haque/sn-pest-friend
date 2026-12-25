@@ -34,7 +34,7 @@ const saintLaurent: Area = {
                 head: ['Quartier', 'Bâtiments', 'À vérifier en premier'],
                 rows: [
                   ['Norvick', '248 maisons individuelles, à partir de 1942', '[Souris](pest/mice) : chaque tuyau et chaque câble qui traverse la fondation'],
-                  ['Bois-Franc', "Quartier ouvert en 1993 sur l'ancien aéroport de Cartierville", '[Fourmis de pavé](pest/ants) : les joints des pavés et le bas des portes'],
+                  ['Bois-Franc', "Quartier ouvert en 1993 sur l'ancien aéroport de Cartierville", '[Fourmis de pavé](pest/pavement-ants) : les joints des pavés et le bas des portes'],
                   ['Village Montpellier', "Grands immeubles en copropriété sur l'ancienne carrière", '[Coquerelles](pest/cockroaches) : la plomberie commune et le local à déchets'],
                   ['Vieux-Saint-Laurent', "Commerces et résidences à l'ouest de l'avenue Sainte-Croix", '[Rats](pest/rats) : les bacs, la cour et la porte arrière'],
                 ],
@@ -102,7 +102,7 @@ const saintLaurent: Area = {
                 head: ['Neighbourhood', 'Buildings', 'Check first'],
                 rows: [
                   ['Norvick', '248 detached houses, from 1942 on', '[Mice](pest/mice): every pipe and cable that goes through the foundation'],
-                  ['Bois-Franc', 'Opened in 1993 on the old Cartierville airport', '[Pavement ants](pest/ants): paving joints and the bottom of doors'],
+                  ['Bois-Franc', 'Opened in 1993 on the old Cartierville airport', '[Pavement ants](pest/pavement-ants): paving joints and the bottom of doors'],
                   ['Village Montpellier', 'Large condo buildings on the former quarry', '[Cockroaches](pest/cockroaches): shared plumbing and the garbage room'],
                   ['Vieux-Saint-Laurent', 'Shops and homes west of Sainte-Croix Avenue', '[Rats](pest/rats): bins, the yard and the back door'],
                 ],

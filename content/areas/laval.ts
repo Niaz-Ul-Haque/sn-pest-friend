@@ -53,7 +53,7 @@ const laval: Area = {
         {
           heading: 'Ce que la Ville peut exiger du propriétaire',
           blocks: [
-            "Le même règlement interdit de laisser se propager des [coquerelles](pest/cockroaches), des punaises de lit, des rats, des souris ou des mulots dans une habitation. Le toit, les murs, la fondation, les portes et les fenêtres doivent résister aux rongeurs et aux insectes. Une fente sous la porte d'entrée est donc une réparation à demander.",
+            "Le même règlement interdit de laisser se propager des [coquerelles](pest/cockroaches), des punaises de lit, des rats, des souris ou des [mulots](pest/field-mice) dans une habitation. Le toit, les murs, la fondation, les portes et les fenêtres doivent résister aux rongeurs et aux insectes. Une fente sous la porte d'entrée est donc une réparation à demander.",
             "Écrivez au propriétaire, donnez-lui une date limite et demandez un accusé de réception. S'il ne fait rien, appelez la Ville. Elle peut lui réclamer le rapport écrit d'un exterminateur dans les 15 jours, et mandater elle-même une entreprise à ses frais s'il ne l'envoie pas.",
           ],
         },
@@ -126,7 +126,7 @@ const laval: Area = {
         {
           heading: 'What the city can demand from a landlord',
           blocks: [
-            'The same by-law forbids letting [cockroaches](pest/cockroaches), bed bugs, rats, mice or field mice spread in a dwelling. The roof, walls, foundation, doors and windows have to keep out rodents and insects. That makes a gap under the front door a repair you can ask for.',
+            'The same by-law forbids letting [cockroaches](pest/cockroaches), bed bugs, rats, mice or [field mice](pest/field-mice) spread in a dwelling. The roof, walls, foundation, doors and windows have to keep out rodents and insects. That makes a gap under the front door a repair you can ask for.',
             'Write to the landlord, set a date and ask for confirmation that the message was received. If nothing is done, call the city. It can require a written report from an exterminator within 15 days, and send in a company at the landlord\'s expense if the report never comes.',
           ],
         },
