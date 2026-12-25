@@ -10,6 +10,7 @@ const lasalle: Area = {
     { label: 'Ville de Montréal, évaluation du patrimoine urbain de LaSalle', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/10_evaluation_patrimoine_las.pdf' },
     { label: 'Ville de Montréal, demander une inspection dans un logement (LaSalle)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=LSL' },
     { label: 'Ville de Montréal, conduite d\'eau potable, rues Jean-Milot et Clément', url: 'https://montreal.ca/articles/construction-dune-conduite-deau-potable-lasalle-rues-jean-milot-et-clement-87903' },
+    { label: 'Ville de Montréal, réfection de la 6e Avenue à LaSalle', url: 'https://montreal.ca/articles/refection-complete-de-la-6e-avenue-et-reconfiguration-de-la-rue-george-108055' },
   ],
   text: {
     fr: {

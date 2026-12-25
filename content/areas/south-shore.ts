@@ -28,7 +28,7 @@ const southShore: Area = {
           heading: 'Longueuil : écrivez dès le premier jour',
           blocks: [
             "Au recensement de 2016, 48 % des logements de Longueuil étaient dans un immeuble de moins de cinq étages. À LeMoyne et à Greenfield Park, un résident sur deux vit dans un bâtiment d'avant 1971, contre un sur cinq à Saint-Hubert (2021). Dans ces vieux bâtiments, on cherche les [souris](pest/mice) autour des tuyaux et dans les murs partagés. Dans une maison de Saint-Hubert, on commence dehors, par le bas du revêtement.",
-            "Un locataire parle d'abord au propriétaire. S'il ne se passe rien, envoyez-lui une mise en demeure avec preuve de réception et donnez-lui 10 jours. S'il ne répond toujours pas, composez le 311 (450 463-7311 de l'extérieur) pour demander un inspecteur. Le dépliant local prévient qu'il peut s'écouler plusieurs semaines entre chaque étape, alors n'attendez pas pour écrire. Le Comité logement Rive-Sud, au 450 699-3060, peut vous aider.",
+            "Un locataire parle d'abord au propriétaire. S'il ne se passe rien, envoyez-lui une mise en demeure avec preuve de réception et donnez-lui 10 jours. S'il ne répond toujours pas, composez le 311 pour demander un inspecteur. Le dépliant local prévient qu'il peut s'écouler plusieurs semaines entre chaque étape, alors n'attendez pas pour écrire. Le Comité logement Rive-Sud, au 450 699-3060, peut vous aider.",
           ],
         },
         {
@@ -91,7 +91,7 @@ const southShore: Area = {
           heading: 'Longueuil: put it in writing on day one',
           blocks: [
             'In the 2016 census, 48% of homes in Longueuil were in buildings under five storeys. In LeMoyne and Greenfield Park, one resident in two lives in a building from before 1971, compared with one in five in Saint-Hubert (2021). In those older buildings we look for [mice](pest/mice) around pipes and in shared walls. At a house in Saint-Hubert we start outside, at the bottom of the siding.',
-            'Tenants should speak to the landlord first. If nothing changes, send a formal notice with proof of delivery. Allow 10 days. If you hear nothing, dial 311 (450 463-7311 from outside the city) and ask for an inspector. The local tenant leaflet warns that several weeks can pass between steps, so do not wait to write. The Comité logement Rive-Sud, at 450 699-3060, can help.',
+            'Tenants should speak to the landlord first. If nothing changes, send a formal notice with proof of delivery. Allow 10 days. If you hear nothing, dial 311 and ask for an inspector. The local tenant leaflet warns that several weeks can pass between steps, so do not wait to write. The Comité logement Rive-Sud, at 450 699-3060, can help.',
           ],
         },
         {
