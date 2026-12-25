@@ -1,9 +1,24 @@
-import type { Localized, PageMeta } from '../types';
+import { formatPrice } from '@/lib/format';
+import { PRICES } from '@/lib/quote';
+import type { ServiceId } from '@/lib/quote';
+import { PEST_NAMES } from '../names';
+import type { Block, Language, Localized, PageMeta, Section } from '../types';
 
 interface IndexText extends PageMeta {
   heading: string;
   summary: string;
+  sections?: Section[];
 }
+
+const URGENT_PESTS: ServiceId[] = ['rats', 'mice', 'bed-bugs', 'cockroaches', 'ants', 'wasps'];
+
+const priceTable = (language: Language, caption: string, head: string[]): Block => ({
+  table: {
+    caption,
+    head,
+    rows: URGENT_PESTS.map((pest) => [`[${PEST_NAMES[pest][language]}](pest/${pest})`, formatPrice(language, PRICES.apartment[pest])]),
+  },
+});
 
 export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>> = {
   pests: {
@@ -24,14 +39,80 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
     fr: {
       title: 'Exterminateur près de chez vous, Grand Montréal',
       description: "On part de LaSalle et on se déplace dans toute l'île de Montréal, à Laval et sur la Rive-Sud. Trouvez votre arrondissement ou votre ville.",
-      heading: 'Où nous travaillons',
-      summary: "Notre adresse est au 2311, rue Lise, à LaSalle. On se déplace jusqu'à 50 km du centre-ville. Les pages ci-dessous parlent des bâtiments et des parasites propres à chaque secteur.",
+      heading: 'Un exterminateur près de chez vous',
+      summary: "On part de LaSalle et on se déplace jusqu'à 50 km du centre-ville. Pour une urgence, comptez de 2 à 4 heures avant notre arrivée. Trouvez votre secteur ci-dessous ou appelez-nous.",
+      sections: [
+        {
+          heading: 'Quand on peut venir',
+          blocks: [
+            "Un rat dans la cuisine ou un nid de guêpes près d'une porte n'attend pas. La ligne d'urgence répond 24 heures sur 24, et on arrive de 2 à 4 heures plus tard dans le Grand Montréal.",
+            "Pour une visite ordinaire, on est ouverts de 8 h à 18 h en semaine et de 8 h à 19 h la fin de semaine.",
+          ],
+        },
+        {
+          heading: 'Combien ça coûte',
+          blocks: [
+            priceTable('fr', 'Prix de départ en appartement, taxes incluses', ['Parasite', 'À partir de']),
+            "L'inspection et la soumission sont gratuites. Pour une maison ou un commerce, consultez les [prix](prices) ou faites une [estimation en ligne](quote).",
+          ],
+        },
+        {
+          heading: 'Quoi nous dire quand vous appelez',
+          blocks: [
+            {
+              list: [
+                "Ce que vous avez vu, dans quelle pièce et depuis quand. Une photo envoyée par WhatsApp nous aide à identifier le parasite.",
+                "Votre adresse, l'étage et le type de logement.",
+                'Si vous louez. Le propriétaire doit souvent [payer le traitement](guide/who-pays-exterminator).',
+                "S'il y a des enfants, des animaux ou un aquarium chez vous.",
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'Un rat dans la rue ou au parc',
+          blocks: ["À Montréal, signalez-le au 311. Notre guide explique [qui appeler](guide/report-rats) selon l'endroit où vous l'avez vu."],
+        },
+      ],
     },
     en: {
       title: 'Exterminator near you in Greater Montreal',
       description: 'We are based in LaSalle and work across the island of Montreal, in Laval and on the South Shore. Find your borough or city.',
-      heading: 'Where we work',
-      summary: 'We are at 2311 rue Lise in LaSalle and travel up to 50 km from downtown. The pages below cover the buildings and pests typical of each area.',
+      heading: 'An exterminator near you',
+      summary: 'We are based in LaSalle and travel up to 50 km from downtown. In an emergency, allow 2 to 4 hours for us to arrive. Find your area below or call us.',
+      sections: [
+        {
+          heading: 'When we can come',
+          blocks: [
+            'A rat in the kitchen or a wasp nest by the door cannot wait. The emergency line answers 24 hours a day, and we arrive 2 to 4 hours later in Greater Montreal.',
+            'For a regular visit, we are open from 8 a.m. to 6 p.m. on weekdays and from 8 a.m. to 7 p.m. on weekends.',
+          ],
+        },
+        {
+          heading: 'What it costs',
+          blocks: [
+            priceTable('en', 'Starting prices for an apartment, taxes included', ['Pest', 'From']),
+            'The inspection and quote are free. For a house or a business, see our [prices](prices) or get an [online estimate](quote).',
+          ],
+        },
+        {
+          heading: 'What to tell us when you call',
+          blocks: [
+            {
+              list: [
+                'What you saw, in which room and since when. A photo sent on WhatsApp helps us identify the pest.',
+                'Your address, the floor and the type of home.',
+                'If you rent. The landlord often has to [pay for the treatment](guide/who-pays-exterminator).',
+                'If there are children, pets or an aquarium in your home.',
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'A rat in the street or in a park',
+          blocks: ['In Montreal, report it to 311. Our guide explains [who to call](guide/report-rats) depending on where you saw it.'],
+        },
+      ],
     },
   },
   guides: {

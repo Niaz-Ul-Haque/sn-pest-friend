@@ -1,4 +1,4 @@
-import { AreaLinks, PageHero, PestCards } from '@/components/PageParts';
+import { AreaLinks, PageHero, PestCards, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import GuideCards from '@/components/GuideCards';
 import { PEST_GROUPS } from '@/content/names';
@@ -28,6 +28,11 @@ export function indexPage(page: keyof typeof LISTS, language: Language) {
       <PageShell language={language} page={page} crumbs={[{ label: UI[language][page], page }]}>
         <PageHero language={language} heading={text.heading} summary={text.summary} />
         <div className="container listing">{LISTS[page](language)}</div>
+        {text.sections && (
+          <div className="container narrow">
+            {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
+          </div>
+        )}
       </PageShell>
     ),
   };
