@@ -61,7 +61,7 @@ test('ignores an unknown promo code', () => {
 
 test('ticking a pest twice removes it', () => {
   const once = toggleService({}, 'mice');
-  assert.deepEqual(once, { mice: 'medium' });
+  assert.deepEqual(once, { mice: 'low' });
   assert.deepEqual(toggleService(once, 'mice'), {});
 });
 

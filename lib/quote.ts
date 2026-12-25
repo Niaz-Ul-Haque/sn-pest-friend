@@ -121,5 +121,5 @@ export function calculateQuote(request: QuoteRequest): { lines: QuoteLine[]; tot
 
 export function toggleService(services: QuoteRequest['services'], id: ServiceId): QuoteRequest['services'] {
   const { [id]: selected, ...others } = services;
-  return selected ? others : { ...others, [id]: 'medium' };
+  return selected ? others : { ...others, [id]: 'low' };
 }
