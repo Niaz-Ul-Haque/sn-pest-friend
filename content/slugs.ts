@@ -166,6 +166,7 @@ export const GUIDE_SLUGS = {
   'bed-bugs-airbnb': { fr: 'punaises-de-lit-dans-un-airbnb', en: 'bed-bugs-in-airbnb' },
   'bed-bugs-transit': { fr: 'punaises-de-lit-dans-le-metro-et-l-autobus', en: 'bed-bugs-on-metro-and-bus' },
   'bed-bugs-in-numbers': { fr: 'punaises-de-lit-a-montreal-en-chiffres', en: 'montreal-bed-bugs-in-numbers' },
+  'landlord-pests': { fr: 'parasites-guide-du-proprietaire', en: 'landlord-guide-to-pests' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {

@@ -881,4 +881,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Santé publique de Montréal, les punaises de lit, état de situation (2019)', url: 'https://ciusss-centresudmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_PunaisesLit_2019_EtatSituationMTL.pdf' },
     en: { label: 'Montreal public health, bed bugs in Montreal, status report (2019, in French)', url: 'https://ciusss-centresudmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_PunaisesLit_2019_EtatSituationMTL.pdf' },
   },
+  {
+    fr: { label: 'Code civil du Québec, à jour au 9 septembre 2026 (PDF, Éditeur officiel du Québec)', url: 'https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/CodificationsAdministratives/CQQ_complet.pdf' },
+    en: { label: 'Civil Code of Québec, up to date to September 9, 2026 (PDF, in French)', url: 'https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/CodificationsAdministratives/CQQ_complet.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, règlement 03-096 sur la salubrité des logements, codifié au 1er septembre 2026', url: 'https://montreal.ca/reglements-municipaux/recherche/60d7656afd6531443f578d96' },
+    en: { label: 'City of Montreal, by-law 03-096 on the sanitation of dwellings, consolidated to September 1, 2026 (in French)', url: 'https://montreal.ca/reglements-municipaux/recherche/60d7656afd6531443f578d96' },
+  },
+  {
+    fr: { label: 'Code de gestion des pesticides, article 48.4 (LégisQuébec)', url: 'https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%201' },
+    en: { label: 'Pesticides Management Code, section 48.4 (LégisQuébec, in French)', url: 'https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%201' },
+  },
 ];
