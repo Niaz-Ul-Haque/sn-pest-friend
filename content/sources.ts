@@ -1365,4 +1365,8 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, données ouvertes sur les contrevenants', url: 'https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants' },
     en: { label: 'City of Montreal, open data on food offenders (in French)', url: 'https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants' },
   },
+  {
+    fr: { label: "Gouvernement du Québec, contrôler les organismes indésirables en garderie et à l'école (PDF)", url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/controler-organismes-indesirables.pdf' },
+    en: { label: 'Quebec government, pest control in daycares and schools (PDF, in French)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/controler-organismes-indesirables.pdf' },
+  },
 ];

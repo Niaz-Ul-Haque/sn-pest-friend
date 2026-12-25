@@ -192,6 +192,7 @@ export const GUIDE_SLUGS = {
   'wasp-in-winter': { fr: 'guepe-dans-la-maison-en-hiver', en: 'wasp-in-house-in-winter' },
   'tick-look-alikes': { fr: 'insectes-qui-ressemblent-a-une-tique', en: 'bugs-that-look-like-ticks' },
   'christmas-tree-bugs': { fr: 'insectes-dans-le-sapin-de-noel', en: 'bugs-in-christmas-tree-and-firewood' },
+  'how-urgent': { fr: 'parasites-est-ce-une-urgence', en: 'is-my-pest-problem-urgent' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
