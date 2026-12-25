@@ -42,7 +42,7 @@ const ants: Pest = {
         },
         {
           title: "Des fourmis ailées à l'intérieur",
-          text: 'Seules les fourmis qui vont se reproduire ont des ailes. Si elles sortent dans la maison, le nid y est probablement aussi.',
+          text: "Seules les fourmis qui vont se reproduire ont des ailes. S'il en sort beaucoup dans la maison, le nid y est probablement aussi.",
         },
         {
           title: 'De la sciure au pied du mur',
@@ -214,7 +214,7 @@ const ants: Pest = {
         },
         {
           title: 'Winged ants indoors',
-          text: 'Ants that are ready to mate have wings. If they come out inside your home, the nest is probably inside too.',
+          text: 'Ants that are ready to mate have wings. If many of them come out inside your home, the nest is probably inside too.',
         },
         {
           title: 'Sawdust at the foot of a wall',
