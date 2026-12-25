@@ -27,7 +27,7 @@ export function indexPage(page: keyof typeof LISTS, language: Language) {
     Page: () => (
       <PageShell language={language} page={page} crumbs={[{ label: UI[language][page], page }]}>
         <PageHero language={language} heading={text.heading} summary={text.summary} />
-        <div className="container listing">{LISTS[page](language)}</div>
+        <div className={text.sections ? 'container narrow listing' : 'container listing'}>{LISTS[page](language)}</div>
         {text.sections && (
           <div className="container narrow">
             {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}

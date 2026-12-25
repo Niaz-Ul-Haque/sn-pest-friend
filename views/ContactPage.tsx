@@ -13,7 +13,7 @@ export function contactPage(language: Language) {
     Page: () => (
       <PageShell language={language} page="contact" crumbs={[{ label: UI[language].contact, page: 'contact' }]}>
         <PageHero language={language} heading={text.heading} summary={text.summary} />
-        <div className="container narrow">
+        <div className="container narrow listing">
           <ContactDetails language={language} />
           <TextSection language={language} section={{ heading: text.photoTitle, blocks: [{ steps: text.photoSteps }] }} />
         </div>
