@@ -150,15 +150,15 @@ export function FaqList({ language, faqs }: WithLanguage<SiteLanguage> & { faqs:
   );
 }
 
-export function PestCards({ language, pests }: WithLanguage & { pests: PestKey[] }) {
+export function PestCards({ language, pests, detail }: WithLanguage & { pests: PestKey[]; detail?: (pest: PestKey) => ReactNode }) {
   return (
     <ul className="pest-grid">
       {pests.map((pest) => (
-        <li key={pest} className="pest-card">
+        <li key={pest} className="pest-card" data-pest={pest}>
           <PestPhoto photo={pest} alt="" size="card" />
           <div>
             <h3><LocalLink language={language} to={`pest/${pest}`}>{PEST_NAMES[pest][language]}</LocalLink></h3>
-            <p><PriceFrom language={language} pest={pest} /></p>
+            {detail ? detail(pest) : <p><PriceFrom language={language} pest={pest} /></p>}
           </div>
         </li>
       ))}

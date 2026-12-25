@@ -1140,7 +1140,8 @@ tbody tr:last-child > * {
   gap: var(--space-6);
 }
 
-.quote-form {
+.quote-form,
+.finder {
   display: grid;
   gap: var(--space-6);
   align-content: start;
@@ -1255,6 +1256,15 @@ fieldset > .hint {
 
 .promo input {
   width: 10rem;
+}
+
+.finder .btn {
+  justify-self: start;
+}
+
+.finder-status {
+  margin-block: var(--space-4);
+  font-weight: 600;
 }
 
 .filter {
@@ -1539,6 +1549,7 @@ fieldset > .hint {
   .footer-grid > :not(:first-child),
   .footer-bottom ul,
   .quote-form,
+  .finder,
   .estimate-actions,
   .estimate-jump,
   .actions {

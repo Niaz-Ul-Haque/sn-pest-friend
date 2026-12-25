@@ -5,6 +5,7 @@ export const SECTION_SLUGS = {
   pests: { fr: 'parasites', en: 'pests' },
   areas: { fr: 'exterminateur', en: 'exterminator' },
   guides: { fr: 'guides', en: 'guides' },
+  identify: { fr: 'identifier-un-insecte', en: 'identify-a-bug' },
   prices: { fr: 'prix', en: 'prices' },
   quote: { fr: 'soumission', en: 'quote' },
   commercial: { fr: 'commercial', en: 'commercial' },

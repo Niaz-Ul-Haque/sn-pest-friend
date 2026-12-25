@@ -17,6 +17,7 @@ const SECTION_UPDATES: Record<SectionKey, string> = {
   pests: latestUpdate(PESTS),
   areas: latestUpdate(AREAS),
   guides: latestUpdate(GUIDES),
+  identify: '2026-12-25',
   prices: '2026-12-25',
   quote: '2026-12-25',
   contact: '2026-12-25',

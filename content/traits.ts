@@ -45,4 +45,10 @@ export const PEST_TRAITS: Record<PestKey, Traits> = {
   'stink-bugs': { kind: 'crawls', colours: ['brown', 'green', 'patterned'], sizeMm: [12, 17], rooms: ['living-room', 'bedroom', 'outside'] },
   'clover-mites': { kind: 'crawls', colours: ['red', 'brown', 'green'], sizeMm: [0.75, 0.75], rooms: ['basement', 'living-room', 'outside'] },
   'bird-mites': { kind: 'crawls', colours: ['white', 'black', 'red'], sizeMm: [0.7, 0.7], rooms: ['bedroom', 'attic', 'outside'] },
+  'pantry-beetles': { kind: 'crawls', colours: ['brown'], sizeMm: [2, 4], rooms: ['kitchen'] },
+  'odorous-house-ants': { kind: 'crawls', colours: ['brown', 'black'], sizeMm: [2.4, 3.3], rooms: ['kitchen', 'bathroom', 'outside'] },
+  'biting-midges': { kind: 'flies', colours: ['grey'], sizeMm: [1, 2], rooms: ['outside'] },
+  'longhorn-beetles': { kind: 'crawls', colours: ['black', 'brown', 'patterned'], sizeMm: [18, 35], rooms: ['living-room', 'outside'] },
+  'conifer-seed-bugs': { kind: 'flies', colours: ['brown'], sizeMm: [16, 20], rooms: ['living-room', 'attic', 'outside'] },
+  mealworms: { kind: 'crawls', colours: ['black', 'brown', 'white'], sizeMm: [12, 30], rooms: ['basement', 'kitchen', 'outside'] },
 };
