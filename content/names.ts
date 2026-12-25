@@ -64,8 +64,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Coquerelles et fourmis', en: 'Cockroaches and ants' },
     guides: [
-      'get-rid-of-cockroaches', 'identify-cockroaches', 'get-rid-of-ants', 'tiny-ants', 'flying-ants',
-      'get-rid-of-carpenter-ants', 'borax-for-ants',
+      'get-rid-of-cockroaches', 'identify-cockroaches', 'cockroach-eggs', 'get-rid-of-ants', 'tiny-ants',
+      'flying-ants', 'get-rid-of-carpenter-ants', 'borax-for-ants',
     ],
   },
   {
