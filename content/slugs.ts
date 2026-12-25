@@ -42,6 +42,7 @@ export const PEST_SLUGS = {
   'house-flies': { fr: 'mouches-domestiques', en: 'house-flies' },
   'boxelder-bugs': { fr: 'punaises-de-l-erable', en: 'boxelder-bugs' },
   termites: { fr: 'termites', en: 'termites' },
+  'field-mice': { fr: 'mulots', en: 'field-mice' },
 } as const satisfies Record<string, Localized>;
 
 export const AREA_SLUGS = {

@@ -27,23 +27,27 @@ export const PEST_NAMES: Record<PestKey, Localized> = {
   'house-flies': { fr: 'Mouches domestiques', en: 'House flies' },
   'boxelder-bugs': { fr: "Punaises de l'érable", en: 'Boxelder bugs' },
   termites: { fr: 'Termites', en: 'Termites' },
+  'field-mice': { fr: 'Mulots', en: 'Field mice' },
 };
 
 export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
-  { title: { fr: 'Rongeurs', en: 'Rodents' }, pests: ['rats', 'mice'] },
+  { title: { fr: 'Rongeurs', en: 'Rodents' }, pests: ['rats', 'mice', 'field-mice'] },
+  { title: { fr: 'Fourmis', en: 'Ants' }, pests: ['ants', 'carpenter-ants'] },
   { title: { fr: 'Parasites qui piquent', en: 'Biting pests' }, pests: ['bed-bugs', 'fleas', 'ticks', 'mosquitoes'] },
   {
-    title: { fr: 'Dans la cuisine', en: 'In the kitchen' },
-    pests: ['cockroaches', 'ants', 'pantry-moths', 'fruit-flies', 'drain-flies', 'house-flies'],
+    title: { fr: 'Coquerelles et garde-manger', en: 'Cockroaches and pantry' },
+    pests: [
+      'cockroaches', 'pantry-moths',
+    ],
   },
+  { title: { fr: 'Mouches', en: 'Flies' }, pests: ['fruit-flies', 'drain-flies', 'house-flies'] },
   {
     title: { fr: 'Sous-sol et salle de bain', en: 'Basement and bathroom' },
-    pests: ['silverfish', 'centipedes', 'spiders', 'earwigs', 'woodlice', 'booklice'],
+    pests: [
+      'silverfish', 'centipedes', 'spiders', 'earwigs', 'woodlice', 'booklice',
+    ],
   },
-  {
-    title: { fr: 'Bois et tissus', en: 'Wood and fabric' },
-    pests: ['carpenter-ants', 'termites', 'carpet-beetles', 'clothes-moths'],
-  },
+  { title: { fr: 'Bois et tissus', en: 'Wood and fabric' }, pests: ['termites', 'carpet-beetles', 'clothes-moths'] },
   { title: { fr: 'Nids et façades', en: 'Nests and outside walls' }, pests: ['wasps', 'hornets', 'boxelder-bugs'] },
 ];
 
@@ -71,13 +75,24 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     ],
   },
   {
-    title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
+    title: { fr: 'Mouches, mites et garde-manger', en: 'Flies, moths and pantry' },
     guides: [
-      'small-bugs', 'bugs-in-food', 'get-rid-of-fruit-flies', 'winter-insects', 'spiders-in-quebec', 'wasp-nest',
-      'wasp-or-bee', 'diatomaceous-earth', 'pest-calendar',
+      'get-rid-of-fruit-flies', 'bugs-in-food',
     ],
   },
-  { title: { fr: 'Choisir et payer un exterminateur', en: 'Choosing and paying an exterminator' }, guides: ['who-pays-exterminator', 'choose-exterminator'] },
+  {
+    title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
+    guides: [
+      'small-bugs', 'spiders-in-quebec', 'winter-insects', 'wasp-nest', 'wasp-or-bee', 'diatomaceous-earth',
+      'pest-calendar',
+    ],
+  },
+  {
+    title: { fr: 'Payer, choisir et préparer', en: 'Paying, choosing and preparing' },
+    guides: [
+      'who-pays-exterminator', 'choose-exterminator',
+    ],
+  },
 ];
 
 export const AREA_NAMES: Record<AreaKey, Localized> = {

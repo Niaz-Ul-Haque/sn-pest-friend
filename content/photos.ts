@@ -102,6 +102,10 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Cinq termites pâles dans un morceau de bois rongé', en: 'Five pale termites in a piece of damaged wood' },
     credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Eastern_Subterranean_Termite_-_Reticulitermes_flavipes,_Meadowood_SRMA,_Mason_Neck,_Virginia_-_Flickr_-_Judy_Gallagher.jpg' },
   },
+  'field-mice': {
+    alt: { fr: 'Souris sylvestre au dos gris-brun et au ventre blanc, avec de grandes oreilles et une longue queue', en: 'Deer mouse with a grey-brown back, a white belly, large ears and a long tail' },
+    credit: { author: 'Famartin', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:2026-04-16_22_42_28_Disoriented,_lethargic_deer_mouse_(likely_due_to_ingesting_rodenticide)_on_a_driveway_at_night_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg' },
+  },
   'red-ants': {
     alt: { fr: 'Fourmi rouge européenne sur une feuille verte', en: 'European fire ant on a green leaf' },
     credit: { author: 'Kjetil Fjellheim', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Hage-eitermaur_(Myrmica_rubra)_(4728934718).jpg' },
