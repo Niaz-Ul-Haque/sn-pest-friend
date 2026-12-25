@@ -1093,4 +1093,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Université de l'Arizona, brûlots (PDF, en anglais)", url: 'https://extension.arizona.edu/sites/extension.arizona.edu/files/barnesm/No-See-Um.pdf' },
     en: { label: 'University of Arizona, no-see-um biting flies (PDF)', url: 'https://extension.arizona.edu/sites/extension.arizona.edu/files/barnesm/No-See-Um.pdf' },
   },
+  {
+    fr: { label: 'Commission canadienne des grains, lasioderme du tabac', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/lasioderme-tabac.html' },
+    en: { label: 'Canadian Grain Commission, cigarette beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/cigarette-beetle.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, cucujide des grains oléagineux', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/cucujide-oleagineux.html' },
+    en: { label: 'Canadian Grain Commission, merchant grain beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/merchant-grain-beetle.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, bruche du haricot', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/bruche-haricot.html' },
+    en: { label: 'Canadian Grain Commission, bean weevil', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/bean-weevil.html' },
+  },
+  {
+    fr: { label: 'Virginia Tech, stégobie des pharmacies et lasioderme du tabac (en anglais)', url: 'https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html' },
+    en: { label: 'Virginia Tech, drugstore beetle and cigarette beetle', url: 'https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html' },
+  },
+  {
+    fr: { label: 'Université de Californie, insectes du garde-manger (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/pantry-pests/' },
+    en: { label: 'University of California, pantry pests', url: 'https://ipm.ucanr.edu/home-and-landscape/pantry-pests/' },
+  },
 ];

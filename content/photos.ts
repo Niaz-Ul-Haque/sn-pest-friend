@@ -210,4 +210,8 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Brûlot aux ailes tachetées posé sur la peau, en très gros plan', en: 'Close-up of a biting midge with spotted wings on skin' },
     credit: { author: 'CSIRO', license: 'CC BY 3.0', url: 'https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_11052_Biting_midge_on_human_skin.jpg' },
   },
+  'pantry-beetles': {
+    alt: { fr: 'Stégobie des pharmacies brun rougeâtre au dos rayé, sur du bois usé', en: 'Reddish-brown drugstore beetle with a lined back on weathered wood' },
+    credit: { author: 'AfroBrazilian', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Stegobium_paniceum_01.JPG' },
+  },
 };
