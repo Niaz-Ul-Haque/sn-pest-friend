@@ -26,7 +26,7 @@ const ENGLISH: [RegExp, string][] = [
 ];
 
 const FRENCH: [RegExp, string][] = [
-  [/(^|[^\p{L}])(cruciale?s?|crucialement|primordiale?s?|incontournables?|optimiser|optimale?s?|exhaustifs?|exhaustives?|robustes?|de pointe|n'hésitez pas|il est important de noter|il convient de|par ailleurs|en outre|de plus en plus|en conclusion|au cœur de|clé en main|tranquillité d'esprit|bonne nouvelle|mauvaise nouvelle|leader|haut de gamme|sur mesure|redoutables?)(?=$|[^\p{L}])/iu, 'banned word'],
+  [/(^|[^\p{L}])(cruciale?s?|crucialement|primordiale?s?|incontournables?|optimiser|optimale?s?|exhaustifs?|exhaustives?|robustes?|de pointe(?!-)|n'hésitez pas|il est important de noter|il convient de|par ailleurs|en outre|de plus en plus|en conclusion|au cœur de|clé en main|tranquillité d'esprit|bonne nouvelle|mauvaise nouvelle|leader|haut de gamme|sur mesure|redoutables?)(?=$|[^\p{L}])/iu, 'banned word'],
   [/(^|[^\p{L}])(écologiques?|non toxiques?|sans danger pour|sécuritaires? pour|inoffensifs? pour)/iu, 'claim not allowed for pesticides'],
   [/(les experts (disent|recommandent|s'accordent)|des études montrent)/iu, 'vague attribution'],
   [/(^|[^\p{L}])non seulement(?=$|[^\p{L}])/iu, 'not X but Y'],
