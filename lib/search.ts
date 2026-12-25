@@ -1,4 +1,6 @@
 const SAME_MEANING = [
+  ['price', 'cost'],
+  ['prix', 'cout'],
   ['mouse', 'mice'],
   ['fly', 'flies'],
   ['house fl', 'housefly', 'houseflies'],

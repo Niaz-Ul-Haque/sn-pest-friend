@@ -19,7 +19,7 @@ export default function FilterableList({ label, results, none, children }: Filte
   function filter(query: string) {
     const matches = searchTest(query);
     const items = [...list.current!.querySelectorAll<HTMLElement>('.card-grid > li, .pest-grid > li')];
-    for (const item of items) item.hidden = matches ? !matches(item.textContent!) : false;
+    for (const item of items) item.hidden = matches ? !matches(`${item.textContent} ${item.dataset.search ?? ''}`) : false;
     for (const group of list.current!.querySelectorAll('section')) group.hidden = !group.querySelector('li:not([hidden])');
     setFound(matches ? items.filter((item) => !item.hidden).length : undefined);
   }

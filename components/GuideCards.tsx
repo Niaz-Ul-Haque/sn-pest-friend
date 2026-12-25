@@ -7,9 +7,9 @@ export default function GuideCards({ language, guides }: { language: Language; g
   return (
     <ul className="card-grid">
       {guides.map((guide) => {
-        const { heading, cardText } = GUIDES[guide].text[language];
+        const { heading, cardText, description } = GUIDES[guide].text[language];
         return (
-          <li key={guide} className="card linked-card">
+          <li key={guide} className="card linked-card" data-search={description}>
             <h3><LocalLink language={language} to={`guide/${guide}`}>{heading}</LocalLink></h3>
             <p>{cardText}</p>
           </li>
