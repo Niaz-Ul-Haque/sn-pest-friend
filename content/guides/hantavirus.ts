@@ -50,7 +50,7 @@ const hantavirus: Guide = {
         {
           heading: 'Quelle souris le porte',
           blocks: [
-            "La souris sylvestre est la principale porteuse au Canada. La souris à pattes blanches et le campagnol à dos roux peuvent aussi l'avoir. La souris commune, celle qu'on trouve presque toujours dans un logement de Montréal, n'est pas dans la liste de l'Agence de la santé publique du Canada.",
+            "La souris sylvestre est la principale porteuse au Canada. La souris à pattes blanches et le campagnol à dos roux peuvent aussi l'avoir. L'Agence de la santé publique du Canada nomme cinq rongeurs porteurs en Amérique du Nord. La souris commune, celle qu'on trouve presque toujours dans un logement de Montréal, n'en fait pas partie.",
             "Regardez le ventre et les pattes. Ils sont blancs chez la souris sylvestre et la souris à pattes blanches. La souris commune a le ventre gris-brun, un peu plus pâle que le dos. La page sur les [souris](pest/mice) compare la souris commune et la souris sylvestre dans un tableau.",
             "Vous ne pouvez pas savoir quelle espèce a laissé une crotte. Prenez donc les mêmes précautions partout, et soyez plus prudent dans un chalet, une remise ou un garage près d'un boisé. Pour des crottes dans l'auto, voyez les [souris dans la voiture](guide/mice-in-car).",
           ],
@@ -146,7 +146,7 @@ const hantavirus: Guide = {
         {
           heading: 'Which mouse carries it',
           blocks: [
-            'The deer mouse is the main carrier in Canada. The white-footed mouse and the red-backed vole can have it too. The house mouse, which is almost always the one in a Montreal home, is not on the Public Health Agency of Canada\'s list.',
+            'The deer mouse is the main carrier in Canada. The white-footed mouse and the red-backed vole can have it too. The Public Health Agency of Canada names five rodents that carry it in North America. The house mouse, which is almost always the one in a Montreal home, is not one of them.',
             'Look at the belly and feet. They are white on a deer mouse and a white-footed mouse. A house mouse has a grey-brown belly, a little paler than its back. The page on [mice](pest/mice) compares house mice and deer mice in a table.',
             'You cannot tell which species left a dropping. Take the same precautions everywhere, and be more careful in a cottage, a shed or a garage near woods. For droppings in the car, see [mice in your car](guide/mice-in-car).',
           ],
