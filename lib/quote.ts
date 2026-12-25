@@ -15,7 +15,7 @@ const RESIDENTIAL_PRICES: Record<ServiceId | PackageId, number> = {
   'rodent-family': 220, 'crawling-defense': 280, 'general-guard': 240,
 };
 
-export const keysOf = <Key extends string>(record: Record<Key, unknown>) => Object.keys(record) as Key[];
+export const keysOf = <Key extends string>(record: Partial<Record<Key, unknown>>) => Object.keys(record) as Key[];
 
 export const PRICES: Record<PropertyType, Record<ServiceId | PackageId, number>> = {
   apartment: RESIDENTIAL_PRICES,
@@ -47,7 +47,6 @@ export interface QuoteRequest {
   property: PropertyType;
   frequency: Frequency;
   protection: ProtectionPlan;
-  packages: PackageId[];
   services: Partial<Record<ServiceId, Severity>>;
   promoCode?: string;
 }
@@ -60,63 +59,54 @@ export type QuoteLine =
   | { kind: 'promo'; code: string; amount: number }
   | { kind: 'frequency'; id: Frequency; amount: number };
 
-export function calculateQuote(request: QuoteRequest): { lines: QuoteLine[]; total: number } | null {
-  const prices = PRICES[request.property];
-  const packagedServices = new Set(request.packages.flatMap((id) => PACKAGES[id]));
-  const services = Object.entries(request.services) as [ServiceId, Severity][];
-  if (!request.packages.length && !services.length) return null;
+const sumOf = (lines: QuoteLine[]) => lines.reduce((sum, line) => sum + line.amount, 0);
 
+function treatmentLines({ property, services }: QuoteRequest, packages: PackageId[]): QuoteLine[] {
+  const prices = PRICES[property];
+  const packagedServices = new Set(packages.flatMap((id) => PACKAGES[id]));
+  const separate = (Object.entries(services) as [ServiceId, Severity][]).filter(([id]) => !packagedServices.has(id));
   const lines: QuoteLine[] = [
-    ...request.packages.map((id) => ({ kind: 'package' as const, id, amount: prices[id] })),
-    ...services
-      .filter(([id]) => !packagedServices.has(id))
-      .map(([id, severity]) => ({
-        kind: 'service' as const, id, severity, amount: Math.round(prices[id] * SEVERITY_MULTIPLIERS[severity]),
-      })),
+    ...packages.map((id) => ({ kind: 'package' as const, id, amount: prices[id] })),
+    ...separate.map(([id, severity]) => ({
+      kind: 'service' as const, id, severity, amount: Math.round(prices[id] * SEVERITY_MULTIPLIERS[severity]),
+    })),
   ];
-  const subtotal = () => lines.reduce((sum, line) => sum + line.amount, 0);
+  if (separate.filter(([, severity]) => severity === 'high').length >= 2) {
+    lines.push({ kind: 'severe', amount: -MULTIPLE_SEVERE_DISCOUNT });
+  }
+  return lines;
+}
+
+function cheapestTreatment(request: QuoteRequest): QuoteLine[] {
+  const completePackages = keysOf(PACKAGES).filter((id) => PACKAGES[id].every((service) => request.services[service]));
+  const combinations = completePackages.reduce<PackageId[][]>(
+    (smaller, id) => [...smaller, ...smaller.map((combination) => [...combination, id])],
+    [[]],
+  );
+  return combinations
+    .map((packages) => treatmentLines(request, packages))
+    .reduce((cheapest, option) => (sumOf(option) < sumOf(cheapest) ? option : cheapest));
+}
+
+export function calculateQuote(request: QuoteRequest): { lines: QuoteLine[]; total: number } | null {
+  if (!keysOf(request.services).length) return null;
+  const lines = cheapestTreatment(request);
 
   if (request.frequency !== 'one-time' && request.protection !== 'none') {
     lines.push({ kind: 'protection', id: request.protection, amount: PROTECTION_PRICES[request.protection] });
   }
-  if (services.filter(([, severity]) => severity === 'high').length >= 2) {
-    lines.push({ kind: 'severe', amount: -MULTIPLE_SEVERE_DISCOUNT });
-  }
   const promoDiscount = PROMO_DISCOUNTS[request.promoCode ?? ''];
   if (request.promoCode && promoDiscount) {
-    lines.push({ kind: 'promo', code: request.promoCode, amount: -Math.round(subtotal() * promoDiscount) });
+    lines.push({ kind: 'promo', code: request.promoCode, amount: -Math.round(sumOf(lines) * promoDiscount) });
   }
   const frequencyDiscount = FREQUENCY_DISCOUNTS[request.frequency];
   if (frequencyDiscount) {
-    lines.push({ kind: 'frequency', id: request.frequency, amount: -Math.round(subtotal() * frequencyDiscount) });
+    lines.push({ kind: 'frequency', id: request.frequency, amount: -Math.round(sumOf(lines) * frequencyDiscount) });
   }
-  return { lines, total: subtotal() };
+  return { lines, total: sumOf(lines) };
 }
 
-type Selection = Pick<QuoteRequest, 'packages' | 'services'>;
-
-function completedPackages(services: Selection['services']): PackageId[] {
-  return (Object.keys(PACKAGES) as PackageId[]).filter((id) => PACKAGES[id].every((service) => services[service]));
-}
-
-export function togglePackage({ packages, services }: Selection, id: PackageId): Selection {
-  if (packages.includes(id)) {
-    const remaining = packages.filter((other) => other !== id);
-    const stillPackaged = new Set(remaining.flatMap((other) => PACKAGES[other]));
-    const kept = Object.entries(services).filter(
-      ([service]) => !PACKAGES[id].includes(service as ServiceId) || stillPackaged.has(service as ServiceId),
-    );
-    return { packages: remaining, services: Object.fromEntries(kept) };
-  }
-  const added = Object.fromEntries(PACKAGES[id].map((service) => [service, services[service] ?? 'medium']));
-  return { packages: [...packages, id], services: { ...services, ...added } };
-}
-
-export function toggleService({ packages, services }: Selection, id: ServiceId): Selection {
-  if (services[id]) {
-    const { [id]: _removed, ...kept } = services;
-    return { packages: packages.filter((packageId) => !PACKAGES[packageId].includes(id)), services: kept };
-  }
-  const next = { ...services, [id]: 'medium' as const };
-  return { packages: [...new Set([...packages, ...completedPackages(next)])], services: next };
+export function toggleService(services: QuoteRequest['services'], id: ServiceId): QuoteRequest['services'] {
+  const { [id]: selected, ...others } = services;
+  return selected ? others : { ...others, [id]: 'medium' };
 }

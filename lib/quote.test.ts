@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { calculateQuote, togglePackage, toggleService } from './quote.ts';
-import type { QuoteRequest } from './quote.ts';
+import { PACKAGES, PRICES, calculateQuote, keysOf, toggleService } from './quote.ts';
+import type { QuoteRequest, ServiceId, Severity } from './quote.ts';
 
-const request: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', packages: [], services: {} };
+const request: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
 const total = (changes: Partial<QuoteRequest>) => calculateQuote({ ...request, ...changes })?.total;
 
 test('returns nothing until a service is chosen', () => {
@@ -20,8 +20,22 @@ test('applies the severity multiplier to a single service', () => {
   assert.equal(total({ services: { rats: 'high' } }), 180);
 });
 
-test('charges a package once instead of its services', () => {
-  assert.equal(total({ packages: ['rodent-family'], services: { mice: 'medium', rats: 'medium' } }), 220);
+const seen = (severity: Severity, ...ids: ServiceId[]) => Object.fromEntries(ids.map((id) => [id, severity]));
+
+test('applies a package as soon as all its pests are chosen', () => {
+  assert.equal(total({ services: seen('medium', 'mice', 'rats') }), 220);
+  assert.equal(total({ services: seen('high', 'mice', 'rats') }), 220);
+});
+
+test('uses the cheapest packages when they overlap', () => {
+  assert.equal(total({ services: seen('medium', 'ants', 'spiders', 'cockroaches', 'mice', 'rats') }), 500);
+  assert.equal(total({ services: seen('medium', 'ants', 'spiders', 'cockroaches', 'mice') }), 384);
+});
+
+test('a package never costs more than its pests one by one', () => {
+  for (const prices of Object.values(PRICES)) {
+    for (const id of keysOf(PACKAGES)) assert.ok(prices[id] <= PACKAGES[id].reduce((sum, service) => sum + prices[service], 0));
+  }
 });
 
 test('ignores a protection plan left over from a recurring plan', () => {
@@ -40,15 +54,8 @@ test('ignores an unknown promo code', () => {
   assert.equal(total({ promoCode: 'NOPE', services: { spiders: 'low' } }), 100);
 });
 
-test('removing a package keeps services another package still needs', () => {
-  const both = togglePackage(togglePackage({ packages: [], services: {} }, 'crawling-defense'), 'general-guard');
-  const afterRemoval = togglePackage(both, 'crawling-defense');
-  assert.deepEqual(afterRemoval.packages, ['general-guard']);
-  assert.deepEqual(Object.keys(afterRemoval.services).sort(), ['ants', 'mice', 'spiders']);
-});
-
-test('selecting every service of a package switches to the package price', () => {
-  const selection = toggleService(toggleService({ packages: [], services: {} }, 'mice'), 'rats');
-  assert.deepEqual(selection.packages, ['rodent-family']);
-  assert.deepEqual(toggleService(selection, 'rats').packages, []);
+test('ticking a pest twice removes it', () => {
+  const once = toggleService({}, 'mice');
+  assert.deepEqual(once, { mice: 'medium' });
+  assert.deepEqual(toggleService(once, 'mice'), {});
 });

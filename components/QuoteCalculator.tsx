@@ -7,8 +7,8 @@ import type { QuoteText } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, keysOf, togglePackage, toggleService } from '@/lib/quote';
-import type { Frequency, PackageId, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
+import { FREQUENCY_DISCOUNTS, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, keysOf, toggleService } from '@/lib/quote';
+import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import { ChevronDownIcon } from './icons';
 
 interface ChoicesProps<Value extends string> {
@@ -44,7 +44,7 @@ interface QuoteCalculatorProps {
   serviceNames: Record<ServiceId, string>;
 }
 
-const EMPTY_REQUEST: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', packages: [], services: {} };
+const EMPTY_REQUEST: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
 
 export default function QuoteCalculator({ language, text, serviceNames }: QuoteCalculatorProps) {
   const [request, setRequest] = useState(EMPTY_REQUEST);
@@ -59,7 +59,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
 
   function lineLabel(line: QuoteLine): string {
     switch (line.kind) {
-      case 'package': return text.packages[line.id];
+      case 'package': return `${text.packages[line.id]} (${text.packageLabel})`;
       case 'service': return `${serviceNames[line.id]} (${text.severities[line.severity].toLowerCase()})`;
       case 'protection': return `${text.protectionTitle} (${text.protections[line.id]})`;
       case 'severe': return text.severeDiscount;
@@ -104,13 +104,13 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
           <div className="choices">
             {keysOf(serviceNames).map((service) => (
               <label key={service} className="choice">
-                <input type="checkbox" checked={Boolean(request.services[service])} onChange={() => change(toggleService(request, service))} />
+                <input type="checkbox" checked={Boolean(request.services[service])} onChange={() => change({ services: toggleService(request.services, service) })} />
                 <span>{serviceNames[service]} <small>{price(PRICES[request.property][service])}</small></span>
               </label>
             ))}
           </div>
         </fieldset>
-        {keysOf(request.services as Record<ServiceId, Severity>).map((service) => (
+        {keysOf(request.services).map((service) => (
           <div key={service} className="severity">
             <Choices<Severity>
               name={`severity-${service}`} legend={`${serviceNames[service]}. ${text.severityLabel}`}
@@ -122,18 +122,6 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
         ))}
         <details className="options">
           <summary>{text.optionsTitle}<ChevronDownIcon /></summary>
-          <fieldset>
-            <legend>{text.packagesTitle}</legend>
-            <p className="hint">{text.packagesHint}</p>
-            <div className="choices">
-              {keysOf<PackageId>(PACKAGES).map((packageId) => (
-                <label key={packageId} className="choice">
-                  <input type="checkbox" checked={request.packages.includes(packageId)} onChange={() => change(togglePackage(request, packageId))} />
-                  <span>{text.packages[packageId]} <small>{price(PRICES[request.property][packageId])}</small></span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
           <Choices<Frequency>
             name="frequency" legend={text.frequencyTitle} labels={text.frequencies} values={keysOf(FREQUENCY_DISCOUNTS)}
             selected={request.frequency} onSelect={(frequency) => change({ frequency })}

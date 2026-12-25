@@ -14,8 +14,7 @@ export interface QuoteText extends PageMeta {
   severities: Record<Severity, string>;
   tips: Partial<Record<ServiceId, string>>;
   optionsTitle: string;
-  packagesTitle: string;
-  packagesHint: string;
+  packageLabel: string;
   packages: Record<PackageId, string>;
   frequencyTitle: string;
   frequencies: Record<Frequency, string>;
@@ -55,7 +54,7 @@ export const QUOTE: Localized<QuoteText> = {
       commercial: 'Commerce',
     },
     pestsTitle: "Ce que vous avez vu",
-    pestsHint: 'Vous pouvez choisir plus d\'un parasite.',
+    pestsHint: "Vous pouvez choisir plus d'un parasite. Le prix d'un forfait s'applique tout seul quand il y en a un.",
     severityLabel: 'Combien en voyez-vous?',
     severities: { low: 'Un ou deux', medium: 'Plusieurs', high: 'Tous les jours, partout', 'no-idea': 'Je ne sais pas' },
     tips: {
@@ -69,9 +68,8 @@ export const QUOTE: Localized<QuoteText> = {
       silverfish: "Ils aiment l'humidité. Un déshumidificateur au sous-sol aide beaucoup.",
       'carpenter-ants': 'Cherchez de la fine sciure près des fenêtres et des poutres.',
     },
-    optionsTitle: 'Forfaits, service régulier et code promo',
-    packagesTitle: 'Forfaits',
-    packagesHint: 'Un forfait coûte moins cher que les mêmes traitements pris séparément.',
+    optionsTitle: 'Service régulier et code promo',
+    packageLabel: 'forfait',
     packages: {
       'rodent-family': 'Souris et rats',
       'crawling-defense': 'Fourmis, araignées et coquerelles',
@@ -113,7 +111,7 @@ export const QUOTE: Localized<QuoteText> = {
       commercial: 'Business',
     },
     pestsTitle: 'What you saw',
-    pestsHint: 'You can pick more than one pest.',
+    pestsHint: 'You can pick more than one pest. The package price applies by itself when there is one.',
     severityLabel: 'How many do you see?',
     severities: { low: 'One or two', medium: 'Several', high: 'Every day, everywhere', 'no-idea': 'Not sure' },
     tips: {
@@ -127,9 +125,8 @@ export const QUOTE: Localized<QuoteText> = {
       silverfish: 'They like damp rooms. A dehumidifier in the basement helps a lot.',
       'carpenter-ants': 'Look for fine sawdust near windows and beams.',
     },
-    optionsTitle: 'Packages, regular service and promo code',
-    packagesTitle: 'Packages',
-    packagesHint: 'A package costs less than the same treatments booked one by one.',
+    optionsTitle: 'Regular service and promo code',
+    packageLabel: 'package',
     packages: {
       'rodent-family': 'Mice and rats',
       'crawling-defense': 'Ants, spiders and cockroaches',
