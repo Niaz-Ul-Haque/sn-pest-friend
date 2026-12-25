@@ -1,0 +1,29 @@
+import type { AreaKey } from '../slugs';
+import type { Area } from '../types';
+import lasalle from './lasalle';
+import verdun from './verdun';
+import lachine from './lachine';
+import downtown from './downtown';
+import plateau from './plateau';
+import rosemont from './rosemont';
+import cdnNdg from './cdn-ndg';
+import saintLaurent from './saint-laurent';
+import montrealNord from './montreal-nord';
+import westIsland from './west-island';
+import laval from './laval';
+import southShore from './south-shore';
+
+export const AREAS: Record<AreaKey, Area> = {
+  lasalle,
+  verdun,
+  lachine,
+  downtown,
+  plateau,
+  rosemont,
+  'cdn-ndg': cdnNdg,
+  'saint-laurent': saintLaurent,
+  'montreal-nord': montrealNord,
+  'west-island': westIsland,
+  laval,
+  'south-shore': southShore,
+};

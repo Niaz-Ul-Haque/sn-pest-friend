@@ -4,10 +4,6 @@ const getRidOfCockroaches: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'cockroaches',
-  imageAlt: {
-    fr: "Gros plan d'une grosse coquerelle brun-rouge posée sur du bois",
-    en: 'Close-up of a large reddish-brown cockroach on a piece of wood',
-  },
   related: ['pest/cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'prices'],
   sources: [
     { label: 'Santé Canada, blattes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/blattes.html' },

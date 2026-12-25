@@ -4,10 +4,6 @@ const pestCalendar: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'boxelder-bugs',
-  imageAlt: {
-    fr: "Gros plan d'une punaise de l'érable noire à lignes orange",
-    en: 'Close-up of a black boxelder bug with orange lines',
-  },
   related: ['guide/wasp-nest', 'guide/get-rid-of-mice', 'guide/get-rid-of-ants', 'guide/moving-day', 'pest/boxelder-bugs'],
   sources: [
     { label: 'Santé Canada, conseils pour le contrôle des parasites', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites.html' },

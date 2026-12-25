@@ -1,0 +1,41 @@
+import type { GuideKey } from '../slugs';
+import type { Guide } from '../types';
+import getRidOfRats from './get-rid-of-rats';
+import keepRatsAway from './keep-rats-away';
+import reportRats from './report-rats';
+import getRidOfMice from './get-rid-of-mice';
+import mouseOrRatDroppings from './mouse-or-rat-droppings';
+import bedBugBites from './bed-bug-bites';
+import getRidOfBedBugs from './get-rid-of-bed-bugs';
+import bedBugEggs from './bed-bug-eggs';
+import prepareBedBugTreatment from './prepare-bed-bug-treatment';
+import whoPaysExterminator from './who-pays-exterminator';
+import chooseExterminator from './choose-exterminator';
+import getRidOfCockroaches from './get-rid-of-cockroaches';
+import identifyCockroaches from './identify-cockroaches';
+import getRidOfAnts from './get-rid-of-ants';
+import waspNest from './wasp-nest';
+import getRidOfFruitFlies from './get-rid-of-fruit-flies';
+import pestCalendar from './pest-calendar';
+import movingDay from './moving-day';
+
+export const GUIDES: Record<GuideKey, Guide> = {
+  'get-rid-of-rats': getRidOfRats,
+  'keep-rats-away': keepRatsAway,
+  'report-rats': reportRats,
+  'get-rid-of-mice': getRidOfMice,
+  'mouse-or-rat-droppings': mouseOrRatDroppings,
+  'bed-bug-bites': bedBugBites,
+  'get-rid-of-bed-bugs': getRidOfBedBugs,
+  'bed-bug-eggs': bedBugEggs,
+  'prepare-bed-bug-treatment': prepareBedBugTreatment,
+  'who-pays-exterminator': whoPaysExterminator,
+  'choose-exterminator': chooseExterminator,
+  'get-rid-of-cockroaches': getRidOfCockroaches,
+  'identify-cockroaches': identifyCockroaches,
+  'get-rid-of-ants': getRidOfAnts,
+  'wasp-nest': waspNest,
+  'get-rid-of-fruit-flies': getRidOfFruitFlies,
+  'pest-calendar': pestCalendar,
+  'moving-day': movingDay,
+};

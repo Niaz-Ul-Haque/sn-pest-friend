@@ -4,10 +4,6 @@ const waspNest: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'wasps',
-  imageAlt: {
-    fr: "Gros plan d'une guêpe noire et brune à bandes jaunes posée sur une pierre",
-    en: 'Close-up of a black and brown wasp with yellow bands resting on a stone',
-  },
   related: ['pest/wasps', 'pest/hornets', 'guide/pest-calendar', 'prices', 'contact'],
   sources: [
     { label: 'Santé Canada, guêpes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/guepes.html' },

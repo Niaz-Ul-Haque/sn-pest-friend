@@ -4,10 +4,6 @@ const reportRats: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'rats',
-  imageAlt: {
-    fr: 'Deux rats bruns sur une planche, un qui lève la tête et un qui regarde en bas',
-    en: 'Two brown rats on a board, one looking up and one looking down',
-  },
   related: ['pest/rats', 'guide/get-rid-of-rats', 'guide/keep-rats-away', 'guide/who-pays-exterminator', 'quote'],
   sources: [
     { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },

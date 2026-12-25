@@ -4,10 +4,6 @@ const bedBugEggs: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  imageAlt: {
-    fr: "Gros plan d'une punaise de lit adulte sur la peau, au corps brun et ovale, qui se gorge de sang",
-    en: 'Close-up of an adult bed bug on skin, its brown oval body filling with blood',
-  },
   related: ['pest/bed-bugs', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-bites', 'guide/prepare-bed-bug-treatment'],
   sources: [
     { label: 'Health Canada, bedbugs: what are they?', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/bedbugs-what-are-they.html' },

@@ -4,10 +4,6 @@ const getRidOfFruitFlies: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'fruit-flies',
-  imageAlt: {
-    fr: "Petites mouches brunes aux yeux rouges sur une moitié de citron",
-    en: 'Small brown flies with red eyes on half a lemon',
-  },
   related: ['pest/fruit-flies', 'pest/drain-flies', 'pest/house-flies', 'prices'],
   sources: [
     { label: 'University of Kentucky Entomology, Fruit Flies', url: 'https://entomology.mgcafe.uky.edu/ef621' },

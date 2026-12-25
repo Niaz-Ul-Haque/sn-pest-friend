@@ -4,10 +4,6 @@ const getRidOfBedBugs: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  imageAlt: {
-    fr: "Gros plan d'une punaise de lit brune sur la peau, avant et après un repas de sang",
-    en: 'Close-up of a brown bed bug on skin, before and after a blood meal',
-  },
   related: ['pest/bed-bugs', 'guide/prepare-bed-bug-treatment', 'guide/bed-bug-bites', 'guide/bed-bug-eggs', 'guide/choose-exterminator'],
   sources: [
     { label: "Gouvernement du Québec, procéder à l'extermination de punaises de lit", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/proceder-a-l-extermination-de-punaises-de-lit' },

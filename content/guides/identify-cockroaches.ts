@@ -4,10 +4,6 @@ const identifyCockroaches: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'cockroaches',
-  imageAlt: {
-    fr: "Gros plan d'une grosse coquerelle brun-rouge au bord pâle derrière la tête",
-    en: 'Close-up of a large reddish-brown cockroach with a pale edge behind its head',
-  },
   related: ['pest/cockroaches', 'guide/get-rid-of-cockroaches', 'guide/who-pays-exterminator', 'contact'],
   sources: [
     { label: 'Santé Canada, blattes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/blattes.html' },

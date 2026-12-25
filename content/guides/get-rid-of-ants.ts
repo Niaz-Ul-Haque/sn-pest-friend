@@ -4,10 +4,6 @@ const getRidOfAnts: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'ants',
-  imageAlt: {
-    fr: "Gros plan d'une fourmi orangée sur une tige verte",
-    en: 'Close-up of an orange-brown ant on a green stem',
-  },
   related: ['pest/ants', 'pest/carpenter-ants', 'guide/pest-calendar', 'prices'],
   sources: [
     { label: 'Santé Canada, fourmis', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/fourmis.html' },

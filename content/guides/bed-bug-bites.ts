@@ -4,10 +4,6 @@ const bedBugBites: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  imageAlt: {
-    fr: "Gros plan d'une punaise de lit qui pique la peau : en 12 minutes, son corps plat s'allonge et devient rouge foncé",
-    en: 'Close-up of a bed bug biting skin: over 12 minutes its flat body swells, stretches and turns dark red',
-  },
   related: ['pest/bed-bugs', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'pest/fleas', 'guide/who-pays-exterminator'],
   sources: [
     { label: 'Gouvernement du Québec, piqûres de punaises de lit', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/piqures-de-punaises-de-lit' },

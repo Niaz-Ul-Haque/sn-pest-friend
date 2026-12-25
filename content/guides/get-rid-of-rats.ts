@@ -4,10 +4,6 @@ const getRidOfRats: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'rats',
-  imageAlt: {
-    fr: "Deux rats bruns côte à côte sur le bord d'une planche de bois",
-    en: 'Two brown rats side by side on the edge of a wooden board',
-  },
   related: ['pest/rats', 'guide/keep-rats-away', 'guide/report-rats', 'guide/mouse-or-rat-droppings', 'prices'],
   sources: [
     { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },

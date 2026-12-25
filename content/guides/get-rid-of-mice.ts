@@ -4,10 +4,6 @@ const getRidOfMice: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'mice',
-  imageAlt: {
-    fr: 'Souris commune brune aux grandes oreilles rondes, vue de près',
-    en: 'Close view of a brown house mouse with large round ears',
-  },
   related: ['pest/mice', 'guide/mouse-or-rat-droppings', 'guide/who-pays-exterminator', 'guide/pest-calendar', 'prices'],
   sources: [
     { label: 'Santé Canada, rats et souris', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/rats-et-souris.html' },

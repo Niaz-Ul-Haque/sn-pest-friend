@@ -4,10 +4,6 @@ const movingDay: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  imageAlt: {
-    fr: "Gros plan d'une punaise de lit brune et plate, de la forme d'un pépin de pomme, sur la peau",
-    en: 'Close-up of a flat brown bed bug, shaped like an apple seed, on skin',
-  },
   related: ['pest/bed-bugs', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'guide/prepare-bed-bug-treatment', 'guide/who-pays-exterminator'],
   sources: [
     { label: "Gouvernement du Québec, reconnaître les punaises de lit et en prévenir l'infestation", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-les-punaises-de-lit-et-en-prevenir-l-infestation' },

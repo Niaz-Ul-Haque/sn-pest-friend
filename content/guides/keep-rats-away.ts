@@ -4,10 +4,6 @@ const keepRatsAway: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'rats',
-  imageAlt: {
-    fr: 'Deux rats surmulots au pelage brun, les moustaches bien visibles, sur une planche',
-    en: 'Two brown Norway rats with long whiskers, standing on a plank',
-  },
   related: ['pest/rats', 'guide/get-rid-of-rats', 'guide/report-rats', 'guide/pest-calendar', 'quote'],
   sources: [
     { label: 'Santé Canada, rats et souris', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/rats-et-souris.html' },

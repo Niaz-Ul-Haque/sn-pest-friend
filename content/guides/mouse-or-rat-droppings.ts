@@ -4,10 +4,6 @@ const mouseOrRatDroppings: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'mice',
-  imageAlt: {
-    fr: 'Souris commune au pelage brun, avec sa longue queue presque sans poils',
-    en: 'Brown house mouse with a long tail that has almost no fur',
-  },
   related: ['pest/mice', 'pest/rats', 'guide/get-rid-of-mice', 'guide/get-rid-of-rats', 'guide/identify-cockroaches'],
   sources: [
     { label: 'Cornell University, Mouse and Rat Biology', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior' },

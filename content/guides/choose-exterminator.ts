@@ -4,10 +4,6 @@ const chooseExterminator: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'rats',
-  imageAlt: {
-    fr: "Deux rats bruns sur le bord d'une planche de bois",
-    en: 'Two brown rats on the edge of a wooden board',
-  },
   related: ['guide/who-pays-exterminator', 'prices', 'about', 'guide/prepare-bed-bug-treatment'],
   sources: [
     { label: "Gouvernement du Québec, recourir aux services d'une entreprise de gestion parasitaire", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/recourir-services-entreprise-gestion-parasitaire' },

@@ -4,10 +4,6 @@ const prepareBedBugTreatment: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  imageAlt: {
-    fr: "Gros plan d'une punaise de lit accrochée à la peau pendant qu'elle se nourrit",
-    en: 'Close-up of a bed bug holding on to skin while it feeds',
-  },
   related: ['pest/bed-bugs', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'guide/who-pays-exterminator', 'prices'],
   sources: [
     { label: "Gouvernement du Québec, procéder à l'extermination de punaises de lit", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/proceder-a-l-extermination-de-punaises-de-lit' },

@@ -4,10 +4,6 @@ const whoPaysExterminator: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'mice',
-  imageAlt: {
-    fr: "Gros plan d'une petite souris brune aux yeux noirs",
-    en: 'Close-up of a small brown mouse with black eyes',
-  },
   related: ['guide/choose-exterminator', 'guide/prepare-bed-bug-treatment', 'pest/bed-bugs', 'pest/cockroaches', 'pest/mice'],
   sources: [
     { label: 'Tribunal administratif du logement, insalubrité', url: 'https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite' },
