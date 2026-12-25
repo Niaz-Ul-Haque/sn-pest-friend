@@ -76,21 +76,17 @@ const restaurantPests: Guide = {
           ],
         },
         {
-          heading: 'La tournée de la semaine',
+          heading: 'La tournée de la semaine, à cocher',
           blocks: [
             "Faites-la à la lampe de poche, toujours le même jour, et inscrivez le résultat au cahier.",
             {
-              table: {
-                caption: 'Quoi chercher et quoi corriger',
-                head: ['Endroit', 'Cherchez', 'Corrigez'],
-                rows: [
-                  ['Ligne de cuisson et plonge', "Crottes, insectes morts, graisse derrière les appareils, tuyau qui coule", "Dégagez et nettoyez jusqu'au mur, réparez la fuite"],
-                  ['Drains de plancher', 'Petites mouches, dépôt, grille absente', "Nettoyez l'intérieur du drain et remettez la grille"],
-                  ['Réception', 'Emballages rongés ou percés, insectes dans les boîtes', "Refusez la caisse, ou jetez ce qui est touché. Sortez les cartons vides"],
-                  ['Réserve sèche', 'Traces le long des murs, vieux sacs au fond', "Gardez un passage libre au pied des murs et sortez d'abord le plus vieux stock"],
-                  ['Salle des déchets', 'Bacs ouverts, liquide au sol, trous autour des tuyaux', 'Fermez les bacs, lavez le sol, faites boucher les trous'],
-                ],
-              },
+              checklist: [
+                "Ligne de cuisson et plonge : cherchez des crottes, des insectes morts, de la graisse derrière les appareils et des fuites. Nettoyez jusqu'au mur et réparez la fuite.",
+                "Drains de plancher : cherchez de petites mouches, un dépôt ou une grille absente. Nettoyez l'intérieur du drain et remettez la grille.",
+                'Réception : cherchez des emballages rongés ou percés et des insectes dans les boîtes. Refusez la caisse, ou jetez ce qui est touché. Sortez les cartons vides.',
+                "Réserve sèche : cherchez des traces le long des murs et de vieux sacs au fond. Gardez un passage libre au pied des murs et sortez d'abord le plus vieux stock.",
+                'Salle des déchets : cherchez des bacs ouverts, du liquide au sol et des trous autour des tuyaux. Fermez les bacs, lavez le sol et faites boucher les trous.',
+              ],
             },
             "Des moucherons autour d'un drain peuvent venir d'une fuite sous la dalle. La page sur les [mouches phorides](pest/phorid-flies) explique comment le savoir. Pour les autres, voyez [les petites mouches](guide/small-flies).",
           ],
@@ -186,21 +182,17 @@ const restaurantPests: Guide = {
           ],
         },
         {
-          heading: 'The weekly round',
+          heading: 'Weekly kitchen checklist',
           blocks: [
             'Do it with a flashlight, on the same day each week, and log the result.',
             {
-              table: {
-                caption: 'What to look for and what to fix',
-                head: ['Place', 'Look for', 'Fix'],
-                rows: [
-                  ['Cooking line and dish pit', 'Droppings, dead insects, grease behind appliances, a leaking pipe', 'Pull things out and clean to the wall, repair the leak'],
-                  ['Floor drains', 'Small flies, sludge, a missing cover', 'Clean the inside of the drain and put the cover back'],
-                  ['Receiving', 'Gnawed or torn packaging, insects in the boxes', 'Refuse the case, or throw out what was touched. Take empty cartons outside'],
-                  ['Dry storage', 'Marks along the walls, old bags at the back', 'Keep a clear strip at the foot of the walls and use the oldest stock first'],
-                  ['Garbage room', 'Open bins, liquid on the floor, holes around pipes', 'Close the bins, wash the floor, get the holes sealed'],
-                ],
-              },
+              checklist: [
+                'Cooking line and dish pit: look for droppings, dead insects, grease behind the appliances and leaks. Clean to the wall and repair the leak.',
+                'Floor drains: look for small flies, sludge or a missing cover. Clean the inside of the drain and put the cover back.',
+                'Receiving: look for gnawed or torn packaging and insects in the boxes. Refuse the case, or throw out what was touched. Take empty cartons outside.',
+                'Dry storage: look for marks along the walls and old bags at the back. Keep a clear strip at the foot of the walls and use the oldest stock first.',
+                'Garbage room: look for open bins, liquid on the floor and holes around pipes. Close the bins, wash the floor and get the holes sealed.',
+              ],
             },
             'Tiny flies around a drain can come from a leak under the slab. The [phorid fly](pest/phorid-flies) page explains how to tell. For the others, see [small flies](guide/small-flies).',
           ],
