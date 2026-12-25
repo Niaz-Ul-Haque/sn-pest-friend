@@ -127,24 +127,24 @@ const mouseOrRatDroppings: Guide = {
       ],
     },
     en: {
-      title: 'Mouse or Rat Droppings? Compare and Clean Up',
+      title: 'Mouse or rat droppings? Compare and clean up',
       description: 'Mouse droppings are 3 to 6 mm long, rat droppings 19 to 25 mm. See how they differ from cockroach and bat droppings, and how to clean them up step by step.',
       cardText: 'Sizes, a comparison table and the steps to clean up droppings without raising dust.',
-      heading: 'Mouse droppings or rat droppings: how do I tell?',
+      heading: 'Mouse or rat droppings: how to tell the difference',
       summary: 'A mouse dropping is 3 to 6 mm long, like a grain of rice. A rat dropping is 19 to 25 mm, about the size of an olive pit. Before you clean, wet them with disinfectant and wait 10 minutes. Do not sweep.',
       sections: [
         {
-          heading: 'Compare the size and the place',
+          heading: 'Compare the size and location',
           blocks: [
             {
               table: {
                 caption: 'Whose droppings are these?',
-                head: ['Animal', 'Size', 'Look', 'Where you find them'],
+                head: ['Animal', 'Size', 'Appearance', 'Where you find them'],
                 rows: [
                   ['Mouse', '3 to 6 mm', 'Dark, shaped like a grain of rice', 'Drawers, under the sink, behind the stove'],
                   ['Norway rat', '19 to 25 mm', 'Dark and cylindrical, like an olive pit', 'Basement, along walls, near drains'],
                   ['Cockroach', 'Specks', 'Dark dots or smears', 'Behind drawers, under the counter, at the back of cabinets'],
-                  ['Bat', 'Like a mouse', 'Shiny, crumbles easily, smells bad', 'In a pile, below where it sleeps or gets in'],
+                  ['Bat', 'Like a mouse dropping', 'Shiny, crumbles easily, smells bad', 'In a pile, below where it sleeps or gets in'],
                 ],
               },
             },
@@ -208,14 +208,14 @@ const mouseOrRatDroppings: Guide = {
           heading: 'The health risk',
           blocks: [
             'Hantavirus is rare in Quebec, with [six cases since 2005](https://www.quebec.ca/en/health/health-issues/a-z/hantavirus-infection). People mostly catch it by breathing in particles of droppings, urine or saliva from an infected rodent.',
-            'In Canada the deer mouse is the usual carrier. It has a white belly and lives near fields and woods. So take more care when you open a cottage or shed in spring than over three droppings under a city sink. The cleaning steps stay the same.',
+            'In Canada the deer mouse is the usual carrier. It has a white belly and lives near fields and woods. So take more care when you open a cottage or shed in spring than when you find three droppings under a city sink. The cleaning steps stay the same.',
             'Symptoms show up 1 to 8 weeks later: fever, headache, muscle aches and sometimes nausea. Coughing and trouble breathing can follow. If that happens after contact with rodents or their droppings, see a doctor quickly and mention it.',
           ],
         },
         {
           heading: 'After the clean-up',
           blocks: [
-            'Now you know which animal you have. Follow the steps to [get rid of mice](guide/get-rid-of-mice) or to [get rid of rats](guide/get-rid-of-rats), because the traps are different.',
+            'Once you know which animal you have, follow the steps to [get rid of mice](guide/get-rid-of-mice) or to [get rid of rats](guide/get-rid-of-rats), because the traps are different.',
             'Call us if droppings keep coming back after two weeks of trapping, or if they are from a rat. The [inspection is free](quote). Treatment starts at $120 for [mice](pest/mice) and for [rats](pest/rats), taxes included.',
           ],
         },
@@ -227,7 +227,7 @@ const mouseOrRatDroppings: Guide = {
         },
         {
           question: 'I found one mouse dropping. Do I have mice?',
-          answer: 'At least one has been through. Clean up, then check the same spot the next day and look behind the appliances. If nothing new appears in a week, it has probably left. Seal any hole of 6 mm or more anyway.',
+          answer: 'At least one mouse has been there. Clean up, then check the same spot the next day and look behind the appliances. If nothing new appears in a week, it has probably left. Seal any hole of 6 mm or more anyway.',
         },
         {
           question: 'How do I tell mouse droppings from cockroach droppings?',

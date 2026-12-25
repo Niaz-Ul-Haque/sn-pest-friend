@@ -139,11 +139,11 @@ const getRidOfMice: Guide = {
       ],
     },
     en: {
-      title: 'How to Get Rid of Mice in a Montreal Home',
+      title: 'How to get rid of mice in a Montreal home',
       description: 'One trap per metre of wall where you see droppings, steel wool in every hole and a check each morning. A five-week plan, and when to call for help.',
       cardText: 'How many traps to set, where to put them and what to do week by week.',
       heading: 'How do I get rid of mice?',
-      summary: 'Set one trap per metre along the walls where you see droppings, with a tiny bit of peanut butter. Check them every morning and seal any hole of 6 mm or more. After a week with no catch and no new droppings, they are probably gone.',
+      summary: 'Set one trap per metre along the walls where you see droppings, with a tiny bit of peanut butter. Check them every morning and seal any hole of 6 mm or more. After a week with nothing caught and no new droppings, they are probably gone.',
       sections: [
         {
           heading: 'Find where they live',
@@ -186,7 +186,7 @@ const getRidOfMice: Guide = {
                   ['Day 1', 'Clean up, set the traps, move food into glass or metal', 'Any new dropping will be easy to spot'],
                   ['Days 2 to 7', 'Check every morning, seal the holes you find', 'Each catch shows you a route'],
                   ['Week 2', 'Change the bait, move the empty traps', 'An empty trap is often in the wrong spot'],
-                  ['After 7 days with no catch or droppings', 'Leave the traps out until at least day 15', 'The mice are probably gone'],
+                  ['After 7 days with nothing caught and no droppings', 'Leave the traps out until at least day 15', 'The mice are probably gone'],
                   ['2 to 3 weeks after the last catch', 'Arm the traps again for a few nights', 'You catch young mice that have grown up'],
                 ],
               },
@@ -202,7 +202,7 @@ const getRidOfMice: Guide = {
                 'Run a pencil along pipes, baseboards and the bottom of doors. If it fits in a gap, so does a mouse.',
                 'Pack steel wool into the hole, then cover it with caulk or plaster.',
                 'For a larger opening, screw on a metal plate or use cement.',
-                'Put metal weather stripping under the doors that lead outside.',
+                'Put metal weatherstripping under the doors that lead outside.',
               ],
             },
             'Spray foam, plastic, rubber and wood are useless here because mice chew through them. Our [mouse extermination](pest/mice) page shows the usual entry points in a plex.',
@@ -222,7 +222,7 @@ const getRidOfMice: Guide = {
               list: [
                 'Poison bought online. Montreal [bans residents from using](https://montreal.ca/en/topics/using-pesticides) products with brodifacoum, bromadiolone or any other poison on its list. A poisoned mouse can also die inside a wall and smell for days.',
                 'A legal bait used without a station. It has to be solid, registered by Health Canada and closed inside its station.',
-                'Glue traps. A mouse caught alive urinates out of fear, which is why the U.S. CDC advises against them.',
+                'Glue traps. A mouse caught alive urinates out of fear, which is why the US CDC advises against them.',
                 'Cat food left on the floor overnight.',
                 'Filling the holes with foam and stopping there.',
               ],
@@ -255,7 +255,7 @@ const getRidOfMice: Guide = {
         },
         {
           question: 'Where should I release a mouse I caught alive?',
-          answer: 'A released mouse can come back, even from fairly far away. The University of California puts it at up to 800 m. A snap trap settles it right away and saves you from handling a live mouse.',
+          answer: 'Releasing it may not solve the problem, because a mouse can find its way back. The University of California puts the distance at up to 800 m. A snap trap settles it right away and saves you from handling a live mouse.',
         },
         {
           question: 'Does home insurance cover mouse damage?',

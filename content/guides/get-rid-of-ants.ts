@@ -149,7 +149,7 @@ const getRidOfAnts: Guide = {
                 ],
               },
             },
-            'A scout on its way home leaves a scent, and the others follow it. When you only see one or two, a sponge and soapy water will wipe it out. If the line is already there, go to bait.',
+            'A scout on its way home leaves a scent, and the others follow it. When you only see one or two, a sponge and soapy water will wipe the scent away. If the line is already there, go to bait.',
           ],
         },
         {
@@ -159,18 +159,18 @@ const getRidOfAnts: Guide = {
               steps: [
                 'Follow the line before you clean. Find both ends: what they are eating and the crack they come out of.',
                 'Put the food away, empty the garbage and wash the rest of the counter. Leave the trail near the crack alone for now.',
-                'Buy two different baits, one sweet and one greasy or protein-based. Check for a Health Canada PCP number on the label.',
+                'Buy two different baits, one sweet and one greasy or protein-based. Check for a Health Canada registration number on the label.',
                 'Set several stations on their route, close to the crack, out of reach of children and pets.',
                 'See which one they go to and add more of that kind.',
                 'Leave them for at least two weeks. Replace a station that is empty or bait that has dried out.',
-                'Once nothing is walking there, wash the trail with soapy water and caulk the crack.',
+                'Once you see no more ants, wash the trail with soapy water and caulk the crack.',
               ],
             },
             'Bait is slow on purpose. The worker has to live long enough to carry it home and feed the others. A large colony can take several weeks.',
           ],
         },
         {
-          heading: 'The ants ignore your bait',
+          heading: 'If the ants ignore your bait',
           blocks: [
             {
               list: [
@@ -199,7 +199,7 @@ const getRidOfAnts: Guide = {
                 'Pour boiling water and detergent down the hole. The colony shrinks for a while, then recovers. Wear closed shoes.',
               ],
             },
-            'Read the label before you put any insecticide on your yard. Montreal has [banned 33 pesticide ingredients](https://montreal.ca/en/topics/pesticide-use) since 2022, and you could be fined.',
+            'Read the label before you put any insecticide on your yard. Montreal [banned 33 pesticide ingredients](https://montreal.ca/en/topics/pesticide-use) in 2022, and you could be fined.',
             'To keep them from finding the kitchen again, move the composter and firewood away from the wall and cut back branches that touch the house.',
           ],
         },

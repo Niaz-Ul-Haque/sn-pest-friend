@@ -149,7 +149,7 @@ const keepRatsAway: Guide = {
       ],
     },
     en: {
-      title: 'How to Keep Rats Away From Your House and Yard',
+      title: 'How to keep rats away from your house and yard',
       description: 'Which gaps to seal and with what, what to check on the sewer side, and what to clear from the yard. A full checklist for a Montreal house or plex.',
       cardText: 'Which gaps to seal, what to check on the sewer side and what to clear from the yard.',
       heading: 'How do I keep rats away from my house?',
@@ -164,7 +164,7 @@ const keepRatsAway: Guide = {
               list: [
                 'the foundation, where it meets the soil and the bottom of the siding',
                 'basement windows and the basement door, then the garage door',
-                'the spots where pipes, wires and gas come in',
+                'the spots where pipes, wires and gas lines come in',
                 'the dryer outlet and the vents',
                 'the roof overhang and attic vents',
               ],
@@ -184,7 +184,7 @@ const keepRatsAway: Guide = {
                   ['Hole in the foundation', 'Hardware cloth and cement', 'Spray foam alone will not last'],
                   ['Vent or low window', 'Galvanized mesh with 6 mm openings', '13 mm mesh stops rats but lets mice in'],
                   ['Dryer outlet', 'Fine metal mesh', 'Clear the lint that builds up on it'],
-                  ['Bottom of a door', 'Metal weather stripping', 'A young rat fits through a 12 mm gap'],
+                  ['Bottom of a door', 'Metal weatherstripping', 'A young rat fits through a 12 mm gap'],
                 ],
               },
             },
@@ -199,7 +199,7 @@ const keepRatsAway: Guide = {
               list: [
                 'Have a plumber cap any connection you no longer use, such as the one left by an old toilet.',
                 'Get a cracked pipe or a broken drain repaired.',
-                'Check the backwater valve twice a year. The City warns that [rats can gnaw on them](https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249).',
+                'Check the backwater valve twice a year. The City warns that [rats can gnaw on these valves](https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249).',
                 'Keep food scraps out of the toilet and the garburator.',
               ],
             },

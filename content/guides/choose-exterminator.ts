@@ -146,7 +146,7 @@ const chooseExterminator: Guide = {
       ],
     },
     en: {
-      title: 'How to Choose an Exterminator in Montreal',
+      title: 'How to choose an exterminator in Montreal',
       description: 'C5 permit, CD5 certificate, public register, contract, written notice: what to check before you hire an exterminator, and how to compare two quotes.',
       cardText: 'Which permit to check, what the contract must say and how to compare quotes.',
       heading: 'How do I choose an exterminator?',
@@ -212,14 +212,14 @@ const chooseExterminator: Guide = {
                 'the areas to be treated',
               ],
             },
-            'We suggest you also get the number of visits, the taxes, the length of the warranty and anything that voids it in writing. A promise made on the phone is hard to prove three weeks later.',
+            'We suggest you also get these in writing: the number of visits, the taxes, the length of the warranty and anything that voids it. A promise made on the phone is hard to prove three weeks later.',
           ],
         },
         {
           heading: 'The written notice after treatment',
           blocks: [
             'When a pesticide is applied inside a residential building, the occupants affected must receive a written notice. It is headed "TRAITEMENT AVEC PESTICIDES" and gives the date and time before which you must not touch the treated areas.',
-            'The [required notice](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/gestion-parasitaire-avis-ecrit.pdf) (in French) also names the product, its registration number, the permit holder and the permit number. Keep it on the fridge. If someone feels unwell, call the Quebec poison centre at 1 800 463-5060, and bring the notice if you go to the hospital.',
+            'The [required notice](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/gestion-parasitaire-avis-ecrit.pdf) (in French) also names the product, its registration number, the permit holder and the permit number. Keep it on the fridge. If someone feels unwell, call the Quebec Poison Control Centre at 1 800 463-5060, and bring the notice if you go to the hospital.',
             'Solid bait in a closed station does not require this notice. Aerosol and fumigation treatments have their own posted sign.',
           ],
         },
@@ -234,7 +234,7 @@ const chooseExterminator: Guide = {
                 'Applying a pesticide while an occupant or a pet is still there.',
               ],
             },
-            'Montreal also has its own list of [33 banned molecules](https://montreal.ca/en/topics/pesticide-use), several of them rodenticides.',
+            'Montreal also has its own list of [33 banned pesticide ingredients](https://montreal.ca/en/topics/pesticide-use), several of them rodenticides.',
           ],
         },
         {
@@ -264,7 +264,7 @@ const chooseExterminator: Guide = {
         },
         {
           question: 'Do exterminators have to report bed bugs to the city?',
-          answer: 'Yes in Montreal and Laval, but the rules differ. In Montreal, each treatment is declared within 5 days. In Laval, the company files its declaration no later than 7 days after the treatment, then does an on-site check between day 15 and day 22.',
+          answer: 'Yes in Montreal and Laval, but the rules differ. In Montreal, each treatment must be declared within 5 days. In Laval, the company files its declaration no later than 7 days after the treatment, then does an on-site check between day 15 and day 22.',
         },
         {
           question: 'Can an exterminator promise to solve it in one visit?',
@@ -272,7 +272,7 @@ const chooseExterminator: Guide = {
         },
         {
           question: 'I rent. Is it up to me to pick the company?',
-          answer: 'Usually the landlord hires and pays the company. Notify them in writing and send them this checklist. Our guide explains [who pays the exterminator](guide/who-pays-exterminator) and has a letter you can copy.',
+          answer: 'Usually the landlord hires and pays the company. Notify your landlord in writing and pass along this checklist. Our guide explains [who pays the exterminator](guide/who-pays-exterminator) and has a letter you can copy.',
         },
       ],
     },

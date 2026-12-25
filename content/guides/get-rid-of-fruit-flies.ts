@@ -138,7 +138,7 @@ const getRidOfFruitFlies: Guide = {
                 "The compost container on the counter and every garbage can, including the one in the kids' room",
                 'The mop and any cloths left damp',
                 'Juice spilled under the fridge or in its drip tray',
-                'The sink drain and the garbage disposal',
+                'The sink drain and the garburator',
               ],
             },
           ],

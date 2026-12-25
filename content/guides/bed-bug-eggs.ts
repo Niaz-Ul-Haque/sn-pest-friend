@@ -134,8 +134,8 @@ const bedBugEggs: Guide = {
             'The egg is pearly white and the size of a pinhead. A sticky coating holds it in place, alone or in a cluster. After about five days, a magnifying glass can show a red dot. That is the eye of the insect forming inside.',
             {
               table: {
-                caption: 'Traces and what they tell you',
-                head: ['Trace', 'What it looks like', 'What it tells you'],
+                caption: 'Signs and what they tell you',
+                head: ['Sign', 'What it looks like', 'What it tells you'],
                 rows: [
                   ['Full egg', 'Pearly white, about 1 mm, stuck down', 'A female probably laid here within the last three weeks'],
                   ['Empty shell', 'Same size, often stays stuck after hatching', 'Eggs have hatched, recently or long ago'],
@@ -145,7 +145,7 @@ const bedBugEggs: Guide = {
                 ],
               },
             },
-            'An empty shell can be left over from an old infestation that was already dealt with. Look for a live bug before you decide.',
+            'An empty shell can be left over from an old infestation that was already dealt with. Look for a live bug before you assume the infestation is active.',
           ],
         },
         {
@@ -162,7 +162,7 @@ const bedBugEggs: Guide = {
                 'Books, cardboard boxes and picture frames near the bed',
               ],
             },
-            'If you find traces in the kitchen or bathroom, the infestation has probably spread already. Tell the exterminator on the phone, because it changes how many rooms need checking.',
+            'If you find signs in the kitchen or bathroom, the infestation has probably spread already. Tell the exterminator on the phone, because it changes how many rooms need checking.',
           ],
         },
         {
@@ -197,7 +197,7 @@ const bedBugEggs: Guide = {
                 ],
               },
             },
-            'Eggs stand up to heat better than adults do. In a [University of Minnesota study](https://doi.org/10.3390/insects2030412), they survived 7 hours at 45 °C. At 48 °C it took 72 minutes to kill 99% of them. An overheated apartment or a bag left in the sun is no guarantee.',
+            'Eggs stand up to heat better than adults do. In a [University of Minnesota study](https://doi.org/10.3390/insects2030412), they survived 7 hours at 45 °C. At 48 °C it took 72 minutes to kill 99% of them. Turning up the heat in an apartment or leaving a bag in the sun is not a sure way to kill them.',
             'As for insecticides, researchers at [Clemson University](https://doi.org/10.1093/jee/tow223) sprayed four common products directly on eggs from resistant bed bugs. With three of the four, 84% to 95% of the eggs hatched anyway. The settings for each household item are in our guide on how to [get rid of bed bugs](guide/get-rid-of-bed-bugs).',
           ],
         },

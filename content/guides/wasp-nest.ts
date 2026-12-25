@@ -146,9 +146,9 @@ const waspNest: Guide = {
                   ['At the back of the yard, away from foot traffic', 'Leave it until November or December'],
                   ['Small, open, the size of a hand, easy to reach', 'You can remove it yourself, in the evening'],
                   ['Big, grey and closed, within 3 m of an entrance', 'Call'],
-                  ['In a wall, soffit or attic', 'Plug nothing and call'],
+                  ['In a wall, soffit or attic', 'Leave the hole open and call'],
                   ['In the ground near a patio or play area', 'Keep away and call'],
-                  ['Found in winter', 'Take it down, the wasps inside are dead'],
+                  ['Found in winter', 'Take it down. The wasps inside are dead'],
                 ],
               },
             },
@@ -160,7 +160,7 @@ const waspNest: Guide = {
           blocks: [
             {
               list: [
-                'Pouring gasoline into a nest. It catches fire, the fumes are dangerous and it raises the risk of stings.',
+                'Pouring gasoline into a nest. Gasoline catches fire, the fumes are dangerous and it raises the risk of stings.',
                 'Mowing or digging near a ground nest.',
                 'Spraying insecticide on the outside of a big closed nest. The product stays on the surface and the wasps come out.',
                 'Crushing a wasp near the nest. It gives off a chemical alarm that calls others.',
@@ -209,7 +209,7 @@ const waspNest: Guide = {
           heading: 'After a sting',
           blocks: [
             'Wash the skin with soap and water, then hold a cold compress on it for 10 to 15 minutes.',
-            'Call 911 if the person has trouble breathing, if their lips or tongue swell, if they suddenly vomit or if they pass out. Those are signs of a serious allergic reaction. For a less urgent question, Info-Santé answers at 811.',
+            'Call 911 if the person has trouble breathing, if their lips or tongue swell, if they suddenly vomit or if they pass out. Those are signs of a serious allergic reaction. For a less urgent question, call Info-Santé at 811.',
           ],
         },
         {

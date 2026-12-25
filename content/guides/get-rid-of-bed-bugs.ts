@@ -209,7 +209,7 @@ const getRidOfBedBugs: Guide = {
         {
           heading: 'How to know it worked',
           blocks: [
-            "[Montreal public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) (in French) counts a treatment as successful after three follow-up checks, 14 days apart, with no bed bug seen. The guide is meant for seniors' residences, but you can follow the same schedule at home. Plan on more than a month.",
+            "[Montreal public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) (in French) counts a treatment as successful after three follow-up checks, 14 days apart, with no bed bugs seen. The guide is meant for seniors' residences, but you can follow the same schedule at home. Plan on more than a month.",
             'Until then, look in the interceptors and along the mattress seams every week. A small pale bug may have come out of an [egg](guide/bed-bug-eggs) after the treatment. If you see one, note the date and place, then call us.',
             'Do not go by the bumps on your skin, since a bite can take up to 14 days to show. The US Environmental Protection Agency (EPA) suggests checking now and then for a full year.',
           ],

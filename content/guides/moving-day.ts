@@ -130,7 +130,7 @@ const movingDay: Guide = {
         {
           heading: 'Before you sign the lease',
           blocks: [
-            "Ask in writing whether the apartment or the building has had bed bugs, and what was done about it. In a [2019 decision](https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement) (in French), Quebec's housing tribunal found that a landlord who could not have been unaware of bed bugs in the building had to tell tenants when they signed the lease.",
+            "Ask in writing whether the apartment or the building has had bed bugs, and what was done about it. In a [2019 decision](https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement) (in French), Quebec's housing tribunal found that a landlord who must have known about bed bugs in the building had to tell tenants when they signed the lease.",
             'The City also publishes [bed bug extermination declarations](https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit) (in French). For privacy, each case is placed at a nearby intersection, and the City states that it does not validate the data. It will show you whether the area is affected, but not whether your building is.',
           ],
         },
@@ -143,7 +143,7 @@ const movingDay: Guide = {
                 'Start with the bedrooms. Shine the light into wall cracks, mouldings and baseboards.',
                 'Look behind the radiators and around the electrical outlets, without taking anything apart.',
                 'Open the closet and check the corners, shelves and screw holes.',
-                'Lift the edges of any carpet, a spot where bed bugs hide well.',
+                'Lift the edges of any carpet, because bed bugs hide well there.',
                 'Get rid of whatever the last tenant left, especially a mattress or a couch.',
                 'Vacuum everywhere and put the bag in an outdoor bin.',
               ],
@@ -152,7 +152,7 @@ const movingDay: Guide = {
           ],
         },
         {
-          heading: 'Packing, and checking the truck',
+          heading: 'Packing and checking the truck',
           blocks: [
             {
               list: [
@@ -178,7 +178,7 @@ const movingDay: Guide = {
                   ['Used mattress or box spring', 'Leave it. You cannot see what is inside.'],
                   ['Used couch or armchair', 'Best avoided. If you must, check the seams, zippers and underside, then steam it before it comes in.'],
                   ['Wood furniture', 'Pull out the drawers. Check the joints, slides and cracks, then clean it.'],
-                  ['Clothes, curtains, stuffed toys', 'Carry them in a sealed bag, then 30 minutes in the hottest dryer cycle when you get home.'],
+                  ['Clothes, curtains, stuffed toys', 'Carry them in a sealed bag, then run them through the hottest dryer cycle for 30 minutes when you get home.'],
                   ['Books and picture frames', 'Inspect them. If in doubt, freeze at -18 °C for 3.5 days.'],
                   ['New mattress', 'Insist that it arrive sealed. The same truck often hauls away old ones.'],
                 ],
@@ -189,7 +189,7 @@ const movingDay: Guide = {
         {
           heading: 'If your current place has bed bugs',
           blocks: [
-            'Moving does not solve it, because bed bugs come along in furniture, boxes and clothes. Tell your landlord right away, before you start packing. Treatment and follow-up checks take more than a month. Our [preparation checklist](guide/prepare-bed-bug-treatment) helps you avoid losing time, and the [bed bug page](pest/bed-bugs) explains what we do on site.',
+            'Moving does not solve it, because bed bugs come along in furniture, boxes and clothes. Tell your landlord right away, before you start packing. Treatment and follow-up checks take more than a month. Our [preparation checklist](guide/prepare-bed-bug-treatment) helps you save time, and the [bed bug page](pest/bed-bugs) explains what we do on site.',
             "If you are still unsure on the day you leave, put all the laundry through the dryer, seal the rest and warn the movers. In 2025, Quebec's housing tribunal ordered a tenant and her brother to pay their landlord close to $1,725 after an expert traced the infestation to the brother's bedroom. [Éducaloi](https://educaloi.qc.ca/en/legal-news/of-mice-and-men-whos-responsible-when-a-home-is-infested-with-pests-or-rodents/) reported the decision.",
           ],
         },
@@ -210,7 +210,7 @@ const movingDay: Guide = {
       faqs: [
         {
           question: 'Can I refuse an apartment that has bed bugs?',
-          answer: "A tenant can refuse a dwelling that is unfit for habitation, meaning its condition is a serious threat to health or safety, according to Quebec's [housing tribunal](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite) (in French). In one case, though, the tribunal found that bed bugs did not make a dwelling unfit. Get information from the tribunal before you walk away from a lease.",
+          answer: "A tenant can refuse a dwelling that is unfit for habitation, meaning its condition is a serious threat to health or safety, according to Quebec's [housing tribunal](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite) (in French). In one case, though, the tribunal found that bed bugs did not make a dwelling unfit. Check with the tribunal before you walk away from a lease.",
         },
         {
           question: 'Can bed bugs live in your car?',

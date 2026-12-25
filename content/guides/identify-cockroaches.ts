@@ -168,7 +168,7 @@ const identifyCockroaches: Guide = {
           heading: 'The one that comes in with firewood',
           blocks: [
             'Wood cockroaches live outside in dead leaves, including in western Quebec. Males reach 25 mm and fly toward lights in the evening. They also ride in on logs.',
-            'Indoors they dry out and die within a few days, without breeding. No treatment is needed. Put it outside, and only bring in the wood you will burn in the next few hours.',
+            'Indoors they dry out and die within a few days, without breeding. No treatment is needed. Put any you find outside, and only bring in the wood you will burn in the next few hours.',
           ],
         },
         {

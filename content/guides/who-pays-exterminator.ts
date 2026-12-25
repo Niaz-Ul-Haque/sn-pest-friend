@@ -121,17 +121,17 @@ const whoPaysExterminator: Guide = {
       ],
     },
     en: {
-      title: 'Who Pays the Exterminator in Quebec, Landlord or Tenant?',
+      title: 'Who pays the exterminator in Quebec, landlord or tenant?',
       description: 'In Quebec the landlord usually pays. See the exceptions, the deadlines in Montreal, Laval and Longueuil, and a notice you can copy and send today.',
       cardText: 'The rule in Quebec, the exceptions, and a notice you can copy for your landlord.',
       heading: 'Who has to pay for the exterminator, the landlord or the tenant?',
-      summary: 'In Quebec it is usually the landlord, who must keep the dwelling fit to live in. The tenant has to report pests right away and prepare the rooms. A tenant who is proven at fault can be made to pay the bill, for example after waiting too long to speak up.',
+      summary: 'In Quebec it is usually the landlord, who must keep the dwelling fit to live in. The tenant has to report pests right away and prepare the rooms. A tenant who is proven at fault can be made to pay the bill, for example after waiting too long to report the problem.',
       sections: [
         {
           heading: 'The basic rule',
           blocks: [
             'A landlord must keep the dwelling in good habitable condition for the whole lease. The [Tribunal administratif du logement](https://www.tal.gouv.qc.ca/en/the-dwelling/unsanitary-conditions) (TAL), the rental board, names cockroaches, bed bugs, ants, rats and mice as examples of unsanitary conditions. [Éducaloi](https://educaloi.qc.ca/en/legal-news/of-mice-and-men-whos-responsible-when-a-home-is-infested-with-pests-or-rodents/) tells landlords plainly that pest control is their responsibility.',
-            'Tenants have duties too. You keep the place clean and report a serious problem when you notice it. You also have to let the exterminator in.',
+            'Tenants have duties too. They keep the place clean and report a serious problem when they notice it. They also have to let the exterminator in.',
             'This guide is general information and does not replace legal advice. For your own case, contact the TAL or read Éducaloi.',
           ],
         },
@@ -162,11 +162,11 @@ const whoPaysExterminator: Guide = {
                 'Call or text your landlord the same day. For bed bugs, Montreal tells tenants to do it immediately.',
                 'Follow up in writing. In LaSalle, Lachine and the Plateau, the [city page](https://montreal.ca/demander-une-inspection-dans-un-logement) (in French) asks for registered mail and a deadline of 10 working days.',
                 'Keep a copy, the Canada Post receipt and the photos. The city warns that without proof of notice, your TAL case could be dismissed.',
-                'Do not treat it yourself. The city asks this of tenants, bed bugs included.',
+                'Do not treat it yourself. The city asks tenants not to, and that includes bed bugs.',
                 'If your landlord does nothing, call 311. You can go to the TAL at the same time or later.',
               ],
             },
-            'If the letter is what stops you, dial 211. They will refer you to a group that can help you write it.',
+            'If you get stuck on the letter, dial 211. They will refer you to a group that can help you write it.',
           ],
         },
         {
@@ -209,7 +209,7 @@ const whoPaysExterminator: Guide = {
       ],
       faqs: [
         {
-          question: 'Can I hire an exterminator and take it off my rent?',
+          question: 'Can I hire an exterminator and take the cost off my rent?',
           answer: 'Talk to the TAL first. A tenant can pay for [urgent and necessary repairs](https://www.tal.gouv.qc.ca/en/the-dwelling/urgent-and-necessary-repairs) when the landlord has been told and does not act, then hold back that amount if the landlord refuses to reimburse it. The TAL gives examples such as leaks, faulty wiring and heating failures. Pests are not on its list.',
         },
         {

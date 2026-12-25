@@ -72,7 +72,7 @@ const getRidOfRats: Guide = {
                   ["L'appât a disparu partout avant l'armement", "Vous n'avez pas assez de trappes", 'Doublez le nombre, puis armez'],
                   ["L'appât est mangé, la trappe n'a pas sauté", 'Il y en avait trop', "Mettez-en moins et attachez-le"],
                   ['Des prises chaque nuit, sans baisse', "D'autres rats entrent encore", "Cherchez l'ouverture, surtout autour du drain"],
-                  ['Une semaine sans prise ni nouvelle crotte', 'Ils sont partis', 'Gardez les trappes 15 jours en tout'],
+                  ['Une semaine sans prise ni nouvelle crotte', 'Ils sont probablement partis', 'Gardez les trappes 15 jours en tout'],
                 ],
               },
             },
@@ -130,7 +130,7 @@ const getRidOfRats: Guide = {
       ],
     },
     en: {
-      title: 'How to Get Rid of Rats in a Montreal Home',
+      title: 'How to get rid of rats in a Montreal home',
       description: 'Find their route, set a dozen snap traps, wait 3 or 4 days before arming them, then close the hole. Every step in order, and when it is time to call.',
       cardText: 'Rats are already inside: where the traps go, how many you need and when to arm them.',
       heading: 'How do I get rid of rats in my house?',
@@ -154,7 +154,7 @@ const getRidOfRats: Guide = {
                 'Stick a piece of tape beside every sign you find. That is where the traps go.',
               ],
             },
-            'According to the City, rats in a house or store point to a problem in the sewer that connects the building to the main under the street. A burrow against the foundation that keeps reopening points the same way. In that case you need a plumber as well as traps.',
+            'According to the City, rats in a house or store point to a problem in the sewer that connects the building to the main under the street. A burrow against the foundation that keeps reopening is another sign of it. In that case you need a plumber as well as traps.',
           ],
         },
         {
@@ -186,8 +186,8 @@ const getRidOfRats: Guide = {
                   ['Bait untouched after a week', 'The rats use another route', 'Move the traps to fresh droppings'],
                   ['Bait gone everywhere before you arm them', 'You do not have enough traps', 'Double the number, then arm them'],
                   ['Bait eaten, trap not sprung', 'There was too much of it', 'Use less and tie it on'],
-                  ['A catch every night with no slowdown', 'More rats are getting in', 'Look for the opening, especially around the drain'],
-                  ['A week with no catch and no new droppings', 'They are gone', 'Keep the traps out for 15 days in all'],
+                  ['Rats caught every night, with no slowdown', 'More rats are getting in', 'Look for the opening, especially around the drain'],
+                  ['A week with nothing caught and no new droppings', 'They are probably gone', 'Keep the traps out for 15 days in all'],
                 ],
               },
             },
@@ -205,9 +205,9 @@ const getRidOfRats: Guide = {
           heading: 'Poison and glue boards',
           blocks: [
             'Montreal residents may not use a product that contains brodifacoum, bromadiolone, bromethalin, chlorophacinone, difethialone or phosphine, and [can be fined for it](https://montreal.ca/en/topics/using-pesticides). Stores are not allowed to sell them to you either.',
-            'For any other bait, check the label for a Health Canada PCP number. It has to be solid and stay in its station. Outdoors, leave poison to an exterminator who holds the yearly City permit.',
-            'Health Canada advises against relying on bait alone. A poisoned rat can die inside a wall, and the smell then lasts for weeks. If someone swallows bait, call the Quebec poison centre at 1 800 463-5060.',
-            'The U.S. [CDC](https://www.cdc.gov/healthy-pets/rodent-control/trap-up.html) also advises against glue traps. A rodent caught alive urinates out of fear, and the urine can spread disease.',
+            'For any other bait, check the label for a Health Canada registration number. It has to be solid and stay in its station. Outdoors, leave poison to an exterminator who holds the yearly City permit.',
+            'Health Canada advises against relying on bait alone. A poisoned rat can die inside a wall, and the smell then lasts for weeks. If someone swallows bait, call the Quebec Poison Control Centre at 1 800 463-5060.',
+            'The US [CDC](https://www.cdc.gov/healthy-pets/rodent-control/trap-up.html) also advises against glue traps. A rodent caught alive urinates out of fear, and the urine can spread disease.',
           ],
         },
         {
@@ -228,7 +228,7 @@ const getRidOfRats: Guide = {
       faqs: [
         {
           question: 'There is a rat in my toilet. What do I do?',
-          answer: "Keep the lid down. The public health department in [King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/keep-rats-out-of-toilet-sewer), Seattle, says to squirt liquid dish soap into the water and flush, more than once if needed. If the rat gets out, close the bathroom door and set a trap. Have the sewer connection inspected afterwards.",
+          answer: "Keep the lid down. The public health department in [King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/keep-rats-out-of-toilet-sewer), which includes Seattle, says to squirt liquid dish soap into the water and flush, more than once if needed. If the rat gets out, close the bathroom door and set a trap. Have the sewer connection inspected afterwards.",
         },
         {
           question: 'How long does a dead rat smell in a wall?',

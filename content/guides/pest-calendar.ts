@@ -112,7 +112,7 @@ const pestCalendar: Guide = {
       ],
     },
     en: {
-      title: 'Montreal Pest Calendar: What Shows Up Each Month',
+      title: 'Montreal pest calendar: what shows up each month',
       description: 'Ants in April, wasps in August, mice in October: a month-by-month table of the pests you see in Montreal, where to look and what to do each season.',
       cardText: 'A month-by-month table: what you see, where to look and what to do.',
       heading: 'Which pests show up in Montreal, and when?',
@@ -126,10 +126,10 @@ const pestCalendar: Guide = {
                 caption: 'Pests to watch for in Montreal',
                 head: ['Month', 'What you see', 'Where to look', 'What to do'],
                 rows: [
-                  ['January and February', '[Ants](pest/ants) in the house', 'Kitchen, bathroom, woodwork', 'Have someone find the nest, it is probably indoors'],
+                  ['January and February', '[Ants](pest/ants) in the house', 'Kitchen, bathroom, woodwork', 'Have someone find the nest, since it is probably indoors'],
                   ['March', 'Large, [slow flies](pest/house-flies)', 'Windows and attic', 'Vacuum them up and throw out the bag'],
                   ['April and May', 'Winged [carpenter ants](pest/carpenter-ants) and the first [ticks](pest/ticks)', 'Windows and damp wood, tall grass', 'Look for sawdust. Check your skin after time outside'],
-                  ['June', 'Small [wasp](pest/wasps) nests and [earwigs](pest/earwigs)', 'Eaves, shed, flower pots', 'Walk around the house'],
+                  ['June', 'Small [wasp](pest/wasps) nests and [earwigs](pest/earwigs)', 'Eaves, shed, flower pots', 'Walk around the house to look for them'],
                   ['July', '[Mosquitoes](pest/mosquitoes), and [bed bugs](pest/bed-bugs) after a move', 'Standing water, boxes, used furniture', 'Empty the water and check furniture before it comes in'],
                   ['August', 'Lots of wasps, the first [fleas](pest/fleas)', "Patio, garbage bins, your pet's bed", 'Close the bins and protect your pet'],
                   ['September', 'Clusters of [boxelder bugs](pest/boxelder-bugs)', 'Sunny walls, window frames', 'Finish caulking'],
@@ -184,7 +184,7 @@ const pestCalendar: Guide = {
         {
           heading: 'All year: cockroaches and bed bugs',
           blocks: [
-            '[Cockroaches](pest/cockroaches), [bed bugs](pest/bed-bugs) and [silverfish](pest/silverfish) live indoors where it is warm, in January as much as in July. Waiting for another season only gives them time to multiply. Act on the first one, and if you rent, [tell your landlord](guide/who-pays-exterminator).',
+            '[Cockroaches](pest/cockroaches), [bed bugs](pest/bed-bugs) and [silverfish](pest/silverfish) live indoors where it is warm, in January as much as in July. Waiting for another season only gives them time to multiply. Act when you see the first one, and if you rent, [tell your landlord](guide/who-pays-exterminator).',
             'If you cannot tell two insects apart, [send us a photo](contact) and we will tell you what it is.',
           ],
         },
@@ -200,7 +200,7 @@ const pestCalendar: Guide = {
         },
         {
           question: 'Should I have my home treated every spring as prevention?',
-          answer: 'Not with a pesticide. Quebec describes those as a last resort, used only where needed. A walk around the house in spring and another in late summer will do more for you. Look at cracks, wet wood, screens and the bottoms of doors.',
+          answer: 'Not with a pesticide. Quebec describes pesticides as a last resort, used only where needed. A walk around the house in spring and another in late summer will do more good. Look at cracks, wet wood, screens and the bottoms of doors.',
         },
         {
           question: 'Are the winged insects I see in spring termites?',

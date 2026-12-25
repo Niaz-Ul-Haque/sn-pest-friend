@@ -140,7 +140,7 @@ const getRidOfCockroaches: Guide = {
           blocks: [
             "If cockroaches are also living next door, bait in your kitchen will not be enough. Montreal's public health department recommends treating [the whole building](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf), and bringing in a company is the landlord's job.",
             'Write the same day, with a photo, the date and the room. If you hear nothing, send a registered letter that gives them 10 working days to act. After that, file a complaint with 311. Our guide on [who pays the exterminator](guide/who-pays-exterminator) covers the rest.',
-            'Public health advises against applying store-bought pesticides yourself for cockroaches. The traps and cleaning below contain none. Bait is a pesticide, though. If you put some out, pick a product with a Health Canada PCP number and follow the label.',
+            'Public health advises against applying store-bought pesticides yourself for cockroaches. The traps and cleaning below contain none. Bait is a pesticide, though. If you put some out, pick a product with a Health Canada registration number and follow the label.',
           ],
         },
         {
@@ -205,7 +205,7 @@ const getRidOfCockroaches: Guide = {
           heading: 'What makes it worse',
           blocks: [
             'Bug bombs are the worst thing to buy. Researchers tested them in 20 infested homes. Cockroach numbers did not drop, and insecticide settled all over the kitchen. In 10 other homes, gel bait sold at a similar price cut the numbers sharply ([2019 study](https://doi.org/10.1186/s12889-018-6371-z)).',
-            'An ordinary spray can sends some of them running, sometimes into the unit next door. Insecticide chalk contains a highly toxic substance and has been the subject of a Health Canada advisory. Skip homemade boric acid mixes as well: Health Canada says [not to make them](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html).',
+            'An ordinary aerosol spray sends some of them running, sometimes into the unit next door. Insecticide chalk contains a highly toxic substance and has been the subject of a Health Canada advisory. Skip homemade boric acid mixes as well: Health Canada says [not to make them](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html).',
           ],
         },
         {
@@ -219,18 +219,18 @@ const getRidOfCockroaches: Guide = {
                 'Someone at home has asthma. Dust carrying their droppings can make it worse.',
               ],
             },
-            'We place gel bait in the cracks and behind the appliances. An apartment starts at $120, taxes included, and the inspection is free. You can [ask for a quote](quote) or read how a [cockroach treatment](pest/cockroaches) works.',
+            'We place gel bait in the cracks and behind the appliances. Treatment for an apartment starts at $120, taxes included, and the inspection is free. You can [ask for a quote](quote) or read how a [cockroach treatment](pest/cockroaches) works.',
           ],
         },
       ],
       faqs: [
         {
           question: 'I saw one cockroach. Should I worry?',
-          answer: 'Maybe not, but check the same night. They are active after dark, so the one you saw may have company. Leave traps out for a week and compare what you catch with our guide to [cockroach species](guide/identify-cockroaches). One outdoor species wanders in by accident and does not settle.',
+          answer: 'Maybe not, but check the same night. They are active after dark, so the one you saw may have company. Leave traps out for a week and compare what you catch with our guide to [cockroach species](guide/identify-cockroaches). One outdoor species sometimes wanders in by accident and does not settle.',
         },
         {
           question: 'Does cold kill cockroaches?',
-          answer: 'Yes, if it lasts. Health Canada gives -8 °C for at least 24 hours, and preferably up to a week. That works well for an unplugged toaster in a sealed bag. Use the freezer instead of the balcony, where it can warm up in the afternoon.',
+          answer: 'Yes, if it lasts. Health Canada says at least 24 hours at -8 °C, and preferably up to a week. That works well for an unplugged toaster in a sealed bag. Use the freezer instead of the balcony, where it can warm up in the afternoon.',
         },
         {
           question: 'How do I avoid bringing them to a new place?',

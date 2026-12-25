@@ -128,7 +128,7 @@ const bedBugBites: Guide = {
           blocks: [
             'Look at whatever was outside the covers: arms, shoulders, back, stomach, legs, sometimes the face and neck. The first marks are often grouped or lined up. If you keep sleeping in the same place, they eventually turn up all over. On brown or black skin the redness is harder to see, but you can feel the bump.',
             'The itch is worst early in the morning and eases during the day. A bite can take up to 14 days to appear, according to [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/bedbugs-what-are-they.html), so it may date back to a trip or a night somewhere else.',
-            'About 3 people in 10 never react, says [Montreal public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) (in French), and it is more common still among older people. In a couple, one person can wake up covered in bumps while the other has nothing.',
+            'About 3 people in 10 never react, says [Montreal public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) (in French), and that is even more common among older people. In a couple, one person can wake up covered in bumps while the other has nothing.',
           ],
         },
         {
@@ -147,11 +147,11 @@ const bedBugBites: Guide = {
               },
             },
             'Use the table to decide where to look first. Eczema and hives can leave similar marks, and the [US Environmental Protection Agency](https://www.epa.gov/bedbugs/how-find-bed-bugs) (EPA) calls bites a poor indicator of a bed bug infestation.',
-            'If you have a pet, walk around its sleeping spot in white socks. Fleas will jump on and you will see them. A bed bug never jumps. Our page on [fleas](pest/fleas) covers what to do next.',
+            'If you have a pet, walk around its sleeping spot in white socks. Any fleas will jump onto the socks, where you can see them. Bed bugs never jump. Our page on [fleas](pest/fleas) covers what to do next.',
           ],
         },
         {
-          heading: 'What does prove bed bugs',
+          heading: 'What proves you have bed bugs',
           blocks: [
             'You have to see the insect or something it left behind. The [University of California](https://ipm.ucanr.edu/home-and-landscape/bed-bugs/) says 85% of bed bugs are found in the bed or close to it. Get a flashlight and an old credit card, and go in this order.',
             {
@@ -160,7 +160,7 @@ const bedBugBites: Guide = {
                 'Lift each corner of the mattress. Shine the light along the seams, piping, labels and handles.',
                 'Check the top of the box spring, then the underside and the edges where the fabric is stapled.',
                 'Go over the headboard, the joints of the frame and the screw holes. Run the card through the cracks to push out anything hiding there.',
-                'Rub a black spot with a damp wipe. If it dissolves into a reddish brown, it could be a bed bug dropping.',
+                'Rub a black spot with a damp wipe. If it dissolves and turns reddish brown, it could be a bed bug dropping.',
                 'Move on to the night table, drawers, baseboards and any couch where someone naps.',
                 'If you catch a bug, close it in a pill bottle or a Ziploc bag and send us a photo on WhatsApp.',
               ],
@@ -202,7 +202,7 @@ const bedBugBites: Guide = {
         },
         {
           question: 'Do bed bugs carry diseases?',
-          answer: 'They are not known to spread any, according to Health Canada. What they do cause is lost sleep, anxiety and skin infections from scratching.',
+          answer: 'They are not known to spread any, according to Health Canada. They can cause lost sleep, anxiety and skin infections from scratching.',
         },
         {
           question: 'Can bed bugs bite through clothes?',

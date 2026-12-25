@@ -124,7 +124,7 @@ const reportRats: Guide = {
       ],
     },
     en: {
-      title: 'Rats in Montreal: Call 311 or Your Landlord?',
+      title: 'Rats in Montreal: call 311 or your landlord?',
       description: 'Rats in the alley, in a rental, in your own house or at a restaurant: who to call in each case, plus a notice you can copy and send to your landlord.',
       cardText: 'Alley, rental, your own house or a restaurant: who to call, with a notice to copy.',
       heading: 'Who do I call about rats in Montreal?',
@@ -201,7 +201,7 @@ const reportRats: Guide = {
           heading: 'If you own the house, the sewer connection is yours',
           blocks: [
             'The City links rats inside a house or store to the sewer pipe that leaves the building. You are [responsible for that connection](https://montreal.ca/demarches/demander-la-reparation-dun-branchement-degout) all the way to the municipal sewer under the street.',
-            'Have a plumbing company that belongs to the CMMTQ and holds an RBQ licence run a camera through it. Keep the video and the report. If the pipe is broken under public land, the borough may do the work, with conditions, and will ask you for both. That work usually happens from May to November, except in an emergency.',
+            'Have a plumbing company run a camera through it. Choose one that belongs to the CMMTQ, the plumbers\' corporation, and holds a licence from the RBQ, Quebec\'s building authority. Keep the video and the report. If the pipe is broken under public land, the borough may do the work, with conditions, and will ask you for both. That work usually happens from May to November, except in an emergency.',
             'Until then, [trap the rats that are inside](guide/get-rid-of-rats). We can also come and look: the [inspection is free](quote), and our [rat extermination](pest/rats) page explains the treatment.',
           ],
         },
