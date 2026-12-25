@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const boxelderBugs: Pest = {
   updated: '2026-12-24',
-  related: ['pest/bed-bugs', 'guide/bed-bug-bites', 'pest/house-flies', 'guide/pest-calendar', 'pest/asian-ladybugs'],
+  related: ['pest/bed-bugs', 'guide/bed-bug-bites', 'pest/house-flies', 'guide/pest-calendar', 'pest/ladybugs'],
   sources: [
     { label: "L'Encyclopédie canadienne, punaise de l'érable négondo", url: 'https://thecanadianencyclopedia.ca/fr/article/punaise-de-l-erable-negondo' },
     { label: 'University of Wisconsin-Madison Extension, boxelder bugs', url: 'https://hort.extension.wisc.edu/articles/boxelder-bugs/' },
