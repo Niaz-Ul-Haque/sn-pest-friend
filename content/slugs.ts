@@ -92,6 +92,13 @@ export const GUIDE_SLUGS = {
   'cockroach-eggs': { fr: 'oeufs-et-crottes-de-coquerelles', en: 'cockroach-eggs-and-droppings' },
   'wasp-or-bee': { fr: 'guepe-ou-abeille', en: 'wasp-or-bee' },
   'spiders-in-quebec': { fr: 'araignees-dans-les-maisons-du-quebec', en: 'spiders-in-quebec-homes' },
+  'rat-or-mouse': { fr: 'rat-ou-souris', en: 'rat-or-mouse' },
+  'rat-burrows': { fr: 'trou-de-rat-dans-la-cour', en: 'rat-holes-in-yard' },
+  'rodent-poison': { fr: 'poison-a-souris-et-a-rat', en: 'mouse-and-rat-poison' },
+  'mouse-traps': { fr: 'pieges-et-appats-a-souris', en: 'best-mouse-trap-bait' },
+  'seal-out-mice': { fr: 'par-ou-entrent-les-souris', en: 'how-mice-get-in' },
+  'mice-in-walls': { fr: 'souris-dans-les-murs', en: 'mice-in-walls' },
+  'rodent-repellents': { fr: 'ultrasons-et-menthe-contre-les-souris', en: 'do-mouse-repellents-work' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;
