@@ -180,7 +180,7 @@ const centipedes: Pest = {
         'Vacuum the ones you see, or carry them out with a glass and a sheet of paper.',
       ],
       treatment: [
-        '[Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html) does not recommend indoor insecticide for house centipedes. They dry out and die once the room is dry enough. One or two a month in the basement is not worth a paid visit.',
+        'House centipedes need moisture, so drying the room does more than an insecticide. One or two a month in the basement is not worth a paid visit.',
         'Call us if you still see them every week after drying the basement, or if your traps catch cockroaches. We check the basement, drains and cracks, identify the insects they feed on and treat those first. If those insects call for a product, it is registered by Health Canada and applied in cracks according to its label, and everyone leaves during the application.',
         'Before we come, clear the basement walls and the area around the drain, keep your sticky traps so we can look at them, and tell us where water gets in when it rains.',
       ],
