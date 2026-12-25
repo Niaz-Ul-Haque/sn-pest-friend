@@ -19,13 +19,15 @@ export default function SiteFooter({ language, page }: { language: Language; pag
     </div>
   );
 
+  const cta = page === 'commercial' || page === 'cleaning' ? ui.footerCta[page] : ui.footerCta.general;
+
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-cta">
           <div>
-            <p className="footer-cta-title">{ui.ctaTitle}</p>
-            <p>{ui.ctaText}</p>
+            <p className="footer-cta-title">{cta.title}</p>
+            <p>{cta.text}</p>
           </div>
           <ContactActions language={language} page={page} />
         </div>
