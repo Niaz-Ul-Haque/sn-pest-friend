@@ -126,7 +126,7 @@ for (const [path, html] of pages) {
     if (!JSON.parse(json)['@graph'].length) report('empty schema');
   }
 
-  const body = html.slice(html.indexOf('<body')).replace(/<(script|style|blockquote)\b.*?<\/\1>/gs, ' ');
+  const body = html.slice(html.indexOf('<body')).replace(/<(script|style|blockquote|fieldset)\b.*?<\/\1>/gs, ' ');
   const texts = [title, description, ...all(body, /\salt="([^"]+)"/g), ...all(body, /aria-label="([^"]+)"/g), ...all(body.replace(/<\/?(a|strong|em|small|time)\b[^>]*>|<!-- -->/g, ''), />([^<>]+)</g)];
   const sources = body.includes('sources-list') ? new Set(all(body.slice(body.indexOf('sources-list')), />([^<>]+)</g)) : new Set<string>();
   for (const text of new Set(texts)) if (!sources.has(text)) for (const problem of proseProblems(language, text)) report(problem);
