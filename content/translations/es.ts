@@ -14,7 +14,7 @@ const translation: Translation = {
     menu: 'Menú',
     languages: 'Otros idiomas',
     home: 'Inicio',
-    quote: 'Cotización gratis',
+    quote: 'Cotización (en inglés)',
     call: 'Llamar',
     whatsapp: 'WhatsApp',
     whatsappMessages: {
