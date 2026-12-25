@@ -133,7 +133,7 @@ const chooseExterminator: Guide = {
         },
         {
           question: "L'exterminateur doit-il déclarer les punaises de lit à la Ville?",
-          answer: "Oui, à Montréal et à Laval, mais les règles diffèrent. À Montréal, chaque intervention est déclarée dans un délai de 5 jours. À Laval, l'entreprise envoie sa déclaration au plus tard 7 jours après l'extermination, puis fait un contrôle sur place entre le 15e et le 22e jour.",
+          answer: "Oui, à Montréal et à Laval, mais les règles diffèrent. À Montréal, chaque intervention est déclarée dans un délai de 5 jours, et un contrôle sur place est obligatoire entre le 15e et le 30e jour. À Laval, l'entreprise envoie sa déclaration au plus tard 7 jours après l'extermination, puis fait un contrôle sur place entre le 15e et le 22e jour.",
         },
         {
           question: 'Un exterminateur peut-il promettre que tout sera réglé en une visite?',
@@ -264,7 +264,7 @@ const chooseExterminator: Guide = {
         },
         {
           question: 'Do exterminators have to report bed bugs to the city?',
-          answer: 'Yes in Montreal and Laval, but the rules differ. In Montreal, each treatment must be declared within 5 days. In Laval, the company files its declaration no later than 7 days after the treatment, then does an on-site check between day 15 and day 22.',
+          answer: 'Yes in Montreal and Laval, but the rules differ. In Montreal, each treatment must be declared within 5 days, and an on-site check is required between day 15 and day 30. In Laval, the company files its declaration no later than 7 days after the treatment, then does an on-site check between day 15 and day 22.',
         },
         {
           question: 'Can an exterminator promise to solve it in one visit?',
