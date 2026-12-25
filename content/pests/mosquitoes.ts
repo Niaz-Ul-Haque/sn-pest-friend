@@ -26,7 +26,7 @@ const mosquitoes: Pest = {
       ],
       signs: [
         { title: "Des larves qui se tortillent dans l'eau", text: "Regardez dans les soucoupes, les seaux et le baril d'eau de pluie. Les larves ressemblent à de petits vers." },
-        { title: 'Des bosses isolées sur la peau découverte', text: "Bras, jambes, cou. Des piqûres en ligne sur une peau couverte la nuit font plutôt penser aux [punaises de lit](guide/bed-bug-bites)." },
+        { title: 'Des bosses isolées sur la peau découverte', text: "Bras, jambes, cou. Des piqûres en ligne sur une peau découverte la nuit font plutôt penser aux [punaises de lit](guide/bed-bug-bites)." },
         { title: 'Plus de piqûres chez vous que chez le voisin', text: "Il y a sans doute de l'eau qui dort tout près. Commencez par les gouttières et l'arrière du cabanon." },
         { title: 'Un moustique dans la maison en novembre', text: "Le maringouin domestique, une petite espèce, se trouve souvent à l'intérieur à la fin de l'automne et au début du printemps." },
       ],
@@ -136,7 +136,7 @@ const mosquitoes: Pest = {
       ],
       signs: [
         { title: 'Larvae wriggling in water', text: 'Look in plant saucers, buckets and the rain barrel. The larvae look like tiny worms.' },
-        { title: 'Single bumps on bare skin', text: 'Arms, legs, neck. Bites in a line on skin that was covered at night point to [bed bugs](guide/bed-bug-bites) instead.' },
+        { title: 'Single bumps on bare skin', text: 'Arms, legs, neck. Bites in a line on skin that was uncovered at night point to [bed bugs](guide/bed-bug-bites) instead.' },
         { title: 'More bites at home than next door', text: 'There is probably water sitting close by. Start with the gutters and behind the shed.' },
         { title: 'A mosquito indoors in November', text: 'The northern house mosquito, a small species, is commonly found inside in late fall and early spring.' },
       ],
