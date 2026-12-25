@@ -3,19 +3,15 @@ import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
 import type { AreaKey, PestKey } from '@/content/slugs';
-import type { Card, Fact, Faq, Language, RichString, Section, Source } from '@/content/types';
+import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
-import { formatDate, formatPrice, headingId, typeset } from '@/lib/format';
+import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
 import { PRICES } from '@/lib/quote';
 import type { ServiceId } from '@/lib/quote';
 import ContactActions from './ContactActions';
 import { ChevronDownIcon, StarIcon } from './icons';
 import LocalLink from './LocalLink';
 import { Blocks, RichText } from './RichText';
-
-interface WithLanguage {
-  language: Language;
-}
 
 export function startingPrice(pest: PestKey): number | undefined {
   return PRICES.apartment[pest as ServiceId];
@@ -31,7 +27,7 @@ export function PriceFrom({ language, pest, short }: WithLanguage & { pest: Pest
 
 export function GoogleRating({ language }: WithLanguage) {
   return (
-    <a href={GOOGLE_PROFILE.url} className="rating"><StarIcon size={18} />{UI[language].googleRating}</a>
+    <a href={GOOGLE_PROFILE.url} className="rating"><StarIcon size={18} />{UI[language].googleRating(formatRating(language, GOOGLE_PROFILE.rating), GOOGLE_PROFILE.reviewCount)}</a>
   );
 }
 

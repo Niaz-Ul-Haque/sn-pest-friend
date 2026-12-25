@@ -1,3 +1,6 @@
+import { GOOGLE_PROFILE } from '@/constants/contact';
+import { formatPrice, formatRating } from '@/lib/format';
+import { PRICES } from '@/lib/quote';
 import type { GuideKey, PestKey } from '../slugs';
 import type { Card, Faq, Localized, PageMeta } from '../types';
 
@@ -25,6 +28,8 @@ interface HomeText extends PageMeta {
   contact: { eyebrow: string; title: string; text: string };
   faqs: Faq[];
 }
+
+const { spiders, mice, wasps } = PRICES.apartment;
 
 export const HOME: Localized<HomeText> = {
   fr: {
@@ -86,7 +91,7 @@ export const HOME: Localized<HomeText> = {
     proof: {
       title: 'Ce que disent nos clients sur Google',
       stats: [
-        { value: '5,0', label: 'sur Google, 30 avis' },
+        { value: formatRating('fr', GOOGLE_PROFILE.rating), label: `sur Google, ${GOOGLE_PROFILE.reviewCount} avis` },
         { value: '2 à 4 h', label: 'pour une urgence' },
         { value: '50 km', label: 'autour du centre-ville' },
         { value: '2020', label: 'année de nos débuts' },
@@ -118,7 +123,7 @@ export const HOME: Localized<HomeText> = {
     faqs: [
       {
         question: 'Combien coûte un exterminateur à Montréal?',
-        answer: "Chez nous, un traitement en logement commence à 100 $ pour les araignées ou les poissons d'argent, à 120 $ pour les souris, les rats, les coquerelles ou les fourmis, et à 150 $ pour les punaises de lit ou un nid de guêpes. Les taxes sont incluses. Une infestation plus grave coûte plus cher. Le détail est sur la page des [prix](prices).",
+        answer: `Chez nous, un traitement en logement commence à ${formatPrice('fr', spiders)} pour les araignées ou les poissons d'argent, à ${formatPrice('fr', mice)} pour les souris, les rats, les coquerelles ou les fourmis, et à ${formatPrice('fr', wasps)} pour les punaises de lit ou un nid de guêpes. Les taxes sont incluses. Une infestation plus grave coûte plus cher. Le détail est sur la page des [prix](prices).`,
       },
       {
         question: 'En combien de temps pouvez-vous venir?',
@@ -197,7 +202,7 @@ export const HOME: Localized<HomeText> = {
     proof: {
       title: 'What our customers say on Google',
       stats: [
-        { value: '5.0', label: 'on Google, 30 reviews' },
+        { value: formatRating('en', GOOGLE_PROFILE.rating), label: `on Google, ${GOOGLE_PROFILE.reviewCount} reviews` },
         { value: '2 to 4 h', label: 'for an emergency' },
         { value: '50 km', label: 'around downtown' },
         { value: '2020', label: 'year we started' },
@@ -232,7 +237,7 @@ export const HOME: Localized<HomeText> = {
     faqs: [
       {
         question: 'How much does an exterminator cost in Montreal?',
-        answer: 'With us, an apartment treatment starts at $100 for spiders or silverfish, $120 for mice, rats, cockroaches or ants, and $150 for bed bugs or a wasp nest. Taxes are included. A heavier infestation costs more. The full list is on our [prices](prices) page.',
+        answer: `With us, an apartment treatment starts at ${formatPrice('en', spiders)} for spiders or silverfish, ${formatPrice('en', mice)} for mice, rats, cockroaches or ants, and ${formatPrice('en', wasps)} for bed bugs or a wasp nest. Taxes are included. A heavier infestation costs more. The full list is on our [prices](prices) page.`,
       },
       {
         question: 'How fast can you come?',

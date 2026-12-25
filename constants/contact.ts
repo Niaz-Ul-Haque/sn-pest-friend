@@ -6,7 +6,6 @@ export const WHATSAPP_LINK = 'https://wa.me/15145824400';
 export const EMAIL = 'snpest20@gmail.com';
 export const EMAIL_LINK = `mailto:${EMAIL}`;
 export const FOUNDING_YEAR = '2020';
-export const SERVICE_RADIUS_KM = 50;
 
 export const ADDRESS = {
   street: '2311 rue Lise',
