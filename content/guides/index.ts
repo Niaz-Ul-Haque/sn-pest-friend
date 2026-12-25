@@ -57,6 +57,8 @@ import afterTreatment from './after-treatment';
 import pestsFromNeighbours from './pests-from-neighbours';
 import groundWaspNest from './ground-wasp-nest';
 import redAnts from './red-ants';
+import condoPests from './condo-pests';
+import buyingHousePests from './buying-house-pests';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -116,6 +118,8 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'pests-from-neighbours': pestsFromNeighbours,
   'ground-wasp-nest': groundWaspNest,
   'red-ants': redAnts,
+  'condo-pests': condoPests,
+  'buying-house-pests': buyingHousePests,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));

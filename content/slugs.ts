@@ -135,6 +135,8 @@ export const GUIDE_SLUGS = {
   'pests-from-neighbours': { fr: 'coquerelles-et-punaises-chez-le-voisin', en: 'pests-from-neighbours' },
   'ground-wasp-nest': { fr: 'nid-de-guepes-dans-le-sol', en: 'ground-wasp-nest' },
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
+  'condo-pests': { fr: 'parasites-dans-un-condo', en: 'pests-in-condo' },
+  'buying-house-pests': { fr: 'parasites-et-achat-d-une-maison', en: 'pests-when-buying-a-house' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;
