@@ -72,6 +72,7 @@ export const AREA_SLUGS = {
   plateau: { fr: 'plateau-mont-royal', en: 'plateau-mont-royal' },
   outremont: { fr: 'outremont-mont-royal', en: 'outremont-mount-royal' },
   rosemont: { fr: 'rosemont-la-petite-patrie', en: 'rosemont-la-petite-patrie' },
+  villeray: { fr: 'villeray-saint-michel-parc-extension', en: 'villeray-saint-michel-parc-extension' },
   'cdn-ndg': { fr: 'cote-des-neiges-notre-dame-de-grace', en: 'cote-des-neiges-ndg' },
   'saint-laurent': { fr: 'saint-laurent', en: 'saint-laurent' },
   'montreal-nord': { fr: 'montreal-nord', en: 'montreal-nord' },

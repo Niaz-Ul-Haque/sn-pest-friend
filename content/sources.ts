@@ -617,4 +617,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Ville de Mont-Royal, règlement 1480 sur la vente et l'utilisation des pesticides", url: 'https://www.ville.mont-royal.qc.ca/storage/app/media/ma-ville/vie-democratique/reglements-municipaux/2026/1480%20-%20Pesticides%20-%20EN%20VIGUEUR.pdf' },
     en: { label: 'Town of Mount Royal, by-law 1480 on the sale and use of pesticides', url: 'https://www.ville.mont-royal.qc.ca/storage/app/media/ma-ville/vie-democratique/reglements-municipaux/2026/1480%20-%20Pesticides%20-%20EN%20VIGUEUR.pdf' },
   },
+  {
+    fr: { label: 'Ville de Montréal, Villeray, Saint-Michel et Parc-Extension', url: 'https://montreal.ca/apropos/villeray-saint-michel-parc-extension' },
+    en: { label: 'City of Montreal, Villeray, Saint-Michel and Parc-Extension (in French)', url: 'https://montreal.ca/apropos/villeray-saint-michel-parc-extension' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Villeray, Saint-Michel et Parc-Extension', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/26_evaluation_patrimoine_villeray.pdf' },
+    en: { label: 'City of Montreal, heritage study of Villeray, Saint-Michel and Parc-Extension (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/26_evaluation_patrimoine_villeray.pdf' },
+  },
+  {
+    fr: { label: "Ville de Montréal, ménages et logements de l'arrondissement en 2021", url: 'https://donnees.montreal.ca/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/352d01d8-f3c3-4fa1-a0da-2f8ba5a72526/download/vsmpe.html' },
+    en: { label: 'City of Montreal, households and housing in the borough in 2021 (in French)', url: 'https://donnees.montreal.ca/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/352d01d8-f3c3-4fa1-a0da-2f8ba5a72526/download/vsmpe.html' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (Villeray, Saint-Michel et Parc-Extension)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=VSMPE' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, réaménagement de la rue de Louvain Est', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-de-louvain-est-93624' },
+    en: { label: 'City of Montreal, redevelopment of rue de Louvain Est (in French)', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-de-louvain-est-93624' },
+  },
 ];
