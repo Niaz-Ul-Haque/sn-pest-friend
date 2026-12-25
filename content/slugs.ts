@@ -194,6 +194,7 @@ export const GUIDE_SLUGS = {
   'christmas-tree-bugs': { fr: 'insectes-dans-le-sapin-de-noel', en: 'bugs-in-christmas-tree-and-firewood' },
   'how-urgent': { fr: 'parasites-est-ce-une-urgence', en: 'is-my-pest-problem-urgent' },
   'pest-control-words': { fr: 'extermination-fumigation-ou-gestion-parasitaire', en: 'extermination-fumigation-or-pest-control' },
+  'pesticide-rules': { fr: 'regles-sur-les-pesticides-par-ville', en: 'pesticide-rules-by-city' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {

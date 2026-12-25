@@ -1385,4 +1385,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'National Pesticide Information Center, fiche sur le méthoprène (en anglais)', url: 'https://npic.orst.edu/factsheets/methogen.html' },
     en: { label: 'National Pesticide Information Center, methoprene fact sheet', url: 'https://npic.orst.edu/factsheets/methogen.html' },
   },
+  {
+    fr: { label: 'Ville de Laval, règlement L-12824 sur les pesticides (PDF)', url: 'https://www.laval.ca/wp-content/uploads/2025/02/reglement-l-12824.pdf' },
+    en: { label: 'City of Laval, pesticide by-law L-12824 (PDF, in French)', url: 'https://www.laval.ca/wp-content/uploads/2025/02/reglement-l-12824.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Longueuil, règlement CM-2003-094 sur les pesticides (PDF)', url: 'https://cms.longueuil.quebec/sites/default/files/medias/documents/reglements-urbanisme/2020-09/cm-2003-094_codification_administrative_avec_liens_1_janvier.pdf' },
+    en: { label: 'City of Longueuil, pesticide by-law CM-2003-094 (PDF, in French)', url: 'https://cms.longueuil.quebec/sites/default/files/medias/documents/reglements-urbanisme/2020-09/cm-2003-094_codification_administrative_avec_liens_1_janvier.pdf' },
+  },
 ];

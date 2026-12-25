@@ -151,7 +151,7 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     guides: [
       'who-pays-exterminator', 'landlord-pests', 'insurance', 'help-to-pay', 'choose-exterminator',
       'after-treatment', 'pests-from-neighbours', 'condo-pests', 'buying-house-pests', 'restaurant-pests',
-      'how-urgent', 'pest-control-words',
+      'how-urgent', 'pest-control-words', 'pesticide-rules',
     ],
   },
 ];
