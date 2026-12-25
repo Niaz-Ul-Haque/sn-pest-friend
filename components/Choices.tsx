@@ -10,9 +10,9 @@ interface ChoicesProps<Value extends string> {
 
 export default function Choices<Value extends string>({ name, legend, hint, labels, values, selected, onSelect }: ChoicesProps<Value>) {
   return (
-    <fieldset>
+    <fieldset aria-describedby={hint && `${name}-hint`}>
       <legend>{legend}</legend>
-      {hint && <p className="hint">{hint}</p>}
+      {hint && <p id={`${name}-hint`} className="hint">{hint}</p>}
       <div className="choices">
         {values.map((value) => (
           <label key={value} className="choice">

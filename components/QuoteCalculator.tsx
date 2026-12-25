@@ -103,14 +103,14 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
           name="property" legend={text.propertyTitle} labels={text.properties} values={keysOf(PRICES)}
           selected={request.property} onSelect={(property) => change({ property })}
         />
-        <fieldset>
+        <fieldset aria-describedby="pests-hint">
           <legend>{text.pestsTitle}</legend>
-          <p className="hint">{text.pestsHint}</p>
+          <p id="pests-hint" className="hint">{text.pestsHint}</p>
           <div className="choices">
             {keysOf(serviceNames).map((service) => (
               <label key={service} className="choice">
                 <input type="checkbox" checked={Boolean(request.services[service])} onChange={() => change({ services: toggleService(request.services, service) })} />
-                <span>{serviceNames[service]} <small>{text.from} {price(PRICES[request.property][service])}</small></span>
+                <span>{serviceNames[service]} <small>{`${text.from} ${price(PRICES[request.property][service])}`}</small></span>
               </label>
             ))}
           </div>
