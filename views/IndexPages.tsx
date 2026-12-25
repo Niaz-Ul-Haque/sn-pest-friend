@@ -1,12 +1,13 @@
-import { AreaLinks, PageHero, PestCards, TextSection } from '@/components/PageParts';
+import { AreaLinks, JumpLinks, PageHero, PestCards, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import GuideCards from '@/components/GuideCards';
-import { PEST_GROUPS } from '@/content/names';
+import { GUIDE_GROUPS, PEST_GROUPS } from '@/content/names';
 import { INDEXES } from '@/content/pages/indexes';
-import { AREA_SLUGS, GUIDE_SLUGS } from '@/content/slugs';
-import type { AreaKey, GuideKey } from '@/content/slugs';
+import { AREA_SLUGS } from '@/content/slugs';
+import type { AreaKey } from '@/content/slugs';
 import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
+import { headingId } from '@/lib/format';
 import { buildMetadata } from '@/lib/metadata';
 
 const LISTS = {
@@ -17,7 +18,17 @@ const LISTS = {
     </section>
   )),
   areas: (language: Language) => <AreaLinks language={language} areas={Object.keys(AREA_SLUGS) as AreaKey[]} />,
-  guides: (language: Language) => <GuideCards language={language} guides={Object.keys(GUIDE_SLUGS) as GuideKey[]} level={2} />,
+  guides: (language: Language) => (
+    <>
+      <JumpLinks label={UI[language].pest.onThisPage} headings={GUIDE_GROUPS.map(({ title }) => title[language])} />
+      {GUIDE_GROUPS.map(({ title, guides }) => (
+        <section key={title.en} id={headingId(title[language])}>
+          <h2>{title[language]}</h2>
+          <GuideCards language={language} guides={guides} />
+        </section>
+      ))}
+    </>
+  ),
 };
 
 export function indexPage(page: keyof typeof LISTS, language: Language) {

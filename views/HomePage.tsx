@@ -112,7 +112,7 @@ export function homePage(language: Language) {
       <section className="band">
         <div className="container">
           <SectionIntro {...text.guides} />
-          <GuideCards language={language} guides={FEATURED_GUIDES} level={3} />
+          <GuideCards language={language} guides={FEATURED_GUIDES} />
           <p className="centered"><LocalLink language={language} to="guides">{ui.allGuides}</LocalLink></p>
         </div>
       </section>

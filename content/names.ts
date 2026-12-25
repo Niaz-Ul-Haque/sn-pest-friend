@@ -1,4 +1,4 @@
-import type { AreaKey, PestKey } from './slugs';
+import type { AreaKey, GuideKey, PestKey } from './slugs';
 import type { Localized } from './types';
 
 export const PEST_NAMES: Record<PestKey, Localized> = {
@@ -45,6 +45,26 @@ export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
     pests: ['carpenter-ants', 'termites', 'carpet-beetles', 'clothes-moths'],
   },
   { title: { fr: 'Nids et façades', en: 'Nests and outside walls' }, pests: ['wasps', 'hornets', 'boxelder-bugs'] },
+];
+
+export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
+  {
+    title: { fr: 'Rats et souris', en: 'Rats and mice' },
+    guides: ['get-rid-of-rats', 'get-rid-of-mice', 'mouse-or-rat-droppings', 'keep-rats-away', 'report-rats'],
+  },
+  {
+    title: { fr: 'Punaises de lit et piqûres', en: 'Bed bugs and bites' },
+    guides: ['get-rid-of-bed-bugs', 'bed-bug-bites', 'bed-bug-eggs', 'prepare-bed-bug-treatment', 'moving-day'],
+  },
+  {
+    title: { fr: 'Coquerelles et fourmis', en: 'Cockroaches and ants' },
+    guides: ['get-rid-of-cockroaches', 'identify-cockroaches', 'get-rid-of-ants'],
+  },
+  {
+    title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
+    guides: ['get-rid-of-fruit-flies', 'wasp-nest', 'pest-calendar'],
+  },
+  { title: { fr: 'Choisir et payer un exterminateur', en: 'Choosing and paying an exterminator' }, guides: ['who-pays-exterminator', 'choose-exterminator'] },
 ];
 
 export const AREA_NAMES: Record<AreaKey, Localized> = {
