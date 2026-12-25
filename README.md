@@ -12,6 +12,8 @@ French pages are at the root and English pages are under `/en/`. Next.js exports
 | `npm run dev` | Starts a local copy at http://localhost:3000 |
 | `npm test` | Checks the price calculator, the copy rules and the types |
 | `npm run build` | Builds the site into `out/`, then checks every page |
+| `node scripts/make-share-images.ts` | Draws the missing share images of the pest pages. Add `--all` to redraw them |
+| `npm run indexnow` | Tells Bing and other search engines that the pages changed. Run it after a deployment |
 
 Tests and checks need Node.js 24, because Node runs the TypeScript files directly.
 
@@ -33,6 +35,7 @@ Tests and checks need Node.js 24, because Node runs the TypeScript files directl
 - Prices: `lib/quote.ts`. The pest pages, the price page and the calculator all read from it. Some descriptions also quote a starting price; `npm test` lists the ones that no longer match, except in a text that names several pests. Check those by hand.
 - Text of a pest, area or guide: the file with its name in `content/pests`, `content/areas` or `content/guides`. Change `updated` when the facts change.
 - New pest, area or guide: add its web address to `content/slugs.ts`, create the content file, and add it to the `index.ts` beside it. A pest or guide also needs a place in the groups in `content/names.ts`. TypeScript or the build lists anything that is missing.
+- Photo of a pest: `public/images/pests/<name>.webp` at 1200 by 800, plus the same photo ending in `-800`, `-480` and `-112` (112 by 112). Credit it in `content/photos.ts`, then run the share image command.
 - English and French versions of an official page: `content/sources.ts`. The site then links the right one in each language.
 
 ## What the checks catch
