@@ -27,7 +27,7 @@ const fieldMice: Pest = {
       signs: [
         {
           title: 'Un ventre blanc sous la trappe',
-          text: "Les pattes sont blanches aussi. La queue est foncée sur le dessus et pâle en dessous, ce qui est l'indice le plus facile à voir.",
+          text: "Les pattes sont blanches aussi. La queue est foncée sur le dessus et pâle en dessous. La ligne est nette chez la souris sylvestre et moins visible chez la souris à pattes blanches.",
         },
         {
           title: 'Des graines cachées dans un coin',
@@ -152,7 +152,7 @@ const fieldMice: Pest = {
       signs: [
         {
           title: 'A white belly in the trap',
-          text: 'The feet are white too. The tail is dark on top and pale underneath, which is the easiest thing to check.',
+          text: 'The feet are white too. The tail is dark on top and pale underneath. The line is sharp on a deer mouse and harder to see on a white-footed mouse.',
         },
         {
           title: 'Seeds hidden in a corner',
