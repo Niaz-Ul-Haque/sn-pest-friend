@@ -71,7 +71,7 @@ const waspNest: Guide = {
                 "Retournez voir le lendemain, de loin. S'il y a encore du va-et-vient, arrêtez là et appelez.",
               ],
             },
-            "Pour un très petit nid, CAA-Québec propose de vaporiser 1 part de savon à vaisselle dans 3 parts d'eau. Si les guêpes se mettent à piquer pendant que vous travaillez, éloignez-vous le plus vite possible.",
+            "Si les guêpes se mettent à piquer pendant que vous travaillez, éloignez-vous le plus vite possible.",
           ],
         },
         {
@@ -185,7 +185,7 @@ const waspNest: Guide = {
                 'Check again the next day, from a distance. If wasps are still coming and going, stop there and call.',
               ],
             },
-            'For a very small nest, CAA-Québec suggests spraying 1 part dish soap mixed with 3 parts water. If the wasps start stinging while you work, get away from the nest as fast as you can.',
+            'If the wasps start stinging while you work, get away from the nest as fast as you can.',
           ],
         },
         {
