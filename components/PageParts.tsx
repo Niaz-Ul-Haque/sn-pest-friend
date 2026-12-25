@@ -8,16 +8,11 @@ import { TRANSLATED_SOURCES } from '@/content/sources';
 import { UI } from '@/content/ui';
 import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
 import { licenseLink } from '@/lib/links';
-import { PRICES } from '@/lib/quote';
-import type { ServiceId } from '@/lib/quote';
+import { startingPrice } from '@/lib/quote';
 import ContactActions from './ContactActions';
 import { ChevronDownIcon, StarIcon } from './icons';
 import LocalLink from './LocalLink';
 import { Blocks, RichText } from './RichText';
-
-export function startingPrice(pest: PestKey): number | undefined {
-  return PRICES.apartment[pest as ServiceId];
-}
 
 export function PriceFrom({ language, pest, short }: WithLanguage & { pest: PestKey; short?: boolean }) {
   const ui = UI[language];

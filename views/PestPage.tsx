@@ -1,4 +1,4 @@
-import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, PriceFrom, AreaLinks, TextSection, startingPrice } from '@/components/PageParts';
+import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, PriceFrom, AreaLinks, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
 import { Blocks, RichList } from '@/components/RichText';
@@ -12,6 +12,7 @@ import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
 import { collectionRoute } from '@/lib/collectionRoute';
 import { headingId } from '@/lib/format';
+import { startingPrice } from '@/lib/quote';
 import { serviceSchema } from '@/lib/schema';
 
 function PestPage({ language, pest }: { language: Language; pest: PestKey }) {

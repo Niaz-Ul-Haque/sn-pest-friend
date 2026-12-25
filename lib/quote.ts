@@ -29,6 +29,10 @@ export const PRICES: Record<PropertyType, Record<ServiceId | PackageId, number>>
   },
 };
 
+const BILLED_AS: Record<string, ServiceId> = { 'field-mice': 'mice', 'pharaoh-ants': 'ants', 'pavement-ants': 'ants' };
+
+export const startingPrice = (pest: string): number | undefined => PRICES.apartment[BILLED_AS[pest] ?? (pest as ServiceId)];
+
 export const SECOND_BED_BUG_TREATMENT = 75;
 
 export const PACKAGES: Record<PackageId, ServiceId[]> = {
