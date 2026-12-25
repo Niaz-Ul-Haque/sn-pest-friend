@@ -28,6 +28,7 @@ const EXPECTED_REDIRECTS = {
   ...Object.fromEntries(OLD_PEST_FILES.split(' ').map((pest) => [`/pests/${pest}.html`, pestPage(pest)])),
   ...Object.fromEntries(['/pests.html', '/pests/index.html', '/pests/beetles.html', '/pests/mites.html'].map((file) => [file, pestDirectory])),
   '/pests/bees.html': `${guideDirectory}${GUIDE_SLUGS['wasp-or-bee'].fr}/`,
+  '/blog/': guideDirectory,
   '/blog/index.html': guideDirectory,
   '/blog/post.html': guideDirectory,
   '/index.html': '/',

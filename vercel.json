@@ -217,6 +217,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/",
+      "destination": "/guides/",
+      "permanent": true
+    },
+    {
       "source": "/blog/index.html",
       "destination": "/guides/",
       "permanent": true
