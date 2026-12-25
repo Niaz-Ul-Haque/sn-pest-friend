@@ -9,6 +9,7 @@ import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
 import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, isQuoteRequest, keysOf, toggleService } from '@/lib/quote';
 import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
+import CopyButton from './CopyButton';
 import { ChevronDownIcon } from './icons';
 
 interface ChoicesProps<Value extends string> {
@@ -68,7 +69,6 @@ function saveRequest(request: QuoteRequest) {
 export default function QuoteCalculator({ language, text, serviceNames }: QuoteCalculatorProps) {
   const [request, setRequest] = useState(EMPTY_REQUEST);
   const [promoStatus, setPromoStatus] = useState('');
-  const [copyStatus, setCopyStatus] = useState('');
   useEffect(() => setRequest((initial) => savedRequest() ?? initial), []);
   const quote = calculateQuote(request);
   const regularTotalLabel = request.protection === 'none' ? text.totalPerVisit : text.totalFirstVisit;
@@ -77,7 +77,6 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     const changed = { ...request, ...changes };
     setRequest(changed);
     saveRequest(changed);
-    setCopyStatus('');
   };
   const price = (amount: number) => formatPrice(language, amount);
 
@@ -107,15 +106,6 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     ...quote.lines.map((line) => `- ${lineLabel(line)} ${price(line.amount)}`),
     `${totalLabel} ${price(quote.total)}`,
   ].join('\n');
-
-  async function copyEstimate() {
-    try {
-      await navigator.clipboard.writeText(message!);
-      setCopyStatus(text.copied);
-    } catch {
-      setCopyStatus(text.copyFailed);
-    }
-  }
 
   return (
     <div className="quote">
@@ -180,11 +170,10 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
           <div className="estimate-actions">
             <a className="btn btn-primary" href={whatsappLink(message)}>{text.sendWhatsapp}</a>
             <a className="btn btn-secondary" href={`${EMAIL_LINK}?subject=${encodeURIComponent(`${BUSINESS_NAME}: ${text.estimateTitle}`)}&body=${encodeURIComponent(message)}`}>{text.sendEmail}</a>
-            <button type="button" className="btn btn-secondary" onClick={copyEstimate}>{text.copy}</button>
+            <CopyButton text={message} label={text.copy} copied={text.copied} copyFailed={text.copyFailed} />
             <a className="btn btn-secondary" href={PHONE_LINK}>{PHONE_NUMBER}</a>
           </div>
         )}
-        <p role="status">{copyStatus}</p>
         <p className="hint">{text.disclaimer}</p>
       </section>
     </div>
