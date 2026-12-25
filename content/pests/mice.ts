@@ -148,7 +148,7 @@ const mice: Pest = {
       faqs: [
         {
           question: "J'ai vu une seule souris, est-ce qu'il y en a d'autres?",
-          answer: "Souvent, oui, mais les crottes vous le diront mieux que la souris. Nettoyez celles que vous trouvez, puis regardez au même endroit le lendemain. S'il y en a de nouvelles, ou si une deuxième trappe se déclenche, elles sont plusieurs.",
+          answer: "Souvent, oui, mais les crottes vous le diront mieux que la souris. Nettoyez celles que vous trouvez, puis regardez au même endroit le lendemain. S'il y en a de nouvelles, il reste au moins une souris.",
         },
         {
           question: 'Quel est le meilleur appât pour une trappe à souris?',
@@ -308,7 +308,7 @@ const mice: Pest = {
       faqs: [
         {
           question: 'If I see one mouse, are there more?',
-          answer: 'Often, yes, but droppings tell you more than the mouse does. Clean up what you find, then look in the same spot the next day. New droppings, or a second trap going off, mean there are several.',
+          answer: 'Often, yes, but droppings tell you more than the mouse does. Clean up what you find, then look in the same spot the next day. New droppings mean at least one mouse is still there.',
         },
         {
           question: 'What is the best bait for a mouse trap?',
