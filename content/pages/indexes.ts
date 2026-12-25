@@ -34,13 +34,13 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides' | 'identify', Localize
       title: 'Parasites à Montréal : identifiez le vôtre en photo',
       description: `${PEST_COUNT} parasites en photo, avec des conseils pour chacun et un prix de départ pour les plus courants. Trouvez le vôtre en quelques secondes.`,
       heading: 'Quel parasite avez-vous vu?',
-      summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui. Pour les parasites les plus courants, vous y trouverez aussi le prix de départ. Si vous hésitez, envoyez-nous votre photo [par WhatsApp](whatsapp).",
+      summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui. Pour les parasites les plus courants, vous y trouverez aussi le prix de départ. Si vous hésitez, [triez-les par couleur, grosseur et pièce](identify) ou envoyez-nous votre photo [par WhatsApp](whatsapp).",
     },
     en: {
       title: 'Montreal pests: identify yours by photo',
       description: `${PEST_COUNT} pests found in Montreal, with a photo of each, advice on what to do today and starting prices for the most common ones. Find yours.`,
       heading: 'Which pest did you see?',
-      summary: 'Find the photo that looks like what you saw. Each page tells you what to do today, and the most common pests have a starting price. If you are not sure, send us your photo [on WhatsApp](whatsapp).',
+      summary: 'Find the photo that looks like what you saw. Each page tells you what to do today, and the most common pests have a starting price. If you are not sure, [sort them by colour, size and room](identify) or send us your photo [on WhatsApp](whatsapp).',
     },
   },
   areas: {

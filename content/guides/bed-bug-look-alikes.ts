@@ -4,7 +4,7 @@ const bedBugLookAlikes: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  related: ['pest/bed-bugs', 'pest/carpet-beetles', 'guide/bed-bug-eggs', 'guide/identify-bug-bites', 'guide/small-bugs'],
+  related: ['identify', 'pest/bed-bugs', 'pest/carpet-beetles', 'guide/bed-bug-eggs', 'guide/identify-bug-bites', 'guide/small-bugs'],
   sources: [
     { label: 'Santé Canada, punaises de lit : à quoi ressemblent-elles?', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/punaises-lit-quoi-ressemblent-elles.html' },
     { label: 'US Environmental Protection Agency, bed bugs: appearance and life cycle', url: 'https://www.epa.gov/bedbugs/bed-bugs-appearance-and-life-cycle' },

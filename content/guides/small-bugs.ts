@@ -4,7 +4,7 @@ const smallBugs: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'carpet-beetles',
-  related: ['guide/bed-bug-look-alikes', 'guide/bugs-in-food', 'guide/tiny-ants', 'guide/winter-insects', 'pest/drain-flies', 'pest/clover-mites'],
+  related: ['identify', 'guide/bed-bug-look-alikes', 'guide/bugs-in-food', 'guide/tiny-ants', 'guide/winter-insects', 'pest/drain-flies', 'pest/clover-mites'],
   sources: [
     { label: 'City of Montreal, insect pests', url: 'https://montreal.ca/en/topics/insect-pests' },
     { label: "Service d'information entomologique de l'Insectarium de Montréal (article scientifique, en anglais)", url: 'https://doi.org/10.3390/insects12100921' },

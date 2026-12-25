@@ -25,7 +25,7 @@ function columnsIn(language: SiteLanguage): FooterColumn[] {
   return [
     [ui.pests, [...FOOTER_PESTS.map((pest): [PageRef, string] => [`pest/${pest}`, PEST_NAMES[pest][language]]), ['pests', ui.allPests]]],
     [ui.areas, (Object.keys(AREA_NAMES) as AreaKey[]).map((area) => [`area/${area}`, AREA_NAMES[area][language]])],
-    [ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['commercial', ui.commercial], ['cleaning', ui.cleaning], ['guides', ui.guides], ['contact', ui.contact]]],
+    [ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['commercial', ui.commercial], ['cleaning', ui.cleaning], ['guides', ui.guides], ['identify', ui.identify], ['contact', ui.contact]]],
   ];
 }
 
