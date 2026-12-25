@@ -126,6 +126,8 @@ export const GUIDE_SLUGS = {
   'small-flies': { fr: 'petites-mouches-dans-la-maison', en: 'tiny-flies-in-house' },
   'big-flies': { fr: 'grosses-mouches-dans-la-maison', en: 'big-flies-in-house' },
   'rat-in-toilet': { fr: 'rat-dans-la-toilette', en: 'rat-in-toilet' },
+  'dead-mouse-smell': { fr: 'odeur-de-souris-morte', en: 'dead-mouse-smell' },
+  'mice-in-car': { fr: 'souris-dans-la-voiture', en: 'mice-in-car' },
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
 } as const satisfies Record<string, Localized>;
 

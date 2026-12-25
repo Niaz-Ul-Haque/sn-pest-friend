@@ -48,6 +48,8 @@ import getRidOfClothesMoths from './get-rid-of-clothes-moths';
 import smallFlies from './small-flies';
 import bigFlies from './big-flies';
 import ratInToilet from './rat-in-toilet';
+import deadMouseSmell from './dead-mouse-smell';
+import miceInCar from './mice-in-car';
 import redAnts from './red-ants';
 
 export const GUIDES: Record<GuideKey, Guide> = {
@@ -99,6 +101,8 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'small-flies': smallFlies,
   'big-flies': bigFlies,
   'rat-in-toilet': ratInToilet,
+  'dead-mouse-smell': deadMouseSmell,
+  'mice-in-car': miceInCar,
   'red-ants': redAnts,
 };
 
