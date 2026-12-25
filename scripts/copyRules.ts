@@ -1,4 +1,5 @@
 import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
+import { PRICES } from '../lib/quote.ts';
 
 const PAGE_REFS = new Set([
   ...Object.keys(SECTION_SLUGS),
@@ -10,7 +11,7 @@ const PAGE_REFS = new Set([
 const ANY_LANGUAGE: [RegExp, string][] = [
   [/[\u2013\u2014]|--/, 'dash used as punctuation'],
   [/[\u2018\u2019\u201c\u201d]/, 'curly quote'],
-  [/(?![©®™])\p{Extended_Pictographic}/u, 'emoji'],
+  [/(?![\u00a9\u00ae\u2122])\p{Extended_Pictographic}/u, 'emoji'],
   [/#1\b|\b100 ?%/, 'unprovable claim'],
   [/\*\*|<\/?[a-z]+>/, 'markup in text'],
 ];
@@ -36,11 +37,18 @@ const FRENCH: [RegExp, string][] = [
   [/(^|[^\p{L}])(cafards?|rampants? nuisibles?|exterminateurs? professionnels?)(?=$|[^\p{L}])/iu, 'not Quebec usage'],
 ];
 
+const LISTED_PRICES = new Set(Object.values(PRICES).flatMap((prices) => Object.values(prices)));
+const QUOTED_PRICE = /(?:partir de|dès|from|starts? at) (?:\$(\d+)|(\d+)\s\$)/gi;
+
 export function proseProblems(language: 'fr' | 'en', prose: string): string[] {
-  return [...ANY_LANGUAGE, ...(language === 'fr' ? FRENCH : ENGLISH)].flatMap(([pattern, reason]) => {
+  const brokenRules = [...ANY_LANGUAGE, ...(language === 'fr' ? FRENCH : ENGLISH)].flatMap(([pattern, reason]) => {
     const match = pattern.exec(prose);
     return match ? [`${reason} "${prose.slice(Math.max(0, match.index - 25), match.index + match[0].length + 25).trim()}"`] : [];
   });
+  const stalePrices = [...prose.matchAll(QUOTED_PRICE)]
+    .filter(([, before, after]) => !LISTED_PRICES.has(Number(before ?? after)))
+    .map(([quote]) => `price not in lib/quote.ts "${quote}"`);
+  return [...brokenRules, ...stalePrices];
 }
 
 export function overlapBetween(first: string, second: string): number {
