@@ -362,7 +362,7 @@ export const TERMS: LegalPage = {
           blocks: [
             {
               list: [
-                'Les prix sont en dollars canadiens. Ceux affichés sur ce site comprennent la TPS et la TVQ.',
+                'Les prix sont en dollars canadiens. Les estimations du [calculateur](quote) comprennent la TPS et la TVQ.',
                 'Le paiement est dû à la fin du service, sauf entente contraire.',
                 "Nous acceptons l'argent comptant, les cartes de crédit et de débit et les virements.",
                 "Un paiement en retard porte intérêt à 2 % par mois (24 % par an) si votre contrat indique ce taux. Sinon, la loi prévoit [5 % par an](https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/somme-maximale), et une indemnité peut s'y ajouter.",
@@ -520,7 +520,7 @@ export const TERMS: LegalPage = {
           blocks: [
             {
               list: [
-                'Prices are in Canadian dollars. Those shown on this site include GST and QST.',
+                'Prices are in Canadian dollars. The estimates from the [calculator](quote) include GST and QST.',
                 'Payment is due when the service is done, unless we agree otherwise.',
                 'We accept cash, credit cards, debit cards and electronic transfers.',
                 'Late payments bear interest at 2% per month (24% per year) if your contract states this rate. If not, the law sets [5% per year](https://www.quebec.ca/en/justice-and-civil-status/small-claims/filing-claim/maximum-amount), and an indemnity may be added.',
@@ -635,13 +635,13 @@ export const TERMS: LegalPage = {
 };
 
 export const ACCESSIBILITY: LegalPage = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   text: {
     fr: {
       title: 'Accessibilité du site | SN Pest Control',
       description: "Ce que nous faisons pour que ce site fonctionne au clavier, avec un lecteur d'écran et sur petit écran, et comment nous signaler un problème d'accès.",
       heading: 'Accessibilité',
-      summary: "Nous voulons que tout le monde puisse trouver un prix et nous joindre. Ce site vise le niveau AA des règles WCAG 2.2, plus récentes que celles exigées par la loi ontarienne sur l'accessibilité (LAPHO).",
+      summary: "Nous voulons que tout le monde puisse obtenir une estimation et nous joindre. Ce site vise le niveau AA des règles WCAG 2.2, plus récentes que celles exigées par la loi ontarienne sur l'accessibilité (LAPHO).",
       sections: [
         {
           heading: 'Ce que le site permet',
@@ -672,7 +672,7 @@ export const ACCESSIBILITY: LegalPage = {
       title: 'Website accessibility | SN Pest Control',
       description: 'What we do so this site works with a keyboard, a screen reader and a small screen, and how to tell us about a problem using it.',
       heading: 'Accessibility',
-      summary: 'We want everyone to be able to find a price and reach us. This site aims for WCAG 2.2 level AA, a newer version than the one required by Ontario\'s accessibility law (AODA).',
+      summary: 'We want everyone to be able to get an estimate and reach us. This site aims for WCAG 2.2 level AA, a newer version than the one required by Ontario\'s accessibility law (AODA).',
       sections: [
         {
           heading: 'What the site supports',
