@@ -893,4 +893,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Code de gestion des pesticides, article 48.4 (LégisQuébec)', url: 'https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%201' },
     en: { label: 'Pesticides Management Code, section 48.4 (LégisQuébec, in French)', url: 'https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%201' },
   },
+  {
+    fr: { label: "Bureau d'assurance du Canada, types d'assurance habitation", url: 'https://bac.ibc.ca/principes-de-base-de-l-assurance/assurance-habitation/types-d-assurance-habitation' },
+    en: { label: 'Insurance Bureau of Canada, types of home insurance coverage', url: 'https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage' },
+  },
+  {
+    fr: { label: 'CAA-Québec, 5 dommages jamais couverts par les assureurs', url: 'https://www.caaquebec.com/fr/conseils/assurer-une-propriete/5-dommages-jamais-couverts-par-les-assureurs-les-connaissez-vous' },
+    en: { label: 'CAA-Quebec, 5 things no insurance company will cover', url: 'https://www.caaquebec.com/en/advices/insuring-a-property/5-things-no-insurance-company-will-cover' },
+  },
+  {
+    fr: { label: 'Desjardins, modèle de contrat du propriétaire, mars 2025 (PDF)', url: 'https://www.desjardins.com/content/dam/pdf/fr/particuliers/assurances/habitation/Assurance_Habitation_Proprietaire_FR.pdf' },
+    en: { label: 'Desjardins, sample homeowner policy, March 2025 (PDF)', url: 'https://www.desjardins.com/content/dam/pdf/en/personal/insurance/home/Assurance_Habitation_Proprietaire_EN.pdf' },
+  },
+  {
+    fr: { label: "Chambre de l'assurance de dommages, un refus et l'exclusion des animaux (2017)", url: 'https://chad.ca/actualites/2017/12/quand-un-expert-en-sinistre-ninvoque-pas-la-bonne-clause/' },
+    en: { label: "Chambre de l'assurance de dommages, a refused claim and the animal exclusion, 2017 (in French)", url: 'https://chad.ca/actualites/2017/12/quand-un-expert-en-sinistre-ninvoque-pas-la-bonne-clause/' },
+  },
+  {
+    fr: { label: "Chambre de l'assurance, assurance habitation", url: 'https://www.chambreassurance.ca/comprendre-lassurance-de-dommages/assurance-habitation' },
+    en: { label: "Chambre de l'assurance, home insurance (in French)", url: 'https://www.chambreassurance.ca/comprendre-lassurance-de-dommages/assurance-habitation' },
+  },
 ];

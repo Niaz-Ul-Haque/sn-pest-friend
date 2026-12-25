@@ -139,7 +139,7 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Payer, choisir et préparer', en: 'Paying, choosing and preparing' },
     guides: [
-      'who-pays-exterminator', 'landlord-pests', 'choose-exterminator', 'after-treatment',
+      'who-pays-exterminator', 'landlord-pests', 'insurance', 'choose-exterminator', 'after-treatment',
       'pests-from-neighbours', 'condo-pests', 'buying-house-pests', 'restaurant-pests',
     ],
   },
