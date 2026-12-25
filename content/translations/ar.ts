@@ -50,7 +50,7 @@ const translation: Translation = {
     whatsappMessages: {
       general: 'مرحباً، قرأت صفحتكم بالعربية. لدي مشكلة حشرات أو قوارض. هذا ما رأيته: / Hi, I read your page in Arabic. I have a pest problem. Here is what I saw: ',
       photo: 'مرحباً، قرأت صفحتكم بالعربية. هذه صورة. هل يمكنكم أن تقولوا لي ما هذا؟ / Hi, I read your page in Arabic. Here is a photo. Can you tell me what this is? ',
-      about: (page) => `مرحباً، قرأت صفحتكم بالعربية «${page}». هذا ما رأيته: / Hi, I read your page in Arabic (${page}). Here is what I saw: `,
+      about: (page, pageInEnglish) => `مرحباً، قرأت صفحتكم بالعربية «${page}». هذا ما رأيته: / Hi, I read your page in Arabic (${pageInEnglish}). Here is what I saw: `,
     },
     emergency: 'خط الطوارئ، 24 ساعة في اليوم:',
     emergencyLabel: 'الطوارئ',

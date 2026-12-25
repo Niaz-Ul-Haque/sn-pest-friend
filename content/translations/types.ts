@@ -11,7 +11,7 @@ export interface CommonUi {
   quote: string;
   call: string;
   whatsapp: string;
-  whatsappMessages: { general: string; photo: string; about: (page: string) => string };
+  whatsappMessages: { general: string; photo: string; about: (page: string, pageInEnglish: string) => string };
   emergency: string;
   emergencyLabel: string;
   quickContact: string;

@@ -16,8 +16,11 @@ function pageName(language: Language, page: PageRef): string | undefined {
 
 export function whatsappFrom(language: SiteLanguage, page: PageRef): string {
   const { general, about } = COMMON_UI[language].whatsappMessages;
-  if (isAdded(language)) return whatsappLink(page === 'home' ? general : about(TRANSLATIONS[language].pages[page as TranslatedKey].name));
+  if (isAdded(language)) {
+    const { name } = TRANSLATIONS[language].pages[page as TranslatedKey];
+    return whatsappLink(page === 'home' ? general : about(name, pageName('en', page) ?? UI.en.prices));
+  }
   const name = pageName(language, page);
-  if (name) return whatsappLink(about(name));
+  if (name) return whatsappLink(about(name, name));
   return whatsappLink(page === 'commercial' || page === 'cleaning' ? UI[language].whatsappMessages[page] : general);
 }

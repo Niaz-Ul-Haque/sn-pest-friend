@@ -54,7 +54,7 @@ const translation: Translation = {
     whatsappMessages: {
       general: '您好，我看了你们的中文网页，家里有虫子或老鼠。我看到的情况： / Hi, I read your page in Chinese and I have a pest problem. Here is what I saw: ',
       photo: '您好，我看了你们的中文网页。这是照片，请问这是什么？ / Hi, I read your page in Chinese. Here is a photo. Can you tell me what this is? ',
-      about: (page) => `您好，我看了你们的中文网页《${page}》。我看到的情况： / Hi, I read your page in Chinese (${page}). Here is what I saw: `,
+      about: (page, pageInEnglish) => `您好，我看了你们的中文网页《${page}》。我看到的情况： / Hi, I read your page in Chinese (${pageInEnglish}). Here is what I saw: `,
     },
     emergency: '24小时紧急电话：',
     emergencyLabel: '紧急电话',
