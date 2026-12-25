@@ -895,7 +895,12 @@ main:focus {
   overflow-x: auto;
   border: var(--line);
   border-radius: var(--radius);
-  background: var(--white);
+  background:
+    linear-gradient(to right, var(--white) 40%, transparent) left / 3rem 100% no-repeat local,
+    linear-gradient(to left, var(--white) 40%, transparent) right / 3rem 100% no-repeat local,
+    linear-gradient(to right, rgb(13 59 38 / 0.3), transparent) left / 1rem 100% no-repeat,
+    linear-gradient(to left, rgb(13 59 38 / 0.3), transparent) right / 1rem 100% no-repeat,
+    var(--white);
 }
 
 table {
@@ -913,8 +918,9 @@ caption {
 
 th,
 td {
-  min-width: 7rem;
-  padding: var(--space-3) var(--space-4);
+  min-width: 5rem;
+  padding: var(--space-3) clamp(var(--space-2), 2.5vw, var(--space-4));
+  hyphens: auto;
   border-bottom: var(--line);
   text-align: left;
   vertical-align: top;
