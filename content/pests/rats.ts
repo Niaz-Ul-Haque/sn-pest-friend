@@ -168,7 +168,7 @@ const rats: Pest = {
         {
           heading: 'Les règles sur le poison à rats',
           blocks: [
-            "Depuis 2022, la Ville de Montréal interdit aux citoyens d'acheter et d'utiliser les produits qui contiennent [six rodenticides](https://montreal.ca/sujets/utilisation-des-pesticides) : brodifacoum, bromadiolone, brométhaline, chlorophacinone, diféthialone et phosphine. Pour en appliquer dehors, un exterminateur doit avoir un permis annuel de la Ville. Elle n'en exige pas à l'intérieur ni dans les égouts.",
+            "Depuis 2022, la Ville de Montréal interdit aux citoyens d'acheter et d'utiliser les produits qui contiennent [six rodenticides](https://montreal.ca/sujets/utilisation-des-pesticides) : brodifacoum, bromadiolone, brométhaline, chlorophacinone, diféthialone et phosphine. Un exterminateur n'a pas le droit de s'en servir non plus. Pour appliquer un autre raticide dehors, il lui faut un permis annuel de la Ville. Elle n'en exige pas à l'intérieur ni dans les égouts.",
             "Le Québec impose aussi ses règles aux entreprises. Le raticide doit être solide et placé dans [un piège qui empêche tout contact](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) avec une personne ou un animal domestique.",
             "Un raticide ne ferme pas le trou par où ils entrent. Santé Canada recommande de ne jamais s'en servir comme seule méthode.",
           ],
@@ -354,7 +354,7 @@ const rats: Pest = {
         {
           heading: 'The rules on rat poison',
           blocks: [
-            'Since 2022, Montreal residents cannot buy or use products that contain [six rodenticides](https://montreal.ca/en/topics/using-pesticides): brodifacoum, bromadiolone, bromethalin, chlorophacinone, difethialone and phosphine. To use rodenticide outdoors, an exterminator needs a yearly City permit. The City does not require one indoors or in sewers.',
+            'Since 2022, Montreal residents cannot buy or use products that contain [six rodenticides](https://montreal.ca/en/topics/using-pesticides): brodifacoum, bromadiolone, bromethalin, chlorophacinone, difethialone and phosphine. Exterminators may not use them either. To use any other rodenticide outdoors, an exterminator needs a yearly City permit. The City does not require one indoors or in sewers.',
             'Quebec has its own rules for companies. Rodent bait has to be solid and placed in [a device that prevents any contact](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) with people or pets.',
             'Poison does not close the hole they came in through. Health Canada says bait should never be the only method you use.',
           ],

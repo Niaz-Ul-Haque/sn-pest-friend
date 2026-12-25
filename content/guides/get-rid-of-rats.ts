@@ -89,7 +89,7 @@ const getRidOfRats: Guide = {
         {
           heading: 'Le poison et la colle',
           blocks: [
-            "À Montréal, il est interdit aux citoyens d'utiliser un produit qui contient du brodifacoum, de la bromadiolone, de la brométhaline, de la chlorophacinone, de la diféthialone ou de la phosphine, [sous peine d'amende](https://montreal.ca/sujets/utilisation-des-pesticides). Les magasins n'ont pas le droit de leur en vendre.",
+            "À Montréal, il est interdit aux citoyens d'utiliser un produit qui contient du brodifacoum, de la bromadiolone, de la brométhaline, de la chlorophacinone, de la diféthialone ou de la phosphine, [sous peine d'amende](https://montreal.ca/sujets/utilisation-des-pesticides). Les magasins n'ont pas le droit de leur en vendre, et un exterminateur n'a pas le droit de s'en servir non plus.",
             "Pour tout autre appât, vérifiez que l'étiquette porte un numéro d'homologation de Santé Canada. Il doit être solide et rester dans sa station. Dehors, laissez le poison à un exterminateur qui détient le permis annuel de la Ville.",
             "Santé Canada déconseille de compter sur l'appât seul. Un rat empoisonné peut mourir dans un mur, et l'odeur dure alors des semaines. Si quelqu'un avale de l'appât, appelez le Centre antipoison au 1 800 463-5060.",
             "Le [CDC](https://www.cdc.gov/healthy-pets/rodent-control/trap-up.html) américain déconseille aussi les pièges collants. Un rongeur pris vivant urine sous l'effet de la peur, et son urine peut transmettre des maladies.",
@@ -204,7 +204,7 @@ const getRidOfRats: Guide = {
         {
           heading: 'Poison and glue boards',
           blocks: [
-            'Montreal residents may not use a product that contains brodifacoum, bromadiolone, bromethalin, chlorophacinone, difethialone or phosphine, and [can be fined for it](https://montreal.ca/en/topics/using-pesticides). Stores are not allowed to sell them to you either.',
+            'Montreal residents may not use a product that contains brodifacoum, bromadiolone, bromethalin, chlorophacinone, difethialone or phosphine, and [can be fined for it](https://montreal.ca/en/topics/using-pesticides). Stores may not sell them to you, and exterminators may not use them either.',
             'For any other bait, check the label for a Health Canada registration number. It has to be solid and stay in its station. Outdoors, leave poison to an exterminator who holds the yearly City permit.',
             'Health Canada advises against relying on bait alone. A poisoned rat can die inside a wall, and the smell then lasts for weeks. If someone swallows bait, call the Quebec Poison Control Centre at 1 800 463-5060.',
             'The US [CDC](https://www.cdc.gov/healthy-pets/rodent-control/trap-up.html) also advises against glue traps. A rodent caught alive urinates out of fear, and the urine can spread disease.',
