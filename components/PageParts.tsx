@@ -3,7 +3,7 @@ import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
 import type { AreaKey, PageRef, PestKey, PhotoKey } from '@/content/slugs';
-import type { Card, Fact, Faq, Language, RichString, Section, SiteLanguage, Source, WithLanguage } from '@/content/types';
+import type { Card, Dataset, Fact, Faq, Language, RichString, Section, SiteLanguage, Source, WithLanguage } from '@/content/types';
 import { TRANSLATED_SOURCES } from '@/content/sources';
 import { COMMON_UI } from '@/content/translations';
 import { UI } from '@/content/ui';
@@ -118,11 +118,22 @@ export function Cards({ language, cards, tone }: WithLanguage & { cards: Card[];
   );
 }
 
-export function TextSection({ language, section }: WithLanguage<SiteLanguage> & { section: Section }) {
+export function DataDownload({ language, file, dataset }: WithLanguage & { file: string; dataset: Dataset }) {
+  const ui = UI[language];
+  return (
+    <>
+      <p><a href={file} download>{ui.downloadData}</a></p>
+      <p><RichText language={language} text={`${dataset.description[language]} ${ui.dataCredit(dataset.basedOn)}`} /></p>
+    </>
+  );
+}
+
+export function TextSection({ language, section, children }: WithLanguage<SiteLanguage> & { section: Section; children?: ReactNode }) {
   return (
     <section className="prose" id={headingId(section.heading)}>
       <h2>{typeset(language, section.heading)}</h2>
       <Blocks language={language} blocks={section.blocks} />
+      {children}
     </section>
   );
 }

@@ -1,4 +1,4 @@
-import { FaqList, JumpLinks, PageEnd, PageHero, PestFigure, TextSection } from '@/components/PageParts';
+import { DataDownload, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
 import { GUIDES } from '@/content/guides';
@@ -7,22 +7,27 @@ import type { GuideKey } from '@/content/slugs';
 import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
 import { collectionRoute } from '@/lib/collectionRoute';
-import { articleSchema } from '@/lib/schema';
+import { articleSchema, datasetSchema } from '@/lib/schema';
 
 const WILDLIFE_GUIDES: GuideKey[] = ['squirrels-in-attic', 'raccoons', 'skunk-under-shed', 'bat-in-house', 'pigeons-on-balcony'];
 
 function GuidePage({ language, guide }: { language: Language; guide: GuideKey }) {
-  const { text: texts, photo, related, sources, published, updated } = GUIDES[guide];
+  const { text: texts, photo, related, sources, published, updated, dataset } = GUIDES[guide];
   const text = texts[language];
   const ui = UI[language];
   const page = `guide/${guide}` as const;
+  const dataFile = `/data/${guide}.csv`;
+  const firstDataSection = text.sections.find(({ blocks }) => blocks.some((block) => typeof block !== 'string' && 'bars' in block));
 
   return (
     <PageShell
       language={language}
       page={page}
       crumbs={[{ label: ui.guides, page: 'guides' }, { label: text.heading, page }]}
-      schema={[articleSchema(language, page, { headline: text.heading, description: text.description, image: `/images/pests/${photo}.webp`, published, updated })]}
+      schema={[
+        articleSchema(language, page, { headline: text.heading, description: text.description, image: `/images/pests/${photo}.webp`, published, updated }),
+        ...(dataset ? [datasetSchema(language, page, dataFile, dataset)] : []),
+      ]}
     >
       <article>
         <PageHero
@@ -35,7 +40,11 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
         />
         <div className="container narrow">
           <JumpLinks label={ui.onThisPage} headings={text.sections.map(({ heading }) => heading)} />
-          {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
+          {text.sections.map((section) => (
+            <TextSection key={section.heading} language={language} section={section}>
+              {dataset && section === firstDataSection && <DataDownload language={language} file={dataFile} dataset={dataset} />}
+            </TextSection>
+          ))}
           <FaqList language={language} faqs={text.faqs} />
           <PageEnd language={language} sources={sources} updated={updated}>
             <RelatedLinks language={language} pages={related} />

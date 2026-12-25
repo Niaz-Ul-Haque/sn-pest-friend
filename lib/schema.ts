@@ -1,7 +1,8 @@
 import { ADDRESS, BUSINESS_NAME, EMAIL, FOUNDING_YEAR, GOOGLE_PROFILE, OPENING_HOURS, PHONE_E164 } from '@/constants/contact';
 import { AREA_NAMES } from '@/content/names';
 import type { PageRef } from '@/content/slugs';
-import type { SiteLanguage } from '@/content/types';
+import type { Dataset, Language, SiteLanguage } from '@/content/types';
+import { licenseLink } from './links';
 import { LOCALES, coreLanguage } from './locales';
 import { SITE_URL, urlTo } from './routes';
 
@@ -10,6 +11,7 @@ export type SchemaNode = Record<string, unknown>;
 const BUSINESS_ID = `${SITE_URL}/#business`;
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
 const WEEKEND = ['Saturday', 'Sunday'];
+const BUSINESS_AS_AUTHOR = { '@type': 'Organization', '@id': BUSINESS_ID, name: BUSINESS_NAME, url: `${SITE_URL}/` };
 
 export function businessSchema(language: SiteLanguage): SchemaNode {
   return {
@@ -111,7 +113,6 @@ interface ArticleDetails {
 }
 
 export function articleSchema(language: SiteLanguage, page: PageRef, { headline, description, image, published, updated }: ArticleDetails): SchemaNode {
-  const business = { '@type': 'Organization', '@id': BUSINESS_ID, name: BUSINESS_NAME, url: `${SITE_URL}/` };
   return {
     '@type': 'Article',
     headline,
@@ -121,7 +122,25 @@ export function articleSchema(language: SiteLanguage, page: PageRef, { headline,
     dateModified: updated,
     inLanguage: LOCALES[language],
     mainEntityOfPage: urlTo(language, page),
-    author: business,
-    publisher: business,
+    author: BUSINESS_AS_AUTHOR,
+    publisher: BUSINESS_AS_AUTHOR,
+  };
+}
+
+export function datasetSchema(language: Language, page: PageRef, file: string, { name, description, basedOn, period, variables }: Dataset): SchemaNode {
+  return {
+    '@type': 'Dataset',
+    '@id': `${urlTo(language, page)}#dataset`,
+    name: name[language],
+    description: description[language],
+    url: urlTo(language, page),
+    inLanguage: LOCALES[language],
+    license: licenseLink('CC BY 4.0'),
+    creator: BUSINESS_AS_AUTHOR,
+    isBasedOn: basedOn,
+    temporalCoverage: period,
+    spatialCoverage: 'Montréal, Québec, Canada',
+    variableMeasured: variables[language],
+    distribution: { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: SITE_URL + file },
   };
 }

@@ -4,6 +4,16 @@ const bedBugsInNumbers: Guide = {
   published: '2026-12-25',
   updated: '2026-12-25',
   photo: 'bed-bugs',
+  dataset: {
+    basedOn: 'https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit',
+    period: '2011-07-05/2026-10-22',
+    name: { fr: "Déclarations d'exterminations de punaises de lit à Montréal", en: 'Bed bug extermination declarations in Montreal' },
+    description: {
+      fr: "Déclarations d'exterminations de punaises de lit à Montréal, par année, du 5 juillet 2011 au 22 octobre 2026, avec les logements traités en 2017 et en 2025. Les totaux sont de nous, à partir des données ouvertes de la Ville. La Ville ne valide pas ces données.",
+      en: "Bed bug extermination declarations in Montreal, by year from July 5, 2011 to October 22, 2026, with the homes treated in 2017 and 2025. We added up the totals from the City's open data. The City does not check this data.",
+    },
+    variables: { fr: ['Déclarations', 'Logements traités'], en: ['Declarations', 'Homes treated'] },
+  },
   related: ['pest/bed-bugs', 'guide/get-rid-of-bed-bugs', 'guide/moving-day', 'guide/pests-from-neighbours', 'guide/choose-exterminator'],
   sources: [
     { label: "Ville de Montréal, données ouvertes, déclarations d'exterminations de punaises de lit", url: 'https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit' },

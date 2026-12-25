@@ -4,6 +4,16 @@ const ratsInNumbers: Guide = {
   published: '2026-12-25',
   updated: '2026-12-25',
   photo: 'rats',
+  dataset: {
+    basedOn: 'https://donnees.montreal.ca/dataset/requete-311',
+    period: '2022-01-01/2026-12-24',
+    name: { fr: "Demandes au 311 pour des rats à l'extérieur à Montréal", en: '311 requests about outdoor rats in Montreal' },
+    description: {
+      fr: "Demandes au 311 pour des rats à l'extérieur à Montréal, par année de 2022 au 24 décembre 2026, puis par mois et par arrondissement de 2022 à 2025. Le tri et les totaux sont de nous, à partir des données ouvertes de la Ville.",
+      en: "311 requests about outdoor rats in Montreal, by year from 2022 to December 24, 2026, then by month and by borough from 2022 to 2025. We sorted and counted them using the City's open data.",
+    },
+    variables: { fr: ['Demandes au 311'], en: ['311 requests'] },
+  },
   related: ['guide/report-rats', 'guide/keep-rats-away', 'guide/rat-burrows', 'guide/get-rid-of-rats', 'pest/rats'],
   sources: [
     { label: 'Ville de Montréal, données ouvertes, Requêtes 311', url: 'https://donnees.montreal.ca/dataset/requete-311' },

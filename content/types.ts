@@ -100,7 +100,16 @@ export interface GuideText extends PageText {
   cardText: string;
 }
 
+export interface Dataset {
+  basedOn: string;
+  period: string;
+  name: Localized;
+  description: Localized;
+  variables: Localized<string[]>;
+}
+
 export interface Guide {
+  dataset?: Dataset;
   published: string;
   updated: string;
   photo: PhotoKey;
