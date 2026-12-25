@@ -6,6 +6,7 @@ import type { AreaKey, PestKey } from '@/content/slugs';
 import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
 import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
+import { licenseLink } from '@/lib/links';
 import { PRICES } from '@/lib/quote';
 import type { ServiceId } from '@/lib/quote';
 import ContactActions from './ContactActions';
@@ -38,15 +39,14 @@ const PHOTO_SIZES = {
 };
 
 export function PestPhoto({ pest, alt, size }: { pest: PestKey; alt: string; size: keyof typeof PHOTO_SIZES }) {
-  const { src, width, height } = PEST_PHOTOS[pest];
-  const variant = (suffix: string) => src.replace('.webp', `-${suffix}.webp`);
+  const source = (suffix = '') => `/images/pests/${pest}${suffix}.webp`;
   return (
     <img
-      src={size === 'thumbnail' ? variant('160') : src}
-      srcSet={size === 'thumbnail' ? undefined : `${variant('480')} 480w, ${src} ${width}w`}
+      src={source(size === 'thumbnail' ? '-160' : '')}
+      srcSet={size === 'thumbnail' ? undefined : `${source('-480')} 480w, ${source()} 1200w`}
       sizes={PHOTO_SIZES[size]}
-      width={width}
-      height={height}
+      width={size === 'thumbnail' ? 160 : 1200}
+      height={size === 'thumbnail' ? 160 : 800}
       alt={alt}
       loading={size === 'card' ? 'lazy' : 'eager'}
       decoding="async"
@@ -54,14 +54,17 @@ export function PestPhoto({ pest, alt, size }: { pest: PestKey; alt: string; siz
   );
 }
 
-export function PestFigure({ language, pest, alt, caption }: WithLanguage & { pest: PestKey; alt: string; caption?: string }) {
-  const { credit } = PEST_PHOTOS[pest];
+export function PestFigure({ language, pest, caption }: WithLanguage & { pest: PestKey; caption?: string }) {
+  const { alt, credit } = PEST_PHOTOS[pest];
+  const licenseUrl = licenseLink(credit.license);
   return (
     <figure className="figure">
-      <PestPhoto pest={pest} alt={alt} size="hero" />
+      <PestPhoto pest={pest} alt={typeset(language, alt[language])} size="hero" />
       <figcaption>
         {caption && <>{typeset(language, caption)} </>}
-        {credit && <small>{UI[language].photo} <a href={credit.url}>{credit.author}</a>, {credit.license}</small>}
+        <small>
+          {UI[language].photo} <a href={credit.url}>{credit.author}</a>, {licenseUrl ? <a href={licenseUrl}>{credit.license}</a> : UI[language].publicDomain}
+        </small>
       </figcaption>
     </figure>
   );

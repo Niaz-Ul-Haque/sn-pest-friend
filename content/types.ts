@@ -50,16 +50,13 @@ export interface PageText extends PageMeta {
 }
 
 export interface Photo {
-  src: string;
-  width: number;
-  height: number;
-  credit?: { author: string; license: string; url: string };
+  alt: Localized;
+  credit: { author: string; license: string; url: string };
 }
 
 export interface PestText extends PageMeta {
   heading: string;
   summary: RichString;
-  imageAlt: string;
   imageCaption: string;
   facts: Fact[];
   signs: Card[];
@@ -102,7 +99,6 @@ export interface Guide {
   published: string;
   updated: string;
   photo: PestKey;
-  imageAlt: Localized;
   related: PageRef[];
   sources: Source[];
   text: Localized<GuideText>;

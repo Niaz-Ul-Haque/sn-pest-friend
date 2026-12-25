@@ -1,0 +1,105 @@
+import type { PestKey } from './slugs';
+import type { Photo } from './types';
+
+export const PEST_PHOTOS: Record<PestKey, Photo> = {
+  'bed-bugs': {
+    alt: { fr: 'Punaise de lit brune et ovale, vue de côté sur la peau', en: 'Brown, oval bed bug seen from the side on skin' },
+    credit: { author: 'Piotr Naskrecki, CDC/Harvard University', license: 'Public domain', url: 'https://commons.wikimedia.org/wiki/File:Adult_bed_bug,_Cimex_lectularius.jpg' },
+  },
+  rats: {
+    alt: { fr: 'Rat surmulot brun qui marche dans une cour, entre des feuilles mortes et des herbes', en: 'Brown Norway rat walking through a yard among dead leaves and tall grass' },
+    credit: { author: 'Лариса Артемьева', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_-_%D0%9B%D0%B0%D1%80%D0%B8%D1%81%D0%B0_%D0%90%D1%80%D1%82%D0%B5%D0%BC%D1%8C%D0%B5%D0%B2%D0%B0_-_601255327.jpeg' },
+  },
+  mice: {
+    alt: { fr: 'Souris grise aux grandes oreilles rondes qui mange des graines', en: 'Grey house mouse with large round ears eating seeds' },
+    credit: { author: '4028mdk09', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Junge_Hausmaus.JPG' },
+  },
+  cockroaches: {
+    alt: { fr: 'Coquerelle germanique brune aux longues antennes, vue du dessus sur un plancher', en: 'Brown German cockroach with long antennae, seen from above on a floor' },
+    credit: { author: 'Diego González Dopico', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Blattella_germanica_736882227.jpg' },
+  },
+  ants: {
+    alt: { fr: 'Fourmi de pavé brun foncé sur une fleur de pissenlit', en: 'Dark brown pavement ant on a dandelion flower' },
+    credit: { author: 'Joseph Berger', license: 'CC BY 3.0 US', url: 'https://commons.wikimedia.org/wiki/File:Tetramorium_immigrans_on_dandelion.jpg' },
+  },
+  'carpenter-ants': {
+    alt: { fr: 'Fourmi charpentière noire sur une planche de bois usée', en: 'Black carpenter ant on a weathered wooden board' },
+    credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Eastern_Black_Carpenter_Ant_-_Camponotus_pennsylvanicus,_Leesylvania_State_Park,_Woodbridge,_Virginia_-_25127646135.jpg' },
+  },
+  wasps: {
+    alt: { fr: 'Guêpe germanique rayée jaune et noir, vue de côté', en: 'Yellow and black striped German yellowjacket seen from the side' },
+    credit: { author: 'Thomas Bresson', license: 'CC BY 3.0', url: 'https://commons.wikimedia.org/wiki/File:2015-07-12_13-41-29_vespula.jpg' },
+  },
+  hornets: {
+    alt: { fr: "Guêpe à taches blanches, noire avec la face et le bout de l'abdomen blancs", en: 'Bald-faced hornet, black with a white face and white tail end' },
+    credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Bald-faced_Hornet_-_Dolichovespula_maculata,_Herndon,_Virginia_-_20779113131.jpg' },
+  },
+  spiders: {
+    alt: { fr: "Araignée domestique brune à l'abdomen rond et tacheté, sur un mur beige", en: 'Brown house spider with a round, mottled abdomen on a beige wall' },
+    credit: { author: 'Holger Krisp', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Gew%C3%A4chshausspinne_Parasteatoda_tepidariorum.jpg' },
+  },
+  fleas: {
+    alt: { fr: 'Puce brun foncé au corps aplati, vue de côté au microscope', en: 'Dark brown flea with a flattened body, seen from the side under a microscope' },
+    credit: { author: 'Erturac', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Flea.JPG' },
+  },
+  ticks: {
+    alt: { fr: 'Tique à pattes noires au corps rouge orangé, sur une feuille verte', en: 'Blacklegged tick with an orange-red body on a green leaf' },
+    credit: { author: 'Scott Bauer, USDA', license: 'Public domain', url: 'https://commons.wikimedia.org/wiki/File:Bug_insect_ixodes_scapularis.jpg' },
+  },
+  mosquitoes: {
+    alt: { fr: 'Moustique brun aux longues pattes minces, posé sur un mur blanc', en: 'Brown mosquito with long thin legs resting on a white wall' },
+    credit: { author: 'Donald Hobern', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Culex_pipiens_complex_sp._(29905326767).jpg' },
+  },
+  silverfish: {
+    alt: { fr: "Poisson d'argent gris en forme de carotte, avec de longues antennes", en: 'Grey, carrot-shaped silverfish with long antennae' },
+    credit: { author: 'Francisco Welter-Schultes', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Lepisma-saccharina-01-fws.jpg' },
+  },
+  centipedes: {
+    alt: { fr: 'Scutigère véloce aux nombreuses pattes longues et rayées', en: 'House centipede with many long, banded legs' },
+    credit: { author: 'David Levine', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Hermie,_a_Scutigera_coleoptrata_(house_centipede)_(9516262951).jpg' },
+  },
+  earwigs: {
+    alt: { fr: "Perce-oreille brun foncé avec ses deux pinces au bout de l'abdomen", en: 'Dark brown earwig with two pincers at the end of its abdomen' },
+    credit: { author: 'Francisco Welter-Schultes', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Forficula-auricularia-01-fws.jpg' },
+  },
+  woodlice: {
+    alt: { fr: 'Cloporte gris au dos en plaques, posé sur du bois', en: 'Grey woodlouse with an armoured back on a piece of wood' },
+    credit: { author: 'Holger Krisp', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Kellerassel_Porcellio_scaber.jpg' },
+  },
+  booklice: {
+    alt: { fr: 'Psoque beige à la grosse tête, vu de très près dans de la farine', en: 'Tan booklouse with a large head, seen very close in flour' },
+    credit: { author: 'Andreas Eichler', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:2017.11.05.-01-Mannheim_Vogelstang--Buecherlaus_im_Mehl.jpg' },
+  },
+  'carpet-beetles': {
+    alt: { fr: 'Anthrène rond, tacheté de brun, de noir et de blanc, vu de côté', en: 'Round carpet beetle speckled brown, black and white, seen from the side' },
+    credit: { author: 'Jean-Raphaël Guillaumin', license: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Anthr%C3%A8ne_du_bouillon_blanc_(4507865940).jpg' },
+  },
+  'pantry-moths': {
+    alt: { fr: 'Mite alimentaire aux ailes beiges et brun cuivré, posée sur du bois', en: 'Pantry moth with beige and coppery brown wings resting on wood' },
+    credit: { author: 'Ben Sale', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:-1479-_Plodia_interpunctella_(48280738762).jpg' },
+  },
+  'clothes-moths': {
+    alt: { fr: 'Mite de vêtements beige doré à la tête rousse, posée sur du bois', en: 'Pale gold clothes moth with a reddish head resting on wood' },
+    credit: { author: 'Ben Sale', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:-0236-_Tinea_bisselliella_(51113962273).jpg' },
+  },
+  'fruit-flies': {
+    alt: { fr: "Mouche à fruits brun clair aux yeux rouges, sur le bord d'une feuille", en: 'Light brown fruit fly with red eyes on the edge of a leaf' },
+    credit: { author: 'Alexis', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg' },
+  },
+  'drain-flies': {
+    alt: { fr: 'Mouche de drain grise et poilue aux larges ailes ouvertes, sur une feuille', en: 'Fuzzy grey drain fly with wide open wings on a leaf' },
+    credit: { author: 'Katja Schulz', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Mothfly_(23937516792).jpg' },
+  },
+  'house-flies': {
+    alt: { fr: 'Mouche domestique noire et orangée aux yeux rouges, vue de près', en: 'Close-up of a black and orange house fly with red eyes' },
+    credit: { author: 'USDA', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Common_house_fly,_Musca_domestica.jpg' },
+  },
+  'boxelder-bugs': {
+    alt: { fr: "Punaise de l'érable noire aux lignes rouges, sur du bois peint en blanc", en: 'Black boxelder bug with red lines on white painted wood' },
+    credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:011_366_-_Eastern_Boxelder_Bug_-_Boisea_trivittata,_Rippon_Lodge,_Woodbridge,_Virginia,_January_11,_2024_(53458490898).jpg' },
+  },
+  termites: {
+    alt: { fr: 'Cinq termites pâles dans un morceau de bois rongé', en: 'Five pale termites in a piece of damaged wood' },
+    credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Eastern_Subterranean_Termite_-_Reticulitermes_flavipes,_Meadowood_SRMA,_Mason_Neck,_Virginia_-_Flickr_-_Judy_Gallagher.jpg' },
+  },
+};
