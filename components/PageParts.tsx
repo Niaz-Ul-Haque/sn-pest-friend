@@ -25,7 +25,8 @@ export function PriceFrom({ language, pest, short }: WithLanguage & { pest: Pest
   const ui = UI[language];
   const price = startingPrice(pest);
   if (!price) return ui.priceByPhone;
-  return `${ui.from} ${formatPrice(language, price)}${short ? '' : `, ${ui.taxesIncluded}`}`;
+  const amount = formatPrice(language, price);
+  return short ? `${ui.fromShort} ${amount}` : `${ui.from} ${amount}, ${ui.taxesIncluded}`;
 }
 
 export function GoogleRating({ language }: WithLanguage) {
