@@ -1,4 +1,5 @@
 import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
+import type { SiteLanguage } from '../content/types.ts';
 import { PRICES } from '../lib/quote.ts';
 
 const PAGE_REFS = new Set([
@@ -38,6 +39,12 @@ const FRENCH: [RegExp, string][] = [
   [/(^|[^\p{L}])(cafards?|rampants? nuisibles?|exterminateurs? professionnels?)(?=$|[^\p{L}])/iu, 'not Quebec usage'],
 ];
 
+const SPANISH: [RegExp, string][] = [
+  [/(^|[^\p{L}])(crucial(es)?|fundamental(es)?|vital(es)?|robust[oa]s?|integral(es)?|optimizar|además de ello|cabe destacar|es importante (señalar|destacar)|en conclusión|sin duda|no dude en|tranquilidad|de vanguardia|líder(es)?)(?=$|[^\p{L}])/iu, 'banned word'],
+  [/(^|[^\p{L}])(ecológic[oa]s?|no tóxic[oa]s?|inofensiv[oa]s?|segur[oa]s? para (niños|mascotas|su familia))/iu, 'claim not allowed for pesticides'],
+  [/(^|[^\p{L}])no solo(?=$|[^\p{L}])/iu, 'not X but Y'],
+];
+
 const LISTED_PRICES = new Set(Object.values(PRICES).flatMap((prices) => Object.values(prices)));
 const QUOTED_PRICE = /(?:partir de|commence(?:nt)? à|dès|prix de départ(?: est de| de| :)|from|starts? at|starting price (?:is|of)) (?:\$(\d+)|(\d+)\s\$)/gi;
 
@@ -45,8 +52,10 @@ export function quotedPrices(prose: string): number[] {
   return [...prose.matchAll(QUOTED_PRICE)].map(([, before, after]) => Number(before ?? after));
 }
 
-export function proseProblems(language: 'fr' | 'en', prose: string): string[] {
-  const brokenRules = [...ANY_LANGUAGE, ...(language === 'fr' ? FRENCH : ENGLISH)].flatMap(([pattern, reason]) => {
+const RULES: Record<SiteLanguage, [RegExp, string][]> = { fr: FRENCH, en: ENGLISH, es: SPANISH, ar: [], zh: [] };
+
+export function proseProblems(language: SiteLanguage, prose: string): string[] {
+  const brokenRules = [...ANY_LANGUAGE, ...RULES[language]].flatMap(([pattern, reason]) => {
     const match = pattern.exec(prose);
     return match ? [`${reason} "${prose.slice(Math.max(0, match.index - 25), match.index + match[0].length + 25).trim()}"`] : [];
   });
@@ -78,14 +87,14 @@ function shapeOf(value: unknown): unknown {
 
 const LENGTHS: Record<string, [number, number]> = { title: [25, 60], description: [110, 158] };
 
-export function problemsIn(content: unknown): string[] {
+export function problemsIn(content: unknown, addedLanguage?: SiteLanguage): string[] {
   const problems: string[] = [];
   for (const [path, text] of textsIn(content)) {
     if (path.includes('sources') || /At$|^(published|updated|photo|url)$/.test(path.at(-1) ?? '')) continue;
     const at = path.join('.');
     const report = (reason: string, found: string) => problems.push(`${at}: ${reason} "${found.trim()}"`);
     const isQuote = path.includes('reviews');
-    const language = path.includes('fr') ? 'fr' : 'en';
+    const language = addedLanguage ?? (path.includes('fr') ? 'fr' : 'en');
     if (!isQuote) problems.push(...proseProblems(language, text.replace(/\]\([^)]*\)/g, ']')).map((problem) => `${at}: ${problem}`));
     for (const [, target] of text.matchAll(/\]\(([^)]*)\)/g)) {
       if (!/^(https:\/\/|mailto:|tel:)/.test(target) && !PAGE_REFS.has(target)) report('unknown link', target);

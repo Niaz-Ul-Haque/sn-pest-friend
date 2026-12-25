@@ -2,6 +2,8 @@ import { existsSync, globSync, readFileSync } from 'node:fs';
 import { PHONE_LINK } from '../constants/contact.ts';
 import { GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
 import { TRANSLATED_SOURCES } from '../content/sources.ts';
+import type { SiteLanguage } from '../content/types.ts';
+import { ADDED_LANGUAGES, LOCALES, coreLanguage, isAdded } from '../lib/locales.ts';
 import { overlapBetween, proseProblems } from './copyRules.ts';
 
 const SITE_URL = 'https://www.silvernestpestcontrol.com';
@@ -9,6 +11,8 @@ const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"'
 const POISON_CONTROL_LINK = 'tel:+18004635060';
 const MAX_AREA_OVERLAP = 0.12;
 const MIN_WORDS = 80;
+const LENGTHS = { title: [20, 60], description: [100, 158] };
+const CHINESE_LENGTHS = { title: [10, 34], description: [45, 90] };
 const OLD_PESTS = 'ants bed-bugs boxelder-bugs carpet-beetles centipedes cockroaches drain-flies earwigs fleas fruit-flies hornets house-flies mice mosquitoes moths rats silverfish spiders termites ticks wasps';
 const OLD_PEST_FILES = 'ants bed-bugs cockroaches fleas flies mice mosquitoes moths rats spiders termites ticks wasps';
 const RENAMED_PESTS: Record<string, keyof typeof PEST_SLUGS> = { moths: 'clothes-moths', flies: 'house-flies' };
@@ -48,11 +52,14 @@ const seen = { title: new Map<string, string>(), description: new Map<string, st
 const alternates = new Map<string, string>();
 const mainTexts = new Map<string, string>();
 
+const languageOf = (path: string): SiteLanguage => (['en', ...ADDED_LANGUAGES] as const).find((language) => path.startsWith(`/${language}/`)) ?? 'fr';
+const homes = ['/', '/en/', ...ADDED_LANGUAGES.map((language) => `/${language}/`)];
+
 const mainOf = (html = '') => /<main.*<\/main>/s.exec(html)?.[0] ?? '';
 
 for (const path of pages.keys()) {
   const parent = path.replace(/[^/]+\/$/, '');
-  const linkingHtml = ['/', '/en/'].includes(parent) ? pages.get(parent) : mainOf(pages.get(parent));
+  const linkingHtml = homes.includes(parent) ? pages.get(parent) : mainOf(pages.get(parent));
   if (!linkingHtml?.includes(`href="${path}"`)) problems.push(`${path} is not linked from ${parent}`);
 }
 
@@ -63,15 +70,17 @@ for (const [path, html] of pages) {
     if (values.length !== 1) report(`has ${values.length} ${name}`);
     return values[0] ?? '';
   };
-  const language = path.startsWith('/en/') ? 'en' : 'fr';
+  const language = languageOf(path);
+  const limits = language === 'zh' ? CHINESE_LENGTHS : LENGTHS;
   const title = one('title', /<title>([^<]*)<\/title>/g);
   const description = one('description', /<meta name="description" content="([^"]*)"/g);
   one('h1', /<h1[^>]*>(.*?)<\/h1>/g);
-  if (one('html lang', /<html lang="([^"]*)"/g) !== `${language}-CA`) report('wrong lang');
+  if (one('html lang', /<html lang="([^"]*)"/g) !== LOCALES[language]) report('wrong lang');
+  if (language === 'ar' && !/<html [^>]*dir="rtl"/.test(html)) report('Arabic page is not right to left');
   if (one('canonical', /<link rel="canonical" href="([^"]*)"/g) !== SITE_URL + path) report('wrong canonical');
-  if (title.length > 60 || title.length < 20) report(`title length ${title.length}`);
-  if (description.length > 158 || description.length < 100) report(`description length ${description.length}`);
   for (const [kind, value] of Object.entries({ title, description })) {
+    const [shortest, longest] = limits[kind as keyof typeof limits];
+    if (value.length < shortest || value.length > longest) report(`${kind} length ${value.length}`);
     const other = seen[kind as keyof typeof seen].get(value);
     if (other) report(`same ${kind} as ${other}`);
     seen[kind as keyof typeof seen].set(value, path);
@@ -79,9 +88,13 @@ for (const [path, html] of pages) {
 
   for (const [, locale, url] of html.matchAll(/<link rel="alternate" hrefLang="([^"]*)" href="([^"]*)"/g)) alternates.set(`${path} ${locale}`, url);
   for (const locale of ['fr-CA', 'en-CA', 'x-default']) if (!alternates.has(`${path} ${locale}`)) report(`no hreflang ${locale}`);
-  if (alternates.get(`${path} ${language}-CA`) !== SITE_URL + path) report('hreflang does not list itself');
-  if (SITE_URL + one('language switch', /<a href="([^"]*)" class="nav-link"[^>]*hrefLang/g) !== alternates.get(`${path} ${language === 'fr' ? 'en' : 'fr'}-CA`)) report('language switch opens another page');
-  for (const link of all(mainOf(html), /href="(\/[^"]*\/)"/g)) if (link.startsWith('/en/') !== (language === 'en')) report(`link to a page in the other language ${link}`);
+  for (const locale of Object.values(LOCALES)) {
+    const version = alternates.get(`${path} ${locale}`)?.replace(SITE_URL, '');
+    if (version && version !== path && !html.includes(`href="${version}"`)) report(`does not link to its ${locale} version`);
+  }
+  if (alternates.get(`${path} ${LOCALES[language]}`) !== SITE_URL + path) report('hreflang does not list itself');
+  if (!isAdded(language) && SITE_URL + one('language switch', /<a href="([^"]*)" class="nav-link"[^>]*hrefLang/g) !== alternates.get(`${path} ${language === 'fr' ? 'en' : 'fr'}-CA`)) report('language switch opens another page');
+  for (const link of all(mainOf(html), /href="(\/[^"]*\/)"/g)) if (languageOf(link) !== language && languageOf(link) !== coreLanguage(language)) report(`link to a page in the other language ${link}`);
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) report('noindex');
   const shareImage = one('og:image', /<meta property="og:image" content="([^"]*)"/g);
   if (!existsSync(`out${shareImage.replace(SITE_URL, '')}`)) report(`missing share image ${shareImage}`);
@@ -97,7 +110,7 @@ for (const [path, html] of pages) {
   const ids = new Set(all(html, /\sid="([^"]*)"/g));
   if (ids.size !== all(html, /\sid="([^"]*)"/g).length) report('duplicate id');
   for (const target of all(html, /\s(?:href|src)="([^"]*)"/g)) {
-    if (URLS_FOR_OTHER_LANGUAGE[language].has(target)) report(`official page in the other language ${target}`);
+    if (URLS_FOR_OTHER_LANGUAGE[coreLanguage(language)].has(target)) report(`official page in the other language ${target}`);
     if (target.startsWith('#') && !ids.has(target.slice(1))) report(`broken anchor ${target}`);
     if (!target.startsWith('/') || target.startsWith('//')) continue;
     const clean = decodeURIComponent(target.split(/[?#]/)[0]);
@@ -118,7 +131,7 @@ for (const [path, html] of pages) {
   const sources = body.includes('sources-list') ? new Set(all(body.slice(body.indexOf('sources-list')), />([^<>]+)</g)) : new Set<string>();
   for (const text of new Set(texts)) if (!sources.has(text)) for (const problem of proseProblems(language, text)) report(problem);
   const mainText = decode(mainOf(body).replace(/<[^>]+>/g, ' '));
-  if (mainText.split(/\s+/).length < MIN_WORDS) report(`fewer than ${MIN_WORDS} words`);
+  if ((mainText.match(/\p{Script=Han}|[^\s\p{Script=Han}]+/gu) ?? []).length < MIN_WORDS) report(`fewer than ${MIN_WORDS} words`);
   mainTexts.set(path, mainText);
 }
 
@@ -126,7 +139,7 @@ for (const [key, url] of alternates) {
   const [path, locale] = key.split(' ');
   const target = url.replace(SITE_URL, '');
   if (!pages.has(target)) problems.push(`${path} hreflang ${locale} points to missing ${url}`);
-  if (locale !== 'x-default' && !Object.values(['fr-CA', 'en-CA'].map((code) => alternates.get(`${target} ${code}`))).includes(SITE_URL + path)) problems.push(`${path} hreflang ${locale} is not returned`);
+  if (locale !== 'x-default' && !Object.values(LOCALES).map((code) => alternates.get(`${target} ${code}`)).includes(SITE_URL + path)) problems.push(`${path} hreflang ${locale} is not returned`);
 }
 
 const areaPages = [...mainTexts].filter(([path]) => /\/(exterminateur|exterminator)\/.+/.test(path));
