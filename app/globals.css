@@ -620,16 +620,10 @@ main:focus {
   object-fit: cover;
 }
 
-.picker span {
-  display: grid;
-  color: var(--slate);
-  font-size: var(--text-sm);
-  line-height: 1.35;
-}
-
 .picker strong {
   color: var(--charcoal);
   font-size: 0.875rem;
+  line-height: 1.35;
   hyphens: auto;
   overflow-wrap: anywhere;
 }
@@ -1135,7 +1129,19 @@ tbody tr:last-child > * {
 
 .quote-page > .lead {
   max-width: 46rem;
-  margin-block: var(--space-3) var(--space-6);
+  margin-block: var(--space-3);
+}
+
+.estimate-notice {
+  max-width: 46rem;
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 4px solid var(--amber);
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+
+.quote-page > .estimate-notice {
+  margin-bottom: var(--space-6);
 }
 
 .quote {

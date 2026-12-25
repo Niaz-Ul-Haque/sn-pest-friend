@@ -36,11 +36,6 @@ export function serviceFor(pest: string): ServiceId | undefined {
   return SERVICE_IDS.find((id) => id === service);
 }
 
-export function startingPrice(pest: string): number | undefined {
-  const service = serviceFor(pest);
-  return service && PRICES.apartment[service];
-}
-
 export const SECOND_BED_BUG_TREATMENT = 75;
 
 export const PACKAGES: Record<PackageId, ServiceId[]> = {

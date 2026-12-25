@@ -3,7 +3,7 @@ import ContactDetails from '@/components/ContactDetails';
 import GuideCards from '@/components/GuideCards';
 import { CheckIcon } from '@/components/icons';
 import LocalLink from '@/components/LocalLink';
-import { AreaLinks, FaqList, GoogleRating, PestPhoto, PriceFrom } from '@/components/PageParts';
+import { AreaLinks, FaqList, GoogleRating, PestPhoto } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import { ReviewCards } from '@/components/Reviews';
 import { PEST_NAMES } from '@/content/names';
@@ -48,7 +48,7 @@ export function homePage(language: Language) {
                 <li key={pest}>
                   <LocalLink language={language} to={`pest/${pest}`}>
                     <PestPhoto photo={pest} alt="" size="thumbnail" />
-                    <span><strong>{PEST_NAMES[pest][language]}</strong><PriceFrom language={language} pest={pest} short /></span>
+                    <strong>{PEST_NAMES[pest][language]}</strong>
                   </LocalLink>
                 </li>
               ))}

@@ -1,4 +1,4 @@
-import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, PriceFrom, AreaLinks, TextSection } from '@/components/PageParts';
+import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, AreaLinks, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
 import Reviews from '@/components/Reviews';
@@ -13,7 +13,6 @@ import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
 import { collectionRoute } from '@/lib/collectionRoute';
 import { headingId } from '@/lib/format';
-import { startingPrice } from '@/lib/quote';
 import { serviceSchema } from '@/lib/schema';
 
 function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
@@ -30,7 +29,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
       language={language}
       page={page}
       crumbs={[{ label: ui.pests, page: 'pests' }, { label: name, page }]}
-      schema={[serviceSchema(language, page, { name: text.heading, description: text.description, priceFrom: startingPrice(pest) })]}
+      schema={[serviceSchema(language, page, { name: text.heading, description: text.description })]}
     >
       <article>
         <PageHero
@@ -41,8 +40,8 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
           figure={<PestFigure language={language} photo={pest} caption={text.imageCaption} />}
         >
           <p className="price-line">
-            <strong><PriceFrom language={language} pest={pest} /></strong>{' '}
-            <LocalLink language={language} to="prices">{ui.prices}</LocalLink>
+            <strong>{ui.priceByWork}</strong>{' '}
+            <LocalLink language={language} to="prices">{ui.howPriceIsSet}</LocalLink>
           </p>
         </PageHero>
         <div className="container narrow">

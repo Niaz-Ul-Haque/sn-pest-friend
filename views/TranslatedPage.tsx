@@ -8,7 +8,7 @@ import type { AddedLanguage, WithLanguage } from '@/content/types';
 import { ADDED_LANGUAGES } from '@/lib/locales';
 import { buildMetadata } from '@/lib/metadata';
 import { photoOf } from '@/lib/photos';
-import { startingPrice } from '@/lib/quote';
+import { serviceFor } from '@/lib/quote';
 import { TRANSLATED_KEYS } from '@/lib/routes';
 import { serviceSchema, websiteSchema } from '@/lib/schema';
 
@@ -36,8 +36,7 @@ function TranslatedPage({ language, page }: WithLanguage<AddedLanguage> & { page
   const text = pages[page];
   const photo = photoOf(page);
   const isHome = page === 'home';
-  const priceFrom = startingPrice(page.replace('pest/', ''));
-  const service = priceFrom && serviceSchema(language, page, { name: text.heading, description: text.description, priceFrom });
+  const service = serviceFor(page.replace('pest/', '')) && serviceSchema(language, page, { name: text.heading, description: text.description });
 
   return (
     <PageShell

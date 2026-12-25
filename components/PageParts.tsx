@@ -7,22 +7,13 @@ import type { Card, Dataset, Fact, Faq, Language, RichString, Section, SiteLangu
 import { TRANSLATED_SOURCES } from '@/content/sources';
 import { COMMON_UI } from '@/content/translations';
 import { UI } from '@/content/ui';
-import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
+import { formatDate, formatRating, headingId, typeset } from '@/lib/format';
 import { licenseLink } from '@/lib/links';
 import { coreLanguage } from '@/lib/locales';
-import { startingPrice } from '@/lib/quote';
 import ContactActions from './ContactActions';
 import { ChevronDownIcon, StarIcon } from './icons';
 import LocalLink from './LocalLink';
 import { Blocks, RichText } from './RichText';
-
-export function PriceFrom({ language, pest, short }: WithLanguage & { pest: PestKey; short?: boolean }) {
-  const ui = UI[language];
-  const price = startingPrice(pest);
-  if (!price) return ui.priceByPhone;
-  const amount = formatPrice(language, price);
-  return short ? `${ui.fromShort} ${amount}` : `${ui.from} ${amount}, ${ui.taxesIncluded}`;
-}
 
 export function GoogleRating({ language }: WithLanguage<SiteLanguage>) {
   return (
@@ -169,7 +160,7 @@ export function PestCards({ language, pests, detail }: WithLanguage & { pests: P
           <PestPhoto photo={pest} alt="" size="card" />
           <div>
             <h3><LocalLink language={language} to={`pest/${pest}`}>{PEST_NAMES[pest][language]}</LocalLink></h3>
-            {detail ? detail(pest) : <p><PriceFrom language={language} pest={pest} /></p>}
+            {detail?.(pest)}
           </div>
         </li>
       ))}

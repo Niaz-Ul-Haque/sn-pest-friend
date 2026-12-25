@@ -82,10 +82,9 @@ interface ServiceDetails {
   name: string;
   description: string;
   areaServed?: string;
-  priceFrom?: number;
 }
 
-export function serviceSchema(language: SiteLanguage, page: PageRef, { name, description, areaServed, priceFrom }: ServiceDetails): SchemaNode {
+export function serviceSchema(language: SiteLanguage, page: PageRef, { name, description, areaServed }: ServiceDetails): SchemaNode {
   return {
     '@type': 'Service',
     '@id': `${urlTo(language, page)}#service`,
@@ -94,13 +93,6 @@ export function serviceSchema(language: SiteLanguage, page: PageRef, { name, des
     url: urlTo(language, page),
     provider: { '@id': BUSINESS_ID },
     areaServed: areaServed ?? 'Montréal',
-    ...(priceFrom && {
-      offers: {
-        '@type': 'Offer',
-        priceCurrency: 'CAD',
-        priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'CAD', minPrice: priceFrom, valueAddedTaxIncluded: true },
-      },
-    }),
   };
 }
 
