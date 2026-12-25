@@ -71,8 +71,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
     guides: [
-      'small-bugs', 'bugs-in-food', 'get-rid-of-fruit-flies', 'winter-insects', 'wasp-nest', 'wasp-or-bee',
-      'diatomaceous-earth', 'pest-calendar',
+      'small-bugs', 'bugs-in-food', 'get-rid-of-fruit-flies', 'winter-insects', 'spiders-in-quebec', 'wasp-nest',
+      'wasp-or-bee', 'diatomaceous-earth', 'pest-calendar',
     ],
   },
   { title: { fr: 'Choisir et payer un exterminateur', en: 'Choosing and paying an exterminator' }, guides: ['who-pays-exterminator', 'choose-exterminator'] },

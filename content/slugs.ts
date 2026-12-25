@@ -91,6 +91,7 @@ export const GUIDE_SLUGS = {
   'bed-bug-heat-treatment': { fr: 'traitement-thermique-punaises-de-lit', en: 'bed-bug-heat-treatment' },
   'cockroach-eggs': { fr: 'oeufs-et-crottes-de-coquerelles', en: 'cockroach-eggs-and-droppings' },
   'wasp-or-bee': { fr: 'guepe-ou-abeille', en: 'wasp-or-bee' },
+  'spiders-in-quebec': { fr: 'araignees-dans-les-maisons-du-quebec', en: 'spiders-in-quebec-homes' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;
