@@ -62,7 +62,7 @@ export const UI = {
       treatment: 'Comment nous traitons',
       identification: 'Comment les reconnaître',
       lifecycle: 'Cycle de vie',
-      hidingPlaces: 'Où ils se cachent',
+      hidingPlaces: 'Leurs cachettes',
       health: 'Risques pour la santé',
       prevention: 'Prévention',
       onThisPage: 'Sur cette page',
