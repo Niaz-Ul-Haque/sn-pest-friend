@@ -1225,4 +1225,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Hydro-Québec, les bons réflexes de sécurité à la maison', url: 'https://www.hydroquebec.com/securite/bons-reflexes-securite-maison.html' },
     en: { label: 'Hydro-Québec, electrical safety habits at home', url: 'https://www.hydroquebec.com/safety/everyday-safety-simple-habits.html' },
   },
+  {
+    fr: { label: 'Gouvernement du Québec, frelons, guêpes et abeilles', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/prevention-biosecurite/sante-abeilles/frelons-guepes-abeilles' },
+    en: { label: 'Quebec government, hornets, wasps and bees (in French)', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/prevention-biosecurite/sante-abeilles/frelons-guepes-abeilles' },
+  },
+  {
+    fr: { label: 'Penn State, la guêpe germanique (en anglais)', url: 'https://extension.psu.edu/german-yellowjackets' },
+    en: { label: 'Penn State, German yellowjackets', url: 'https://extension.psu.edu/german-yellowjackets' },
+  },
+  {
+    fr: { label: 'Université de Géorgie, guêpes et autres insectes qui entrent avec le froid (en anglais)', url: 'https://fieldreport.caes.uga.edu/news/cold-brings-wasps-other-insects-into-homes/' },
+    en: { label: 'University of Georgia, wasps and other insects that come in with the cold', url: 'https://fieldreport.caes.uga.edu/news/cold-brings-wasps-other-insects-into-homes/' },
+  },
+  {
+    fr: { label: 'Université du Maryland, les guêpes sociales (en anglais)', url: 'https://extension.umd.edu/resource/social-wasps-yellowjackets-hornets-and-paper-wasps' },
+    en: { label: 'University of Maryland, social wasps', url: 'https://extension.umd.edu/resource/social-wasps-yellowjackets-hornets-and-paper-wasps' },
+  },
 ];
