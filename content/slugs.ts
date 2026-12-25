@@ -120,6 +120,7 @@ export const GUIDE_SLUGS = {
   hantavirus: { fr: 'hantavirus-au-quebec', en: 'hantavirus-in-quebec' },
   'small-flies': { fr: 'petites-mouches-dans-la-maison', en: 'tiny-flies-in-house' },
   'big-flies': { fr: 'grosses-mouches-dans-la-maison', en: 'big-flies-in-house' },
+  'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;
