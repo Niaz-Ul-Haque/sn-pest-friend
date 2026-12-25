@@ -137,6 +137,7 @@ export const GUIDE_SLUGS = {
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
   'holes-in-wood': { fr: 'trous-dans-le-bois-et-bran-de-scie', en: 'holes-in-wood-and-sawdust' },
   'worms-in-house': { fr: 'petits-vers-dans-la-maison', en: 'small-worms-in-house' },
+  'compost-bin-maggots': { fr: 'vers-blancs-dans-le-bac-brun', en: 'maggots-in-compost-bin' },
   'restaurant-pests': { fr: 'parasites-dans-un-restaurant', en: 'restaurant-pest-control' },
   'condo-pests': { fr: 'parasites-dans-un-condo', en: 'pests-in-condo' },
   'buying-house-pests': { fr: 'parasites-et-achat-d-une-maison', en: 'pests-when-buying-a-house' },

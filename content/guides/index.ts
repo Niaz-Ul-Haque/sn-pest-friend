@@ -59,6 +59,7 @@ import groundWaspNest from './ground-wasp-nest';
 import redAnts from './red-ants';
 import holesInWood from './holes-in-wood';
 import wormsInHouse from './worms-in-house';
+import compostBinMaggots from './compost-bin-maggots';
 import restaurantPests from './restaurant-pests';
 import condoPests from './condo-pests';
 import buyingHousePests from './buying-house-pests';
@@ -123,6 +124,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'red-ants': redAnts,
   'holes-in-wood': holesInWood,
   'worms-in-house': wormsInHouse,
+  'compost-bin-maggots': compostBinMaggots,
   'restaurant-pests': restaurantPests,
   'condo-pests': condoPests,
   'buying-house-pests': buyingHousePests,
