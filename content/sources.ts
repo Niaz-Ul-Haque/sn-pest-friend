@@ -597,4 +597,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Côte-Saint-Luc, Hampstead et Montréal-Ouest', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/05_evaluation_patrimoine_csl.pdf' },
     en: { label: 'City of Montreal, heritage study of Côte-Saint-Luc, Hampstead and Montreal West (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/05_evaluation_patrimoine_csl.pdf' },
   },
+  {
+    fr: { label: "Ville de Montréal, évaluation du patrimoine urbain d'Outremont", url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/17_evaluation_patrimoine_out.pdf' },
+    en: { label: 'City of Montreal, heritage study of Outremont (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/17_evaluation_patrimoine_out.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Mont-Royal', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/16_evaluation_patrimoine_mtr.pdf' },
+    en: { label: 'City of Montreal, heritage study of Mount Royal (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/16_evaluation_patrimoine_mtr.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (Outremont)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=OUT' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Mont-Royal, pesticides', url: 'https://www.ville.mont-royal.qc.ca/fr/services/environnement/pesticides' },
+    en: { label: 'Town of Mount Royal, pesticides', url: 'https://www.ville.mont-royal.qc.ca/en/services/environment/pesticides' },
+  },
+  {
+    fr: { label: "Ville de Mont-Royal, règlement 1480 sur la vente et l'utilisation des pesticides", url: 'https://www.ville.mont-royal.qc.ca/storage/app/media/ma-ville/vie-democratique/reglements-municipaux/2026/1480%20-%20Pesticides%20-%20EN%20VIGUEUR.pdf' },
+    en: { label: 'Town of Mount Royal, by-law 1480 on the sale and use of pesticides', url: 'https://www.ville.mont-royal.qc.ca/storage/app/media/ma-ville/vie-democratique/reglements-municipaux/2026/1480%20-%20Pesticides%20-%20EN%20VIGUEUR.pdf' },
+  },
 ];

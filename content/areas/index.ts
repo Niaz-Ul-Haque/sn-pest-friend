@@ -7,6 +7,7 @@ import sudOuest from './sud-ouest';
 import downtown from './downtown';
 import westmount from './westmount';
 import plateau from './plateau';
+import outremont from './outremont';
 import rosemont from './rosemont';
 import cdnNdg from './cdn-ndg';
 import saintLaurent from './saint-laurent';
@@ -23,6 +24,7 @@ export const AREAS: Record<AreaKey, Area> = {
   downtown,
   westmount,
   plateau,
+  outremont,
   rosemont,
   'cdn-ndg': cdnNdg,
   'saint-laurent': saintLaurent,

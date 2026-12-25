@@ -70,6 +70,7 @@ export const AREA_SLUGS = {
   downtown: { fr: 'ville-marie', en: 'downtown-montreal' },
   westmount: { fr: 'westmount-cote-saint-luc-hampstead', en: 'westmount-cote-saint-luc-hampstead' },
   plateau: { fr: 'plateau-mont-royal', en: 'plateau-mont-royal' },
+  outremont: { fr: 'outremont-mont-royal', en: 'outremont-mount-royal' },
   rosemont: { fr: 'rosemont-la-petite-patrie', en: 'rosemont-la-petite-patrie' },
   'cdn-ndg': { fr: 'cote-des-neiges-notre-dame-de-grace', en: 'cote-des-neiges-ndg' },
   'saint-laurent': { fr: 'saint-laurent', en: 'saint-laurent' },

@@ -151,6 +151,7 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   downtown: { fr: 'Ville-Marie et centre-ville', en: 'Downtown Montreal' },
   westmount: { fr: 'Westmount, Côte-Saint-Luc et Hampstead', en: 'Westmount, Côte-Saint-Luc and Hampstead' },
   plateau: { fr: 'Plateau-Mont-Royal', en: 'Plateau-Mont-Royal' },
+  outremont: { fr: 'Outremont et Mont-Royal', en: 'Outremont and Mount Royal' },
   rosemont: { fr: 'Rosemont et La Petite-Patrie', en: "Rosemont and La Petite-Patrie" },
   'cdn-ndg': { fr: 'Côte-des-Neiges et NDG', en: 'Côte-des-Neiges and NDG' },
   'saint-laurent': { fr: 'Saint-Laurent', en: 'Saint-Laurent' },
