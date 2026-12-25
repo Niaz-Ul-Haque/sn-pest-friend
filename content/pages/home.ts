@@ -144,7 +144,7 @@ export const HOME: Localized<HomeText> = {
     ],
   },
   en: {
-    title: 'Pest Control Montreal | SN Pest Control, LaSalle',
+    title: 'Pest control in Montreal | SN Pest Control, LaSalle',
     description: 'Exterminator based in LaSalle. Bed bugs, mice, rats, cockroaches and ants. Prices posted, taxes included. Free quote anywhere in Montreal: 514 582-4400.',
     heading: ['Pest control in', 'Montreal', ''],
     lead: 'Tell us what you saw. We identify the pest, give you the price, then treat it.',
@@ -163,7 +163,7 @@ export const HOME: Localized<HomeText> = {
         },
         {
           title: 'Mice and rats',
-          text: 'We look for the way in, set traps or locked bait stations, then close the gaps so they cannot come back.',
+          text: 'We look for the way in, set traps or locked bait stations, then close the gaps to keep them from coming back.',
           pests: ['mice', 'rats'],
         },
         {
@@ -183,7 +183,7 @@ export const HOME: Localized<HomeText> = {
         },
         {
           title: 'Fleas, spiders and other insects',
-          text: 'Not sure what it is? Send us a photo on WhatsApp and we will tell you.',
+          text: 'If you do not recognize an insect, send us a photo on WhatsApp and we will tell you what it is.',
           pests: ['fleas', 'spiders', 'silverfish'],
         },
       ],
@@ -194,7 +194,7 @@ export const HOME: Localized<HomeText> = {
       text: 'You know the price before treatment starts.',
       steps: [
         { title: 'You contact us', text: 'By phone or WhatsApp. A photo helps a lot.' },
-        { title: 'We inspect', text: 'We confirm the species, find where it comes from and give you the price.' },
+        { title: 'We inspect', text: 'We confirm the species, look for where it comes from and give you the price.' },
         { title: 'We treat', text: 'We tell you what to prepare and how long to stay out.' },
         { title: 'We follow up', text: 'If the pests return during the warranty, we come back at no charge.' },
       ],
@@ -204,7 +204,7 @@ export const HOME: Localized<HomeText> = {
       stats: [
         { value: formatRating('en', GOOGLE_PROFILE.rating), label: `on Google, ${GOOGLE_PROFILE.reviewCount} reviews` },
         { value: '2 to 4 h', label: 'for an emergency' },
-        { value: '50 km', label: 'around downtown' },
+        { value: '50 km', label: 'from downtown' },
         { value: '2020', label: 'year we started' },
       ],
       reviews: [
@@ -221,13 +221,13 @@ export const HOME: Localized<HomeText> = {
     },
     areas: {
       eyebrow: 'Areas',
-      title: 'From LaSalle to all of Greater Montreal',
+      title: 'From LaSalle across Greater Montreal',
       text: 'We are at 2311 rue Lise in LaSalle. We travel across the island, to Laval and to the South Shore.',
     },
     guides: {
       eyebrow: 'Guides',
       title: 'Before you call us',
-      text: 'Clear answers, with official sources listed at the end of each guide.',
+      text: 'Answers to common questions, with sources listed at the end of each guide.',
     },
     contact: {
       eyebrow: 'Contact',
@@ -237,7 +237,7 @@ export const HOME: Localized<HomeText> = {
     faqs: [
       {
         question: 'How much does an exterminator cost in Montreal?',
-        answer: `With us, an apartment treatment starts at ${formatPrice('en', spiders)} for spiders or silverfish, ${formatPrice('en', mice)} for mice, rats, cockroaches or ants, and ${formatPrice('en', wasps)} for bed bugs or a wasp nest. Taxes are included. A heavier infestation costs more. The full list is on our [prices](prices) page.`,
+        answer: `Our apartment treatments start at ${formatPrice('en', spiders)} for spiders or silverfish, ${formatPrice('en', mice)} for mice, rats, cockroaches or ants, and ${formatPrice('en', wasps)} for bed bugs or a wasp nest. Taxes are included. A heavier infestation costs more. The full list is on our [prices](prices) page.`,
       },
       {
         question: 'How fast can you come?',
@@ -252,8 +252,8 @@ export const HOME: Localized<HomeText> = {
         answer: 'Yes, if we apply a pesticide. In Quebec, people and pets must be out during the application. We tell you what time you can go back in. Setting a trap or sealing a gap does not require you to leave.',
       },
       {
-        question: 'Is the work guaranteed?',
-        answer: 'Yes. The warranty usually runs 30 to 90 days, depending on the pest. If the problem returns in that time, we come back at no charge. You need to have followed the preparation steps. Details are in our [terms](terms).',
+        question: 'Do your treatments come with a warranty?',
+        answer: 'Yes. The warranty usually runs 30 to 90 days, depending on the pest. If the problem returns in that time, we come back at no charge. The warranty applies only if you followed the preparation steps. Details are in our [terms](terms).',
       },
     ],
   },

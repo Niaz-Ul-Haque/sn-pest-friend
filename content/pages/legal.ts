@@ -91,10 +91,10 @@ export const PRIVACY: LegalPage = {
       ],
     },
     en: {
-      title: 'Privacy Policy | SN Pest Control Montreal',
+      title: 'Privacy policy | SN Pest Control Montreal',
       description: 'What personal information SN Pest Control collects, why we collect it, and how to ask for a copy, a correction or its deletion.',
       heading: 'Privacy policy',
-      summary: 'SN Pest Control ("we") protects your personal information under Quebec\'s Law 25 and the federal PIPEDA. This page explains what we collect, why we collect it and what rights you have.',
+      summary: 'SN Pest Control ("we") protects your personal information under Quebec\'s Law 25 and the federal privacy law (PIPEDA). This page explains what we collect, why we collect it and what rights you have.',
       sections: [
         {
           heading: 'Information you give us',
@@ -277,7 +277,7 @@ export const TERMS: LegalPage = {
       ],
     },
     en: {
-      title: 'Terms of Service and Warranty | SN Pest Control',
+      title: 'Terms of service and warranty | SN Pest Control',
       description: 'Quotes, cancellations, preparation, payment, the 30 to 90 day warranty and liability: the terms for SN Pest Control services in Montreal.',
       heading: 'Terms of service',
       summary: 'These terms apply to the pest control services SN Pest Control ("we") provides to the customer ("you"). By hiring us, you accept them.',
@@ -318,7 +318,7 @@ export const TERMS: LegalPage = {
             {
               list: [
                 'follow our preparation instructions;',
-                'give safe access to the areas to be treated;',
+                'give us safe access to the areas to be treated;',
                 'remove or protect your belongings as instructed;',
                 'tell us about any health condition, allergy or sensitivity;',
                 'tell us about pets, children or vulnerable people in the home.',
@@ -421,10 +421,10 @@ export const ACCESSIBILITY: LegalPage = {
       ],
     },
     en: {
-      title: 'Website Accessibility | SN Pest Control',
+      title: 'Website accessibility | SN Pest Control',
       description: 'What we do so this site works with a keyboard, a screen reader and a small screen, and how to tell us about a problem using it.',
       heading: 'Accessibility',
-      summary: 'We want everyone to be able to find a price and reach us. This site aims for WCAG 2.2 level AA, a newer version of the rules required by Ontario\'s accessibility law (AODA).',
+      summary: 'We want everyone to be able to find a price and reach us. This site aims for WCAG 2.2 level AA, a newer version than the one required by Ontario\'s accessibility law (AODA).',
       sections: [
         {
           heading: 'What the site supports',

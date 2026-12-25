@@ -122,7 +122,7 @@ export const UI = {
     address: 'Address',
     phone: 'Phone',
     email: 'Email',
-    seeMap: 'See on the map',
+    seeMap: 'View on the map',
     pest: {
       actNow: 'What to do today',
       signs: 'Signs of an infestation',

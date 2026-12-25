@@ -14,10 +14,10 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
       summary: "Trouvez la photo qui ressemble à ce que vous avez vu. Chaque page explique quoi faire aujourd'hui. Pour les parasites les plus courants, vous y trouverez aussi le prix de départ. Si vous hésitez, envoyez-nous votre photo par WhatsApp.",
     },
     en: {
-      title: 'Montreal Pests: Identify Yours by Photo',
-      description: 'Twenty-five insects and rodents found in Montreal homes, with a photo, a starting price and advice for each. Find yours in a few seconds.',
+      title: 'Montreal pests: identify yours by photo',
+      description: 'Twenty-five household pests, with a photo of each, advice on what to do today and starting prices for the most common ones in Montreal. Find yours.',
       heading: 'Which pest did you see?',
-      summary: 'Find the photo that looks like what you saw. Each page tells you what to do today and what treatment costs. If you are not sure, send us your photo on WhatsApp.',
+      summary: 'Find the photo that looks like what you saw. Each page tells you what to do today, and the most common pests have a starting price. If you are not sure, send us your photo on WhatsApp.',
     },
   },
   areas: {
@@ -28,10 +28,10 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
       summary: "Notre adresse est au 2311, rue Lise, à LaSalle. On se déplace jusqu'à 50 km du centre-ville. Les pages ci-dessous parlent des bâtiments et des parasites propres à chaque secteur.",
     },
     en: {
-      title: 'Exterminator Near You in Greater Montreal',
-      description: 'We leave from LaSalle and work across the island of Montreal, in Laval and on the South Shore. Find your borough or city.',
+      title: 'Exterminator near you in Greater Montreal',
+      description: 'We are based in LaSalle and work across the island of Montreal, in Laval and on the South Shore. Find your borough or city.',
       heading: 'Where we work',
-      summary: 'We are at 2311 rue Lise in LaSalle and travel up to 50 km from downtown. The pages below cover the buildings and pests particular to each area.',
+      summary: 'We are at 2311 rue Lise in LaSalle and travel up to 50 km from downtown. The pages below cover the buildings and pests typical of each area.',
     },
   },
   guides: {
@@ -42,7 +42,7 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
       summary: "Des réponses aux questions qu'on nous pose au téléphone. Chaque guide commence par la réponse et finit par les sources.",
     },
     en: {
-      title: 'Pest Control Guides for Montreal Homes',
+      title: 'Pest control guides for Montreal homes',
       description: 'How to keep rats away, recognize a bed bug bite and find out who pays the exterminator. Short guides with official sources.',
       heading: 'Guides',
       summary: 'Answers to the questions people ask us on the phone. Each guide opens with the answer and ends with its sources.',

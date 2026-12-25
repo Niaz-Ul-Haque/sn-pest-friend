@@ -31,7 +31,7 @@ export const PEST_NAMES: Record<PestKey, Localized> = {
 
 export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
   { title: { fr: 'Rongeurs', en: 'Rodents' }, pests: ['rats', 'mice'] },
-  { title: { fr: 'Parasites qui piquent', en: 'Biting insects' }, pests: ['bed-bugs', 'fleas', 'ticks', 'mosquitoes'] },
+  { title: { fr: 'Parasites qui piquent', en: 'Biting pests' }, pests: ['bed-bugs', 'fleas', 'ticks', 'mosquitoes'] },
   {
     title: { fr: 'Dans la cuisine', en: 'In the kitchen' },
     pests: ['cockroaches', 'ants', 'pantry-moths', 'fruit-flies', 'drain-flies', 'house-flies'],
@@ -59,5 +59,5 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   'montreal-nord': { fr: 'Montréal-Nord', en: 'Montréal-Nord' },
   'west-island': { fr: "Ouest-de-l'Île", en: 'West Island' },
   laval: { fr: 'Laval', en: 'Laval' },
-  'south-shore': { fr: 'Longueuil et Rive-Sud', en: 'Longueuil and South Shore' },
+  'south-shore': { fr: 'Longueuil et Rive-Sud', en: 'Longueuil and the South Shore' },
 };
