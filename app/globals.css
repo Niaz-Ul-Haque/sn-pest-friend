@@ -1374,9 +1374,16 @@ fieldset > .hint {
   .breadcrumbs,
   .call-bar,
   .jump-links,
-  .footer,
+  .footer-cta,
+  .footer-grid > :not(:first-child),
+  .footer-bottom ul,
   .actions {
     display: none;
+  }
+
+  .faq-item::details-content {
+    content-visibility: visible;
+    block-size: auto;
   }
 }
 
