@@ -9,7 +9,7 @@ interface FilterableListProps {
   children: ReactNode;
 }
 
-const withoutAccents = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const withoutAccents = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replaceAll('œ', 'oe');
 
 export default function FilterableList({ label, results, children }: FilterableListProps) {
   const id = useId();
