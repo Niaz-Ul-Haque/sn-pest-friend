@@ -158,6 +158,7 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   'cdn-ndg': { fr: 'Côte-des-Neiges et NDG', en: 'Côte-des-Neiges and NDG' },
   'saint-laurent': { fr: 'Saint-Laurent', en: 'Saint-Laurent' },
   'mercier-hochelaga': { fr: 'Mercier et Hochelaga-Maisonneuve', en: 'Mercier and Hochelaga-Maisonneuve' },
+  'saint-leonard': { fr: 'Saint-Léonard', en: 'Saint-Léonard' },
   'montreal-nord': { fr: 'Montréal-Nord', en: 'Montréal-Nord' },
   'west-island': { fr: "Ouest-de-l'Île", en: 'West Island' },
   laval: { fr: 'Laval', en: 'Laval' },

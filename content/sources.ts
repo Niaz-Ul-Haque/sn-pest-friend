@@ -681,4 +681,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Ville de Montréal, travaux dans l'arrondissement en 2026", url: 'https://montreal.ca/articles/travaux-dans-larrondissement-de-mercier-hochelaga-maisonneuve-cette-annee-115279' },
     en: { label: 'City of Montreal, work in the borough in 2026 (in French)', url: 'https://montreal.ca/articles/travaux-dans-larrondissement-de-mercier-hochelaga-maisonneuve-cette-annee-115279' },
   },
+  {
+    fr: { label: 'Ville de Montréal, Saint-Léonard', url: 'https://montreal.ca/apropos/saint-leonard' },
+    en: { label: 'City of Montreal, Saint-Léonard (in French)', url: 'https://montreal.ca/apropos/saint-leonard' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, profil sociodémographique 2016 de Saint-Léonard', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/53840C8BBD130062E0530A9301320062' },
+    en: { label: 'City of Montreal, 2016 census profile of Saint-Léonard (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/53840C8BBD130062E0530A9301320062' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain de Saint-Léonard', url: 'https://web.ocpm.qc.ca/sites/default/files/pdf/41/5v.pdf' },
+    en: { label: 'City of Montreal, heritage study of Saint-Léonard (in French)', url: 'https://web.ocpm.qc.ca/sites/default/files/pdf/41/5v.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, inondations et refoulements à Saint-Léonard', url: 'https://montreal.ca/articles/proteger-son-batiment-contre-les-inondations-et-les-refoulements-saint-leonard-112043' },
+    en: { label: 'City of Montreal, floods and sewer backups in Saint-Léonard (in French)', url: 'https://montreal.ca/articles/proteger-son-batiment-contre-les-inondations-et-les-refoulements-saint-leonard-112043' },
+  },
+  {
+    fr: { label: 'Projet ligne bleue, nouvelles stations en détails', url: 'https://www.projetlignebleue.info/nouvelles-stations/en-details' },
+    en: { label: 'Blue line project, new stations in detail (in French)', url: 'https://www.projetlignebleue.info/nouvelles-stations/en-details' },
+  },
+  {
+    fr: { label: 'Projet ligne bleue, nouvelles stations', url: 'https://www.projetlignebleue.info/nouvelles-stations' },
+    en: { label: 'Blue line project, new stations (in French)', url: 'https://www.projetlignebleue.info/nouvelles-stations' },
+  },
 ];

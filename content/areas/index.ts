@@ -14,6 +14,7 @@ import ahuntsic from './ahuntsic';
 import cdnNdg from './cdn-ndg';
 import saintLaurent from './saint-laurent';
 import mercierHochelaga from './mercier-hochelaga';
+import saintLeonard from './saint-leonard';
 import montrealNord from './montreal-nord';
 import westIsland from './west-island';
 import laval from './laval';
@@ -34,6 +35,7 @@ export const AREAS: Record<AreaKey, Area> = {
   'cdn-ndg': cdnNdg,
   'saint-laurent': saintLaurent,
   'mercier-hochelaga': mercierHochelaga,
+  'saint-leonard': saintLeonard,
   'montreal-nord': montrealNord,
   'west-island': westIsland,
   laval,
