@@ -19,7 +19,7 @@ for (const file of files.filter((name) => !/[\\/](index|slugs|types)\.ts$/.test(
   const { default: content, ...namedContent } = await import(pathToFileURL(file).href);
   const problems = [content, ...Object.values(namedContent)].flatMap(problemsIn);
   for (const [path, text] of textsIn(content?.text)) {
-    const pests = [basename(file, '.ts'), ...[...text.matchAll(/\]\(pest\/([^)]+)\)/g)].map(([, pest]) => pest)];
+    const pests = [basename(file, '.ts'), content?.photo, ...[...text.matchAll(/\]\(pest\/([^)]+)\)/g)].map(([, pest]) => pest)];
     const allowed = pests.map((pest) => (PRICES.apartment as Record<string, number>)[pest]).filter(Boolean);
     const wrongPrice = allowed.length > 0 && quotedPrices(text).find((price) => !allowed.includes(price));
     if (wrongPrice) problems.push(`text.${path.join('.')}: $${wrongPrice} is not a price for ${pests.join(', ')}`);
