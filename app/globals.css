@@ -567,8 +567,8 @@ main:focus {
 
 .picker img {
   flex: none;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.25rem;
+  height: 2.25rem;
   border-radius: 10px;
   object-fit: cover;
 }
@@ -582,6 +582,7 @@ main:focus {
 
 .picker strong {
   color: var(--charcoal);
+  font-size: 0.875rem;
   hyphens: auto;
   overflow-wrap: anywhere;
 }
