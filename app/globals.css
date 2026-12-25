@@ -5,10 +5,8 @@
   --sage: #8cc73f;
   --lime: #c9eab9;
   --cream: #fdf8f3;
-  --sand: #e8dfd5;
   --tint: #f0f4e4;
   --amber: #e5a853;
-  --terracotta: #c4785c;
   --charcoal: #1a1a1a;
   --slate: #4a4a4a;
   --white: #fff;
@@ -32,7 +30,6 @@
   --space-6: 2rem;
   --space-8: 3rem;
   --space-10: 4rem;
-  --space-12: 5rem;
 
   --radius: 16px;
   --radius-lg: 24px;
@@ -52,6 +49,10 @@
 html {
   scroll-padding: calc(var(--header-height) + 1rem) 0 5rem;
   text-size-adjust: 100%;
+}
+
+.header :is(a, button) {
+  scroll-margin-top: calc(-1 * (var(--header-height) + 1rem));
 }
 
 body {
@@ -355,7 +356,7 @@ main:focus {
   font-weight: 600;
 }
 
-@media (max-width: 68.74rem) {
+@media (max-width: 74.99rem) {
   .menu[data-open='false'] > .nav-links {
     display: none;
   }
@@ -398,6 +399,8 @@ main:focus {
   .dropdown-panel {
     position: absolute;
     top: 100%;
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
     left: 50%;
     width: min(60rem, 94vw);
     padding: var(--space-6);
@@ -1365,5 +1368,16 @@ fieldset > .hint {
   .footer,
   .actions {
     display: none;
+  }
+}
+
+@media (max-height: 30rem) {
+  .header,
+  .call-bar {
+    position: static;
+  }
+
+  html {
+    scroll-padding: 1rem 0;
   }
 }
