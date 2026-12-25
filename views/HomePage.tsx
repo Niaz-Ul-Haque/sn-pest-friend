@@ -72,6 +72,7 @@ export function homePage(language: Language) {
               </li>
             ))}
           </ul>
+          <p className="centered">{text.alsoOffered} <LocalLink language={language} to="cleaning">{ui.cleaning}</LocalLink></p>
         </div>
       </section>
 

@@ -21,6 +21,7 @@ interface HomeText extends PageMeta {
   pickerTitle: string;
   pickerNote: string;
   services: { eyebrow: string; title: string; text: string; items: Service[] };
+  alsoOffered: string;
   process: { eyebrow: string; title: string; text: string; steps: Card[] };
   proof: { title: string; stats: { value: string; label: string }[]; reviews: { quote: string; author: string }[] };
   areas: { eyebrow: string; title: string; text: string };
@@ -77,6 +78,7 @@ export const HOME: Localized<HomeText> = {
         },
       ],
     },
+    alsoOffered: 'Autres services :',
     process: {
       eyebrow: 'Déroulement',
       title: 'De votre appel au suivi',
@@ -188,6 +190,7 @@ export const HOME: Localized<HomeText> = {
         },
       ],
     },
+    alsoOffered: 'Other services:',
     process: {
       eyebrow: 'How it works',
       title: 'From your call to the follow-up',

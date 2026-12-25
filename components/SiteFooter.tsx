@@ -41,7 +41,7 @@ export default function SiteFooter({ language }: { language: Language }) {
           </div>
           {column(ui.pests, [...FOOTER_PESTS.map((pest): [PageRef, string] => [`pest/${pest}`, PEST_NAMES[pest][language]]), ['pests', ui.allPests]])}
           {column(ui.areas, (Object.keys(AREA_NAMES) as AreaKey[]).map((area) => [`area/${area}`, AREA_NAMES[area][language]]))}
-          {column(ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['commercial', ui.commercial], ['guides', ui.guides], ['contact', ui.contact]])}
+          {column(ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['commercial', ui.commercial], ['cleaning', ui.cleaning], ['guides', ui.guides], ['contact', ui.contact]])}
         </div>
         <div className="footer-bottom">
           <p>{`© ${BUSINESS_NAME}. ${ui.rights}`}</p>
