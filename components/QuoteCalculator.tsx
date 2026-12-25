@@ -7,7 +7,7 @@ import type { QuoteText } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, keysOf, toggleService } from '@/lib/quote';
+import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, isQuoteRequest, keysOf, toggleService } from '@/lib/quote';
 import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import { ChevronDownIcon } from './icons';
 
@@ -50,7 +50,8 @@ const STORAGE_KEY = 'quote-request';
 
 function savedRequest(): QuoteRequest | null {
   try {
-    return JSON.parse(sessionStorage.getItem(STORAGE_KEY) ?? 'null');
+    const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY) ?? 'null');
+    return isQuoteRequest(saved) ? saved : null;
   } catch {
     return null;
   }

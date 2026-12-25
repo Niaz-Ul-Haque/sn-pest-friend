@@ -51,6 +51,14 @@ export interface QuoteRequest {
   promoCode?: string;
 }
 
+export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is QuoteRequest {
+  return !!saved?.services
+    && saved.property! in PRICES
+    && saved.frequency! in FREQUENCY_DISCOUNTS
+    && saved.protection! in PROTECTION_PRICES
+    && Object.entries(saved.services).every(([id, severity]) => SERVICE_IDS.includes(id as ServiceId) && severity in SEVERITY_MULTIPLIERS);
+}
+
 export type QuoteLine =
   | { kind: 'package'; id: PackageId; amount: number }
   | { kind: 'service'; id: ServiceId; severity: Severity; amount: number }

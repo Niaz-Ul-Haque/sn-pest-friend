@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PACKAGES, PRICES, calculateQuote, keysOf, toggleService } from './quote.ts';
+import { PACKAGES, PRICES, calculateQuote, isQuoteRequest, keysOf, toggleService } from './quote.ts';
 import type { QuoteRequest, ServiceId, Severity } from './quote.ts';
 
 const request: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
@@ -58,4 +58,13 @@ test('ticking a pest twice removes it', () => {
   const once = toggleService({}, 'mice');
   assert.deepEqual(once, { mice: 'medium' });
   assert.deepEqual(toggleService(once, 'mice'), {});
+});
+
+test('restores only choices the calculator still knows', () => {
+  const saved = { property: 'apartment', frequency: 'one-time', protection: 'none', services: { mice: 'low' } } as const;
+  assert.ok(isQuoteRequest(saved));
+  const changes = [{ property: 'castle' }, { frequency: 'hourly' }, { protection: undefined }, { services: { dragons: 'low' } }, { services: { mice: 'huge' } }];
+  for (const change of changes) assert.ok(!isQuoteRequest({ ...saved, ...change } as never), JSON.stringify(change));
+  assert.ok(!isQuoteRequest({}));
+  assert.ok(!isQuoteRequest(null));
 });
