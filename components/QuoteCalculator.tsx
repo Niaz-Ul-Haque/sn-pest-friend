@@ -11,6 +11,7 @@ import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRIC
 import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import CopyButton from './CopyButton';
 import { ChevronDownIcon } from './icons';
+import PrintButton from './PrintButton';
 
 interface ChoicesProps<Value extends string> {
   name: string;
@@ -188,6 +189,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
             <a className="btn btn-primary" href={whatsappLink(message)}>{text.sendWhatsapp}</a>
             <a className="btn btn-secondary" href={`${EMAIL_LINK}?subject=${encodeURIComponent(`${BUSINESS_NAME}: ${text.estimateTitle}`)}&body=${encodeURIComponent(message)}`}>{text.sendEmail}</a>
             <CopyButton text={message} label={text.copy} copied={text.copied} copyFailed={text.copyFailed} />
+            <PrintButton label={text.print} />
             <a className="btn btn-secondary" href={PHONE_LINK}>{PHONE_NUMBER}</a>
           </div>
         )}

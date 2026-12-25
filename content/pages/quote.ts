@@ -41,6 +41,7 @@ export interface QuoteText extends PageMeta {
   sendWhatsapp: string;
   sendEmail: string;
   copy: string;
+  print: string;
   copied: string;
   copyFailed: string;
   messageIntro: string;
@@ -107,6 +108,7 @@ export const QUOTE: Localized<QuoteText> = {
     sendWhatsapp: 'Envoyer par WhatsApp',
     sendEmail: 'Envoyer par courriel',
     copy: "Copier l'estimation",
+    print: "Imprimer l'estimation",
     copied: 'Estimation copiée.',
     copyFailed: "La copie n'a pas fonctionné. Sélectionnez le texte à la main.",
     messageIntro: "Bonjour, j'aimerais confirmer cette estimation :",
@@ -171,6 +173,7 @@ export const QUOTE: Localized<QuoteText> = {
     sendWhatsapp: 'Send on WhatsApp',
     sendEmail: 'Send by email',
     copy: 'Copy the estimate',
+    print: 'Print the estimate',
     copied: 'Estimate copied.',
     copyFailed: 'Could not copy. Select the text and copy it yourself.',
     messageIntro: 'Hi, I would like to confirm this estimate:',

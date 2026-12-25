@@ -1475,6 +1475,8 @@ fieldset > .hint {
   .footer-cta,
   .footer-grid > :not(:first-child),
   .footer-bottom ul,
+  .quote-form,
+  .estimate-actions,
   .estimate-jump,
   .actions {
     display: none;
