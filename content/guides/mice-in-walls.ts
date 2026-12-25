@@ -15,8 +15,8 @@ const miceInWalls: Guide = {
   ],
   text: {
     fr: {
-      title: 'Souris dans les murs : bruits, nid et odeur de souris morte',
-      description: "Un grattement la nuit, une odeur qui ne part pas? Comparez les bruits de souris, de rat, d'écureuil et de chauve-souris, puis voyez quoi faire du mur.",
+      title: 'Souris dans les murs : bruits la nuit, nid et trappes',
+      description: "Un grattement dans le mur la nuit? Comparez les bruits de souris, de rat, d'écureuil et de chauve-souris, cherchez des crottes et voyez où poser les trappes.",
       cardText: "Quel animal gratte à quelle heure, comment le confirmer et combien de temps dure l'odeur.",
       heading: 'Est-ce que ce sont des souris dans le mur?',
       summary: "Un grattement léger et rapide la nuit vient souvent d'une souris. En plein jour, pensez plutôt à un écureuil. Cherchez des crottes au pied du mur et posez des trappes à cet endroit. L'odeur d'une souris morte part d'elle-même, en quelques jours ou en quelques semaines.",
@@ -121,8 +121,8 @@ const miceInWalls: Guide = {
       ],
     },
     en: {
-      title: 'Mice in walls: noises, nests and dead mouse smell',
-      description: 'Scratching at night, or a smell that will not go away? Compare mouse, rat, squirrel and bat noises, confirm what you have, and see what to do about it.',
+      title: 'Mice in walls: noises at night, nests and traps',
+      description: 'Scratching in the wall at night? Compare mouse, rat, squirrel and bat noises, look for droppings to confirm it, and see where to set the traps.',
       cardText: 'Which animal scratches at what hour, how to confirm it, and how long the smell lasts.',
       heading: 'Are those mice in the wall?',
       summary: 'Light, quick scratching at night is often a mouse. In broad daylight, think of a squirrel instead. Look for droppings at the base of the wall and set traps there. The smell of a dead mouse goes away on its own, in a few days or a few weeks.',
