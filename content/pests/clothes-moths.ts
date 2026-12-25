@@ -122,7 +122,7 @@ const clothesMoths: Pest = {
       faqs: [
         {
           question: 'Est-ce que les mites mangent le coton?',
-          answer: "Le coton pur et les tissus synthétiques ne les nourrissent pas. Un mélange qui contient de la laine peut y passer. Si vos t-shirts de coton ont des trous, cherchez une autre cause : l'usure, une ceinture ou la laveuse.",
+          answer: "Rarement. Le coton propre et les tissus synthétiques ne les nourrissent pas. Un coton très taché ou mélangé à de la laine peut y passer. Si vos t-shirts de coton ont des trous, cherchez une autre cause, comme l'usure ou un accroc. L'Université Cornell donne l'exemple de la boucle d'une ceinture de sécurité ou d'un bouton de pantalon appuyé contre le comptoir. Le guide sur les [mites de vêtements](guide/get-rid-of-clothes-moths) compare les trous.",
         },
         {
           question: 'Les mites de vêtements disparaissent-elles en hiver?',
@@ -253,7 +253,7 @@ const clothesMoths: Pest = {
       faqs: [
         {
           question: 'Do clothes moths eat cotton?',
-          answer: 'Pure cotton and synthetics do not feed them. A blend that contains wool can be eaten. If your cotton T-shirts have holes, look for another cause: wear, a belt buckle or the washing machine.',
+          answer: 'Rarely. Clean cotton and synthetics do not feed them. Heavily stained cotton, or cotton blended with wool, can be eaten. If your cotton T-shirts have holes, look for another cause, such as wear or a snag. Cornell University gives the examples of a seat belt buckle or a pant button pressed against the counter. Our guide on [getting rid of clothes moths](guide/get-rid-of-clothes-moths) compares the holes.',
         },
         {
           question: 'Do clothes moths go away in winter?',

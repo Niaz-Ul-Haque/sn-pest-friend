@@ -29,8 +29,8 @@ const bugsInFood: Guide = {
                 caption: 'Les insectes du garde-manger',
                 head: ['Insecte', "De quoi il a l'air", 'Où', 'Indice'],
                 rows: [
-                  ['Tribolium', '3 à 4 mm, brun rougeâtre', 'Farine, grains brisés', "Odeur désagréable quand il y en a beaucoup"],
-                  ['Charançon du riz ou des grains', '2 à 4 mm, brun, long museau', 'Riz, blé et autres grains entiers', 'Petits trous dans les grains'],
+                  ['[Tribolium](pest/flour-beetles)', '3 à 4 mm, brun rougeâtre', 'Farine, grains brisés', "Odeur désagréable quand il y en a beaucoup"],
+                  ['[Charançon du riz ou des grains](pest/weevils)', '2 à 4 mm, brun, long museau', 'Riz, blé et autres grains entiers', 'Petits trous dans les grains'],
                   ['Stégobie des pharmacies et lasioderme du tabac', '2 à 3 mm, brun rougeâtre, ovale', 'Épices, chocolat, nourriture pour chiens', 'Vole, souvent vers la fenêtre ou la lumière'],
                   ['Cucujide dentelé des grains', 'Environ 3 mm, brun, mince et plat', 'Céréales, farine, fruits séchés', 'Petites dents sur les côtés, derrière la tête'],
                   ['[Mite alimentaire](pest/pantry-moths)', 'Papillon de 8 à 10 mm, gris et brun cuivré', 'Farine, céréales, noix', 'Fils de soie et mottes'],
@@ -38,7 +38,7 @@ const bugsInFood: Guide = {
                 ],
               },
             },
-            "On dit souvent « charançon » pour n'importe quelle bibitte dans la farine. Le vrai charançon pond à l'intérieur d'un grain entier, et sa larve y grandit, selon la [Commission canadienne des grains](https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/huit-insectes.html). Dans un sac de farine, vous avez plus probablement un tribolium. Si vous voyez un museau, cherchez plutôt un sac de riz, d'orge ou de maïs à éclater.",
+            "On dit souvent « charançon » pour n'importe quelle bibitte dans la farine. Le vrai charançon pond à l'intérieur d'un grain entier, et sa larve y grandit, selon la [Commission canadienne des grains](https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/huit-insectes.html). Dans un sac de farine, vous avez plus probablement un [tribolium](pest/flour-beetles). Si vous voyez un museau, cherchez plutôt un sac de riz, d'orge ou de maïs à éclater.",
           ],
         },
         {
@@ -87,7 +87,7 @@ const bugsInFood: Guide = {
         {
           heading: "S'ils reviennent après le ménage",
           blocks: [
-            "Il reste un aliment infesté quelque part. Cherchez les épices oubliées, la moulée du chien et les graines d'oiseaux au garage.",
+            "Il reste un aliment infesté quelque part. Cherchez les épices oubliées, la moulée du chien et les graines d'oiseaux au garage. Pour des papillons beiges, suivez le guide sur les [mites alimentaires](guide/get-rid-of-pantry-moths).",
             "Pensez aussi aux murs. Selon [Virginia Tech](https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html), la stégobie et le lasioderme vivent parfois dans un nid de souris où il y a des réserves de nourriture. Si vous avez eu des [souris](pest/mice) et que des petits coléoptères bruns sortent près d'une plinthe, dites-le-nous. [Envoyez une photo](contact) de l'insecte, l'inspection est gratuite. Pour une épicerie ou un restaurant, voyez la page des [commerces](commercial).",
           ],
         },
@@ -126,8 +126,8 @@ const bugsInFood: Guide = {
                 caption: 'Bugs that live in the pantry',
                 head: ['Bug', 'What it looks like', 'Where', 'Clue'],
                 rows: [
-                  ['Flour beetle', '3 to 4 mm, reddish brown', 'Flour, broken grain', 'Bad smell when there are a lot of them'],
-                  ['Rice or granary weevil', '2 to 4 mm, brown, long snout', 'Rice, wheat and other whole grains', 'Small holes in the kernels'],
+                  ['[Flour beetle](pest/flour-beetles)', '3 to 4 mm, reddish brown', 'Flour, broken grain', 'Bad smell when there are a lot of them'],
+                  ['[Rice or granary weevil](pest/weevils)', '2 to 4 mm, brown, long snout', 'Rice, wheat and other whole grains', 'Small holes in the kernels'],
                   ['Drugstore or cigarette beetle', '2 to 3 mm, reddish brown, oval', 'Spices, chocolate, dry dog food', 'Flies, often toward a window or light'],
                   ['Sawtoothed grain beetle', 'About 3 mm, brown, slim and flat', 'Cereal, flour, dried fruit', 'Tiny teeth along the sides, behind the head'],
                   ['[Pantry moth](pest/pantry-moths)', 'Moth, 8 to 10 mm, grey and copper brown', 'Flour, cereal, nuts', 'Silky threads and clumps'],
@@ -135,7 +135,7 @@ const bugsInFood: Guide = {
                 ],
               },
             },
-            'People often call any bug in flour a weevil. A real weevil lays its eggs inside a whole kernel and the larva grows in there, according to the [Canadian Grain Commission](https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/eight-insects.html). In a bag of flour, you more likely have flour beetles. If you can see a snout, go check the rice, the barley and the popcorn.',
+            'People often call any bug in flour a weevil. A real weevil lays its eggs inside a whole kernel and the larva grows in there, according to the [Canadian Grain Commission](https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/eight-insects.html). In a bag of flour, you more likely have [flour beetles](pest/flour-beetles). If you can see a snout, go check the rice, the barley and the popcorn.',
           ],
         },
         {
@@ -184,7 +184,7 @@ const bugsInFood: Guide = {
         {
           heading: 'If they come back after you clean',
           blocks: [
-            'There is still infested food somewhere. Look for forgotten spices, the dog food and birdseed in the garage.',
+            'There is still infested food somewhere. Look for forgotten spices, the dog food and birdseed in the garage. For small beige moths, follow our guide on [getting rid of pantry moths](guide/get-rid-of-pantry-moths).',
             'Think about the walls too. [Virginia Tech](https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html) says drugstore and cigarette beetles sometimes live in a mouse nest where food has been stashed. If you have had [mice](pest/mice) and small brown beetles are coming out near a baseboard, tell us. [Send a photo](contact) of the insect, the inspection is free. For a grocery store or restaurant, see our [commercial](commercial) page.',
           ],
         },

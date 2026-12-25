@@ -34,7 +34,7 @@ const pantryMoths: Pest = {
         },
         {
           title: 'Des petites chenilles au plafond',
-          text: "Blanchâtres ou rosées, elles quittent l'aliment pour faire leur cocon et montent aux murs. Elles peuvent finir loin de l'armoire.",
+          text: "Blanchâtres ou rosées, elles quittent l'aliment pour faire leur cocon et montent aux murs. Elles peuvent finir loin de l'armoire. Si la vôtre est différente, comparez-la aux autres [petits vers](guide/worms-in-house).",
         },
         {
           title: "Des trous d'épingle dans un emballage",
@@ -137,7 +137,7 @@ const pantryMoths: Pest = {
         },
         {
           question: "Combien de temps faut-il pour s'en débarrasser?",
-          answer: "Une fois l'aliment infesté parti et les armoires aspirées, vous verrez encore quelques papillons pendant environ trois semaines. S'il en vient toujours après, il reste une source.",
+          answer: "Une fois l'aliment infesté parti et les armoires aspirées, vous verrez encore quelques papillons pendant environ trois semaines. S'il en vient toujours après, il reste une source. Le guide sur les [mites alimentaires](guide/get-rid-of-pantry-moths) dit où la chercher.",
         },
         {
           question: 'Est-ce que les mites alimentaires mangent les vêtements?',
@@ -172,7 +172,7 @@ const pantryMoths: Pest = {
         },
         {
           title: 'Small caterpillars on the ceiling',
-          text: 'Off-white or pinkish, they leave the food to spin a cocoon and climb the walls. They can end up far from the cupboard.',
+          text: 'Off-white or pinkish, they leave the food to spin a cocoon and climb the walls. They can end up far from the cupboard. If yours looks different, compare it with other [small worms](guide/worms-in-house).',
         },
         {
           title: 'Pinholes in a package',
@@ -275,7 +275,7 @@ const pantryMoths: Pest = {
         },
         {
           question: 'How long does it take to get rid of pantry moths?',
-          answer: 'Once the infested food is gone and the cupboards are vacuumed, expect a few stray moths for about three weeks. If they keep coming, there is still a source.',
+          answer: 'Once the infested food is gone and the cupboards are vacuumed, expect a few stray moths for about three weeks. If they keep coming, there is still a source. Our guide on [getting rid of pantry moths](guide/get-rid-of-pantry-moths) says where to look.',
         },
         {
           question: 'Do pantry moths eat clothes?',
