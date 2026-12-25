@@ -123,7 +123,7 @@ const translation: Translation = {
         },
         {
           question: '¿Cuánto cuesta un exterminador en Montreal?',
-          answer: 'Depende de lo que haya que hacer: qué plaga es, cuánta hay, el tamaño de la vivienda y los huecos que toque tapar. La inspección y la cotización son gratis, y puede decir que no. Aquí explicamos [de qué depende el precio](prices).',
+          answer: 'Depende de lo que haya que hacer: qué plaga es, cuánta hay, el tamaño de la vivienda y los huecos que haya que tapar. La inspección y la cotización son gratis, y puede decir que no. Aquí explicamos [de qué depende el precio](prices).',
         },
         {
           question: '¿Quién paga, el dueño o el inquilino?',
@@ -292,7 +292,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            'Una infestación grande o que toca varios apartamentos pide más trabajo, y eso cambia el precio. La garantía dura normalmente de 30 a 90 días. Aquí explicamos [cómo se fija el precio](prices).',
+            'Una infestación grande o en varios apartamentos da más trabajo, y eso cambia el precio. La garantía dura normalmente de 30 a 90 días. Aquí explicamos [cómo se fija el precio](prices).',
           ],
         },
       ],
@@ -493,7 +493,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            'La inspección es gratis. El monto cambia si es una casa en vez de un apartamento, si hay muchas ratas o si los cimientos tienen huecos. Si vuelven durante la garantía, normalmente de 30 a 90 días, regresamos sin costo.',
+            'La inspección es gratis. El precio del tratamiento cambia si es una casa en vez de un apartamento, si hay muchas ratas o si los cimientos tienen huecos. Si vuelven durante la garantía, normalmente de 30 a 90 días, regresamos sin costo.',
           ],
         },
       ],
@@ -623,10 +623,10 @@ const translation: Translation = {
       imageAlt: 'SN Pest Control, exterminador en LaSalle, Montreal',
       sections: [
         {
-          heading: 'Por qué el precio depende del trabajo',
+          heading: 'Por qué esta página no tiene una lista de precios',
           blocks: [
             'Dos viviendas con ratones pueden necesitar trabajos muy distintos. En una, entran por un solo hueco debajo del fregadero. En la otra, pasan por los cimientos y por la pared compartida con el vecino, y hacen falta varias visitas. Si escribiéramos un monto aquí, le daría una idea equivocada de su caso.',
-            'Nuestra [calculadora](quote), que está en inglés, da un estimado según sus respuestas. Sirve como punto de partida. El precio real puede ser más bajo o más alto.',
+            'Nuestra [calculadora](quote), que está en inglés, da un estimado según sus respuestas. El precio real puede ser más bajo o más alto, porque depende por completo del trabajo que haga falta.',
           ],
         },
         {
@@ -648,15 +648,15 @@ const translation: Translation = {
           ],
         },
         {
-          heading: 'Qué sube o baja el precio en cualquier caso',
+          heading: 'Qué sube o baja el precio con cualquier plaga',
           blocks: [
             {
               list: [
-                'Cuántos insectos o roedores hay. Un problema detectado a tiempo pide menos trabajo que una plaga que usted ve todos los días.',
+                'Cuántos insectos o roedores hay. Un problema detectado a tiempo da menos trabajo que una plaga que usted ve todos los días.',
                 'El tamaño de la vivienda. Pesa sobre todo con las chinches de cama, porque hay que tratar cada cuarto donde duerme alguien.',
                 'El acceso. Un avispero en un tercer piso o un espacio angosto debajo de la casa toman más tiempo.',
                 'Los huecos que hay que tapar. Cerrar el espacio alrededor de un tubo es rápido. Unos cimientos agrietados son un trabajo aparte, y se lo decimos en la cotización.',
-                'Cuántas plagas distintas hay. Si tiene ratones y hormigas, dígalo en la primera llamada para recibir un solo precio.',
+                'Cuántas plagas distintas hay. Tratar ratones y ratas en la misma visita cuesta menos que dos tratamientos por separado.',
                 'El servicio regular. Cada visita cuesta menos cuando vamos una vez por estación del año o una vez al mes.',
               ],
             },
@@ -678,10 +678,10 @@ const translation: Translation = {
         {
           heading: 'Cómo comparar dos cotizaciones',
           blocks: [
-            'Dos cifras solo se pueden comparar si cubren el mismo trabajo. Pregunte a cada empresa:',
+            'Pregunte a cada empresa:',
             {
               list: [
-                'cuántas visitas incluye',
+                'cuántas visitas cubre el precio',
                 'si los impuestos ya están incluidos',
                 'qué cubre la garantía y cuánto dura',
               ],
@@ -693,7 +693,7 @@ const translation: Translation = {
       faqs: [
         {
           question: '¿Cuánto cuesta un exterminador en Montreal?',
-          answer: 'No hay una cifra igual para todos. Depende de la plaga, de cuántos insectos o roedores hay, del tamaño de la vivienda, del acceso y del número de visitas.',
+          answer: 'No hay una cifra igual para todos. Depende de la plaga, de cuántos insectos o roedores hay, del tamaño de la vivienda, del acceso y del número de visitas. Por teléfono podemos darle una idea si describe lo que vio, pero el precio se fija después de la inspección.',
         },
         {
           question: '¿La inspección es gratis?',
