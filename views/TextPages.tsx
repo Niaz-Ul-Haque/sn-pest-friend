@@ -28,7 +28,7 @@ export function servicePage(page: keyof typeof SERVICE_PAGES, language: Language
     metadata: buildMetadata(language, page, text),
     Page: () => (
       <PageShell language={language} page={page} crumbs={[{ label: UI[language][page], page }]} schema={schema}>
-        <PageHero language={language} heading={text.heading} summary={text.summary} />
+        <PageHero language={language} page={page} heading={text.heading} summary={text.summary} />
         <div className="container narrow">
           {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
           <FaqList language={language} faqs={text.faqs} />

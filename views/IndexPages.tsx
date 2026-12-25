@@ -37,7 +37,7 @@ export function indexPage(page: keyof typeof LISTS, language: Language) {
     metadata: buildMetadata(language, page, text),
     Page: () => (
       <PageShell language={language} page={page} crumbs={[{ label: UI[language][page], page }]}>
-        <PageHero language={language} heading={text.heading} summary={text.summary} />
+        <PageHero language={language} page={page} heading={text.heading} summary={text.summary} />
         <div className={text.sections ? 'container narrow listing' : 'container listing'}>{LISTS[page](language)}</div>
         {text.sections && (
           <div className="container narrow">

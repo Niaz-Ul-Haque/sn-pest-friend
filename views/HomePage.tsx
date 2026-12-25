@@ -38,7 +38,7 @@ export function homePage(language: Language) {
             <GoogleRating language={language} />
             <h1>{before} <em>{accent}</em> {after}</h1>
             <p className="lead">{text.lead}</p>
-            <ContactActions language={language} />
+            <ContactActions language={language} page="home" />
             <ul className="badges">{text.badges.map((badge) => <li key={badge}><CheckIcon size={18} />{badge}</li>)}</ul>
           </div>
           <nav className="picker" aria-labelledby="picker-title">
@@ -123,7 +123,7 @@ export function homePage(language: Language) {
         <div className="container contact-grid">
           <div>
             <SectionIntro {...text.contact} />
-            <ContactActions language={language} />
+            <ContactActions language={language} page="home" />
           </div>
           <ContactDetails language={language} />
         </div>

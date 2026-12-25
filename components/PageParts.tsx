@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
-import type { AreaKey, PestKey, PhotoKey } from '@/content/slugs';
+import type { AreaKey, PageRef, PestKey, PhotoKey } from '@/content/slugs';
 import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
 import { TRANSLATED_SOURCES } from '@/content/sources';
 import { UI } from '@/content/ui';
@@ -67,13 +67,14 @@ export function PestFigure({ language, photo, caption }: WithLanguage & { photo:
 }
 
 interface PageHeroProps extends WithLanguage {
+  page: PageRef;
   heading: string;
   summary: RichString;
   figure?: ReactNode;
   children?: ReactNode;
 }
 
-export function PageHero({ language, heading, summary, figure, children }: PageHeroProps) {
+export function PageHero({ language, page, heading, summary, figure, children }: PageHeroProps) {
   return (
     <header className="page-hero">
       <div className={figure ? 'container hero-grid' : 'container narrow'}>
@@ -81,7 +82,7 @@ export function PageHero({ language, heading, summary, figure, children }: PageH
           <h1>{typeset(language, heading)}</h1>
           <p className="lead"><RichText language={language} text={summary} /></p>
           {children}
-          <ContactActions language={language} />
+          <ContactActions language={language} page={page} />
           <GoogleRating language={language} />
         </div>
         {figure}

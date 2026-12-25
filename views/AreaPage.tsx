@@ -23,7 +23,7 @@ function AreaPage({ language, area }: { language: Language; area: AreaKey }) {
       crumbs={[{ label: ui.areas, page: 'areas' }, { label: name, page }]}
       schema={[serviceSchema(language, page, { name: text.heading, description: text.description, areaServed: name })]}
     >
-      <PageHero language={language} heading={text.heading} summary={text.summary} />
+      <PageHero language={language} page={page} heading={text.heading} summary={text.summary} />
       <div className="container narrow">
         <Facts language={language} facts={text.facts} />
         {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}

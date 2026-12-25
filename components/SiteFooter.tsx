@@ -10,7 +10,7 @@ import LocalLink from './LocalLink';
 
 const FOOTER_PESTS: PestKey[] = ['bed-bugs', 'cockroaches', 'mice', 'rats', 'ants', 'carpenter-ants', 'wasps', 'silverfish'];
 
-export default function SiteFooter({ language }: { language: Language }) {
+export default function SiteFooter({ language, page }: { language: Language; page: PageRef }) {
   const ui = UI[language];
   const column = (title: string, links: [PageRef, string][]) => (
     <div>
@@ -27,7 +27,7 @@ export default function SiteFooter({ language }: { language: Language }) {
             <p className="footer-cta-title">{ui.ctaTitle}</p>
             <p>{ui.ctaText}</p>
           </div>
-          <ContactActions language={language} />
+          <ContactActions language={language} page={page} />
         </div>
         <div className="footer-grid">
           <div>

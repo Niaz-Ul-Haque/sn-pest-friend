@@ -34,6 +34,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
       <article>
         <PageHero
           language={language}
+          page={page}
           heading={text.heading}
           summary={text.summary}
           figure={<PestFigure language={language} photo={pest} caption={text.imageCaption} />}

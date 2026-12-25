@@ -25,6 +25,7 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
       <article>
         <PageHero
           language={language}
+          page={page}
           heading={text.heading}
           summary={text.summary}
           figure={<PestFigure language={language} photo={photo} />}
