@@ -29,9 +29,12 @@ const seen = { title: new Map<string, string>(), description: new Map<string, st
 const alternates = new Map<string, string>();
 const mainTexts = new Map<string, string>();
 
+const mainOf = (html = '') => /<main.*<\/main>/s.exec(html)?.[0] ?? '';
+
 for (const path of pages.keys()) {
   const parent = path.replace(/[^/]+\/$/, '');
-  if (parent.length > 1 && !pages.get(parent)?.includes(`href="${path}"`)) problems.push(`${path} is not linked from ${parent}`);
+  const linkingHtml = ['/', '/en/'].includes(parent) ? pages.get(parent) : mainOf(pages.get(parent));
+  if (!linkingHtml?.includes(`href="${path}"`)) problems.push(`${path} is not linked from ${parent}`);
 }
 
 for (const [path, html] of pages) {
@@ -68,6 +71,8 @@ for (const [path, html] of pages) {
   for (const link of all(html, /href="(tel:[^"]*)"/g)) if (link !== PHONE_LINK) report(`other phone link ${link}`);
   for (const [image] of html.matchAll(/<img [^>]*>/g)) if (!/\salt="/.test(image)) report(`image without alt ${image.slice(0, 80)}`);
   if (/<figure[^>]*><img [^>]*\salt=""/.test(html)) report('photo without a description');
+  const citedSources = all(/sources-list">(.*?)<\/ul>/s.exec(html)?.[1] ?? '', /href="([^"]*)"/g);
+  if (new Set(citedSources).size !== citedSources.length) report('source listed twice');
   const ids = new Set(all(html, /\sid="([^"]*)"/g));
   if (ids.size !== all(html, /\sid="([^"]*)"/g).length) report('duplicate id');
   for (const target of all(html, /\s(?:href|src)="([^"]*)"/g)) {
@@ -90,7 +95,7 @@ for (const [path, html] of pages) {
   const texts = [title, description, ...all(body, /\salt="([^"]+)"/g), ...all(body, /aria-label="([^"]+)"/g), ...all(body.replace(/<\/?(a|strong|em|small|time)\b[^>]*>|<!-- -->/g, ''), />([^<>]+)</g)];
   const sources = body.includes('sources-list') ? new Set(all(body.slice(body.indexOf('sources-list')), />([^<>]+)</g)) : new Set<string>();
   for (const text of new Set(texts)) if (!sources.has(text)) for (const problem of proseProblems(language, text)) report(problem);
-  const mainText = decode((/<main.*<\/main>/s.exec(body)?.[0] ?? '').replace(/<[^>]+>/g, ' '));
+  const mainText = decode(mainOf(body).replace(/<[^>]+>/g, ' '));
   if (mainText.split(/\s+/).length < MIN_WORDS) report(`fewer than ${MIN_WORDS} words`);
   mainTexts.set(path, mainText);
 }
