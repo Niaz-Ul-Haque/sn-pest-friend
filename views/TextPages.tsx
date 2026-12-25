@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { FaqList, PageEnd, PageHero, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
+import Reviews from '@/components/Reviews';
 import { CLEANING } from '@/content/pages/cleaning';
 import { ABOUT, COMMERCIAL } from '@/content/pages/company';
 import { ACCESSIBILITY, PRIVACY, TERMS } from '@/content/pages/legal';
@@ -31,6 +32,7 @@ export function servicePage(page: keyof typeof SERVICE_PAGES, language: Language
         <PageHero language={language} page={page} heading={text.heading} summary={text.summary} />
         <div className="container narrow">
           {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
+          <Reviews language={language} page={page} />
           <FaqList language={language} faqs={text.faqs} />
         </div>
       </PageShell>

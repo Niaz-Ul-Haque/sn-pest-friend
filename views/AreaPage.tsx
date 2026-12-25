@@ -1,5 +1,6 @@
 import { AreaLinks, Facts, FaqList, PageEnd, PageHero, PestCards, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
+import Reviews from '@/components/Reviews';
 import { AREAS } from '@/content/areas';
 import { AREA_NAMES } from '@/content/names';
 import { AREA_SLUGS } from '@/content/slugs';
@@ -31,6 +32,7 @@ function AreaPage({ language, area }: { language: Language; area: AreaKey }) {
           <h2>{ui.area.pests}</h2>
           <PestCards language={language} pests={pests} />
         </section>
+        <Reviews language={language} page={page} />
         <FaqList language={language} faqs={text.faqs} />
         <PageEnd language={language} sources={sources} updated={updated}>
           <section>

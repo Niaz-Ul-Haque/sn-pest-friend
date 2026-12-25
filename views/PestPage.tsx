@@ -1,6 +1,7 @@
 import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, PriceFrom, AreaLinks, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
+import Reviews from '@/components/Reviews';
 import { Blocks, RichList } from '@/components/RichText';
 import LocalLink from '@/components/LocalLink';
 import { guidesAbout } from '@/content/guides';
@@ -74,6 +75,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
             <h2>{labels.prevention}</h2>
             <Cards language={language} cards={text.prevention} tone="tip" />
           </section>
+          <Reviews language={language} page={page} />
           <FaqList language={language} faqs={text.faqs} />
           <PageEnd language={language} sources={sources} updated={updated}>
             <RelatedLinks language={language} pages={[...new Set([...related, ...guidesAbout(pest).map((guide) => `guide/${guide}` as const)])]} />

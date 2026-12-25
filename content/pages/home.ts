@@ -23,7 +23,7 @@ interface HomeText extends PageMeta {
   services: { eyebrow: string; title: string; text: string; items: Service[] };
   alsoOffered: string;
   process: { eyebrow: string; title: string; text: string; steps: Card[] };
-  proof: { title: string; stats: { value: string; label: string }[]; reviews: { quote: string; author: string }[] };
+  proof: { title: string; stats: { value: string; label: string }[] };
   areas: { eyebrow: string; title: string; text: string };
   guides: { eyebrow: string; title: string; text: string };
   contact: { eyebrow: string; title: string; text: string };
@@ -97,14 +97,6 @@ export const HOME: Localized<HomeText> = {
         { value: '2 à 4 h', label: 'pour une urgence' },
         { value: '50 km', label: 'autour du centre-ville' },
         { value: '2020', label: 'année de nos débuts' },
-      ],
-      reviews: [
-        {
-          quote: "SN Pestcontrol est le meilleur service d'extermination à Montréal. Anwar Hossain et son équipe ont résolu notre problème de souris en un rien de temps. Très satisfait!",
-          author: 'Hamidia R.',
-        },
-        { quote: 'Service incroyable. Respectueux envers leur client et fait le travail rapidement', author: 'Tasnim S.' },
-        { quote: 'Service impeccable de SN Pestcontrol! Ils ont éliminé notre infestation de cafards rapidement [...]', author: 'Mohammed N. M.' },
       ],
     },
     areas: {
@@ -209,17 +201,6 @@ export const HOME: Localized<HomeText> = {
         { value: '2 to 4 h', label: 'for an emergency' },
         { value: '50 km', label: 'from downtown' },
         { value: '2020', label: 'year we started' },
-      ],
-      reviews: [
-        {
-          quote: 'Fantastic service! Anwar is very thorough and really takes the time to find the root cause of the problem. He communicates clearly and always follows up to make sure things are taken care of.',
-          author: 'Gurkamal S.',
-        },
-        {
-          quote: 'Anwar was very courteous and professional! He was here within 20 minutes to get the job done. I would recommend to anybody!',
-          author: 'Johnny C.',
-        },
-        { quote: 'Excellent bedbugs service and good price! Thanks Anwar', author: 'Pat M.' },
       ],
     },
     areas: {

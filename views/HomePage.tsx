@@ -5,7 +5,7 @@ import { CheckIcon } from '@/components/icons';
 import LocalLink from '@/components/LocalLink';
 import { AreaLinks, FaqList, GoogleRating, PestPhoto, PriceFrom } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
-import { GOOGLE_PROFILE } from '@/constants/contact';
+import { ReviewCards } from '@/components/Reviews';
 import { PEST_NAMES } from '@/content/names';
 import { FEATURED_GUIDES, HOME, PICKER_PESTS } from '@/content/pages/home';
 import { AREA_SLUGS } from '@/content/slugs';
@@ -91,14 +91,7 @@ export function homePage(language: Language) {
           <dl className="stats">
             {text.proof.stats.map(({ value, label }) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
           </dl>
-          <ul className="card-grid">
-            {text.proof.reviews.map(({ quote, author }) => (
-              <li key={author} className="card">
-                <figure><blockquote><p>{quote}</p></blockquote><figcaption>{author}</figcaption></figure>
-              </li>
-            ))}
-          </ul>
-          <p className="centered"><a href={GOOGLE_PROFILE.url}>{ui.readOnGoogle}</a></p>
+          <ReviewCards language={language} page="home" />
         </div>
       </section>
 

@@ -1,6 +1,7 @@
 import ContactDetails from '@/components/ContactDetails';
 import { PageHero, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
+import Reviews from '@/components/Reviews';
 import { CONTACT } from '@/content/pages/company';
 import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
@@ -15,6 +16,7 @@ export function contactPage(language: Language) {
         <PageHero language={language} page="contact" heading={text.heading} summary={text.summary} />
         <div className="container narrow listing">
           <ContactDetails language={language} />
+          <Reviews language={language} page="contact" />
           <TextSection language={language} section={{ heading: text.photoTitle, blocks: [{ steps: text.photoSteps }] }} />
         </div>
       </PageShell>
