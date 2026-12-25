@@ -1,4 +1,4 @@
-import type { Localized } from './types';
+import type { AddedLanguage, Localized } from './types';
 
 export const SECTION_SLUGS = {
   home: { fr: '', en: '' },
@@ -156,8 +156,21 @@ export const GUIDE_SLUGS = {
   'restaurant-pests': { fr: 'parasites-dans-un-restaurant', en: 'restaurant-pest-control' },
   'condo-pests': { fr: 'parasites-dans-un-condo', en: 'pests-in-condo' },
   'buying-house-pests': { fr: 'parasites-et-achat-d-une-maison', en: 'pests-when-buying-a-house' },
+  'rats-in-numbers': { fr: 'rats-a-montreal-en-chiffres', en: 'montreal-rats-in-numbers' },
 } as const satisfies Record<string, Localized>;
 
+export const TRANSLATED_SLUGS = {
+  home: { es: '', ar: '', zh: '' },
+  'pest/bed-bugs': { es: 'chinches-de-cama', ar: 'bed-bugs', zh: 'bed-bugs' },
+  'pest/cockroaches': { es: 'cucarachas', ar: 'cockroaches', zh: 'cockroaches' },
+  'pest/mice': { es: 'ratones', ar: 'mice', zh: 'mice' },
+  'pest/rats': { es: 'ratas', ar: 'rats', zh: 'rats' },
+  'pest/ants': { es: 'hormigas', ar: 'ants', zh: 'ants' },
+  prices: { es: 'precios', ar: 'prices', zh: 'prices' },
+  'guide/who-pays-exterminator': { es: 'quien-paga-inquilino-o-dueno', ar: 'tenant-or-landlord', zh: 'tenant-or-landlord' },
+} as const satisfies Record<string, Record<AddedLanguage, string>>;
+
+export type TranslatedKey = keyof typeof TRANSLATED_SLUGS;
 export type SectionKey = keyof typeof SECTION_SLUGS;
 export type PestKey = keyof typeof PEST_SLUGS;
 export type PhotoKey = PestKey | 'bats' | 'japanese-beetles' | 'pigeons' | 'raccoons' | 'red-ants' | 'skunks' | 'squirrels';

@@ -741,4 +741,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, réaménagement de la rue Notre-Dame Est', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-notre-dame-est-dans-le-vieux-pointe-aux-trembles-71766' },
     en: { label: 'City of Montreal, redevelopment of rue Notre-Dame Est (in French)', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-notre-dame-est-dans-le-vieux-pointe-aux-trembles-71766' },
   },
+  {
+    fr: { label: 'Ville de Montréal, données ouvertes, requêtes 311', url: 'https://donnees.montreal.ca/dataset/requete-311' },
+    en: { label: 'City of Montreal, open data, 311 requests (in French)', url: 'https://donnees.montreal.ca/dataset/requete-311' },
+  },
+  {
+    fr: { label: 'Creative Commons, licence Attribution 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.fr' },
+    en: { label: 'Creative Commons, Attribution 4.0 licence', url: 'https://creativecommons.org/licenses/by/4.0/' },
+  },
+  {
+    fr: { label: 'La Presse canadienne, plaintes de rats à Montréal, août 2025 (en anglais)', url: 'https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/' },
+    en: { label: 'The Canadian Press, rat complaints in Montreal, August 2025', url: 'https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/' },
+  },
 ];
