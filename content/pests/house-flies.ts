@@ -12,8 +12,8 @@ const houseFlies: Pest = {
   ],
   text: {
     fr: {
-      title: 'Mouches domestiques et pollénies à Montréal : que faire',
-      description: "Des mouches dans la maison en été, ou de grosses mouches lentes aux fenêtres en hiver? Ce n'est pas la même espèce. Reconnaître la vôtre et s'en débarrasser.",
+      title: "Mouches domestiques à Montréal : d'où elles viennent",
+      description: "Des mouches dans la cuisine ou des asticots dans le bac? Voyez d'où viennent les mouches domestiques, quoi nettoyer en premier et comment les garder dehors.",
       heading: "Mouches dans la maison, l'été comme l'hiver",
       summary: "L'été, la mouche domestique vient des déchets : nettoyez les poubelles et réparez les moustiquaires. L'hiver, les grosses mouches lentes aux fenêtres sont des pollénies, entrées à l'automne pour hiberner dans les murs. Elles ne se reproduisent pas chez vous. Passez l'aspirateur et scellez la façade avant la mi-août.",
       imageCaption: "La mouche domestique a quatre rayures foncées sur le dos. La pollénie a plutôt des poils dorés.",
@@ -135,8 +135,8 @@ const houseFlies: Pest = {
       ],
     },
     en: {
-      title: 'House flies and cluster flies in Montreal: what to do',
-      description: 'Flies in the house in summer, or big slow flies at the window in winter? They are different species. How to tell which one you have and get rid of it.',
+      title: 'House flies in Montreal: where they come from',
+      description: 'Flies in the kitchen or maggots in the bin? See where house flies come from, what to clean first and how to keep them out of your home.',
       heading: 'Flies in the house, summer and winter',
       summary: 'In summer, house flies come from garbage, so clean the bins and fix the screens. In winter, big slow flies at the window are cluster flies that moved into the walls in fall to hibernate. They do not breed in your home. Vacuum them up, then seal the outside before mid-August.',
       imageCaption: 'House flies have four dark stripes on the back. Cluster flies have golden hairs there instead.',
