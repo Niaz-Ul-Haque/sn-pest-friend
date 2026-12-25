@@ -253,7 +253,7 @@ const chooseExterminator: Guide = {
                 ],
               },
             },
-            'To compare with ours: the inspection is free, you get the price before we start, and the warranty usually runs 30 to 90 days depending on the pest. What it covers is written in our [terms](terms).',
+            'With us, the inspection is free, you get the price before we start, and the warranty usually runs 30 to 90 days depending on the pest. What it covers is written in our [terms](terms).',
           ],
         },
       ],

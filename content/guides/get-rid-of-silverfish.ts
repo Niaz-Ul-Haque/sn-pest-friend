@@ -86,7 +86,7 @@ const getRidOfSilverfish: Guide = {
                 "Comparez les deux derniers comptes. S'ils ne baissent pas dans une pièce sèche et propre, faites identifier l'insecte.",
               ],
             },
-            "Pour ça, [envoyez-nous une photo](whatsapp) prise de près, avec les filaments bien visibles. Un insecte par mois dans le bain ne justifie pas un exterminateur. Si les pièges se remplissent dans plusieurs pièces, appelez-nous, l'inspection est gratuite.",
+            "Pour ça, [envoyez-nous une photo](whatsapp) prise de près, avec les filaments bien visibles. Un insecte par mois dans le bain ne justifie pas un exterminateur. Si les pièges se remplissent dans plusieurs pièces, appelez-nous. L'inspection est gratuite.",
           ],
         },
       ],

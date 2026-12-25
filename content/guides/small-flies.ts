@@ -87,7 +87,7 @@ const smallFlies: Guide = {
         {
           heading: 'Quand un exterminateur est utile',
           blocks: [
-            "Ces mouches demandent rarement un exterminateur, et celles des plantes presque jamais. Une visite se justifie si vous avez fait les tests sans trouver la source, ou si vous tenez un commerce où l'on sert à manger. L'inspection est gratuite, et le prix dépend de la source qu'on doit régler.",
+            "Ces mouches demandent rarement un exterminateur, et celles des plantes presque jamais. Une visite se justifie si vous avez fait les tests sans trouver la source, ou si vous tenez un commerce où l'on sert à manger. L'inspection est gratuite, et le prix dépend de la source qu'on trouve.",
             "Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour savoir laquelle vous avez.",
           ],
         },
@@ -185,7 +185,7 @@ const smallFlies: Guide = {
         {
           heading: 'When an exterminator is useful',
           blocks: [
-            'These flies rarely need an exterminator, and the ones in plants almost never do. A visit makes sense if you did the tests and found no source, or if you run a business that serves food. The inspection is free, and the price depends on what the source turns out to be.',
+            'These flies rarely need an exterminator, and the ones in plants almost never do. A visit makes sense if you did the tests and found no source, or if you run a business that serves food. The inspection is free, and the price depends on the source we find.',
             'A photo sent [on WhatsApp](whatsapp) is often enough to find out which one you have.',
           ],
         },

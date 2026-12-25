@@ -203,7 +203,7 @@ const miceInAttic: Guide = {
           heading: 'When to call us',
           blocks: [
             'Call if you are still catching mice after two weeks, if you cannot get up there or if you cannot find the way in. You can also [send us a photo of the droppings](whatsapp) with a coin beside them.',
-            'The [inspection is free](quote). We give you the price of the [mice](pest/mice) treatment before we start.',
+            'The [inspection is free](quote). We give you the price for treating the [mice](pest/mice) before we start.',
           ],
         },
       ],

@@ -189,7 +189,7 @@ const miceInBasement: Guide = {
           heading: 'When to call us',
           blocks: [
             'Call if you are still catching mice after two weeks, or if the way in is hidden behind a finished wall. Wait for our visit before you cut the drywall. If the droppings are 13 mm or longer, you have a [rat](pest/rats), and it may have come through a broken sewer pipe.',
-            'If you rent, write to your landlord first. Otherwise, [ask for a quote](quote). The [mice](pest/mice) inspection is free.',
+            'If you rent, write to your landlord first. Otherwise, [ask for a quote](quote). We inspect for [mice](pest/mice) for free.',
           ],
         },
       ],

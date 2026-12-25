@@ -83,7 +83,7 @@ const tinyAnts: Guide = {
           blocks: [
             "Dans la cuisine, elles viennent manger. Suivez la file à partir de la nourriture, jusqu'à la fente d'où elles sortent.",
             "Dans la salle de bain, elles cherchent de l'eau ou de la chaleur. Regardez sous le lavabo, autour du tuyau d'eau chaude et le long du bain. De petites fourmis jaunes à cet endroit en janvier sont un indice de plus pour la pharaon, qui se reproduit toute l'année dans un bâtiment chauffé. De petites fourmis noires au sous-sol en hiver peuvent venir d'un nid de fourmis de pavé sous la dalle.",
-            "Pour un logement, le prix dépend du nombre de nids et de pièces touchées. Pour un immeuble, on inspecte gratuitement et on vous remet une soumission.",
+            "Le prix dépend du nombre de nids et de pièces touchées. L'inspection et la soumission sont gratuites, pour un logement comme pour un immeuble.",
           ],
         },
       ],
@@ -175,7 +175,7 @@ const tinyAnts: Guide = {
           blocks: [
             'In the kitchen they come to eat. Follow the line from the food back to the crack they come out of.',
             'In the bathroom they are after water or warmth. Look under the sink, around the hot water pipe and along the tub. Tiny yellow ants there in January are one more clue for pharaoh ants, which breed all year in heated buildings. Small black ants in the basement in winter may come from a pavement ant nest under the slab.',
-            'For an apartment, the price depends on how many nests and rooms are involved. For a whole building, we inspect for free and give you a quote.',
+            'The price depends on how many nests and rooms are involved. The inspection and quote are free, for one apartment or a whole building.',
           ],
         },
       ],
