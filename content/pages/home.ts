@@ -121,7 +121,7 @@ export const HOME: Localized<HomeText> = {
       },
       {
         question: 'En combien de temps pouvez-vous venir?',
-        answer: "Pour une urgence, comptez de 2 à 4 heures dans le Grand Montréal. Appelez au lieu d'écrire si vous avez des punaises de lit actives, un rat dans le logement ou un nid de guêpes près d'une porte.",
+        answer: "Pour une urgence, comptez de 2 à 4 heures dans le Grand Montréal. Appelez au lieu d'écrire si vous avez des punaises de lit actives, un rat dans le logement ou un nid de guêpes près d'une porte. Pour des punaises de lit à Montréal, on inspecte d'abord, et les résidents reçoivent un avis écrit au moins 3 jours avant le traitement.",
       },
       {
         question: 'Qui paie, le propriétaire ou le locataire?',
@@ -225,7 +225,7 @@ export const HOME: Localized<HomeText> = {
       },
       {
         question: 'How fast can you come?',
-        answer: 'For an emergency, expect 2 to 4 hours in Greater Montreal. Call instead of writing if you have active bed bugs, a rat inside your home or a wasp nest near a door.',
+        answer: 'For an emergency, expect 2 to 4 hours in Greater Montreal. Call instead of writing if you have active bed bugs, a rat inside your home or a wasp nest near a door. For bed bugs in Montreal, we inspect first, and residents get written notice at least 3 days before treatment.',
       },
       {
         question: 'Who pays, the landlord or the tenant?',
