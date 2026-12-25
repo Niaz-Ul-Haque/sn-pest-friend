@@ -138,7 +138,7 @@ const houseFlies: Pest = {
       title: 'House flies and cluster flies in Montreal: what to do',
       description: 'Flies in the house in summer, or big slow flies at the window in winter? They are different species. How to tell which one you have and get rid of it.',
       heading: 'Flies in the house, summer and winter',
-      summary: 'In summer, house flies come from garbage, so clean the bins and fix the screens. In winter, big slow flies at the window are cluster flies that moved into the walls in fall to hibernate. They do not breed in your home. Vacuum them up, then seal the outside before the end of next summer.',
+      summary: 'In summer, house flies come from garbage, so clean the bins and fix the screens. In winter, big slow flies at the window are cluster flies that moved into the walls in fall to hibernate. They do not breed in your home. Vacuum them up, then seal the outside before mid-August.',
       imageCaption: 'House flies have four dark stripes on the back. Cluster flies have golden hairs there instead.',
       facts: [
         { label: 'House fly', value: '4 to 7 mm, fast, mostly in summer' },
