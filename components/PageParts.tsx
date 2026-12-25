@@ -86,6 +86,16 @@ export function PageHero({ language, page, heading, summary, figure, sells = tru
   );
 }
 
+export function PriceByWork({ language }: WithLanguage) {
+  const { priceByWork, howPriceIsSet } = UI[language];
+  return (
+    <p className="price-line">
+      <strong>{priceByWork}</strong>{' '}
+      <LocalLink language={language} to="prices">{howPriceIsSet}</LocalLink>
+    </p>
+  );
+}
+
 export function Facts({ language, facts }: WithLanguage & { facts: Fact[] }) {
   return (
     <dl className="facts">

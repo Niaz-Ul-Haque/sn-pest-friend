@@ -1,5 +1,5 @@
 import ContactDetails from '@/components/ContactDetails';
-import { PageHero, TextSection } from '@/components/PageParts';
+import { PageHero, PriceByWork, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import Reviews from '@/components/Reviews';
 import { CONTACT } from '@/content/pages/company';
@@ -13,7 +13,9 @@ export function contactPage(language: Language) {
     metadata: buildMetadata(language, 'contact', text),
     Page: () => (
       <PageShell language={language} page="contact" crumbs={[{ label: UI[language].contact, page: 'contact' }]}>
-        <PageHero language={language} page="contact" heading={text.heading} summary={text.summary} />
+        <PageHero language={language} page="contact" heading={text.heading} summary={text.summary}>
+          <PriceByWork language={language} />
+        </PageHero>
         <div className="container narrow listing">
           <ContactDetails language={language} />
           <Reviews language={language} page="contact" />

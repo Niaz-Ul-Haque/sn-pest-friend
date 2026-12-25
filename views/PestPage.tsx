@@ -1,9 +1,8 @@
-import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, AreaLinks, TextSection } from '@/components/PageParts';
+import { Cards, Facts, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, AreaLinks, PriceByWork, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
 import Reviews from '@/components/Reviews';
 import { Blocks, RichList } from '@/components/RichText';
-import LocalLink from '@/components/LocalLink';
 import { guidesAbout } from '@/content/guides';
 import { PEST_NAMES } from '@/content/names';
 import { PESTS } from '@/content/pests';
@@ -39,10 +38,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
           summary={text.summary}
           figure={<PestFigure language={language} photo={pest} caption={text.imageCaption} />}
         >
-          <p className="price-line">
-            <strong>{ui.priceByWork}</strong>{' '}
-            <LocalLink language={language} to="prices">{ui.howPriceIsSet}</LocalLink>
-          </p>
+          <PriceByWork language={language} />
         </PageHero>
         <div className="container narrow">
           <JumpLinks label={ui.onThisPage} headings={[labels.actNow, labels.signs, treatmentHeading, labels.identification, labels.prevention, ui.faq]} />
