@@ -220,7 +220,7 @@ export const TERMS: LegalPage = {
             'Pendant et après le traitement, vous devez :',
             {
               list: [
-                "quitter les lieux pendant la durée indiquée, en général de 4 à 6 heures pour un traitement intérieur, et plus longtemps pour les bébés, les enfants, les femmes enceintes et les personnes qui ont des problèmes respiratoires ou des allergies;",
+                "quitter les lieux pendant la durée indiquée, en général au moins 6 heures pour un traitement intérieur, et plus longtemps pour les bébés, les enfants, les femmes enceintes et les personnes qui ont des problèmes respiratoires ou des allergies;",
                 'garder les enfants et les animaux loin des zones traitées, selon les consignes;',
                 'aérer à votre retour, selon les consignes.',
               ],
@@ -327,7 +327,7 @@ export const TERMS: LegalPage = {
             'During and after treatment, you must:',
             {
               list: [
-                'leave the premises for the time we give you, usually 4 to 6 hours for an indoor treatment, and longer for babies, children, pregnant women and people with respiratory problems or allergies;',
+                'leave the premises for the time we give you, usually at least 6 hours for an indoor treatment, and longer for babies, children, pregnant women and people with respiratory problems or allergies;',
                 'keep children and pets away from treated areas as instructed;',
                 'air out the premises when you return, as instructed.',
               ],
