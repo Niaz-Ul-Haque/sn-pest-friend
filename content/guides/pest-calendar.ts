@@ -73,7 +73,7 @@ const pestCalendar: Guide = {
                 "Bouchez avec de la laine d'acier et du calfeutrant tout trou de 6 mm ou plus. C'est assez grand pour une souris.",
               ],
             },
-            "[CAA-Québec](https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat) recommande aussi de garder les portes bien fermées aux premiers jours froids. Si vous trouvez déjà des crottes, passez au guide sur les [souris](guide/get-rid-of-mice). L'araignée-loup entre à la même période. L'aspirateur suffit.",
+            "[CAA-Québec](https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat) recommande aussi de garder les portes bien fermées aux premiers jours froids. Si vous trouvez déjà des crottes, passez au guide sur les [souris](guide/get-rid-of-mice). L'araignée loup entre à la même période. L'aspirateur suffit.",
           ],
         },
         {
