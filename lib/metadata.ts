@@ -15,6 +15,7 @@ export function buildMetadata(language: Language, page: PageRef, { title, descri
     metadataBase: new URL(SITE_URL),
     title,
     description,
+    robots: { 'max-image-preview': 'large' },
     alternates: { canonical: url, languages: languageAlternates(page) },
     openGraph: {
       type,
