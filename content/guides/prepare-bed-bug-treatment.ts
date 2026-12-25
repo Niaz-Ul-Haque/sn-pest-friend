@@ -27,7 +27,7 @@ const prepareBedBugTreatment: Guide = {
             "Demandez quel traitement est prévu. Pour un traitement à la chaleur, on doit souvent sortir les aérosols, les médicaments et les plantes, et le linge peut rester sur place. La liste ci-dessous sert pour un traitement avec un pesticide.",
             'Il vous faut :',
             {
-              list: [
+              checklist: [
                 'des sacs de plastique épais, transparents si possible',
                 'du gros ruban adhésif et un marqueur',
                 'une housse antipunaises pour chaque matelas et chaque sommier',
@@ -76,7 +76,7 @@ const prepareBedBugTreatment: Guide = {
           heading: 'La veille et le matin même',
           blocks: [
             {
-              list: [
+              checklist: [
                 'Éloignez les meubles des murs pour dégager les plinthes.',
                 "Passez l'aspirateur sur les matelas, les sommiers, les divans, les tiroirs, les plinthes et le plancher. Jetez le sac dehors, dans un sac fermé.",
                 'Remplacez les boîtes de carton par des bacs de plastique.',
@@ -155,7 +155,7 @@ const prepareBedBugTreatment: Guide = {
             'Ask which treatment is planned. For a heat treatment you usually take out aerosols, medication and plants, and the laundry can stay where it is. The checklist below is for a treatment with a pesticide.',
             'You will need:',
             {
-              list: [
+              checklist: [
                 'heavy plastic bags, clear ones if possible',
                 'wide tape and a marker',
                 'a bed bug encasement for each mattress and box spring',
@@ -204,7 +204,7 @@ const prepareBedBugTreatment: Guide = {
           heading: 'The night before and the morning of',
           blocks: [
             {
-              list: [
+              checklist: [
                 'Pull furniture away from the walls so the baseboards are clear.',
                 'Vacuum mattresses, box springs, couches, drawers, baseboards and floors. Seal the vacuum bag in plastic and take it outside.',
                 'Swap cardboard boxes for plastic bins.',
