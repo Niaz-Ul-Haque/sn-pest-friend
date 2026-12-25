@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const pantryMoths: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/clothes-moths', 'pest/fruit-flies', 'pest/cockroaches', 'commercial', 'pest/weevils'],
   sources: [
     { label: 'Protégez-Vous, prévenez les invasions de mites alimentaires', url: 'https://www.protegez-vous.ca/Nouvelles/Maison-et-environnement/prevenez-les-invasions-de-mites-alimentaires' },
@@ -59,7 +59,7 @@ const pantryMoths: Pest = {
             "c'est une épicerie, un restaurant ou un entrepôt. Voyez notre page pour les [commerces](commercial).",
           ],
         },
-        "On inspecte alors la cuisine et ce qui l'entoure : derrière les électros, sous les plinthes d'armoires, dans la réserve du sous-sol, et parfois dans un vieux nid de rongeur plein de grains. Le prix se donne par téléphone, et la soumission est gratuite.",
+        "On inspecte alors la cuisine et ce qui l'entoure : derrière les électros, sous les plinthes d'armoires, dans la réserve du sous-sol, et parfois dans un vieux nid de rongeur plein de grains. L'inspection et la soumission sont gratuites.",
       ],
       identification: [
         "Au repos, la mite alimentaire replie ses ailes le long du corps. Le tiers avant est gris pâle, le reste est brun cuivré. Si votre papillon est d'une seule couleur et sort d'une garde-robe, vous avez une [mite de vêtements](pest/clothes-moths), et la solution change complètement.",
@@ -197,7 +197,7 @@ const pantryMoths: Pest = {
             'it is a grocery store, restaurant or warehouse. See our page for [businesses](commercial).',
           ],
         },
-        'We then check behind the appliances, under the cabinet kickplates, in basement storage and sometimes in an old rodent nest full of grain. We give the price by phone, and the quote is free.',
+        'We then check behind the appliances, under the cabinet kickplates, in basement storage and sometimes in an old rodent nest full of grain. The inspection and the quote are free.',
       ],
       identification: [
         'At rest, a pantry moth folds its wings along its body. The front third is pale grey and the rest is coppery brown. If your moth is one solid colour and came out of a closet, it is a [clothes moth](pest/clothes-moths), and the fix is completely different.',

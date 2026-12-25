@@ -61,7 +61,7 @@ const bedBugs: Pest = {
             "Dites-nous s'il y a chez vous des animaux, un aquarium ou une personne qui se déplace difficilement.",
           ],
         },
-        "Au retour, aérez et ne marchez pas pieds nus pendant 48 heures. Un œuf peut éclore jusqu'à 17 jours après la ponte, alors un deuxième traitement peut être nécessaire. Demandez-nous si votre prix le comprend et dans quels cas la garantie s'applique. La garantie dure en général de 30 à 90 jours.",
+        "Au retour, aérez et ne marchez pas pieds nus pendant 48 heures. Un œuf peut éclore jusqu'à 17 jours après la ponte, alors un deuxième traitement peut être nécessaire. Demandez-nous si votre prix le comprend et dans quels cas s'applique la garantie, qui dure en général de 30 à 90 jours.",
       ],
       identification: [
         "Le premier insecte qu'on trouve dans une chambre n'est pas toujours une punaise de lit. Les puces et les anthrènes sont souvent en cause, et le traitement change.",
@@ -169,7 +169,7 @@ const bedBugs: Pest = {
         },
         {
           question: "Combien coûte l'extermination de punaises de lit?",
-          answer: "Le prix dépend surtout du nombre de pièces à traiter, en particulier celles où on dort, et de l'ampleur de l'infestation. Un deuxième traitement peut être nécessaire, alors demandez s'il est compris. On vous donne le prix après l'inspection, avant de commencer.",
+          answer: "Le prix dépend du nombre de pièces à traiter, surtout celles où on dort, et de l'ampleur de l'infestation. Un deuxième traitement peut être nécessaire, alors demandez s'il est compris. On vous donne le prix après l'inspection, avant de commencer.",
         },
       ],
     },
@@ -222,7 +222,7 @@ const bedBugs: Pest = {
             'Tell us if you have pets, an aquarium or someone who has trouble getting around.',
           ],
         },
-        'When you return, air the place out and do not go barefoot for 48 hours. An egg can hatch up to 17 days after it is laid, so a second treatment may be needed. Ask us whether your price includes it and when the warranty applies. The warranty usually runs 30 to 90 days.',
+        'When you return, air the place out and do not go barefoot for 48 hours. An egg can hatch up to 17 days after it is laid, so a second treatment may be needed. Ask us whether your price includes it and when the warranty applies. It usually runs 30 to 90 days.',
       ],
       identification: [
         'The first insect you find in a bedroom is not always a bed bug. Fleas and carpet beetles are common suspects, and each needs a different treatment.',
@@ -330,7 +330,7 @@ const bedBugs: Pest = {
         },
         {
           question: 'How much does bed bug treatment cost?',
-          answer: 'It depends mostly on how many rooms need treatment, bedrooms above all, and on how far the infestation has spread. A second treatment may be needed, so ask whether it is included. You get the price after the inspection, before we start.',
+          answer: 'It depends on how many rooms need treatment, mostly the ones people sleep in, and on how far the infestation has spread. A second treatment may be needed, so ask whether it is included. You get the price after the inspection, before we start.',
         },
       ],
     },

@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const springtails: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/small-bugs', 'pest/fleas', 'pest/booklice', 'pest/fungus-gnats'],
   sources: [
     { label: 'University of California, springtails', url: 'https://ipm.ucanr.edu/home-and-landscape/springtails/' },
@@ -52,7 +52,7 @@ const springtails: Pest = {
       treatment: [
         "Vous n'avez pas besoin d'un exterminateur pour des collemboles dans une salle de bain. L'[Université de Californie](https://ipm.ucanr.edu/home-and-landscape/springtails/) écrit qu'un insecticide ne devrait pas être nécessaire et qu'il ne fait souvent pas mieux que l'aspirateur. L'Université du Maryland déconseille aussi d'en vaporiser à l'intérieur.",
         "Ne versez jamais d'insecticide dans un drain. L'eau courante suffit pour ceux qui sont dans l'évier.",
-        "Appelez-nous si vous pensez avoir des puces, ou si vous ne savez pas ce qui saute chez vous. On identifie l'insecte, on cherche d'où vient l'humidité et on vous dit si un plombier vous serait plus utile que nous. Le prix se donne par téléphone, et une photo nette [par WhatsApp](whatsapp) règle la question dans bien des cas.",
+        "Appelez-nous si vous pensez avoir des puces, ou si vous ne savez pas ce qui saute chez vous. On identifie l'insecte, on cherche d'où vient l'humidité et on vous dit si un plombier vous serait plus utile que nous. Dans bien des cas, une photo nette [par WhatsApp](whatsapp) règle la question.",
       ],
       identification: [
         "Le collembole est blanchâtre, gris ou presque noir, et n'a jamais d'ailes. On le confond surtout avec une puce, parce que les deux sautent. La puce est brun foncé, avec un corps plat, et on la trouve là où dort un chat ou un chien.",
@@ -174,7 +174,7 @@ const springtails: Pest = {
       treatment: [
         'You do not need an exterminator for springtails in a bathroom. The [University of California](https://ipm.ucanr.edu/home-and-landscape/springtails/) says pesticides should not be necessary and often do no better than a vacuum. The University of Maryland also advises against spraying indoors.',
         'Never pour insecticide down a drain. Running water is enough for the ones in the sink.',
-        'Call us if you think you have fleas, or if you cannot tell what is jumping. We identify the insect, look for where the moisture comes from and tell you if a plumber would be more use to you than we are. We quote by phone, and in many cases a clear photo [on WhatsApp](whatsapp) settles it.',
+        'Call us if you think you have fleas, or if you cannot tell what is jumping. We identify the insect, look for where the moisture comes from and tell you if a plumber would be more use to you than we are. In many cases a clear photo [on WhatsApp](whatsapp) settles it.',
       ],
       identification: [
         'Springtails are whitish, grey or nearly black, and they never have wings. They get mistaken for fleas because both jump. A flea is dark brown with a flat body, and you find it where a cat or dog sleeps.',

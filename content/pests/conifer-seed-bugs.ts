@@ -50,7 +50,7 @@ const coniferSeedBugs: Pest = {
       treatmentHeading: 'Quand appeler un exterminateur',
       treatment: [
         "Pour deux ou trois punaises par semaine, vous n'avez pas besoin de nous. Un insecticide vaporisé dans le salon tue celle que vous voyez, et les autres restent dans le mur. Penn State recommande plutôt de fermer les ouvertures.",
-        "Un appel vaut la peine si vous en trouvez des dizaines chaque automne, si vous n'arrivez pas à voir par où elles entrent, ou si vous avez un doute avec une punaise de lit ou une coquerelle. On identifie l'insecte et on fait le tour du bâtiment avec vous. L'inspection est gratuite et le prix se donne par téléphone.",
+        "Un appel vaut la peine si vous en trouvez des dizaines chaque automne, si vous n'arrivez pas à voir par où elles entrent, ou si vous avez un doute avec une punaise de lit ou une coquerelle. On identifie l'insecte et on fait le tour du bâtiment avec vous. L'inspection est gratuite.",
       ],
       identification: [
         "Vérifiez trois choses : un corps long et étroit, des pattes arrière aplaties et un zigzag blanc sur les ailes. Le zigzag est parfois très pâle, ou absent, alors fiez-vous aux pattes.",
@@ -139,7 +139,7 @@ const coniferSeedBugs: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des punaises des cônes?',
-          answer: "Le prix se donne par téléphone, après une photo et quelques questions. La plupart du temps, l'aspirateur et un tube de scellant suffisent.",
+          answer: "Ça dépend du travail à faire. La plupart du temps, l'aspirateur et un tube de scellant suffisent, alors envoyez-nous une photo avant de demander une visite.",
         },
       ],
     },
@@ -183,7 +183,7 @@ const coniferSeedBugs: Pest = {
       treatmentHeading: 'When to call an exterminator',
       treatment: [
         'For two or three bugs a week, you do not need us. Insecticide sprayed in the living room kills the one you see and the rest stay in the wall. Penn State recommends closing the openings instead.',
-        'A call makes sense if you find dozens every fall, if you cannot see where they get in, or if you suspect a bed bug or a cockroach. We identify the insect and walk around the building with you. The inspection is free and we give the price by phone.',
+        'A call makes sense if you find dozens every fall, if you cannot see where they get in, or if you suspect a bed bug or a cockroach. We identify the insect and walk around the building with you. The inspection is free.',
       ],
       identification: [
         'Check three things: a long, narrow body, flattened back legs and a white zigzag across the wings. The zigzag is sometimes very faint or missing, so go by the legs.',
@@ -272,7 +272,7 @@ const coniferSeedBugs: Pest = {
         },
         {
           question: 'How much does an exterminator cost for conifer seed bugs?',
-          answer: 'We give the price by phone, after a photo and a few questions. Most of the time a vacuum and a tube of caulking are enough.',
+          answer: 'It depends on the work needed. Most of the time a vacuum and a tube of caulking are enough, so send us a photo before you ask for a visit.',
         },
       ],
     },

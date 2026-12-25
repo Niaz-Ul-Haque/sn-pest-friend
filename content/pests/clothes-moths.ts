@@ -51,7 +51,7 @@ const clothesMoths: Pest = {
       treatment: [
         "Trois chandails troués et une garde-robe à vider, vous pouvez régler ça vous-même. Le nettoyeur et l'aspirateur font le travail. Une visite se justifie quand les mites sont dans plusieurs pièces, dans un tapis de laine mur à mur ou dans un meuble rembourré, ou quand les papillons reviennent après un ménage complet.",
         "Sur place, on cherche ce qui les nourrit hors de la garde-robe. Un vieux nid de guêpes, des insectes morts dans un mur ou des poils de chien tassés sous une plinthe suffisent. Au besoin, on traite les fentes et le pourtour des tapis avec un produit homologué par Santé Canada. Aucun insecticide ne va sur les vêtements ni sur la literie.",
-        "Vous sortez avec vos animaux pendant l'application, et le technicien vous dit quand revenir. Pour les mites, on vous donne le prix [au téléphone](contact) après quelques questions sur les pièces touchées.",
+        "Vous sortez avec vos animaux pendant l'application, et le technicien vous dit quand revenir. Avant de réserver, [appelez-nous](contact) et dites quelles pièces sont touchées. On vous dira si une visite est utile.",
       ],
       identification: [
         "Pour distinguer les deux mites, regardez où elles sont et la couleur de leurs ailes. La mite de vêtements ne s'intéresse pas à votre farine, et la mite alimentaire laisse vos chandails tranquilles.",
@@ -138,7 +138,7 @@ const clothesMoths: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les mites?',
-          answer: "Le prix dépend du nombre de pièces et de la présence de tapis ou de meubles touchés, alors on le donne par téléphone. L'inspection et la soumission ne coûtent rien.",
+          answer: "Le prix dépend du nombre de pièces et de la présence de tapis ou de meubles touchés. On peut vous en donner une idée au téléphone, puis on le fixe après l'inspection. L'inspection et la soumission ne coûtent rien.",
         },
       ],
     },
@@ -182,7 +182,7 @@ const clothesMoths: Pest = {
       treatment: [
         'Three chewed sweaters and one closet to empty is a job you can do yourself. The dry cleaner and the vacuum will handle it. A visit makes sense when moths are in several rooms, in wall-to-wall wool carpet or in upholstered furniture, or when they come back after a full cleaning.',
         'On site, we look for whatever is feeding them outside the closet. An old wasp nest, dead insects in a wall or dog hair packed under a baseboard is enough to feed them. If needed, we treat cracks and carpet edges with a product registered by Health Canada. No insecticide goes on clothing or bedding.',
-        'You and your pets leave during the application, and the technician tells you when to return. For moths, you get the price [by phone](contact) after a few questions about the rooms affected.',
+        'You and your pets leave during the application, and the technician tells you when to return. Before you book, [call us](contact) and say which rooms are affected. We will tell you if a visit makes sense.',
       ],
       identification: [
         'You can tell the two moths apart by where you see them and by the colour of the wings. A clothes moth has no interest in your flour, and a pantry moth leaves your sweaters alone.',
@@ -269,7 +269,7 @@ const clothesMoths: Pest = {
         },
         {
           question: 'How much does clothes moth treatment cost?',
-          answer: 'It depends on the number of rooms and whether carpet or furniture is affected, so we give the price by phone. The inspection and quote cost nothing.',
+          answer: 'It depends on the number of rooms and whether carpet or furniture is affected. We can give you an idea by phone, then we set the price after the inspection. The inspection and quote cost nothing.',
         },
       ],
     },

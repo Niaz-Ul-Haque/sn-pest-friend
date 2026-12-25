@@ -53,7 +53,7 @@ const flourBeetles: Pest = {
       treatment: [
         "Dans la plupart des cuisines, vous n'en avez pas besoin. L'Université de Californie déconseille les insecticides contre les insectes du garde-manger, et un produit vaporisé n'atteint pas ceux qui sont dans un sac. Une fois le paquet sorti, il reste des adultes égarés pendant quelque temps. Continuez l'aspirateur.",
         "Selon l'Université d'État de l'Oregon, si vous en voyez encore plus de trois semaines après le ménage, il reste une source. C'est le bon moment pour nous écrire. On regarde derrière les électros, sous les armoires et dans les murs où des [souris](pest/mice) ont pu entreposer de la nourriture.",
-        "Dans un logement, avertissez le propriétaire si les insectes arrivent d'une fissure ou d'une armoire vide. Pour un restaurant ou une boulangerie, voyez la page des [commerces](commercial). L'inspection est gratuite et le prix se donne par téléphone.",
+        "Dans un logement, avertissez le propriétaire si les insectes arrivent d'une fissure ou d'une armoire vide. Pour un restaurant ou une boulangerie, voyez la page des [commerces](commercial). L'inspection est gratuite.",
       ],
       identification: [
         "La Commission canadienne des grains signale ces cinq petits coléoptères bruns au Canada. Une loupe ou le zoom du téléphone suffit pour les séparer.",
@@ -129,7 +129,7 @@ const flourBeetles: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les triboliums?',
-          answer: "Souvent rien, parce que le ménage suffit. Envoyez une photo [par WhatsApp](whatsapp). Si une visite est utile, l'inspection est gratuite et on vous dit le prix par téléphone.",
+          answer: "Souvent rien, parce que le ménage suffit. Envoyez une photo [par WhatsApp](whatsapp). Si une visite est utile, l'inspection est gratuite et on vous dit le prix avant de traiter.",
         },
       ],
     },
@@ -174,7 +174,7 @@ const flourBeetles: Pest = {
       treatment: [
         'In most kitchens you do not need one. The University of California advises against insecticide for pantry insects, and a spray cannot reach the ones inside a bag. After the package is gone, a few stray adults will keep turning up for a while. Keep vacuuming.',
         'Oregon State University says that if you still see them more than three weeks after the cleanup, there is still a source. That is a good time to write to us. We look behind appliances, under cabinets and in walls where [mice](pest/mice) may have stored food.',
-        'If you rent, tell your landlord when the beetles come out of a crack or an empty cupboard. For a restaurant or bakery, see our [commercial](commercial) page. The inspection is free and we give the price by phone.',
+        'If you rent, tell your landlord when the beetles come out of a crack or an empty cupboard. For a restaurant or bakery, see our [commercial](commercial) page. The inspection is free.',
       ],
       identification: [
         'The Canadian Grain Commission reports all five of these small brown beetles in Canada. A magnifying glass or the zoom on your phone is enough to separate them.',
@@ -250,7 +250,7 @@ const flourBeetles: Pest = {
         },
         {
           question: 'How much does treatment for flour beetles cost?',
-          answer: 'Often nothing, because cleaning is enough. Send us a photo [on WhatsApp](whatsapp). If a visit would help, the inspection is free and we tell you the price by phone.',
+          answer: 'Often nothing, because cleaning is enough. Send us a photo [on WhatsApp](whatsapp). If a visit would help, the inspection is free and we tell you the price before we treat.',
         },
       ],
     },

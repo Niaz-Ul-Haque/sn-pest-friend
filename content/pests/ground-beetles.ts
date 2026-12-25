@@ -52,7 +52,7 @@ const groundBeetles: Pest = {
       treatment: [
         "Pour un carabe, gardez votre argent. L'[Université d'État de l'Ohio](https://ohioline.osu.edu/factsheet/HYG-2102-10) écrit qu'il ne s'établit pas à l'intérieur, et que l'écraser ou le sortir fonctionne aussi bien qu'un insecticide.",
         "Appelez-nous si vous hésitez avec une coquerelle, si vous voyez l'insecte la nuit dans la cuisine, ou s'il en entre plusieurs par semaine et que vous ne trouvez pas l'accès. On identifie l'insecte, on inspecte les portes et la fondation, et on vous dit si un traitement est utile. Dans ce cas, le produit est homologué par Santé Canada et tout le monde sort pendant l'application.",
-        "Le prix pour des carabes se donne par téléphone. Une photo [par WhatsApp](whatsapp) suffit d'habitude pour les reconnaître, alors commencez par là.",
+        "Commencez par une photo [par WhatsApp](whatsapp). Elle suffit d'habitude pour reconnaître un carabe et savoir si une visite est utile.",
       ],
       identification: [
         "La tête aide plus que la couleur. Celle du carabe dépasse à l'avant du corps, avec des mâchoires visibles chez les plus gros. Celle de la coquerelle est [cachée sous une plaque en forme de bouclier](https://hles.unl.edu/insects/urban-entomology/cockroaches/), et on voit surtout les antennes.",
@@ -132,7 +132,7 @@ const groundBeetles: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour un carabe?',
-          answer: "Il suffit presque toujours de les sortir. Si la photo montre une [coquerelle](pest/cockroaches), c'est un autre travail, et son prix dépend de l'infestation.",
+          answer: "D'habitude rien, parce qu'il suffit presque toujours de sortir l'insecte. Si la photo montre une [coquerelle](pest/cockroaches), c'est un autre travail, et le prix dépend de l'ampleur de l'infestation.",
         },
       ],
     },
@@ -176,7 +176,7 @@ const groundBeetles: Pest = {
       treatment: [
         'Save your money if it is a ground beetle. [Ohio State University](https://ohioline.osu.edu/factsheet/HYG-2102-10) says they do not establish themselves indoors, and that crushing one or putting it outside works as well as insecticide.',
         'Call us if you think it might be a cockroach, if you see it at night in the kitchen, or if several get in every week and you cannot find how. We identify the insect, inspect the doors and foundation, and tell you if a treatment is useful. If it is, the product is registered by Health Canada and everyone leaves during the application.',
-        'We give the price for ground beetles by phone. A photo [on WhatsApp](whatsapp) is usually enough to recognize one, so start with that.',
+        'Start with a photo [on WhatsApp](whatsapp). It is usually enough to recognize a ground beetle and to know if a visit would help.',
       ],
       identification: [
         'The head tells you more than the colour. On a ground beetle it sticks out in front of the body, and big ones have visible jaws. On a cockroach it is [hidden behind a plate shaped like a shield](https://hles.unl.edu/insects/urban-entomology/cockroaches/), so you mostly see antennae.',
@@ -256,7 +256,7 @@ const groundBeetles: Pest = {
         },
         {
           question: 'How much does an exterminator charge for a ground beetle?',
-          answer: 'Usually nothing, because putting them outside is almost always enough. If the photo shows a [cockroach](pest/cockroaches), that is a different job, priced by how bad the infestation is.',
+          answer: 'Usually nothing, because putting the insect outside is almost always enough. If the photo shows a [cockroach](pest/cockroaches), that is a different job, and the price depends on how far the infestation has spread.',
         },
       ],
     },

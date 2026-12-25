@@ -133,7 +133,7 @@ const fieldMice: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des mulots?',
-          answer: "Le travail ressemble à celui pour les souris. Le prix dépend surtout des trous à boucher et de la grandeur de la maison. L'inspection est gratuite. Si vous êtes locataire, écrivez d'abord à votre propriétaire. Le guide [qui paie l'exterminateur](guide/who-pays-exterminator) explique ses obligations et contient un modèle d'avis.",
+          answer: "Comme pour les souris communes, le prix dépend surtout des trous à boucher et de la grandeur de la maison. L'inspection est gratuite. Si vous êtes locataire, écrivez d'abord à votre propriétaire. Le guide [qui paie l'exterminateur](guide/who-pays-exterminator) explique ses obligations et contient un modèle d'avis.",
         },
       ],
     },
@@ -258,7 +258,7 @@ const fieldMice: Pest = {
         },
         {
           question: 'How much does an exterminator cost for field mice?',
-          answer: 'The work is much like a house mouse job. The price depends mostly on the gaps to seal and the size of the house. The inspection is free. If you rent, write to your landlord first. Our guide on [who pays the exterminator](guide/who-pays-exterminator) explains what they owe you and includes a sample notice.',
+          answer: 'As with house mice, the price depends mostly on the gaps to seal and the size of the house. The inspection is free. If you rent, write to your landlord first. Our guide on [who pays the exterminator](guide/who-pays-exterminator) explains what they owe you and includes a sample notice.',
         },
       ],
     },

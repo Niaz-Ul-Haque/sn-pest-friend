@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const cloverMites: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/small-bugs', 'pest/bird-mites', 'pest/bed-bugs', 'pest/spiders', 'pest/booklice'],
   sources: [
     { label: 'Alberta Agriculture, Control of Clover Mites', url: 'https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/agdex582' },
@@ -52,7 +52,7 @@ const cloverMites: Pest = {
       treatment: [
         "Vous pouvez régler ça sans exterminateur dans la plupart des cas. [Penn State](https://extension.psu.edu/clover-mites) écrit qu'un traitement chimique n'est pas nécessaire à l'intérieur, puisque ces acariens ne s'y reproduisent pas et s'y dessèchent.",
         "Attention aux conseils américains pour les plantes et la pelouse. L'[Université d'État de l'Utah](https://extension.usu.edu/planthealth/ipm/ornamental-pest-guide/arthopods/mites/clover-mite), par exemple, nomme le dicofol. Il fait partie des 33 molécules que [Montréal interdit](https://montreal.ca/sujets/utilisation-des-pesticides) depuis le 1er janvier 2022, et un résident qui en utilise peut recevoir une amende.",
-        "Appelez-nous si vous n'êtes pas certain de ce que vous voyez, surtout si les points rouges sont près d'un lit ou si quelqu'un se fait piquer. On les identifie sur photo ou sur place, et l'inspection est gratuite. Le prix d'un traitement, s'il en faut un, se donne au téléphone. Le produit est alors homologué par Santé Canada et appliqué selon son étiquette, et les gens et les animaux sortent pendant ce temps.",
+        "Appelez-nous si vous n'êtes pas certain de ce que vous voyez, surtout si les points rouges sont près d'un lit ou si quelqu'un se fait piquer. On les identifie sur photo ou sur place, et l'inspection est gratuite. S'il faut traiter, on vous donne le prix avant de commencer. Le produit est homologué par Santé Canada et appliqué selon son étiquette, et les gens et les animaux sortent pendant ce temps.",
       ],
       identification: [
         "Prenez une photo en gros plan et comptez les pattes. L'adulte en a huit. Les deux de devant sont deux ou trois fois plus longues que les autres et pointent vers l'avant, si bien qu'on les prend pour des antennes.",
@@ -178,7 +178,7 @@ const cloverMites: Pest = {
       treatment: [
         'You can deal with this without an exterminator in most cases. [Penn State](https://extension.psu.edu/clover-mites) says chemical treatment is not necessary indoors, since these mites do not reproduce there and they dry out.',
         'Be careful with American advice for plants and lawns. [Utah State University](https://extension.usu.edu/planthealth/ipm/ornamental-pest-guide/arthopods/mites/clover-mite), for example, names dicofol. It is one of the 33 ingredients [Montreal has banned](https://montreal.ca/en/topics/using-pesticides) since January 1, 2022, and a resident who uses it may be fined.',
-        'Call us if you are not sure what you are looking at, especially if the red specks are near a bed or someone is getting bitten. We identify them from a photo or on site, and the inspection is free. We give the price of a treatment by phone if one is needed. The product is then registered by Health Canada and applied according to its label, and people and pets leave while it is done.',
+        'Call us if you are not sure what you are looking at, especially if the red specks are near a bed or someone is getting bitten. We identify them from a photo or on site, and the inspection is free. If treatment is needed, you get the price before we start. The product is registered by Health Canada and applied according to its label, and people and pets leave while it is done.',
       ],
       identification: [
         'Take a close-up photo and count the legs. An adult has eight. The front pair is two to three times longer than the others and points forward, so people often take it for antennae.',

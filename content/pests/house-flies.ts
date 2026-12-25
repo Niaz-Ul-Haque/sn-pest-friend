@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const houseFlies: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/boxelder-bugs', 'pest/fruit-flies', 'pest/drain-flies', 'pest/mice', 'guide/pest-calendar'],
   sources: [
     { label: 'Santé Canada, pollénies et autres mouches infestant les habitations', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/mouches-infestant-habitations.html' },
@@ -51,7 +51,7 @@ const houseFlies: Pest = {
       treatment: [
         "Quelques pollénies par semaine en hiver, ça se règle à l'aspirateur, et aucune visite ne les empêchera de sortir du mur ce jour-là. L'été, un bac propre et une moustiquaire en bon état valent mieux qu'un insecticide. L'Université du Maryland ne recommande d'ailleurs pas d'en vaporiser dans la maison contre les mouches.",
         "Une visite vaut la peine dans trois situations : des dizaines de pollénies chaque semaine, des mouches métalliques dont vous ne trouvez pas l'origine, ou un commerce où l'on prépare de la nourriture.",
-        "On identifie la mouche, on cherche par où elle entre ou ce qui la nourrit, et on vous montre les fentes à sceller autour des fenêtres et sous la corniche. S'il faut traiter l'entretoit ou des fissures, on utilise un produit homologué par Santé Canada et vous restez dehors, avec vos animaux, le temps qu'on vous indique. Le prix se donne par téléphone, et la [soumission](quote) est gratuite.",
+        "On identifie la mouche, on cherche par où elle entre ou ce qui la nourrit, et on vous montre les fentes à sceller autour des fenêtres et sous la corniche. S'il faut traiter l'entretoit ou des fissures, on utilise un produit homologué par Santé Canada et vous restez dehors, avec vos animaux, le temps qu'on vous indique. Le prix dépend de ce qu'il faut traiter, et la [soumission](quote) est gratuite.",
       ],
       identification: [
         "La saison et la vitesse suffisent souvent. Pour être certain, regardez les ailes d'une mouche posée.",
@@ -174,7 +174,7 @@ const houseFlies: Pest = {
       treatment: [
         'A few cluster flies a week in winter is a job for the vacuum, and no visit will stop them from leaving the wall that day. In summer, a clean bin and a good screen beat insecticide. The University of Maryland does not recommend spraying insecticide indoors for flies.',
         'A visit is worth paying for in three situations: dozens of cluster flies every week, metallic flies you cannot trace, or a business that prepares food.',
-        'We identify the fly, look for its way in or its food, and show you which gaps to seal around windows and under the eaves. If the attic or cracks need treatment, we use a product registered by Health Canada, and you stay out with your pets for as long as we tell you. We give the price by phone, and the [quote](quote) is free.',
+        'We identify the fly, look for its way in or its food, and show you which gaps to seal around windows and under the eaves. If the attic or cracks need treatment, we use a product registered by Health Canada, and you stay out with your pets for as long as we tell you. The price depends on what needs treating, and the [quote](quote) is free.',
       ],
       identification: [
         'Season and speed are often enough. To be certain, look at the wings of one that has landed.',

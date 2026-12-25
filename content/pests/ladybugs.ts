@@ -52,7 +52,7 @@ const ladybugs: Pest = {
       treatment: [
         "Quelques coccinelles dans une fenêtre ne demandent pas d'exterminateur. Santé Canada écrit que le seul moyen de lutter contre elles est de les empêcher d'entrer. À l'intérieur, l'[Université du Kentucky](https://entomology.mgcafe.uky.edu/ef416) déconseille en général les insecticides, qui donnent peu de résultats et peuvent tacher. Notre guide sur les [insectes d'hiver](guide/winter-insects) explique ce qui arrive quand on vaporise un mur plein d'insectes endormis.",
         "Appelez-nous si elles sortent par dizaines semaine après semaine et que vous ne trouvez pas d'où, ou si l'insecte ne correspond pas au tableau plus bas. On l'identifie et on cherche par où il passe. L'inspection est gratuite.",
-        "Pour les coccinelles, le prix se donne par téléphone, au 514 582-4400. Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour nommer l'insecte. Si un produit s'avère utile, il doit être homologué par Santé Canada et appliqué selon son étiquette, et tout le monde sort pendant l'application, animaux compris.",
+        "Une photo envoyée [par WhatsApp](whatsapp) ou un appel au 514 582-4400 suffit souvent pour savoir si une visite est utile. Si un produit s'avère utile, il doit être homologué par Santé Canada et appliqué selon son étiquette, et tout le monde sort pendant l'application, animaux compris.",
       ],
       identification: [
         "Le nombre de points ne vous aidera pas beaucoup. Une coccinelle asiatique peut en avoir 18 ou aucun, et ils pâlissent avec l'âge. Regardez plutôt la plaque blanche juste derrière la tête. Des marques noires y dessinent un M, ou un W selon le côté d'où vous la regardez. Chez certaines, le M est rempli et ressemble à une grosse tache.",
@@ -125,7 +125,7 @@ const ladybugs: Pest = {
         },
         {
           question: 'Faut-il un exterminateur pour une invasion de coccinelles?',
-          answer: "Pas pour celles que l'aspirateur peut ramasser. Une visite devient utile si elles reviennent chaque automne et que vous ne trouvez pas l'ouverture. Le prix se donne par téléphone et l'inspection est gratuite.",
+          answer: "Pas pour celles que l'aspirateur peut ramasser. Une visite devient utile si elles reviennent chaque automne et que vous ne trouvez pas l'ouverture. L'inspection est gratuite, et vous avez le prix avant qu'on commence.",
         },
       ],
     },
@@ -169,7 +169,7 @@ const ladybugs: Pest = {
       treatment: [
         'A few ladybugs on a window do not call for an exterminator. Health Canada says the only way to control them is to keep them from getting in. Indoors, the [University of Kentucky](https://entomology.mgcafe.uky.edu/ef416) generally advises against insecticide, which does little and may stain. Our guide to [winter insects](guide/winter-insects) covers what happens when you spray a wall full of sleeping bugs.',
         'Call us if dozens keep coming out week after week and you cannot find where from, or if your insect does not match the table below. We identify it and look for the way in. The inspection is free.',
-        'For ladybugs, we give the price by phone at 514 582-4400. A photo [on WhatsApp](whatsapp) is often enough to put a name on the insect. If a product turns out to be useful, it has to be registered by Health Canada and applied according to its label, and people and pets leave while that is done.',
+        'A photo [on WhatsApp](whatsapp) or a call to 514 582-4400 is often enough to know if a visit is useful. If a product turns out to be useful, it has to be registered by Health Canada and applied according to its label, and people and pets leave while that is done.',
       ],
       identification: [
         'Counting spots will not get you far. An Asian lady beetle can have 18 of them or none, and they fade with age. Check the white plate just behind the head. Black marks there form an M, or a W if you look from the other side. On some beetles the M is filled in and looks like one large blotch.',
@@ -242,7 +242,7 @@ const ladybugs: Pest = {
         },
         {
           question: 'Do I need an exterminator for a ladybug infestation?',
-          answer: 'Not for the ones a vacuum can handle. A visit makes sense if they return every fall and you cannot find the opening. We give the price by phone, and the inspection is free.',
+          answer: 'Not for the ones a vacuum can handle. A visit makes sense if they return every fall and you cannot find the opening. The inspection is free, and you get the price before we start.',
         },
       ],
     },

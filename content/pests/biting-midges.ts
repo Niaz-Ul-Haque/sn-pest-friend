@@ -61,7 +61,7 @@ const bitingMidges: Pest = {
             "un nid d'oiseau se trouve près de la fenêtre ou de la sortie d'air.",
           ],
         },
-        "Si vous avez attrapé un insecte, collez-le sur du ruban transparent et envoyez une [photo par WhatsApp](whatsapp). L'inspection est gratuite. S'il y a un traitement à faire, le prix se donne par téléphone.",
+        "Si vous avez attrapé un insecte, collez-le sur du ruban transparent et envoyez une [photo par WhatsApp](whatsapp). Elle nous aide à savoir si une visite est utile.",
       ],
       identification: [
         "On reconnaît rarement un brûlot en le regardant. Fiez-vous plutôt à l'endroit et à l'heure.",
@@ -202,7 +202,7 @@ const bitingMidges: Pest = {
             'there is a bird nest near the window or air vent.',
           ],
         },
-        'If you caught a bug, stick it to clear tape and send a [photo on WhatsApp](whatsapp). The inspection is free. If something does need treating, we give the price by phone.',
+        'If you caught a bug, stick it to clear tape and send a [photo on WhatsApp](whatsapp). It helps us tell whether a visit is useful.',
       ],
       identification: [
         'You will rarely identify a no-see-um by looking at it. Go by the place and the hour instead.',

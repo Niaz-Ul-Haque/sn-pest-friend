@@ -146,7 +146,7 @@ const longhornBeetles: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour un longicorne?',
-          answer: "Vous n'aurez probablement rien à payer, parce qu'il n'y a rien à traiter. Si les traces viennent d'un autre insecte du bois, l'inspection est gratuite et le prix se donne par téléphone.",
+          answer: "Vous n'aurez probablement rien à payer, parce qu'il n'y a rien à traiter. Si les traces viennent d'un autre insecte du bois, l'inspection est gratuite et on fixe le prix après avoir vu le bois.",
         },
       ],
     },
@@ -284,7 +284,7 @@ const longhornBeetles: Pest = {
         },
         {
           question: 'How much does an exterminator cost for a longhorn beetle?',
-          answer: 'You will probably have nothing to pay, because there is nothing to treat. If the signs come from another wood insect, the inspection is free and we give the price by phone.',
+          answer: 'You will probably have nothing to pay, because there is nothing to treat. If the signs come from another wood insect, the inspection is free and we set the price after seeing the wood.',
         },
       ],
     },

@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const birdMites: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/bed-bugs', 'guide/identify-bug-bites', 'pest/clover-mites', 'guide/pigeons-on-balcony', 'pest/rats'],
   sources: [
     { label: "Environnement et Changement climatique Canada, protection des nids d'oiseaux migrateurs", url: 'https://www.canada.ca/fr/environnement-changement-climatique/services/prevention-effets-nefastes-oiseaux-migrateurs/fiche-information-protection-nids-vertu-rom-2022.html' },
@@ -52,7 +52,7 @@ const birdMites: Pest = {
       treatment: [
         "Tant que le nid reste là, d'autres acariens peuvent entrer. Si vous avez le droit d'enlever le nid et qu'il est facile à atteindre, vous pouvez probablement régler ça sans nous. Ceux qui restent dans la maison finissent par mourir de faim, selon l'[Université de Californie à Davis](https://bohart.ucdavis.edu/sites/g/files/dgvnsk4616/files/media/documents/note_57_biting_nest_mites.pdf).",
         "On ne s'occupe pas des oiseaux, pigeons compris. La [Ville de Montréal](https://montreal.ca/sujets/oiseaux-et-autres-animaux-sauvages) rappelle qu'il est interdit de capturer, de relocaliser ou de tuer un animal sauvage. On peut identifier l'insecte ou l'acarien, écarter les [punaises de lit](pest/bed-bugs) et traiter une infestation de [rats](pest/rats) ou de [souris](pest/mice).",
-        "Le prix se donne par téléphone, au 514 582-4400, et l'inspection est gratuite. Tout produit utilisé à l'intérieur est homologué par Santé Canada et appliqué selon son étiquette, une fois les gens et les animaux sortis.",
+        "Appelez au 514 582-4400 et dites-nous où vous voyez les points. On vous dira si une visite est utile, et l'inspection est gratuite. Tout produit utilisé à l'intérieur est homologué par Santé Canada et appliqué selon son étiquette, une fois les gens et les animaux sortis.",
       ],
       identification: [
         "Une piqûre ne suffit pas pour trancher. Cherchez d'où elle vient.",
@@ -185,7 +185,7 @@ const birdMites: Pest = {
       treatment: [
         'As long as the nest is there, more mites can come in. If you are allowed to remove it and it is easy to reach, you can probably deal with this without us. The mites left in the house eventually starve, according to the [University of California, Davis](https://bohart.ucdavis.edu/sites/g/files/dgvnsk4616/files/media/documents/note_57_biting_nest_mites.pdf).',
         'We do not deal with birds, pigeons included. The [City of Montreal](https://montreal.ca/en/topics/birds-and-other-wild-animals) reminds residents that it is illegal to capture, relocate or kill wild animals. We can identify the insect or mite, rule out [bed bugs](pest/bed-bugs) and treat a [rat](pest/rats) or [mouse](pest/mice) infestation.',
-        'We give the price by phone at 514 582-4400, and the inspection is free. Any product used indoors is registered by Health Canada and applied according to its label, after people and pets have left.',
+        'Call 514 582-4400 and tell us where you see the specks. We will say whether a visit is useful, and the inspection is free. Any product used indoors is registered by Health Canada and applied according to its label, after people and pets have left.',
       ],
       identification: [
         'A bite is not enough to settle it. Look for where it came from.',

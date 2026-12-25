@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const larderBeetles: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/carpet-beetles', 'pest/cluster-flies', 'guide/dead-mouse-smell', 'pest/mice', 'guide/winter-insects'],
   sources: [
     { label: 'Commission canadienne des grains, dermeste du lard', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/dermeste-lard.html' },
@@ -53,7 +53,7 @@ const larderBeetles: Pest = {
       treatment: [
         "Si le problème est un sac de moulée, vous venez de le régler. Sans nourriture, ces insectes ne survivent pas, selon l'Université du Wisconsin. Deux dermestes sur un rebord de fenêtre en avril ne justifient pas non plus une visite.",
         "Appelez si vous en trouvez toutes les semaines sans voir pourquoi, s'ils sortent des murs ou des luminaires, ou si ça revient chaque printemps. On cherche ce qui les nourrit et par où c'est entré. S'il s'agit de [souris](pest/mice), on règle d'abord les souris, sinon il y aura une autre carcasse. Pour un écureuil ou un oiseau mort, il faut une compagnie de gestion de la faune.",
-        "Oubliez les [bombes insecticides](guide/bug-bombs). Elles n'entrent pas dans les murs, et Santé Canada a révoqué l'homologation de celles qui étaient vendues pour la maison. L'inspection est gratuite et le prix se donne par téléphone.",
+        "Oubliez les [bombes insecticides](guide/bug-bombs). Elles n'entrent pas dans les murs, et Santé Canada a révoqué l'homologation de celles qui étaient vendues pour la maison. L'inspection est gratuite, et le prix dépend de l'endroit où se cache leur nourriture.",
       ],
       identification: [
         "On confond souvent le dermeste du lard avec l'[anthrène](pest/carpet-beetles), son petit cousin mangeur de laine. Le dermeste est environ trois fois plus long que l'anthrène moucheté.",
@@ -179,7 +179,7 @@ const larderBeetles: Pest = {
       treatment: [
         'If the problem was a bag of kibble, you have just solved it. Without food these insects do not survive, according to the University of Wisconsin. Two larder beetles on a windowsill in April do not call for a visit either.',
         'Call if you find them every week without knowing why, if they come out of walls or light fixtures, or if they return each spring. We look for what is feeding them and how it got in. If it is [mice](pest/mice), we deal with the mice first, or there will be another carcass. A dead squirrel or bird is a job for a wildlife company.',
-        'Forget [bug bombs](guide/bug-bombs). They do not reach inside walls, and Health Canada has cancelled the registration of the ones sold for home use. The inspection is free and we give the price by phone.',
+        'Forget [bug bombs](guide/bug-bombs). They do not reach inside walls, and Health Canada has cancelled the registration of the ones sold for home use. The inspection is free, and the price depends on where their food is hidden.',
       ],
       identification: [
         'People often mix up larder beetles and [carpet beetles](pest/carpet-beetles), their smaller wool-eating cousins. A larder beetle is about three times as long as the speckled kind.',

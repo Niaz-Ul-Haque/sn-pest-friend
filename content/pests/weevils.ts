@@ -60,7 +60,7 @@ const weevils: Pest = {
             "vous gérez une épicerie, un restaurant ou un entrepôt. Voyez la page des [commerces](commercial).",
           ],
         },
-        "On cherche alors la réserve de grains qui les nourrit. Gardez deux ou trois insectes dans un petit pot, ou envoyez-nous une photo [par WhatsApp](whatsapp). L'inspection est gratuite et le prix se donne par téléphone.",
+        "On cherche alors la réserve de grains qui les nourrit. Gardez deux ou trois insectes dans un petit pot, ou envoyez-nous une photo [par WhatsApp](whatsapp). L'inspection est gratuite.",
       ],
       identification: [
         "Regardez la tête avec le zoom du téléphone. Un museau mince, presque comme une trompe, confirme le charançon. Le charançon du riz porte sur le dos quatre taches orangées, parfois pâles, et celui des grains est brun foncé partout.",
@@ -132,7 +132,7 @@ const weevils: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des charançons?',
-          answer: "Souvent rien, parce que la plupart des gens règlent le problème en jetant un sac. Si une visite est utile, on vous donne le prix par téléphone. L'inspection est gratuite.",
+          answer: "Souvent rien, parce que la plupart des gens règlent le problème en jetant un sac. Si une visite est utile, l'inspection est gratuite et le prix dépend de l'endroit où se cachent les grains.",
         },
       ],
     },
@@ -184,7 +184,7 @@ const weevils: Pest = {
             'you run a grocery store, restaurant or warehouse. See our [commercial](commercial) page.',
           ],
         },
-        'In those cases we look for the stash of grain that feeds them. Keep two or three insects in a small jar, or send us a photo [on WhatsApp](whatsapp). The inspection is free and we give the price by phone.',
+        'In those cases we look for the stash of grain that feeds them. Keep two or three insects in a small jar, or send us a photo [on WhatsApp](whatsapp). The inspection is free.',
       ],
       identification: [
         'Zoom in on the head with your phone. A thin snout, almost like a trunk, means a weevil. Rice weevils have four orange spots on their back, sometimes faint. Granary weevils are dark brown all over.',
@@ -256,7 +256,7 @@ const weevils: Pest = {
         },
         {
           question: 'How much does an exterminator cost for weevils?',
-          answer: 'Often nothing, since most people solve this by throwing out one bag. If a visit would help, we give you the price by phone. The inspection is free.',
+          answer: 'Often nothing, since most people solve this by throwing out one bag. If a visit would help, the inspection is free and the price depends on where the grain is hidden.',
         },
       ],
     },

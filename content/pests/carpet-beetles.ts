@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const carpetBeetles: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/clothes-moths', 'pest/bed-bugs', 'pest/silverfish', 'guide/bed-bug-bites'],
   sources: [
     { label: 'University of California IPM, carpet beetles', url: 'https://ipm.ucanr.edu/home-and-landscape/carpet-beetles/' },
@@ -51,7 +51,7 @@ const carpetBeetles: Pest = {
       treatment: [
         "Deux ou trois adultes sur un rebord de fenêtre ne demandent pas d'exterminateur. Appelez-nous si les larves reviennent après un vrai ménage, si vous ne trouvez pas ce qu'elles mangent ou si un tapis mur à mur est touché dans plus d'une pièce.",
         "On confirme d'abord l'insecte, souvent à partir d'une peau vide. Ensuite, on cherche la source, qui n'est pas toujours un tissu : un nid d'oiseau dans un mur ou une [souris](pest/mice) morte sous un plancher nourrit aussi des larves. Quand un traitement est justifié, on applique un produit homologué par Santé Canada dans les fissures, le long des plinthes et sous les bords du tapis. On ne vaporise ni les vêtements ni la literie : ils se lavent.",
-        "Les personnes et les animaux sortent pendant l'application, et on vous donne l'heure du retour. Pour les anthrènes, le prix se donne au téléphone. L'inspection et la soumission sont gratuites : [envoyez-nous une photo](whatsapp) de la larve ou de la peau.",
+        "Les personnes et les animaux sortent pendant l'application, et on vous donne l'heure du retour. Le prix dépend des pièces et des tapis à traiter, et l'inspection et la soumission sont gratuites. Pour commencer, [envoyez-nous une photo](whatsapp) de la larve ou de la peau.",
       ],
       identification: [
         "L'adulte a l'air d'une minuscule coccinelle mouchetée de noir, de blanc et de jaune foncé. Une espèce voisine, l'attagène, est ovale, noire et luisante, et atteint 5 mm. Sa larve est lisse, s'amincit vers l'arrière et finit par une touffe de longs poils.",
@@ -181,7 +181,7 @@ const carpetBeetles: Pest = {
       treatment: [
         'Two or three adults on a windowsill do not call for an exterminator. Call us if larvae come back after a proper cleaning, if you cannot find what they are eating, or if wall-to-wall carpet is affected in more than one room.',
         'We confirm the insect first, often from an empty skin. Then we look for the source, which is not always fabric: a bird nest in a wall or a dead [mouse](pest/mice) under a floor feeds larvae too. If treatment makes sense, we apply a product registered by Health Canada in cracks, along baseboards and under the carpet edges. We do not spray clothing or bedding. Those get washed.',
-        'People and pets leave during the application, and we tell you when to come back. We give the price for carpet beetles by phone. The inspection and quote are free. [Send us a photo](whatsapp) of the larva or the skin.',
+        'People and pets leave during the application, and we tell you when to come back. The price depends on the rooms and carpets to treat, and the inspection and quote are free. To start, [send us a photo](whatsapp) of the larva or the skin.',
       ],
       identification: [
         'The adult looks like a tiny ladybug speckled black, white and dark yellow. A close relative, the black carpet beetle, is oval, shiny and up to 5 mm long. Its larva is smooth, narrows toward the back and ends in a tuft of long hairs.',

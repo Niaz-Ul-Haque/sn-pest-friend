@@ -65,7 +65,7 @@ const hornets: Pest = {
             "Dites-nous si vous avez déjà vaporisé ou frappé le nid.",
           ],
         },
-        "Le prix est donné au téléphone, parce qu'il dépend de la hauteur et de l'accès. L'inspection et la soumission sont gratuites. Après le traitement, attendez de ne plus voir d'insectes avant de reprendre la tonte ou la taille.",
+        "Le prix dépend de la hauteur du nid et de l'accès. L'inspection et la soumission sont gratuites. Après le traitement, attendez de ne plus voir d'insectes avant de reprendre la tonte ou la taille.",
       ],
       identification: [
         "En français, on appelle souvent « frelon » toute grosse guêpe. La guêpe à taches blanches est pourtant de la même famille que les guêpes jaunes. L'anglais entretient la confusion avec le nom « bald-faced hornet ».",
@@ -173,7 +173,7 @@ const hornets: Pest = {
         },
         {
           question: "Combien coûte l'enlèvement d'un gros nid gris?",
-          answer: "On donne le prix au téléphone ou sur photo, selon la hauteur et l'accès. La soumission est gratuite. Pour les autres [guêpes](pest/wasps), le [calculateur](quote) donne une estimation.",
+          answer: "Le prix se fixe après l'inspection, qui est gratuite. Si vous nous envoyez une photo du nid, on peut vous en donner une idée avant. Pour les autres [guêpes](pest/wasps), le [calculateur](quote) donne une estimation.",
         },
       ],
     },
@@ -230,7 +230,7 @@ const hornets: Pest = {
             'Tell us if you have already sprayed or hit the nest.',
           ],
         },
-        'We give the price by phone, because it depends on the height and the access. The inspection and the quote are free. After treatment, wait until you see no more insects before you mow or trim again.',
+        'The price depends on how high the nest is and how easy it is to reach. The inspection and the quote are free. After treatment, wait until you see no more insects before you mow or trim again.',
       ],
       identification: [
         'People call almost any big wasp a hornet, and the name "bald-faced hornet" does not help. This wasp belongs to the same group as yellowjackets. The French name, "guêpe à taches blanches", means white-spotted wasp.',
@@ -338,7 +338,7 @@ const hornets: Pest = {
         },
         {
           question: 'How much does it cost to remove a big grey nest?',
-          answer: 'We price it by phone or from a photo, based on height and access. The quote is free. For other [wasps](pest/wasps), the [calculator](quote) gives an estimate.',
+          answer: 'We set the price after the inspection, which is free. If you send us a photo of the nest, we can give you an idea before that. For other [wasps](pest/wasps), the [calculator](quote) gives an estimate.',
         },
       ],
     },

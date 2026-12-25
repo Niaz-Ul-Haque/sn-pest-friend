@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const drainFlies: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/fruit-flies', 'pest/house-flies', 'pest/cockroaches', 'pest/silverfish'],
   sources: [
     { label: 'Alabama Extension, drain flies in the home', url: 'https://www.aces.edu/blog/topics/home-family/drain-flies-in-the-home-identification-management/' },
@@ -50,7 +50,7 @@ const drainFlies: Pest = {
       treatment: [
         "Une brosse rigide règle la plupart des cas, et un pesticide est rarement utile. Un insecticide ne doit jamais aller dans un drain. En vaporiser dans la pièce tue les adultes du jour, pas ceux de demain.",
         "Appelez un plombier avant nous si le drain est bouché, si un tuyau fuit derrière un mur ou si l'eau remonte au sous-sol. Aucun traitement ne tient tant que la fuite nourrit les larves.",
-        "Appelez-nous si vous avez nettoyé et que les mouches restent. On vérifie que ce sont bien des psychodes, on teste les drains, le pied de la toilette et les coins humides, puis on vous dit s'il faut un traitement ou un plombier. Dans un immeuble, la source peut être chez le voisin ou dans une colonne commune. Le prix se donne par téléphone. [Une photo](whatsapp) suffit souvent pour savoir par où commencer.",
+        "Appelez-nous si vous avez nettoyé et que les mouches restent. On vérifie que ce sont bien des psychodes, on teste les drains, le pied de la toilette et les coins humides, puis on vous dit s'il faut un traitement ou un plombier. Dans un immeuble, la source peut être chez le voisin ou dans une colonne commune. L'inspection est gratuite, et [une photo](whatsapp) suffit souvent pour savoir par où commencer.",
       ],
       identification: [
         "Regardez les ailes. La mouche de drain les a larges, ovales et couvertes de poils, comme un papillon de nuit.",
@@ -178,7 +178,7 @@ const drainFlies: Pest = {
       treatment: [
         'A stiff brush solves most cases, and pesticide is rarely useful. Insecticide must never go down a drain. Spraying the room kills the adults you see today and does nothing about the ones due tomorrow.',
         'Call a plumber before you call us if the drain is blocked, a pipe is leaking behind a wall or water is backing up in the basement. No treatment holds while a leak keeps feeding the larvae.',
-        'Call us when you have cleaned and the flies are still there. We confirm that they are drain flies, test the drains, the base of the toilet and the damp corners, then tell you whether you need treatment or a plumber. In an apartment building, the source may be next door or in a shared stack. We give the price by phone. [A photo](whatsapp) is often enough to know where to start.',
+        'Call us when you have cleaned and the flies are still there. We confirm that they are drain flies, test the drains, the base of the toilet and the damp corners, then tell you whether you need treatment or a plumber. In an apartment building, the source may be next door or in a shared stack. The inspection is free, and [a photo](whatsapp) is often enough to know where to start.',
       ],
       identification: [
         'Look at the wings. On a drain fly they are wide, oval and covered in hair, like those of a moth.',

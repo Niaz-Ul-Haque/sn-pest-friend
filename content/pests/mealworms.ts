@@ -138,7 +138,7 @@ const mealworms: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des ténébrions?',
-          answer: "Le prix se donne par téléphone, au 514 582-4400. L'inspection est gratuite. Dans une maison, jeter le bon sac règle souvent le problème sans nous.",
+          answer: "Dans une maison, jeter le bon sac règle souvent le problème sans nous. Sinon, appelez au 514 582-4400. L'inspection est gratuite, et le prix dépend du travail à faire.",
         },
       ],
     },
@@ -268,7 +268,7 @@ const mealworms: Pest = {
         },
         {
           question: 'How much does an exterminator cost for mealworms?',
-          answer: 'We give the price by phone, at 514 582-4400. The inspection is free. In a house, throwing out the right bag often solves the problem without us.',
+          answer: 'In a house, throwing out the right bag often solves the problem without us. If not, call 514 582-4400. The inspection is free, and the price depends on the work needed.',
         },
       ],
     },

@@ -147,7 +147,7 @@ const odorousHouseAnts: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des fourmis odorantes?',
-          answer: "Le prix se donne par téléphone, parce qu'il dépend du nombre de nids et de l'accès aux murs. L'inspection et la soumission sont gratuites. Appelez au 514 582-4400.",
+          answer: "Ça dépend du nombre de nids et de l'accès aux murs, alors on fixe le prix après l'inspection. L'inspection et la soumission sont gratuites. Appelez au 514 582-4400.",
         },
       ],
     },
@@ -287,7 +287,7 @@ const odorousHouseAnts: Pest = {
         },
         {
           question: 'How much does an exterminator cost for odorous house ants?',
-          answer: 'We give the price by phone, because it depends on how many nests there are and whether we can get into the walls. The inspection and the quote are free. Call 514 582-4400.',
+          answer: 'It depends on how many nests there are and whether we can get into the walls, so we set the price after the inspection. The inspection and the quote are free. Call 514 582-4400.',
         },
       ],
     },

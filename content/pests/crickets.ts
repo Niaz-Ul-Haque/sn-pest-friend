@@ -53,7 +53,7 @@ const crickets: Pest = {
         "Un grillon ou deux ne valent pas une visite d'exterminateur. L'[Université du Missouri](https://extension.missouri.edu/publications/g7366) écrit que vaporiser l'air ou de grandes surfaces donne peu de résultats. Un piège collant bien placé coûte moins cher.",
         "Appelez-nous si vous voyez des grillons bruns de plusieurs tailles en plein hiver, parce qu'ils se reproduisent peut-être dans le bâtiment. Appelez aussi s'il y en a des dizaines au sous-sol, ou si vous avez un commerce et ne trouvez pas d'où ils sortent. On identifie l'espèce, on cherche les accès et les coins chauds ou humides, puis on traite les fentes au besoin avec un produit homologué par Santé Canada. Les gens et les animaux sortent pendant l'application.",
         "Dehors, la Ville de Montréal limite l'usage commercial des pesticides à une [liste de cas](https://montreal.ca/obtenir-un-permis-commercial-pour-lutilisation-de-pesticides), et les grillons n'y sont pas. Il reste les biopesticides et quelques produits permis en tout temps. On commence donc par les accès et l'éclairage.",
-        "Le prix pour des grillons se donne par téléphone. Avant la visite, gardez un insecte dans un pot et notez les pièces où vous entendez le chant.",
+        "Avant notre visite, gardez un grillon dans un pot et notez les pièces où vous entendez le chant.",
       ],
       identification: [
         "Trois sortes de grillons entrent dans les maisons d'ici. La couleur et les ailes suffisent pour les distinguer. La dernière colonne du tableau dit à quoi vous attendre avec chacune.",
@@ -126,7 +126,7 @@ const crickets: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des grillons?',
-          answer: "Ça dépend de ce qu'il y a à faire. Appelez au 514 582-4400 ou envoyez une photo, et on vous dira si des pièges suffisent. L'inspection est gratuite.",
+          answer: "Le prix dépend du travail à faire. Appelez au 514 582-4400 ou envoyez une photo, et on vous dira si des pièges suffisent. L'inspection est gratuite.",
         },
       ],
     },
@@ -171,7 +171,7 @@ const crickets: Pest = {
         'One or two crickets are not worth an exterminator visit. The [University of Missouri](https://extension.missouri.edu/publications/g7366) says spraying the air or large surfaces is mostly ineffective. A sticky trap in the right place costs less.',
         'Call us if you see brown crickets of different sizes in the middle of winter, because they may be breeding in the building. The same goes for a basement with dozens of them, or a business that cannot find where they come from. We identify the species, look for entry points and for warm or damp corners, then treat the cracks if needed with a product registered by Health Canada. People and pets leave during the application.',
         'Outdoors, the City of Montreal limits commercial pesticide use to a [list of cases](https://montreal.ca/en/get-commercial-permit-pesticide-use), and crickets are not on it. That leaves biopesticides and a few products allowed at any time, so we start with entry points and lighting.',
-        'We give the price for crickets by phone. Before the visit, keep one in a jar and note the rooms where you hear it.',
+        'Before we visit, keep a cricket in a jar and note the rooms where you hear chirping.',
       ],
       identification: [
         'Three kinds of crickets come into homes here. Colour and wings are enough to tell them apart. The last column of the table says what to expect from each one.',
@@ -244,7 +244,7 @@ const crickets: Pest = {
         },
         {
           question: 'How much does an exterminator charge for crickets?',
-          answer: 'It depends on what needs doing. Call 514 582-4400 or send a photo, and we will tell you if traps are enough. The inspection is free.',
+          answer: 'It depends on the work needed. Call 514 582-4400 or send a photo, and we will tell you if traps are enough. The inspection is free.',
         },
       ],
     },

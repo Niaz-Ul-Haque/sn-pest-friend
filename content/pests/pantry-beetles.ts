@@ -148,7 +148,7 @@ const pantryBeetles: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour ces insectes?',
-          answer: "Le prix se donne par téléphone, après quelques questions, parce que la plupart des gens n'ont pas besoin d'une visite. L'inspection et la soumission sont gratuites.",
+          answer: "La plupart des gens n'ont pas besoin d'une visite et n'ont donc rien à payer. S'il en faut une, l'inspection et la soumission sont gratuites, et le prix dépend du travail à faire.",
         },
       ],
     },
@@ -288,7 +288,7 @@ const pantryBeetles: Pest = {
         },
         {
           question: 'How much does an exterminator cost for these beetles?',
-          answer: 'We give the price by phone after a few questions, because most people do not need a visit. The inspection and the quote are free.',
+          answer: 'Most people do not need a visit, so they have nothing to pay. If you do need one, the inspection and the quote are free, and the price depends on the work.',
         },
       ],
     },

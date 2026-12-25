@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const powderpostBeetles: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/holes-in-wood', 'pest/carpenter-ants', 'pest/termites', 'guide/buying-house-pests', 'guide/small-bugs'],
   sources: [
     { label: 'Institut canadien de conservation, insectes et signes de présence', url: 'https://www.canada.ca/fr/institut-conservation/services/agents-deterioration/ravageurs/insectes-signes-presence.html' },
@@ -53,7 +53,7 @@ const powderpostBeetles: Pest = {
       treatment: [
         "Vous avez le temps. Selon l'Université du Kentucky, les dégâts progressent lentement et beaucoup d'infestations s'éteignent d'elles-mêmes, parce que l'amidon du bois diminue en vieillissant. Elle parle même d'attendre et de surveiller comme d'un choix raisonnable.",
         "Pour quelques planches touchées, remplacez-les, puis attendez au moins six mois avant de refaire le fini du plancher. Un produit au borate pénètre seulement dans le bois nu, alors il ne sert à rien par-dessus un vernis. Au Canada, il lui faut aussi un numéro d'homologation. Pour un meuble ancien, parlez à un restaurateur avant d'appliquer quoi que ce soit.",
-        "Un exterminateur est utile pour nommer l'insecte, ou quand les trous sont dans les poutres d'un sous-sol humide. Envoyez une photo [par WhatsApp](whatsapp) ou [écrivez-nous](contact). L'inspection est gratuite et le prix se donne par téléphone.",
+        "Un exterminateur est utile pour nommer l'insecte, ou quand les trous sont dans les poutres d'un sous-sol humide. Envoyez une photo [par WhatsApp](whatsapp) ou [écrivez-nous](contact). L'inspection est gratuite, et le prix dépend de la quantité de bois touché.",
       ],
       identification: [
         "Regardez ce qui tombe du bois. C'est l'indice qui sépare le mieux les quatre insectes que les gens soupçonnent.",
@@ -189,7 +189,7 @@ const powderpostBeetles: Pest = {
       treatment: [
         'You have time. The University of Kentucky says the damage progresses slowly and many infestations die out by themselves, because the starch in wood drops as it ages. It even lists waiting and watching as a reasonable choice.',
         'If a few boards are affected, replace them, then wait at least six months before refinishing the floor. Borate products only soak into bare wood, so they do nothing on top of varnish. In Canada they also need a registration number. For an antique, talk to a furniture restorer before you apply anything.',
-        'An exterminator helps to name the insect, or when the holes are in the beams of a damp basement. Send us a photo [on WhatsApp](whatsapp) or [write to us](contact). The inspection is free and we give the price by phone.',
+        'An exterminator helps to name the insect, or when the holes are in the beams of a damp basement. Send us a photo [on WhatsApp](whatsapp) or [write to us](contact). The inspection is free, and the price depends on how much wood is affected.',
       ],
       identification: [
         'Look at what falls out of the wood. It is the best way to separate the four insects people suspect.',

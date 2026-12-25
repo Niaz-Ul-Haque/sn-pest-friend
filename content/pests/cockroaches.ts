@@ -14,7 +14,7 @@ const cockroaches: Pest = {
   text: {
     fr: {
       title: 'Exterminateur de coquerelles à Montréal | SN Pest Control',
-      description: "Des coquerelles dans la cuisine? Reconnaissez l'espèce, posez des pièges collants ce soir et voyez comment agit le gel-appât. 514 582-4400.",
+      description: "Des coquerelles dans la cuisine? Reconnaissez l'espèce, posez des pièges ce soir et voyez comment agit le gel-appât. Inspection gratuite. 514 582-4400.",
       heading: 'Extermination de coquerelles à Montréal',
       summary: "Une petite coquerelle brun pâle avec deux lignes foncées derrière la tête vit et se reproduit à l'intérieur. Prenez-la en photo, posez des pièges collants derrière le frigo et sous l'évier, et laissez l'aérosol de côté. On vient ensuite placer du gel-appât dans leurs cachettes.",
       imageCaption: 'La coquerelle germanique se reconnaît aux deux lignes foncées derrière la tête.',
@@ -288,7 +288,7 @@ const cockroaches: Pest = {
         },
         {
           question: 'How much does a cockroach exterminator cost in Montreal?',
-          answer: 'It depends on the work needed. A heavy infestation or several units mean more of it. The [calculator](quote) gives an estimate. For a restaurant or building, see the [commercial](commercial) page.',
+          answer: 'It depends on the work needed. There is more to do for a heavy infestation or several units. The [calculator](quote) gives an estimate. For a restaurant or building, see the [commercial](commercial) page.',
         },
       ],
     },

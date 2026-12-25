@@ -52,7 +52,7 @@ const stinkBugs: Pest = {
       treatment: [
         "Pour quelques punaises marbrées ou des cônes, un aspirateur suffit et vous n'avez pas besoin de nous. [Penn State](https://extension.psu.edu/brown-marmorated-stink-bug) déconseille l'insecticide à l'intérieur, parce qu'il en sort d'autres peu après. Sur un mur extérieur, un produit n'aide qu'un peu, et le soleil le dégrade en quelques jours ou une semaine.",
         "Une visite vaut la peine si elles reviennent chaque automne en nombre, ou si vous n'arrivez pas à dire ce que c'est. On identifie l'insecte et on regarde avec vous où il passe. S'il s'agit finalement d'une punaise de lit ou d'une [coquerelle](pest/cockroaches), la marche à suivre change.",
-        "Le prix se donne par téléphone, au 514 582-4400, après une photo reçue [par WhatsApp](whatsapp). L'inspection et la soumission sont gratuites. Tout produit appliqué est homologué par Santé Canada et utilisé selon son étiquette, une fois les gens et les animaux sortis.",
+        "Pour savoir si une visite est utile, envoyez une photo [par WhatsApp](whatsapp) ou appelez au 514 582-4400. L'inspection et la soumission sont gratuites. Tout produit appliqué est homologué par Santé Canada et utilisé selon son étiquette, une fois les gens et les animaux sortis.",
       ],
       identification: [
         "Commencez par les antennes. Deux bandes blanches bien nettes désignent la punaise marbrée, et le [gouvernement de l'Ontario](https://www.ontario.ca/fr/page/la-punaise-marbree) s'en sert pour confirmer l'espèce. Ses épaules sont lisses, sans dents ni épines.",
@@ -133,7 +133,7 @@ const stinkBugs: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des punaises marbrées?',
-          answer: "Envoyez une photo, dites-nous combien vous en voyez, et on vous donne un prix au téléphone. Souvent, l'aspirateur et le scellant suffisent.",
+          answer: "Souvent rien, quand l'aspirateur et le scellant suffisent. Sinon, le prix dépend du nombre de punaises et du travail à faire. Envoyez une photo et on peut vous en donner une idée.",
         },
       ],
     },
@@ -177,7 +177,7 @@ const stinkBugs: Pest = {
       treatment: [
         'For a few stink bugs or conifer seed bugs a vacuum is enough, and you do not need us. [Penn State](https://extension.psu.edu/brown-marmorated-stink-bug) advises against insecticide indoors, because more bugs come out soon after. On an outside wall a product gives minor relief, and sunlight breaks it down within days or a week.',
         'A visit is worth it if they come back in numbers every fall, or if you cannot tell what you have. We identify the insect and look with you at where it gets in. If it turns out to be a bed bug or a [cockroach](pest/cockroaches), the plan is different.',
-        'We give the price by phone at 514 582-4400, once we have seen a photo [on WhatsApp](whatsapp). The inspection and quote are free. Any product we apply is registered by Health Canada and used according to its label, after people and pets have left.',
+        'To find out if a visit is useful, send a photo [on WhatsApp](whatsapp) or call 514 582-4400. The inspection and quote are free. Any product we apply is registered by Health Canada and used according to its label, after people and pets have left.',
       ],
       identification: [
         'Start with the antennae. Two clear white bands point to the brown marmorated stink bug, and the [Government of Ontario](https://www.ontario.ca/page/brown-marmorated-stink-bug) uses them to confirm the species. Its shoulders are smooth, without teeth or spines.',
@@ -258,7 +258,7 @@ const stinkBugs: Pest = {
         },
         {
           question: 'How much does an exterminator cost for stink bugs?',
-          answer: 'Send a photo, tell us how many you see, and we will quote you by phone. Often a vacuum and a tube of caulk are enough.',
+          answer: 'Often nothing, when a vacuum and a tube of caulk are enough. Otherwise it depends on how many there are and the work needed. Send a photo and we can give you an idea.',
         },
       ],
     },
