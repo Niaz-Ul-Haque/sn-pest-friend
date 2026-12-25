@@ -945,4 +945,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'CDC, maladies et blessures liées aux bombes insecticides, 2018 (en anglais)', url: 'https://doi.org/10.15585/mmwr.mm6704a4' },
     en: { label: 'CDC, illnesses and injuries related to total release foggers (2018)', url: 'https://doi.org/10.15585/mmwr.mm6704a4' },
   },
+  {
+    fr: { label: "Office municipal d'habitation de Montréal, préparer son logement contre les coquerelles (PDF)", url: 'https://www.omhm.qc.ca/sites/default/files/2024-07/Coquerelles_preparation.pdf' },
+    en: { label: 'Montreal municipal housing office (OMHM), preparing your apartment for a cockroach treatment (PDF)', url: 'https://www.omhm.qc.ca/sites/default/files/2024-07/Coquerelles_preparation_ang.pdf' },
+  },
+  {
+    fr: { label: 'Université du Kentucky, éliminer les coquerelles (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef614' },
+    en: { label: 'University of Kentucky, cockroach elimination in homes and apartments', url: 'https://entomology.mgcafe.uky.edu/ef614' },
+  },
+  {
+    fr: { label: 'Université Rutgers, coquerelle germanique (en anglais)', url: 'https://extension.rutgers.edu/fs1322' },
+    en: { label: 'Rutgers University, German cockroach', url: 'https://extension.rutgers.edu/fs1322' },
+  },
+  {
+    fr: { label: 'Journal of Economic Entomology, gel-appât dans des logements sociaux, 2020 (en anglais)', url: 'https://doi.org/10.1093/jee/toz302' },
+    en: { label: 'Journal of Economic Entomology, gel bait in public housing (2020)', url: 'https://doi.org/10.1093/jee/toz302' },
+  },
 ];
