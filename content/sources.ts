@@ -969,4 +969,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Université d'État de la Caroline du Nord, surveiller et traiter la coquerelle germanique (en anglais)", url: 'https://content.ces.ncsu.edu/german-cockroach-surveillance-management' },
     en: { label: 'NC State University, German cockroach surveillance and management', url: 'https://content.ces.ncsu.edu/german-cockroach-surveillance-management' },
   },
+  {
+    fr: { label: 'Santé publique de Montréal, coquerelles', url: 'https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes' },
+    en: { label: 'Montreal public health, cockroaches (PDF)', url: 'https://ccsmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_Coquerelles_Cockroaches.pdf' },
+  },
+  {
+    fr: { label: 'Hydro-Québec, situations dangereuses à la maison', url: 'https://www.hydroquebec.com/securite/electricite-risques/situations-dangereuses-maison.html' },
+    en: { label: 'Hydro-Québec, dangerous situations at home', url: 'https://www.hydroquebec.com/safety/electricity-risks/dangerous-situations-home.html' },
+  },
+  {
+    fr: { label: "Journal of Economic Entomology, coquerelles dans une tour d'habitation, 2019 (en anglais)", url: 'https://doi.org/10.1093/jee/toz128' },
+    en: { label: 'Journal of Economic Entomology, cockroaches in a high-rise (2019)', url: 'https://doi.org/10.1093/jee/toz128' },
+  },
 ];

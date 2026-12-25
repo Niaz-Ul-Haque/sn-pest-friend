@@ -172,6 +172,7 @@ export const GUIDE_SLUGS = {
   'bug-bombs': { fr: 'bombes-insecticides-au-quebec', en: 'bug-bombs-in-quebec' },
   'prepare-cockroach-treatment': { fr: 'preparation-traitement-coquerelles', en: 'prepare-for-cockroach-treatment' },
   'cockroaches-after-treatment': { fr: 'coquerelles-apres-un-traitement', en: 'cockroaches-after-treatment' },
+  'cockroaches-in-appliances': { fr: 'coquerelles-dans-les-electros', en: 'cockroaches-in-appliances' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {

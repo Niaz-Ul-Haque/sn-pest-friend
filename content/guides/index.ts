@@ -85,6 +85,7 @@ import helpToPay from './help-to-pay';
 import bugBombs from './bug-bombs';
 import prepareCockroachTreatment from './prepare-cockroach-treatment';
 import cockroachesAfterTreatment from './cockroaches-after-treatment';
+import cockroachesInAppliances from './cockroaches-in-appliances';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -172,6 +173,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'bug-bombs': bugBombs,
   'prepare-cockroach-treatment': prepareCockroachTreatment,
   'cockroaches-after-treatment': cockroachesAfterTreatment,
+  'cockroaches-in-appliances': cockroachesInAppliances,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));
