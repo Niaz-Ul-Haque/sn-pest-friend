@@ -4,7 +4,7 @@ const getRidOfMice: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'mice',
-  related: ['pest/mice', 'guide/mouse-or-rat-droppings', 'guide/who-pays-exterminator', 'guide/pest-calendar', 'prices'],
+  related: ['pest/mice', 'guide/mouse-or-rat-droppings', 'guide/who-pays-exterminator', 'guide/pest-calendar', 'prices', 'guide/mice-in-car'],
   sources: [
     { label: 'Santé Canada, rats et souris', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/rats-et-souris.html' },
     { label: 'University of California IPM, House Mouse', url: 'https://ipm.ucanr.edu/home-and-landscape/house-mouse/' },

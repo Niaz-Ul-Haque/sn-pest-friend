@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const fleas: Pest = {
   updated: '2026-12-24',
-  related: ['guide/bed-bug-bites', 'pest/bed-bugs', 'pest/ticks', 'guide/who-pays-exterminator', 'prices'],
+  related: ['guide/bed-bug-bites', 'pest/bed-bugs', 'pest/ticks', 'guide/who-pays-exterminator', 'prices', 'guide/get-rid-of-fleas'],
   sources: [
     { label: 'Santé Canada, puces', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/puces.html' },
     { label: 'University of California IPM, fleas', url: 'https://ipm.ucanr.edu/home-and-landscape/fleas/' },

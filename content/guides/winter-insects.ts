@@ -4,7 +4,7 @@ const winterInsects: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'boxelder-bugs',
-  related: ['pest/house-flies', 'pest/boxelder-bugs', 'guide/bed-bug-look-alikes', 'guide/pest-calendar', 'guide/small-bugs'],
+  related: ['pest/house-flies', 'pest/boxelder-bugs', 'guide/bed-bug-look-alikes', 'guide/pest-calendar', 'guide/small-bugs', 'pest/asian-ladybugs'],
   sources: [
     { label: 'Santé Canada, coccinelles', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/coccinelles.html' },
     { label: 'Santé Canada, mouches infestant les habitations', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/mouches-infestant-habitations.html' },

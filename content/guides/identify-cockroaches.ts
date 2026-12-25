@@ -4,7 +4,7 @@ const identifyCockroaches: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'cockroaches',
-  related: ['pest/cockroaches', 'guide/get-rid-of-cockroaches', 'guide/who-pays-exterminator', 'contact'],
+  related: ['pest/cockroaches', 'guide/get-rid-of-cockroaches', 'guide/who-pays-exterminator', 'contact', 'guide/cockroach-eggs'],
   sources: [
     { label: 'Santé Canada, blattes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/blattes.html' },
     { label: 'The Canadian Encyclopedia, Cockroach', url: 'https://thecanadianencyclopedia.ca/en/article/cockroach' },

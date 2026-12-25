@@ -4,7 +4,7 @@ const getRidOfBedBugs: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  related: ['pest/bed-bugs', 'guide/prepare-bed-bug-treatment', 'guide/bed-bug-bites', 'guide/bed-bug-eggs', 'guide/choose-exterminator'],
+  related: ['pest/bed-bugs', 'guide/prepare-bed-bug-treatment', 'guide/bed-bug-bites', 'guide/bed-bug-eggs', 'guide/choose-exterminator', 'guide/bed-bug-heat-treatment'],
   sources: [
     { label: "Gouvernement du Québec, procéder à l'extermination de punaises de lit", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/proceder-a-l-extermination-de-punaises-de-lit' },
     { label: 'Ville de Montréal, comment se débarrasser des punaises de lit', url: 'https://montreal.ca/articles/comment-se-debarrasser-des-punaises-de-lit-98709' },

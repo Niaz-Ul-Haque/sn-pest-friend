@@ -4,7 +4,7 @@ const sealOutMice: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'mice',
-  related: ['guide/mouse-traps', 'guide/mice-in-walls', 'guide/get-rid-of-mice', 'guide/who-pays-exterminator', 'pest/mice'],
+  related: ['guide/mouse-traps', 'guide/mice-in-walls', 'guide/get-rid-of-mice', 'guide/who-pays-exterminator', 'pest/mice', 'guide/mice-in-car'],
   sources: [
     { label: 'CDC, How to Seal Up to Prevent Rodents', url: 'https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html' },
     { label: 'Santé Canada, rats et souris', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/rats-et-souris.html' },

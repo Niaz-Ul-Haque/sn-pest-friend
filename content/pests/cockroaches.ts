@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const cockroaches: Pest = {
   updated: '2026-12-24',
-  related: ['guide/get-rid-of-cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'pest/silverfish', 'commercial'],
+  related: ['guide/get-rid-of-cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'pest/silverfish', 'commercial', 'guide/cockroach-eggs'],
   sources: [
     { label: 'Santé publique de Montréal, coquerelles', url: 'https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes' },
     { label: 'Health Canada, cockroaches', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/cockroaches.html' },

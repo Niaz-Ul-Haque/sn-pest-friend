@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const earwigs: Pest = {
   updated: '2026-12-24',
-  related: ['pest/woodlice', 'pest/spiders', 'pest/centipedes', 'guide/pest-calendar'],
+  related: ['pest/woodlice', 'pest/spiders', 'pest/centipedes', 'guide/pest-calendar', 'pest/crickets'],
   sources: [
     { label: 'Espace pour la vie, perce-oreilles', url: 'https://espacepourlavie.ca/insectes-arthropodes/perce-oreilles' },
     { label: 'Santé Canada, perce-oreilles', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/perce-oreilles.html' },

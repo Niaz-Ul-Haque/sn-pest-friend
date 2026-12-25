@@ -4,7 +4,7 @@ const getRidOfCockroaches: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'cockroaches',
-  related: ['pest/cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'prices'],
+  related: ['pest/cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'prices', 'guide/cockroach-eggs'],
   sources: [
     { label: 'Santé Canada, blattes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/blattes.html' },
     { label: 'Santé publique de Montréal, pesticides en vente libre (PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_DepliantPesticides_FR.pdf' },

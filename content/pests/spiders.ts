@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const spiders: Pest = {
   updated: '2026-12-24',
-  related: ['pest/centipedes', 'pest/earwigs', 'pest/woodlice', 'guide/bed-bug-bites'],
+  related: ['pest/centipedes', 'pest/earwigs', 'pest/woodlice', 'guide/bed-bug-bites', 'guide/spiders-in-quebec'],
   sources: [
     { label: 'Santé Canada, araignées', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/araignees.html' },
     { label: 'INSPQ, appels au Centre antipoison pour la veuve noire ou la recluse brune, 2009 à 2014', url: 'https://www.inspq.qc.ca/sites/default/files/toxicologie-clinique/bit/2015bit_v31_n1_p_16-22.pdf' },

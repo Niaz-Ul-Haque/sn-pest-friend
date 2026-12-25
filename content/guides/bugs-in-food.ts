@@ -4,7 +4,7 @@ const bugsInFood: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'pantry-moths',
-  related: ['pest/pantry-moths', 'pest/booklice', 'guide/small-bugs', 'pest/mice', 'commercial'],
+  related: ['pest/pantry-moths', 'pest/booklice', 'guide/small-bugs', 'pest/mice', 'commercial', 'pest/weevils'],
   sources: [
     { label: "Agence canadienne d'inspection des aliments, insectes vivants dans les aliments emballés", url: 'https://inspection.canada.ca/fr/salubrite-alimentaire-consommateurs/fiches-renseignements/produits-risques/problemes-courants-aliments/insectes-vivants-aliments-emballes' },
     { label: 'Commission canadienne des grains, huit insectes', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/huit-insectes.html' },

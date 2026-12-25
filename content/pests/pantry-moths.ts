@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const pantryMoths: Pest = {
   updated: '2026-12-24',
-  related: ['pest/clothes-moths', 'pest/fruit-flies', 'pest/cockroaches', 'commercial'],
+  related: ['pest/clothes-moths', 'pest/fruit-flies', 'pest/cockroaches', 'commercial', 'pest/weevils'],
   sources: [
     { label: 'Protégez-Vous, prévenez les invasions de mites alimentaires', url: 'https://www.protegez-vous.ca/Nouvelles/Maison-et-environnement/prevenez-les-invasions-de-mites-alimentaires' },
     { label: 'Oregon State University, food and pantry pests', url: 'https://solvepestproblems.oregonstate.edu/insects-spiders/food-pantry-pests' },

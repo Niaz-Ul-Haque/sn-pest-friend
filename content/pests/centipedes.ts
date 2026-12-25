@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const centipedes: Pest = {
   updated: '2026-12-24',
-  related: ['pest/silverfish', 'pest/woodlice', 'pest/spiders', 'pest/cockroaches'],
+  related: ['pest/silverfish', 'pest/woodlice', 'pest/spiders', 'pest/cockroaches', 'pest/crickets'],
   sources: [
     { label: 'Santé Canada, scolopendres, mille-pattes et cloportes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html' },
     { label: 'Penn State Extension, house centipedes', url: 'https://extension.psu.edu/house-centipedes' },
