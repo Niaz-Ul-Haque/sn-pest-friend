@@ -10,7 +10,7 @@ French pages are at the root and English pages are under `/en/`. Spanish (`/es/`
 | --- | --- |
 | `npm install` | Installs the dependencies |
 | `npm run dev` | Starts a local copy at http://localhost:3000 |
-| `npm test` | Checks the price calculator, the copy rules and the types |
+| `npm test` | Checks the calculator, the insect finder, the downloadable figures, the copy rules and the types |
 | `npm run build` | Builds the site into `out/`, then checks every page |
 | `node scripts/make-share-images.ts` | Draws the missing share images of the pest pages. Add `--all` to redraw them |
 | `npm run indexnow` | Tells Bing and other search engines that the pages changed. Run it after a deployment |
@@ -27,11 +27,12 @@ Tests and checks need Node.js 24, because Node runs the TypeScript files directl
 | `content/` | All the text. The three added languages are in `content/translations` |
 | `lib/` | Prices, links, metadata and structured data |
 | `constants/contact.ts` | Phone number, address, hours and Google rating |
-| `scripts/` | The checks that `npm test` and `npm run build` run |
+| `scripts/` | The checks that `npm test` and `npm run build` run, plus the scripts for share images and IndexNow |
 
 ## Common edits
 
-- Phone number, hours or Google review count: `constants/contact.ts`, plus the matching text in `content/ui.ts` and `content/pages/home.ts`.
+- Hours or Google review count: `constants/contact.ts`, plus the matching text in `content/ui.ts` and `content/pages`.
+- Phone number: `constants/contact.ts`, plus every text that spells it out. `git grep -l 582-4400 content` lists those files.
 - Prices: `lib/quote.ts`. Only the calculator shows them, as an estimate. Every other page says that the price depends on the work needed, and `npm test` fails if a text gives a starting price.
 - Text of a pest, area or guide: the file with its name in `content/pests`, `content/areas` or `content/guides`. Change `updated` when the facts change.
 - Figures in a guide with a `dataset` field: change `public/data/<guide>.csv` too. `npm test` compares it with the charts.
