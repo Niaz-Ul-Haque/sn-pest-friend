@@ -913,4 +913,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Chambre de l'assurance, assurance habitation", url: 'https://www.chambreassurance.ca/comprendre-lassurance-de-dommages/assurance-habitation' },
     en: { label: "Chambre de l'assurance, home insurance (in French)", url: 'https://www.chambreassurance.ca/comprendre-lassurance-de-dommages/assurance-habitation' },
   },
+  {
+    fr: { label: 'Gouvernement du Québec, prestations spéciales', url: 'https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/montants-dates-versements-prestations/montants-supplementaires/obtenir-prestation-speciale' },
+    en: { label: 'Government of Quebec, special benefits', url: 'https://www.quebec.ca/en/family-and-support-for-individuals/social-assistance-programs-financial-assistance/benefit-amounts-and-payment-dates/additional-amounts/obtaining-special-benefits' },
+  },
+  {
+    fr: { label: "CIUSSS du Centre-Sud-de-l'Île-de-Montréal, bottin des partenaires en salubrité, juin 2024 (PDF)", url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/SalubriteLogements_BottinDesPartenaires.pdf' },
+    en: { label: "CIUSSS du Centre-Sud-de-l'Île-de-Montréal, directory of housing sanitation partners, June 2024 (PDF, in French)", url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/SalubriteLogements_BottinDesPartenaires.pdf' },
+  },
+  {
+    fr: { label: "Office municipal d'habitation de Montréal, guide du locataire (PDF)", url: 'https://www.omhm.qc.ca/sites/default/files/publications/guidelocataire2023F_FINAL.pdf' },
+    en: { label: "Office municipal d'habitation de Montréal, tenant's guide (PDF, in French)", url: 'https://www.omhm.qc.ca/sites/default/files/publications/guidelocataire2023F_FINAL.pdf' },
+  },
+  {
+    fr: { label: 'Regroupement des comités logement et associations de locataires du Québec', url: 'https://rclalq.qc.ca/comites-logement/' },
+    en: { label: "RCLALQ, Quebec coalition of housing committees and tenants' associations", url: 'https://rclalq.qc.ca/en/' },
+  },
 ];
