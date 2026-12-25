@@ -12,7 +12,7 @@ const pantryMoths: Pest = {
   ],
   text: {
     fr: {
-      title: "Mites alimentaires à Montréal : s'en débarrasser",
+      title: 'Mites alimentaires à Montréal : signes et traitement',
       description: "Des papillons dans la cuisine et des fils dans la farine? Ce sont des mites alimentaires. Comment trouver le sac infesté, le jeter et nettoyer l'armoire.",
       heading: 'Mites alimentaires : trouver la source et vider le garde-manger',
       summary: "La mite alimentaire est un petit papillon dont les larves vivent dans la farine, les céréales, les noix et la nourriture pour animaux. Trouvez l'emballage infesté et jetez-le, passez l'aspirateur dans les armoires, puis gardez vos aliments secs dans des pots fermés. La plupart des cuisines s'en sortent sans exterminateur.",
@@ -150,7 +150,7 @@ const pantryMoths: Pest = {
       ],
     },
     en: {
-      title: 'Pantry moths in Montreal: how to get rid of them',
+      title: 'Pantry moths in Montreal: signs and treatment',
       description: 'Moths in the kitchen and webbing in the flour? Those are pantry moths. How to find the infested bag, clean the cupboard and know when the problem is over.',
       heading: 'Pantry moths: find the source and clear the cupboard',
       summary: 'Pantry moths are small moths whose larvae live in flour, cereal, nuts and pet food. Find the infested package and throw it out, vacuum the cupboards, then keep dry food in sealed jars. Most kitchens get through it without an exterminator.',

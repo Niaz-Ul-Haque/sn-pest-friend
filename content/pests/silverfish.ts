@@ -12,7 +12,7 @@ const silverfish: Pest = {
   ],
   text: {
     fr: {
-      title: "Poissons d'argent à Montréal : s'en débarrasser",
+      title: "Poissons d'argent à Montréal : traitement dès 100 $",
       description: "Un poisson d'argent dans le bain n'est pas dangereux, mais il signale une pièce trop humide. Quoi faire ce soir, et à partir de quand traiter à Montréal.",
       heading: "Poissons d'argent dans la maison",
       summary: "Le poisson d'argent (lépisme argenté) ne pique pas et ne rend pas malade. Il vit dans les pièces humides et mange de l'amidon, du papier et des miettes. Asséchez la salle de bain, passez l'aspirateur et posez des pièges. Traitez si vous en voyez encore toutes les semaines.",
@@ -147,7 +147,7 @@ const silverfish: Pest = {
       ],
     },
     en: {
-      title: 'Silverfish in Montreal: how to get rid of them',
+      title: 'Silverfish exterminator in Montreal, from $100',
       description: 'A silverfish in the tub will not hurt you, but it does mean the room is too damp. What to do tonight, and when treatment in Montreal is worth paying for.',
       heading: 'Silverfish in your home',
       summary: 'Silverfish do not bite or make people sick. They live in damp rooms and eat starch, paper and crumbs. Dry out the bathroom, vacuum along the baseboards and set jar traps. Pay for treatment if you still see them every week after that.',

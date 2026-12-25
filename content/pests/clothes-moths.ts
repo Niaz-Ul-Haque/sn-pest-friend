@@ -12,7 +12,7 @@ const clothesMoths: Pest = {
   ],
   text: {
     fr: {
-      title: "Mites de vêtements à Montréal : s'en débarrasser",
+      title: 'Mites de vêtements à Montréal : signes et traitement',
       description: 'Des trous dans vos lainages? Ce sont les larves de la mite de vêtements. Quoi laver, à quelle température, combien de temps congeler et quand nous appeler.',
       heading: 'Mites de vêtements : arrêter les trous dans vos lainages',
       summary: "Les larves de la mite de vêtements mangent la laine, la soie, la fourrure et les plumes. Videz la garde-robe, lavez à l'eau chaude, nettoyez à sec ou congelez chaque lainage, puis passez l'aspirateur dans les fentes. Un papillon qui vole dans la cuisine est plutôt une [mite alimentaire](pest/pantry-moths).",
@@ -143,7 +143,7 @@ const clothesMoths: Pest = {
       ],
     },
     en: {
-      title: 'Clothes moths in Montreal: how to get rid of them',
+      title: 'Clothes moths in Montreal: signs and treatment',
       description: 'Holes in your wool sweaters? Clothes moth larvae made them. What to wash and how hot, how long to freeze it, and when a visit from us is worth paying for.',
       heading: 'Clothes moths: stop the holes in your wool',
       summary: 'Clothes moth larvae eat wool, silk, fur and feathers. Empty the closet, wash each woollen in hot water, dry-clean it or freeze it, then vacuum the cracks. A moth flying around the kitchen is more likely a [pantry moth](pest/pantry-moths).',
