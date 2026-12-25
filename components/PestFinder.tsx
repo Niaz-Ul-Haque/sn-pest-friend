@@ -31,7 +31,7 @@ export default function PestFinder({ text, results, none, children }: PestFinder
 
   return (
     <>
-      <form className="finder">
+      <form className="finder" autoComplete="off">
         {keysOf(text.options).map((question) => {
           const labels: Record<string, string> = { '': text.any, ...text.options[question] };
           return (
