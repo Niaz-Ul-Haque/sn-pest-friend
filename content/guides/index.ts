@@ -42,6 +42,7 @@ import rodentRepellents from './rodent-repellents';
 import hantavirus from './hantavirus';
 import getRidOfFleas from './get-rid-of-fleas';
 import removeTick from './remove-tick';
+import getRidOfSilverfish from './get-rid-of-silverfish';
 import smallFlies from './small-flies';
 import bigFlies from './big-flies';
 import redAnts from './red-ants';
@@ -89,6 +90,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   hantavirus,
   'get-rid-of-fleas': getRidOfFleas,
   'remove-tick': removeTick,
+  'get-rid-of-silverfish': getRidOfSilverfish,
   'small-flies': smallFlies,
   'big-flies': bigFlies,
   'red-ants': redAnts,

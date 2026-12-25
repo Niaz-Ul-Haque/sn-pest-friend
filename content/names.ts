@@ -121,8 +121,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
     guides: [
-      'small-bugs', 'spiders-in-quebec', 'winter-insects', 'wasp-nest', 'wasp-or-bee', 'diatomaceous-earth',
-      'pest-calendar',
+      'small-bugs', 'get-rid-of-silverfish', 'spiders-in-quebec', 'winter-insects', 'wasp-nest', 'wasp-or-bee',
+      'diatomaceous-earth', 'pest-calendar',
     ],
   },
   {
