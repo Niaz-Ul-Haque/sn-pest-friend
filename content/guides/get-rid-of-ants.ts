@@ -109,7 +109,7 @@ const getRidOfAnts: Guide = {
       faqs: [
         {
           question: 'Est-ce que le vinaigre éloigne les fourmis?',
-          answer: "On n'a trouvé aucune source officielle qui le recommande, et la page de Santé Canada sur les fourmis n'en parle pas. L'eau savonneuse efface déjà la piste. Ni l'un ni l'autre n'atteint le nid.",
+          answer: "L'Université du Nebraska suggère d'essuyer la piste avec du vinaigre dilué, mais la page de Santé Canada sur les fourmis n'en parle pas. L'eau savonneuse efface déjà la piste. Ni l'un ni l'autre n'atteint le nid.",
         },
         {
           question: "Comment sortir les fourmis d'un pot de plante?",
@@ -221,7 +221,7 @@ const getRidOfAnts: Guide = {
       faqs: [
         {
           question: 'Does vinegar keep ants away?',
-          answer: "We found no official source that recommends it, and Health Canada's page on ants does not mention it. Soapy water already removes the trail. Neither one reaches the nest.",
+          answer: "The University of Nebraska suggests wiping the trail with diluted vinegar, but Health Canada's page on ants does not mention it. Soapy water already removes the trail. Neither one reaches the nest.",
         },
         {
           question: 'How do I get ants out of a potted plant?',
