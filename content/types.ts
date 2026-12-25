@@ -10,6 +10,7 @@ export type Block =
   | RichString
   | { list: RichString[] }
   | { steps: RichString[] }
+  | { bars: { caption: string; head: [string, string]; rows: [RichString, number][] } }
   | { table: { caption: string; head: string[]; rows: RichString[][] } };
 
 export interface Section {

@@ -5,6 +5,10 @@ export function formatPrice(language: Language, amount: number): string {
   return new Intl.NumberFormat(LOCALES[language], { style: 'currency', currency: 'CAD', maximumFractionDigits: 0 }).format(amount);
 }
 
+export function formatNumber(language: Language, amount: number): string {
+  return new Intl.NumberFormat(LOCALES[language]).format(amount);
+}
+
 export function formatRating(language: Language, rating: number): string {
   return new Intl.NumberFormat(LOCALES[language], { minimumFractionDigits: 1 }).format(rating);
 }

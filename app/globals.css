@@ -938,6 +938,20 @@ tbody tr:last-child > * {
   border-bottom: 0;
 }
 
+.bar-cell {
+  width: 65%;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar {
+  display: block;
+  height: 0.75rem;
+  margin-bottom: var(--space-1);
+  border-radius: 0 4px 4px 0;
+  background: var(--forest);
+  print-color-adjust: exact;
+}
+
 .faq-item {
   border-bottom: var(--line);
 }
