@@ -195,6 +195,7 @@ export const GUIDE_SLUGS = {
   'how-urgent': { fr: 'parasites-est-ce-une-urgence', en: 'is-my-pest-problem-urgent' },
   'pest-control-words': { fr: 'extermination-fumigation-ou-gestion-parasitaire', en: 'extermination-fumigation-or-pest-control' },
   'pesticide-rules': { fr: 'regles-sur-les-pesticides-par-ville', en: 'pesticide-rules-by-city' },
+  'daycare-pests': { fr: 'parasites-dans-une-garderie', en: 'pests-in-daycare' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
