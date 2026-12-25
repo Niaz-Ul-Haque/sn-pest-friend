@@ -71,10 +71,11 @@ interface PageHeroProps extends WithLanguage {
   heading: string;
   summary: RichString;
   figure?: ReactNode;
+  sells?: boolean;
   children?: ReactNode;
 }
 
-export function PageHero({ language, page, heading, summary, figure, children }: PageHeroProps) {
+export function PageHero({ language, page, heading, summary, figure, sells = true, children }: PageHeroProps) {
   return (
     <header className="page-hero">
       <div className={figure ? 'container hero-grid' : 'container narrow'}>
@@ -82,8 +83,8 @@ export function PageHero({ language, page, heading, summary, figure, children }:
           <h1>{typeset(language, heading)}</h1>
           <p className="lead"><RichText language={language} text={summary} /></p>
           {children}
-          <ContactActions language={language} page={page} />
-          <GoogleRating language={language} />
+          {sells && <ContactActions language={language} page={page} />}
+          {sells && <GoogleRating language={language} />}
         </div>
         {figure}
       </div>

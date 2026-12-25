@@ -9,6 +9,8 @@ import { UI } from '@/content/ui';
 import { collectionRoute } from '@/lib/collectionRoute';
 import { articleSchema } from '@/lib/schema';
 
+const WILDLIFE_GUIDES: GuideKey[] = ['squirrels-in-attic', 'raccoons', 'skunk-under-shed', 'bat-in-house', 'pigeons-on-balcony'];
+
 function GuidePage({ language, guide }: { language: Language; guide: GuideKey }) {
   const { text: texts, photo, related, sources, published, updated } = GUIDES[guide];
   const text = texts[language];
@@ -29,6 +31,7 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
           heading={text.heading}
           summary={text.summary}
           figure={<PestFigure language={language} photo={photo} />}
+          sells={!WILDLIFE_GUIDES.includes(guide)}
         />
         <div className="container narrow">
           <JumpLinks label={ui.pest.onThisPage} headings={text.sections.map(({ heading }) => heading)} />
