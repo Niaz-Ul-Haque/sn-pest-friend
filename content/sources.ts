@@ -773,4 +773,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'PLoS ONE, souris à pattes blanches et souris sylvestre au sud du Québec, 2015 (en anglais)', url: 'https://doi.org/10.1371/journal.pone.0144112' },
     en: { label: 'PLoS ONE, white-footed mouse and deer mouse in southern Quebec, 2015', url: 'https://doi.org/10.1371/journal.pone.0144112' },
   },
+  {
+    fr: { label: 'ICWDM, biologie de la souris commune (en anglais)', url: 'https://icwdm.org/species/rodents/house-mice/house-mouse-biology/' },
+    en: { label: 'ICWDM, house mouse biology', url: 'https://icwdm.org/species/rodents/house-mice/house-mouse-biology/' },
+  },
+  {
+    fr: { label: "ICWDM, bruits d'animaux dans un bâtiment (en anglais)", url: 'https://icwdm.org/identification/noises/' },
+    en: { label: 'ICWDM, animal noises in a building', url: 'https://icwdm.org/identification/noises/' },
+  },
+  {
+    fr: { label: 'Wildlife Illinois, écureuils (en anglais)', url: 'https://wildlifeillinois.org/identify-wildlife/tree-squirrels/' },
+    en: { label: 'Wildlife Illinois, tree squirrels', url: 'https://wildlifeillinois.org/identify-wildlife/tree-squirrels/' },
+  },
+  {
+    fr: { label: "Université d'État de l'Ohio, fourmis charpentières (en anglais)", url: 'https://ohioline.osu.edu/factsheet/hyg-2063' },
+    en: { label: 'Ohio State University, carpenter ants', url: 'https://ohioline.osu.edu/factsheet/hyg-2063' },
+  },
+  {
+    fr: { label: 'Protégez-Vous, entretenir son chauffage électrique', url: 'https://www.protegez-vous.ca/habitation/entretenir-et-ameliorer-son-chauffage-electrique' },
+    en: { label: 'Protégez-Vous, looking after electric heating (in French)', url: 'https://www.protegez-vous.ca/habitation/entretenir-et-ameliorer-son-chauffage-electrique' },
+  },
 ];
