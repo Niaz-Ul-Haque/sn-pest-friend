@@ -53,7 +53,7 @@ export const PRICES_PAGE: Localized<PageText> = {
       {
         heading: 'Forfaits pour plusieurs parasites',
         blocks: [
-          packageTable('fr', 'Prix de départ des forfaits, taxes incluses', ['Forfait', 'Résidentiel', 'Commerce']),
+          packageTable('fr', 'Prix des forfaits, taxes incluses', ['Forfait', 'Résidentiel', 'Commerce']),
           `Un service régulier coûte aussi moins cher par visite : ${formatPercent('fr', FREQUENCY_DISCOUNTS.seasonal)} de moins pour une visite par saison et ${formatPercent('fr', FREQUENCY_DISCOUNTS.monthly)} de moins pour une visite par mois.`,
         ],
       },
@@ -114,7 +114,7 @@ export const PRICES_PAGE: Localized<PageText> = {
       {
         heading: 'Packages for more than one pest',
         blocks: [
-          packageTable('en', 'Starting prices for packages, taxes included', ['Package', 'Residential', 'Business']),
+          packageTable('en', 'Package prices, taxes included', ['Package', 'Residential', 'Business']),
           `Regular service also costs less per visit: ${formatPercent('en', FREQUENCY_DISCOUNTS.seasonal)} off for one visit per season and ${formatPercent('en', FREQUENCY_DISCOUNTS.monthly)} off for one visit per month.`,
         ],
       },
@@ -123,7 +123,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         blocks: [
           {
             list: [
-              `How many pests there are. Our calculator adds about ${extra('en', 'medium')} when you see several and ${extra('en', 'high')} when you see them every day.`,
+              `How many pests there are. Our calculator adds about ${extra('en', 'medium')} when you see several and ${extra('en', 'high')} when you see them every day. Package prices stay the same.`,
               'The size of the home, mostly for bed bugs, because every room where someone sleeps has to be treated.',
               'Access. A wasp nest on the third floor or a crawl space takes more time.',
               'Gaps to seal. Closing the space around a pipe is quick, but a cracked foundation is a separate job. We say so in the quote.',
