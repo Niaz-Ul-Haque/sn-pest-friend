@@ -101,7 +101,7 @@ const smallBugs: Guide = {
           heading: "Où faire identifier l'insecte au Québec",
           blocks: [
             "La [Ville de Montréal](https://montreal.ca/sujets/insectes-nuisibles-ou-ravageurs) dirige les gens vers les entomologistes d'Espace pour la vie, à l'Insectarium. De 2009 à 2020, ils ont reçu [près de 14 000 demandes](https://doi.org/10.3390/insects12100921) du public. Avant d'envoyer vos photos, lisez sur [leur page](https://espacepourlavie.ca/identification-dun-insecte) quels insectes ils acceptent et comment faire la demande.",
-            "Pour une tique, utilisez [eTick](https://www.etick.ca/), un service gratuit qui couvre le Québec, et gardez-la au moins cinq jours après l'envoi des photos. Pour une fourmi, une coquerelle ou un doute sur le lit, [envoyez-nous la photo](contact). Notre inspection est gratuite.",
+            "Pour une tique, utilisez [eTick](https://www.etick.ca/), un service gratuit qui couvre le Québec, et gardez-la au moins cinq jours après l'envoi des photos. Pour une fourmi, une coquerelle ou un doute sur le lit, [envoyez-nous la photo](whatsapp). Notre inspection est gratuite.",
           ],
         },
       ],
@@ -211,7 +211,7 @@ const smallBugs: Guide = {
           heading: 'Where to get it identified in Quebec',
           blocks: [
             'The [City of Montreal](https://montreal.ca/en/topics/insect-pests) sends people to the entomologists at the Insectarium, part of Espace pour la vie. They received [almost 14,000 requests](https://doi.org/10.3390/insects12100921) from the public between 2009 and 2020. Before you send photos, check [their page](https://espacepourlavie.ca/en/identify-insect) for which insects they accept and how to submit a request.',
-            'For a tick, use [eTick](https://www.etick.ca/), a free service that covers Quebec, and keep the tick for at least five days after you send the photos. For an ant, a cockroach or something in the bed, [send us the photo](contact). Our inspection is free.',
+            'For a tick, use [eTick](https://www.etick.ca/), a free service that covers Quebec, and keep the tick for at least five days after you send the photos. For an ant, a cockroach or something in the bed, [send us the photo](whatsapp). Our inspection is free.',
           ],
         },
       ],

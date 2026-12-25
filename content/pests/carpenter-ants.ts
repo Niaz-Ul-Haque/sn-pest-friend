@@ -50,7 +50,7 @@ const carpenterAnts: Pest = {
       ],
       actNow: [
         "Après le coucher du soleil, suivez une fourmi sans la déranger. Notez le mur, le cadre ou la prise où elle disparaît.",
-        'Prenez en photo la fourmi, ses ailes si elle en a, et la sciure. [Envoyez-nous le tout](contact).',
+        'Prenez en photo la fourmi, ses ailes si elle en a, et la sciure. [Envoyez-nous le tout](whatsapp).',
         "Cherchez l'eau : une tache au plafond, une gouttière qui déborde, un joint de douche usé, un cadre de fenêtre noirci.",
         "Sortez le bois de chauffage qui est dans la maison ou le garage.",
         "Ne vaporisez pas les fourmis que vous voyez. Elles changent de chemin et le nid devient plus difficile à trouver.",
@@ -244,7 +244,7 @@ const carpenterAnts: Pest = {
       ],
       actNow: [
         'After sunset, follow one ant without disturbing it. Note the wall, frame or outlet where it disappears.',
-        'Photograph the ant, its wings if it has any, and the sawdust. [Send us the pictures](contact).',
+        'Photograph the ant, its wings if it has any, and the sawdust. [Send us the pictures](whatsapp).',
         'Look for water: a stain on the ceiling, an overflowing gutter, worn caulking around the shower, a darkened window frame.',
         'Move firewood out of the house and garage.',
         'Do not spray the ants you see. They change route and the nest gets harder to find.',

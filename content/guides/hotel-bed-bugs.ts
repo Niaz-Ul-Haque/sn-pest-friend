@@ -101,7 +101,7 @@ const hotelBedBugs: Guide = {
           heading: 'Les semaines qui suivent',
           blocks: [
             "Une réaction à une piqûre peut prendre jusqu'à 14 jours à paraître. Des boutons au retour ne disent donc pas si vous avez été piqué là-bas ou chez vous, et notre guide sur les [piqûres](guide/bed-bug-bites) aide à s'y retrouver. Regardez les coutures de votre matelas une fois par semaine pendant quelque temps.",
-            "Si vous trouvez une punaise à la maison, gardez l'insecte et, si vous êtes locataire, avisez votre propriétaire le jour même. Une infestation prise au début se limite souvent au lit. La page sur les [punaises de lit](pest/bed-bugs) explique la suite, et vous pouvez nous envoyer une photo par [WhatsApp](contact).",
+            "Si vous trouvez une punaise à la maison, gardez l'insecte et, si vous êtes locataire, avisez votre propriétaire le jour même. Une infestation prise au début se limite souvent au lit. La page sur les [punaises de lit](pest/bed-bugs) explique la suite, et vous pouvez nous envoyer une photo par [WhatsApp](whatsapp).",
           ],
         },
       ],
@@ -207,7 +207,7 @@ const hotelBedBugs: Guide = {
           heading: 'The weeks after',
           blocks: [
             'A bite can take up to 14 days to show. Bumps after a trip do not tell you whether you were bitten there or at home, and our guide to [bed bug bites](guide/bed-bug-bites) can help you sort it out. Look at the seams of your mattress once a week for a while.',
-            'If you find a bed bug at home, keep the insect and, if you rent, tell your landlord the same day. An infestation caught early is often limited to the bed. The [bed bug page](pest/bed-bugs) explains what comes next, and you can send us a photo on [WhatsApp](contact).',
+            'If you find a bed bug at home, keep the insect and, if you rent, tell your landlord the same day. An infestation caught early is often limited to the bed. The [bed bug page](pest/bed-bugs) explains what comes next, and you can send us a photo on [WhatsApp](whatsapp).',
           ],
         },
       ],

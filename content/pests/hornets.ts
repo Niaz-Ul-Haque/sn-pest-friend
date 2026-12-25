@@ -51,7 +51,7 @@ const hornets: Pest = {
         "Remettez à plus tard la tonte, la taille de la haie et la peinture de ce côté de la maison.",
         "Prenez une photo au zoom qui montre le nid, l'insecte et la distance jusqu'à la porte.",
         "Ne lancez rien et ne secouez pas la branche. Un nid dérangé peut rester agité pendant plusieurs jours.",
-        '[Envoyez-nous la photo](contact) si le nid est proche d\'une entrée, bas sous un toit, ou si quelqu\'un est allergique.',
+        '[Envoyez-nous la photo](whatsapp) si le nid est proche d\'une entrée, bas sous un toit, ou si quelqu\'un est allergique.',
       ],
       treatment: [
         "Une photo nous dit déjà si le nid est actif, à quelle hauteur il est et par où l'approcher. S'il est haut dans un arbre et loin de tout, on vous dira peut-être de le laisser jusqu'à l'hiver.",
@@ -216,7 +216,7 @@ const hornets: Pest = {
         'Put off mowing, hedge trimming and painting on that side of the house.',
         'Zoom in and take a photo that shows the nest, the insect and how far it is from the door.',
         'Do not throw anything or shake the branch. A disturbed nest can stay on edge for several days.',
-        '[Send us the photo](contact) if the nest is close to an entrance or low under a roof, or if someone is allergic.',
+        '[Send us the photo](whatsapp) if the nest is close to an entrance or low under a roof, or if someone is allergic.',
       ],
       treatment: [
         'A photo tells us if the nest is active, how high it is and how to get to it. If it is high in a tree and far from everything, we may tell you to leave it until winter.',

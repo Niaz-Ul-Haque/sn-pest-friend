@@ -57,7 +57,7 @@ const removeTick: Guide = {
                 'où vous étiez, par exemple un parc, votre cour ou un chalet en Estrie.',
               ],
             },
-            "Prenez-la aussi en photo. Avec [eTick](https://www.etick.ca/fr), un service gratuit, l'envoi prend moins de trois minutes et une personne qualifiée identifie l'espèce. Gardez la tique au moins cinq jours après l'envoi. N'attendez pas sa réponse pour appeler le 811. Si vous hésitez entre une tique et une punaise de lit, [envoyez-nous la photo](contact).",
+            "Prenez-la aussi en photo. Avec [eTick](https://www.etick.ca/fr), un service gratuit, l'envoi prend moins de trois minutes et une personne qualifiée identifie l'espèce. Gardez la tique au moins cinq jours après l'envoi. N'attendez pas sa réponse pour appeler le 811. Si vous hésitez entre une tique et une punaise de lit, [envoyez-nous la photo](whatsapp).",
           ],
         },
         {
@@ -161,7 +161,7 @@ const removeTick: Guide = {
                 'where you had been, such as a park, your yard or a cottage in the Eastern Townships',
               ],
             },
-            'Take a photo too. With [eTick](https://www.etick.ca/), a free service, sending one takes less than three minutes and a trained person identifies the species. Keep the tick for at least five days after you send the photo. Do not wait for the answer before you call 811. If you are torn between a tick and a bed bug, [send us the photo](contact).',
+            'Take a photo too. With [eTick](https://www.etick.ca/), a free service, sending one takes less than three minutes and a trained person identifies the species. Keep the tick for at least five days after you send the photo. Do not wait for the answer before you call 811. If you are torn between a tick and a bed bug, [send us the photo](whatsapp).',
           ],
         },
         {

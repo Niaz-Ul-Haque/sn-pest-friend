@@ -49,7 +49,7 @@ const termites: Pest = {
         'Attrapez un ou deux insectes dans un petit pot ou avec du ruban adhésif transparent.',
         'Photographiez-les de côté, de très près, pour montrer le milieu du corps, les antennes et les ailes.',
         "Prenez aussi une photo de la sciure ou des tubes, et notez la pièce et la date.",
-        "[Envoyez-nous les photos](contact) et dites-nous depuis quand vous voyez ces insectes.",
+        "[Envoyez-nous les photos](whatsapp) et dites-nous depuis quand vous voyez ces insectes.",
         "Ne signez pas de traitement contre les termites avant d'avoir une identification.",
       ],
       treatment: [
@@ -210,7 +210,7 @@ const termites: Pest = {
         'Catch one or two insects in a small jar or on clear tape.',
         'Photograph them from the side, very close, to show the middle of the body, the antennae and the wings.',
         'Photograph the sawdust or tubes too, and write down the room and the date.',
-        '[Send us the photos](contact) and tell us how long you have been seeing these insects.',
+        '[Send us the photos](whatsapp) and tell us how long you have been seeing these insects.',
         'Do not sign up for a termite treatment until the insect has been identified.',
       ],
       treatment: [

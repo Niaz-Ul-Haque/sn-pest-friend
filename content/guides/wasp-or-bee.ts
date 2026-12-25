@@ -89,7 +89,7 @@ const waspOrBee: Guide = {
         {
           heading: "Ce qu'on traite et ce qu'on laisse tranquille",
           blocks: [
-            "On enlève les nids de guêpes. Si votre photo montre des abeilles ou des bourdons, on ne traite pas et on vous dit qui appeler. [Envoyez-nous la photo](contact) avant de prendre rendez-vous. Pour des guêpes, le prix commence à 150 $, taxes incluses.",
+            "On enlève les nids de guêpes. Si votre photo montre des abeilles ou des bourdons, on ne traite pas et on vous dit qui appeler. [Envoyez-nous la photo](whatsapp) avant de prendre rendez-vous. Pour des guêpes, le prix commence à 150 $, taxes incluses.",
           ],
         },
       ],
@@ -183,7 +183,7 @@ const waspOrBee: Guide = {
         {
           heading: 'What we treat and what we leave alone',
           blocks: [
-            'We remove wasp nests. If your photo shows honey bees or bumblebees, we do not treat them, and we tell you who to call. [Send us the photo](contact) before you book. For wasps, prices start at $150, taxes included.',
+            'We remove wasp nests. If your photo shows honey bees or bumblebees, we do not treat them, and we tell you who to call. [Send us the photo](whatsapp) before you book. For wasps, prices start at $150, taxes included.',
           ],
         },
       ],

@@ -51,7 +51,7 @@ const identifyCockroaches: Guide = {
                 "Notez la pièce et la hauteur : au sol près de l'évier, ou dans le haut d'une armoire?",
               ],
             },
-            "S'il vous reste un doute, prenez une photo du dessus avec une pièce de monnaie à côté et [envoyez-la-nous](contact). Une photo nette de la tête suffit en général pour trancher.",
+            "S'il vous reste un doute, prenez une photo du dessus avec une pièce de monnaie à côté et [envoyez-la-nous](whatsapp). Une photo nette de la tête suffit en général pour trancher.",
           ],
         },
         {
@@ -146,7 +146,7 @@ const identifyCockroaches: Guide = {
                 'Write down the room and the height: on the floor by the sink, or at the top of a cupboard?',
               ],
             },
-            'If you are still unsure, take a photo from above with a coin beside it and [send it to us](contact). A sharp picture of the head area usually settles it.',
+            'If you are still unsure, take a photo from above with a coin beside it and [send it to us](whatsapp). A sharp picture of the head area usually settles it.',
           ],
         },
         {

@@ -53,7 +53,7 @@ const ants: Pest = {
         'Mettez le sucre, le miel, les céréales et la nourriture sèche des animaux dans des contenants fermés. Posez le bol du chat dans une assiette peu profonde remplie d\'eau.',
         "Rangez l'aérosol. Il tue les fourmis que vous voyez, pas la reine, et il gêne l'appât qu'on posera ensuite.",
         'Essuyez les comptoirs, videz la poubelle et rincez les contenants du recyclage ce soir.',
-        "[Envoyez-nous une photo](contact) d'une fourmi à côté d'une pièce de monnaie. La taille nous aide à reconnaître l'espèce.",
+        "[Envoyez-nous une photo](whatsapp) d'une fourmi à côté d'une pièce de monnaie. La taille nous aide à reconnaître l'espèce.",
       ],
       treatment: [
         "On identifie d'abord l'espèce, puis on suit la piste jusqu'au nid. Un nid sous le patio et un nid dans un mur de cuisine demandent un travail différent, alors on cherche dedans et dehors.",
@@ -225,7 +225,7 @@ const ants: Pest = {
         'Move sugar, honey, cereal and dry pet food into closed containers. Set the cat bowl in a shallow dish of water.',
         'Put the spray can away. It kills the ants you can see but leaves the queen alive, and it spoils the bait we would use next.',
         'Wipe the counters, take out the garbage and rinse the recycling tonight.',
-        '[Send us a photo](contact) of one ant next to a coin. Its size helps us identify the species.',
+        '[Send us a photo](whatsapp) of one ant next to a coin. Its size helps us identify the species.',
       ],
       treatment: [
         'We identify the species first, then follow the trail to the nest. A nest under the patio and a nest inside a kitchen wall are different jobs, so we check indoors and out.',

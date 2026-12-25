@@ -88,7 +88,7 @@ const bugsInFood: Guide = {
           heading: "S'ils reviennent après le ménage",
           blocks: [
             "Il reste un aliment infesté quelque part. Cherchez les épices oubliées, la moulée du chien et les graines d'oiseaux au garage. Pour des papillons beiges, suivez le guide sur les [mites alimentaires](guide/get-rid-of-pantry-moths).",
-            "Pensez aussi aux murs. Selon [Virginia Tech](https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html), la stégobie et le lasioderme vivent parfois dans un nid de souris où il y a des réserves de nourriture. Si vous avez eu des [souris](pest/mice) et que des petits coléoptères bruns sortent près d'une plinthe, dites-le-nous. [Envoyez une photo](contact) de l'insecte, l'inspection est gratuite. Pour une épicerie ou un restaurant, voyez la page des [commerces](commercial).",
+            "Pensez aussi aux murs. Selon [Virginia Tech](https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html), la stégobie et le lasioderme vivent parfois dans un nid de souris où il y a des réserves de nourriture. Si vous avez eu des [souris](pest/mice) et que des petits coléoptères bruns sortent près d'une plinthe, dites-le-nous. [Envoyez une photo](whatsapp) de l'insecte, l'inspection est gratuite. Pour une épicerie ou un restaurant, voyez la page des [commerces](commercial).",
           ],
         },
       ],
@@ -185,7 +185,7 @@ const bugsInFood: Guide = {
           heading: 'If they come back after you clean',
           blocks: [
             'There is still infested food somewhere. Look for forgotten spices, the dog food and birdseed in the garage. For small beige moths, follow our guide on [getting rid of pantry moths](guide/get-rid-of-pantry-moths).',
-            'Think about the walls too. [Virginia Tech](https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html) says drugstore and cigarette beetles sometimes live in a mouse nest where food has been stashed. If you have had [mice](pest/mice) and small brown beetles are coming out near a baseboard, tell us. [Send a photo](contact) of the insect, the inspection is free. For a grocery store or restaurant, see our [commercial](commercial) page.',
+            'Think about the walls too. [Virginia Tech](https://www.pubs.ext.vt.edu/3101/3101-1526/3101-1526.html) says drugstore and cigarette beetles sometimes live in a mouse nest where food has been stashed. If you have had [mice](pest/mice) and small brown beetles are coming out near a baseboard, tell us. [Send a photo](whatsapp) of the insect, the inspection is free. For a grocery store or restaurant, see our [commercial](commercial) page.',
           ],
         },
       ],

@@ -88,7 +88,7 @@ const redAnts: Guide = {
           heading: 'La faire identifier',
           blocks: [
             "Le Centre sur les espèces envahissantes propose une méthode simple. Par un matin frais, posez des tranches de pomme près du nid. Une heure plus tard, ramassez avec des gants une tranche couverte de fourmis, mettez-la dans un contenant fermé et laissez-la au congélateur jusqu'au lendemain.",
-            "Prenez ensuite une photo de près avec une règle et [envoyez-la-nous](contact). On vous dira si elle ressemble à une fourmi rouge européenne, à une pharaon ou à une charpentière. Pour les deux dernières, un traitement dans la maison commence à 120 $, taxes incluses.",
+            "Prenez ensuite une photo de près avec une règle et [envoyez-la-nous](whatsapp). On vous dira si elle ressemble à une fourmi rouge européenne, à une pharaon ou à une charpentière. Pour les deux dernières, un traitement dans la maison commence à 120 $, taxes incluses.",
           ],
         },
       ],
@@ -184,7 +184,7 @@ const redAnts: Guide = {
           heading: 'Have it identified',
           blocks: [
             'The Invasive Species Centre suggests a simple method. On a cool morning, set apple slices near the nest. An hour later, wear gloves to pick up a slice covered in ants, put it in a closed container and leave it in the freezer overnight.',
-            'Then take a close photo with a ruler and [send it to us](contact). We will tell you if it looks like a European fire ant, a pharaoh ant or a carpenter ant. For the last two, treatment inside the home starts at $120, taxes included.',
+            'Then take a close photo with a ruler and [send it to us](whatsapp). We will tell you if it looks like a European fire ant, a pharaoh ant or a carpenter ant. For the last two, treatment inside the home starts at $120, taxes included.',
           ],
         },
       ],

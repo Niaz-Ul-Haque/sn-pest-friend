@@ -88,7 +88,7 @@ const pestCalendar: Guide = {
           heading: "Toute l'année : coquerelles et punaises de lit",
           blocks: [
             "Les [coquerelles](pest/cockroaches), les [punaises de lit](pest/bed-bugs) et les [poissons d'argent](pest/silverfish) vivent à l'intérieur, au chaud, en janvier comme en juillet. Attendre une autre saison leur donne seulement le temps de se multiplier. Agissez dès la première, et si vous êtes locataire, [avisez votre propriétaire](guide/who-pays-exterminator).",
-            "Si vous hésitez entre deux insectes, [envoyez-nous une photo](contact) et on vous dira ce que c'est.",
+            "Si vous hésitez entre deux insectes, [envoyez-nous une photo](whatsapp) et on vous dira ce que c'est.",
           ],
         },
       ],
@@ -185,7 +185,7 @@ const pestCalendar: Guide = {
           heading: 'All year: cockroaches and bed bugs',
           blocks: [
             '[Cockroaches](pest/cockroaches), [bed bugs](pest/bed-bugs) and [silverfish](pest/silverfish) live indoors where it is warm, in January as much as in July. Waiting for another season only gives them time to multiply. Act when you see the first one, and if you rent, [tell your landlord](guide/who-pays-exterminator).',
-            'If you cannot tell two insects apart, [send us a photo](contact) and we will tell you what it is.',
+            'If you cannot tell two insects apart, [send us a photo](whatsapp) and we will tell you what it is.',
           ],
         },
       ],

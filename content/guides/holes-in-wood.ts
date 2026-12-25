@@ -50,7 +50,7 @@ const holesInWood: Guide = {
               list: [
                 "Seule la fine pointe entre : c'est la taille d'un trou de lycte.",
                 'Une partie du cône suit la pointe. Pensez à la vrillette.',
-                'Le bout du stylo passe au complet, et le trou est donc trop gros pour ces deux insectes. [Envoyez-nous une photo](contact) avec une pièce de monnaie à côté.',
+                'Le bout du stylo passe au complet, et le trou est donc trop gros pour ces deux insectes. [Envoyez-nous une photo](whatsapp) avec une pièce de monnaie à côté.',
               ],
             },
             "Frottez ensuite un peu de poudre entre vos doigts. Celle du lycte glisse, celle de la vrillette gratte.",
@@ -161,7 +161,7 @@ const holesInWood: Guide = {
               list: [
                 'Only the fine tip goes in: that is the size of a powderpost beetle hole.',
                 'Part of the cone follows the tip. Think of a furniture beetle.',
-                'The whole point slides in, so the hole is too big for either of them. [Send us a photo](contact) with a coin beside it.',
+                'The whole point slides in, so the hole is too big for either of them. [Send us a photo](whatsapp) with a coin beside it.',
               ],
             },
             'Then rub some of the powder between your fingers. Powderpost beetle dust feels slick, and furniture beetle dust feels gritty.',

@@ -41,7 +41,7 @@ const wormsInHouse: Guide = {
                 ],
               },
             },
-            "Pas sûr entre deux lignes? Collez le ver sous un ruban adhésif transparent et photographiez-le avec une pièce de monnaie. [Envoyez-nous la photo](contact), c'est gratuit.",
+            "Pas sûr entre deux lignes? Collez le ver sous un ruban adhésif transparent et photographiez-le avec une pièce de monnaie. [Envoyez-nous la photo](whatsapp), c'est gratuit.",
           ],
         },
         {
@@ -135,7 +135,7 @@ const wormsInHouse: Guide = {
                 ],
               },
             },
-            'Stuck between two rows? Put the worm under clear tape and photograph it next to a coin. [Send us the photo](contact). It is free.',
+            'Stuck between two rows? Put the worm under clear tape and photograph it next to a coin. [Send us the photo](whatsapp). It is free.',
           ],
         },
         {

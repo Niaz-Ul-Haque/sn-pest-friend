@@ -98,7 +98,7 @@ const winterInsects: Guide = {
         {
           heading: 'Quand nous appeler',
           blocks: [
-            "Trois mouches par semaine en février ne valent pas une visite. Appelez si vous en ramassez des dizaines chaque semaine, si elles reviennent malgré le calfeutrage ou si vous ne savez pas ce que c'est. [Envoyez une photo](contact), on vous dira quel insecte vous avez. L'inspection est gratuite et le prix des travaux se donne par téléphone.",
+            "Trois mouches par semaine en février ne valent pas une visite. Appelez si vous en ramassez des dizaines chaque semaine, si elles reviennent malgré le calfeutrage ou si vous ne savez pas ce que c'est. [Envoyez une photo](whatsapp), on vous dira quel insecte vous avez. L'inspection est gratuite et le prix des travaux se donne par téléphone.",
           ],
         },
       ],
@@ -201,7 +201,7 @@ const winterInsects: Guide = {
         {
           heading: 'When to call us',
           blocks: [
-            'Three flies a week in February are not worth a visit. Call if you are picking up dozens every week, if they come back after you have caulked, or if you cannot tell what they are. [Send us a photo](contact) and we will tell you which insect you have. The inspection is free, and we give you a price for any work by phone.',
+            'Three flies a week in February are not worth a visit. Call if you are picking up dozens every week, if they come back after you have caulked, or if you cannot tell what they are. [Send us a photo](whatsapp) and we will tell you which insect you have. The inspection is free, and we give you a price for any work by phone.',
           ],
         },
       ],

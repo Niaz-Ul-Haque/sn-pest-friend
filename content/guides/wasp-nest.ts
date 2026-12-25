@@ -101,7 +101,7 @@ const waspNest: Guide = {
         {
           heading: 'Ce qu\'on fait quand vous appelez',
           blocks: [
-            "On traite le nid, puis on l'enlève s'il est accessible. Le prix commence à 150 $, taxes incluses. Un nid collé à une porte est une urgence : comptez de 2 à 4 heures dans le Grand Montréal. [Écrivez-nous avec une photo](contact) prise de loin, ou lisez notre page sur les [guêpes](pest/wasps). Si l'insecte est noir et blanc, voyez plutôt les [frelons](pest/hornets).",
+            "On traite le nid, puis on l'enlève s'il est accessible. Le prix commence à 150 $, taxes incluses. Un nid collé à une porte est une urgence : comptez de 2 à 4 heures dans le Grand Montréal. [Écrivez-nous avec une photo](whatsapp) prise de loin, ou lisez notre page sur les [guêpes](pest/wasps). Si l'insecte est noir et blanc, voyez plutôt les [frelons](pest/hornets).",
           ],
         },
       ],
@@ -215,7 +215,7 @@ const waspNest: Guide = {
         {
           heading: 'What we do when you call',
           blocks: [
-            'We treat the nest, then take it down if it can be reached. The price starts at $150, taxes included. A nest right by a door is an emergency, and we can usually be there in 2 to 4 hours in Greater Montreal. [Message us with a photo](contact) taken from a distance, or read our page on [wasps](pest/wasps). If the insect is black and white, see [hornets](pest/hornets) instead.',
+            'We treat the nest, then take it down if it can be reached. The price starts at $150, taxes included. A nest right by a door is an emergency, and we can usually be there in 2 to 4 hours in Greater Montreal. [Message us with a photo](whatsapp) taken from a distance, or read our page on [wasps](pest/wasps). If the insect is black and white, see [hornets](pest/hornets) instead.',
           ],
         },
       ],

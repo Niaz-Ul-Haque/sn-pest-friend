@@ -38,7 +38,7 @@ const mouseOrRatDroppings: Guide = {
               },
             },
             "Posez une pièce de 10 cents à côté, sans toucher aux crottes. Elle a 18 mm de large. Une crotte de rat est à peu près aussi longue que la pièce, et une crotte de souris en fait le tiers ou moins.",
-            "Entre les deux tailles, il peut s'agir d'un jeune rat. Prenez une photo avec la pièce et [envoyez-la-nous](contact). Pour de petits points noirs, regardez plutôt [comment identifier une coquerelle](guide/identify-cockroaches).",
+            "Entre les deux tailles, il peut s'agir d'un jeune rat. Prenez une photo avec la pièce et [envoyez-la-nous](whatsapp). Pour de petits points noirs, regardez plutôt [comment identifier une coquerelle](guide/identify-cockroaches).",
           ],
         },
         {
@@ -151,7 +151,7 @@ const mouseOrRatDroppings: Guide = {
               },
             },
             'Put a dime next to them without touching the droppings. It is 18 mm wide. A rat dropping is about as long as the coin, and a mouse dropping is a third of it or less.',
-            'Anything between the two sizes may come from a young rat. Take a photo with the dime and [send it to us](contact). For tiny black dots, see [how to identify a cockroach](guide/identify-cockroaches) instead.',
+            'Anything between the two sizes may come from a young rat. Take a photo with the dime and [send it to us](whatsapp). For tiny black dots, see [how to identify a cockroach](guide/identify-cockroaches) instead.',
           ],
         },
         {

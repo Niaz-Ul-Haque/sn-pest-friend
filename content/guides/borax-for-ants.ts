@@ -105,7 +105,7 @@ const boraxForAnts: Guide = {
         },
         {
           question: "Les fourmis reviennent après l'appât, que faire?",
-          answer: "Il y a peut-être un deuxième nid, ou une espèce qui n'aime pas le sucré. Prenez une photo nette à côté d'une pièce de 10 cents et [envoyez-la-nous](contact). L'inspection est gratuite.",
+          answer: "Il y a peut-être un deuxième nid, ou une espèce qui n'aime pas le sucré. Prenez une photo nette à côté d'une pièce de 10 cents et [envoyez-la-nous](whatsapp). L'inspection est gratuite.",
         },
       ],
     },
@@ -200,7 +200,7 @@ const boraxForAnts: Guide = {
         },
         {
           question: 'The ants came back after the bait. What now?',
-          answer: 'There may be a second nest, or a species that does not care for sugar. Take a sharp photo next to a dime and [send it to us](contact). The inspection is free.',
+          answer: 'There may be a second nest, or a species that does not care for sugar. Take a sharp photo next to a dime and [send it to us](whatsapp). The inspection is free.',
         },
       ],
     },
