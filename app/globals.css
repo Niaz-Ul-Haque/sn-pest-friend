@@ -237,6 +237,36 @@ main:focus {
   text-align: center;
 }
 
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.languages a {
+  display: inline-block;
+  min-height: 1.5rem;
+}
+
+.topbar .languages {
+  display: none;
+}
+
+.nav-links .languages {
+  padding-block: var(--space-4);
+}
+
+:is([href^='tel:'], [href^='mailto:']) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:lang(ar),
+:lang(zh) {
+  --font-display: system-ui, 'Segoe UI', Tahoma, 'Noto Sans SC', 'Noto Sans Arabic', sans-serif;
+  --font-body: var(--font-display);
+}
+
 .topbar a {
   display: inline-block;
   color: inherit;
@@ -392,8 +422,18 @@ main:focus {
 }
 
 @media (min-width: 75rem) {
+  .topbar {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-6);
+  }
+
+  .topbar .languages {
+    display: flex;
+  }
+
   .menu-button,
-  .phone-only {
+  .nav-links > .phone-only {
     display: none;
   }
 

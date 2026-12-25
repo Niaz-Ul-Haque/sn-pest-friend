@@ -1,10 +1,11 @@
 import type { ReactNode } from 'react';
 import type { PageRef } from '@/content/slugs';
-import type { Language } from '@/content/types';
-import { pathTo } from '@/lib/routes';
+import type { SiteLanguage } from '@/content/types';
+import { LOCALES } from '@/lib/locales';
+import { languagesOf, pathTo } from '@/lib/routes';
 
 interface LocalLinkProps {
-  language: Language;
+  language: SiteLanguage;
   to: PageRef;
   hash?: string;
   className?: string;
@@ -12,5 +13,6 @@ interface LocalLinkProps {
 }
 
 export default function LocalLink({ language, to, hash, className, children }: LocalLinkProps) {
-  return <a href={pathTo(language, to) + (hash ? `#${hash}` : '')} className={className}>{children}</a>;
+  const hrefLang = languagesOf(to).includes(language) ? undefined : LOCALES.en;
+  return <a href={pathTo(language, to) + (hash ? `#${hash}` : '')} className={className} hrefLang={hrefLang}>{children}</a>;
 }

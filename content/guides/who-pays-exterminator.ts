@@ -1,4 +1,29 @@
-import type { Guide } from '../types';
+import type { Guide, Localized } from '../types';
+
+export const LANDLORD_LETTER: Localized = {
+  fr: `[Ville et date]. Par courrier recommandé. À : [nom et adresse du propriétaire].
+
+Objet : mise en demeure, présence de [parasite] au [adresse et numéro du logement]. Sous toutes réserves.
+
+Depuis le [date], je vois des [souris, coquerelles ou punaises de lit] dans [pièces]. Je vous en ai parlé le [date] par [téléphone ou texto]. Des photos sont jointes.
+
+Je vous demande de faire inspecter et traiter le logement par une entreprise de gestion parasitaire titulaire d'un permis, dans les 10 jours ouvrables suivant la réception de cette lettre. Je donnerai accès au logement après un avis de 24 heures et je suivrai les consignes de préparation.
+
+Si rien n'est fait dans ce délai, je pourrai porter plainte à la Ville et m'adresser au Tribunal administratif du logement, sans autre avis.
+
+[Nom, adresse, téléphone, courriel et signature]`,
+  en: `[City and date]. By registered mail. To: [landlord name and address].
+
+Subject: formal notice, [pest] at [address and unit number]. Without prejudice.
+
+Since [date], I have been seeing [mice, cockroaches or bed bugs] in [rooms]. I told you about it on [date] by [phone or text]. Photos are attached.
+
+I am asking you to have the dwelling inspected and treated by a pest control company that holds a permit, within 10 working days of receiving this letter. I will give access with 24 hours' notice and follow the preparation instructions.
+
+If nothing is done by then, I may file a complaint with the city and apply to the Tribunal administratif du logement without further notice.
+
+[Name, address, phone, email and signature]`,
+};
 
 const whoPaysExterminator: Guide = {
   published: '2026-12-24',
@@ -67,17 +92,7 @@ const whoPaysExterminator: Guide = {
           heading: "Un modèle d'avis à copier",
           blocks: [
             "Remplacez ce qui est entre crochets. Pour une [mise en demeure](https://www.tal.gouv.qc.ca/fr/le-logement/mise-en-demeure), le TAL considère 10 jours comme un délai raisonnable.",
-            { letter: `[Ville et date]. Par courrier recommandé. À : [nom et adresse du propriétaire].
-
-Objet : mise en demeure, présence de [parasite] au [adresse et numéro du logement]. Sous toutes réserves.
-
-Depuis le [date], je vois des [souris, coquerelles ou punaises de lit] dans [pièces]. Je vous en ai parlé le [date] par [téléphone ou texto]. Des photos sont jointes.
-
-Je vous demande de faire inspecter et traiter le logement par une entreprise de gestion parasitaire titulaire d'un permis, dans les 10 jours ouvrables suivant la réception de cette lettre. Je donnerai accès au logement après un avis de 24 heures et je suivrai les consignes de préparation.
-
-Si rien n'est fait dans ce délai, je pourrai porter plainte à la Ville et m'adresser au Tribunal administratif du logement, sans autre avis.
-
-[Nom, adresse, téléphone, courriel et signature]` },
+            { letter: LANDLORD_LETTER.fr },
           ],
         },
         {
@@ -178,17 +193,7 @@ Si rien n'est fait dans ce délai, je pourrai porter plainte à la Ville et m'ad
           heading: 'A notice you can copy',
           blocks: [
             'Replace the parts in square brackets. The TAL considers 10 days a reasonable time limit in a [formal notice](https://www.tal.gouv.qc.ca/en/the-dwelling/formal-notice).',
-            { letter: `[City and date]. By registered mail. To: [landlord name and address].
-
-Subject: formal notice, [pest] at [address and unit number]. Without prejudice.
-
-Since [date], I have been seeing [mice, cockroaches or bed bugs] in [rooms]. I told you about it on [date] by [phone or text]. Photos are attached.
-
-I am asking you to have the dwelling inspected and treated by a pest control company that holds a permit, within 10 working days of receiving this letter. I will give access with 24 hours' notice and follow the preparation instructions.
-
-If nothing is done by then, I may file a complaint with the city and apply to the Tribunal administratif du logement without further notice.
-
-[Name, address, phone, email and signature]` },
+            { letter: LANDLORD_LETTER.en },
           ],
         },
         {

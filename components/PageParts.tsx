@@ -3,11 +3,13 @@ import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
 import type { AreaKey, PageRef, PestKey, PhotoKey } from '@/content/slugs';
-import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
+import type { Card, Fact, Faq, Language, RichString, Section, SiteLanguage, Source, WithLanguage } from '@/content/types';
 import { TRANSLATED_SOURCES } from '@/content/sources';
+import { COMMON_UI } from '@/content/translations';
 import { UI } from '@/content/ui';
 import { formatDate, formatPrice, formatRating, headingId, typeset } from '@/lib/format';
 import { licenseLink } from '@/lib/links';
+import { coreLanguage } from '@/lib/locales';
 import { startingPrice } from '@/lib/quote';
 import ContactActions from './ContactActions';
 import { ChevronDownIcon, StarIcon } from './icons';
@@ -22,9 +24,9 @@ export function PriceFrom({ language, pest, short }: WithLanguage & { pest: Pest
   return short ? `${ui.fromShort} ${amount}` : `${ui.from} ${amount}, ${ui.taxesIncluded}`;
 }
 
-export function GoogleRating({ language }: WithLanguage) {
+export function GoogleRating({ language }: WithLanguage<SiteLanguage>) {
   return (
-    <a href={GOOGLE_PROFILE.url} className="rating"><StarIcon size={18} />{UI[language].googleRating(formatRating(language, GOOGLE_PROFILE.rating), GOOGLE_PROFILE.reviewCount)}</a>
+    <a href={GOOGLE_PROFILE.url} className="rating"><StarIcon size={18} />{COMMON_UI[language].googleRating(formatRating(language, GOOGLE_PROFILE.rating), GOOGLE_PROFILE.reviewCount)}</a>
   );
 }
 
@@ -50,23 +52,24 @@ export function PestPhoto({ photo, alt, size }: { photo: PhotoKey; alt: string; 
   );
 }
 
-export function PestFigure({ language, photo, caption }: WithLanguage & { photo: PhotoKey; caption?: string }) {
-  const { alt, credit } = PEST_PHOTOS[photo];
+export function PestFigure({ language, photo, alt, caption }: WithLanguage<SiteLanguage> & { photo: PhotoKey; alt?: string; caption?: string }) {
+  const { alt: photoAlt, credit } = PEST_PHOTOS[photo];
+  const ui = COMMON_UI[language];
   const licenseUrl = licenseLink(credit.license);
   return (
     <figure className="figure">
-      <PestPhoto photo={photo} alt={typeset(language, alt[language])} size="hero" />
+      <PestPhoto photo={photo} alt={typeset(language, alt ?? photoAlt[coreLanguage(language)])} size="hero" />
       <figcaption>
         {caption && <>{typeset(language, caption)} </>}
         <small>
-          {UI[language].photo} <a href={credit.url}>{credit.author}</a>, {licenseUrl ? <a href={licenseUrl}>{credit.license}</a> : UI[language].publicDomain}
+          {ui.photo} <a href={credit.url}>{credit.author}</a>, {licenseUrl ? <a href={licenseUrl}>{credit.license}</a> : ui.publicDomain}
         </small>
       </figcaption>
     </figure>
   );
 }
 
-interface PageHeroProps extends WithLanguage {
+interface PageHeroProps extends WithLanguage<SiteLanguage> {
   page: PageRef;
   heading: string;
   summary: RichString;
@@ -115,7 +118,7 @@ export function Cards({ language, cards, tone }: WithLanguage & { cards: Card[];
   );
 }
 
-export function TextSection({ language, section }: WithLanguage & { section: Section }) {
+export function TextSection({ language, section }: WithLanguage<SiteLanguage> & { section: Section }) {
   return (
     <section className="prose" id={headingId(section.heading)}>
       <h2>{typeset(language, section.heading)}</h2>
@@ -132,8 +135,8 @@ export function JumpLinks({ headings, label }: { headings: string[]; label: stri
   );
 }
 
-export function FaqList({ language, faqs }: WithLanguage & { faqs: Faq[] }) {
-  const title = UI[language].faq;
+export function FaqList({ language, faqs }: WithLanguage<SiteLanguage> & { faqs: Faq[] }) {
+  const title = COMMON_UI[language].faq;
   return (
     <section className="prose" id={headingId(title)}>
       <h2>{title}</h2>

@@ -6,7 +6,7 @@ import { PESTS } from '@/content/pests';
 import type { AreaKey, GuideKey, PageRef, PestKey, SectionKey } from '@/content/slugs';
 import { languageAlternates } from '@/lib/metadata';
 import { photoOf } from '@/lib/photos';
-import { ALL_PAGES, LANGUAGES, SITE_URL, urlTo } from '@/lib/routes';
+import { ALL_PAGES, SITE_URL, languagesOf, urlTo } from '@/lib/routes';
 
 export const dynamic = 'force-static';
 
@@ -39,7 +39,7 @@ function updatedOn(page: PageRef): string {
 export default function sitemap(): MetadataRoute.Sitemap {
   return ALL_PAGES.flatMap((page) => {
     const photo = photoOf(page);
-    return LANGUAGES.map((language) => ({
+    return languagesOf(page).map((language) => ({
       url: urlTo(language, page),
       lastModified: updatedOn(page),
       alternates: { languages: languageAlternates(page) },

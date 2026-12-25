@@ -46,7 +46,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
           </p>
         </PageHero>
         <div className="container narrow">
-          <JumpLinks label={labels.onThisPage} headings={[labels.actNow, labels.signs, treatmentHeading, labels.identification, labels.prevention, ui.faq]} />
+          <JumpLinks label={ui.onThisPage} headings={[labels.actNow, labels.signs, treatmentHeading, labels.identification, labels.prevention, ui.faq]} />
           <Facts language={language} facts={text.facts} />
           <section className="prose" id={headingId(labels.actNow)}>
             <h2>{labels.actNow}</h2>

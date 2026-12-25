@@ -1,9 +1,9 @@
-import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '@/content/slugs';
-import type { PageRef, SectionKey } from '@/content/slugs';
-import type { Language, Localized } from '@/content/types';
+import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS, TRANSLATED_SLUGS } from '@/content/slugs';
+import type { PageRef, SectionKey, TranslatedKey } from '@/content/slugs';
+import type { Language, Localized, SiteLanguage } from '@/content/types';
+import { ADDED_LANGUAGES, LANGUAGES, isAdded } from './locales';
 
 export const SITE_URL = 'https://www.silvernestpestcontrol.com';
-export const LANGUAGES: Language[] = ['fr', 'en'];
 
 const COLLECTIONS: Record<string, { section: SectionKey; slugs: Record<string, Localized> }> = {
   pest: { section: 'pests', slugs: PEST_SLUGS },
@@ -20,7 +20,17 @@ export function otherLanguage(language: Language): Language {
   return language === 'fr' ? 'en' : 'fr';
 }
 
-export function pathTo(language: Language, page: PageRef): string {
+export const TRANSLATED_KEYS = Object.keys(TRANSLATED_SLUGS) as TranslatedKey[];
+const isTranslated = (page: PageRef): page is TranslatedKey => page in TRANSLATED_SLUGS;
+
+export const languagesOf = (page: PageRef): SiteLanguage[] => (isTranslated(page) ? [...LANGUAGES, ...ADDED_LANGUAGES] : LANGUAGES);
+
+export function pathTo(language: SiteLanguage, page: PageRef): string {
+  if (isAdded(language)) {
+    if (!isTranslated(page)) return pathTo('en', page);
+    const translatedSlug = TRANSLATED_SLUGS[page][language];
+    return translatedSlug ? `/${language}/${translatedSlug}/` : `/${language}/`;
+  }
   const [name, key] = page.split('/');
   const collection = key ? COLLECTIONS[name] : undefined;
   const slug = collection?.slugs[key]?.[language];
@@ -29,7 +39,7 @@ export function pathTo(language: Language, page: PageRef): string {
   return `/${[language === 'en' ? 'en' : '', section, slug].filter(Boolean).join('/')}/`.replace('//', '/');
 }
 
-export function urlTo(language: Language, page: PageRef): string {
+export function urlTo(language: SiteLanguage, page: PageRef): string {
   return SITE_URL + pathTo(language, page);
 }
 

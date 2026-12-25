@@ -1,6 +1,8 @@
 import type { AreaKey, PageRef, PestKey, PhotoKey } from './slugs';
 
 export type Language = 'fr' | 'en';
+export type AddedLanguage = 'es' | 'ar' | 'zh';
+export type SiteLanguage = Language | AddedLanguage;
 export type Localized<T = string> = Record<Language, T>;
 
 /** Strings may contain links: [label](pest/rats), [label](guide/bed-bug-bites), [label](prices), [label](whatsapp) or [label](https://...). */
@@ -11,7 +13,7 @@ export type Block =
   | { list: RichString[] }
   | { steps: RichString[] }
   | { checklist: RichString[] }
-  | { letter: string }
+  | { letter: string; writtenIn?: Language }
   | { bars: { caption: string; head: [string, string]; rows: [RichString, number][] } }
   | { table: { caption: string; head: string[]; rows: RichString[][] } };
 
@@ -107,6 +109,6 @@ export interface Guide {
   text: Localized<GuideText>;
 }
 
-export interface WithLanguage {
-  language: Language;
+export interface WithLanguage<Any extends SiteLanguage = Language> {
+  language: Any;
 }

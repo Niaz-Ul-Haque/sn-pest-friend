@@ -34,7 +34,7 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
           sells={!WILDLIFE_GUIDES.includes(guide)}
         />
         <div className="container narrow">
-          <JumpLinks label={ui.pest.onThisPage} headings={text.sections.map(({ heading }) => heading)} />
+          <JumpLinks label={ui.onThisPage} headings={text.sections.map(({ heading }) => heading)} />
           {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
           <FaqList language={language} faqs={text.faqs} />
           <PageEnd language={language} sources={sources} updated={updated}>

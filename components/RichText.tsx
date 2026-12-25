@@ -1,27 +1,28 @@
 import type { ReactNode } from 'react';
 import type { PageRef } from '@/content/slugs';
-import type { Block, RichString, WithLanguage } from '@/content/types';
-import { UI } from '@/content/ui';
+import { COMMON_UI } from '@/content/translations';
+import type { Block, Language, RichString, SiteLanguage, WithLanguage } from '@/content/types';
 import { LINK_PATTERN, formatNumber, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
+import { LOCALES } from '@/lib/locales';
 import Checklist from './Checklist';
 import CopyButton from './CopyButton';
 import LocalLink from './LocalLink';
 import PrintButton from './PrintButton';
 
-export function RichText({ language, text }: WithLanguage & { text: RichString }) {
+export function RichText({ language, text }: WithLanguage<SiteLanguage> & { text: RichString }) {
   return typeset(language, text)
     .split(/(\[[^\]]+\]\([^)]+\))/)
     .map((part, index) => {
       const [, label, target] = LINK_PATTERN.exec(part) ?? [];
       if (!label) return part;
       if (/^(https?|tel|mailto):/.test(target)) return <a key={index} href={target}>{label}</a>;
-      if (target === 'whatsapp') return <a key={index} href={whatsappLink(UI[language].whatsappMessages.photo)}>{label}</a>;
+      if (target === 'whatsapp') return <a key={index} href={whatsappLink(COMMON_UI[language].whatsappMessages.photo)}>{label}</a>;
       return <LocalLink key={index} language={language} to={target as PageRef}>{label}</LocalLink>;
     });
 }
 
-export function RichList({ language, items, ordered }: WithLanguage & { items: RichString[]; ordered?: boolean }) {
+export function RichList({ language, items, ordered }: WithLanguage<SiteLanguage> & { items: RichString[]; ordered?: boolean }) {
   const List = ordered ? 'ol' : 'ul';
   return (
     <List className={ordered ? 'steps' : 'bullets'}>
@@ -42,11 +43,11 @@ function DataTable({ caption, head, children }: { caption: string; head: string[
   );
 }
 
-function Letter({ language, text }: WithLanguage & { text: string }) {
-  const { copyText, copied, copyFailed, print } = UI[language];
+function Letter({ language, text, writtenIn }: WithLanguage<SiteLanguage> & { text: string; writtenIn?: Language }) {
+  const { copyText, copied, copyFailed, print } = COMMON_UI[language];
   return (
     <div className="letter">
-      <div className="letter-text">{typeset(language, text)}</div>
+      <div className="letter-text" lang={writtenIn && LOCALES[writtenIn]} dir={writtenIn && 'ltr'}>{typeset(writtenIn ?? language, text)}</div>
       <div className="actions">
         <CopyButton text={text} label={copyText} copied={copied} copyFailed={copyFailed} />
         <PrintButton label={print} />
@@ -55,17 +56,17 @@ function Letter({ language, text }: WithLanguage & { text: string }) {
   );
 }
 
-export function Blocks({ language, blocks }: WithLanguage & { blocks: Block[] }) {
+export function Blocks({ language, blocks }: WithLanguage<SiteLanguage> & { blocks: Block[] }) {
   return blocks.map((block, index) => {
     if (typeof block === 'string') return <p key={index}><RichText language={language} text={block} /></p>;
     if ('list' in block) return <RichList key={index} language={language} items={block.list} />;
     if ('steps' in block) return <RichList key={index} language={language} items={block.steps} ordered />;
-    if ('letter' in block) return <Letter key={index} language={language} text={block.letter} />;
+    if ('letter' in block) return <Letter key={index} language={language} text={block.letter} writtenIn={block.writtenIn} />;
     if ('checklist' in block) {
       return (
         <div key={index}>
           <Checklist name={String(index)} items={block.checklist.map((item) => <RichText key={item} language={language} text={item} />)} />
-          <PrintButton label={UI[language].print} />
+          <PrintButton label={COMMON_UI[language].print} />
         </div>
       );
     }

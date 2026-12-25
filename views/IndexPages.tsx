@@ -25,7 +25,7 @@ const LISTS = {
   areas: (language: Language) => <AreaLinks language={language} areas={Object.keys(AREA_SLUGS) as AreaKey[]} />,
   guides: (language: Language) => (
     <FilterableList label={UI[language].searchGuides} results={UI[language].searchResults}>
-      <JumpLinks label={UI[language].pest.onThisPage} headings={GUIDE_GROUPS.map(({ title }) => title[language])} />
+      <JumpLinks label={UI[language].onThisPage} headings={GUIDE_GROUPS.map(({ title }) => title[language])} />
       {GUIDE_GROUPS.map(({ title, guides }) => (
         <section key={title.en} id={headingId(title[language])}>
           <h2>{title[language]}</h2>

@@ -1,14 +1,14 @@
 import { PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
-import { UI } from '@/content/ui';
 import type { PageRef } from '@/content/slugs';
-import type { Language } from '@/content/types';
+import { COMMON_UI } from '@/content/translations';
+import type { SiteLanguage } from '@/content/types';
 import { serviceFor } from '@/lib/quote';
 import { whatsappFrom } from '@/lib/whatsapp';
 import { ChatIcon, PhoneIcon } from './icons';
 import LocalLink from './LocalLink';
 
-export default function ContactActions({ language, page }: { language: Language; page: PageRef }) {
-  const ui = UI[language];
+export default function ContactActions({ language, page }: { language: SiteLanguage; page: PageRef }) {
+  const ui = COMMON_UI[language];
   return (
     <div className="actions">
       <a href={PHONE_LINK} className="btn btn-primary"><PhoneIcon size={18} />{PHONE_NUMBER}</a>

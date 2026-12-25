@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
 import { PHONE_LINK } from '@/constants/contact';
 import type { PageRef } from '@/content/slugs';
-import type { Language } from '@/content/types';
-import { UI } from '@/content/ui';
+import { COMMON_UI } from '@/content/translations';
+import type { SiteLanguage } from '@/content/types';
 import { breadcrumbSchema, businessSchema } from '@/lib/schema';
 import type { Crumb, SchemaNode } from '@/lib/schema';
 import { whatsappFrom } from '@/lib/whatsapp';
@@ -12,7 +12,7 @@ import SiteFooter from './SiteFooter';
 import SiteHeader from './SiteHeader';
 
 interface PageShellProps {
-  language: Language;
+  language: SiteLanguage;
   page: PageRef;
   crumbs?: Crumb[];
   schema?: SchemaNode[];
@@ -20,7 +20,7 @@ interface PageShellProps {
 }
 
 export default function PageShell({ language, page, crumbs = [], schema = [], children }: PageShellProps) {
-  const ui = UI[language];
+  const ui = COMMON_UI[language];
   const trail: Crumb[] = [{ label: ui.home, page: 'home' }, ...crumbs];
   const graph = [businessSchema(language), ...(crumbs.length ? [breadcrumbSchema(language, trail)] : []), ...schema];
 
