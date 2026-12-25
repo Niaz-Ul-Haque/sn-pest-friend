@@ -981,4 +981,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Journal of Economic Entomology, coquerelles dans une tour d'habitation, 2019 (en anglais)", url: 'https://doi.org/10.1093/jee/toz128' },
     en: { label: 'Journal of Economic Entomology, cockroaches in a high-rise (2019)', url: 'https://doi.org/10.1093/jee/toz128' },
   },
+  {
+    fr: { label: 'Direction régionale de santé publique de Montréal, vermine dans les résidences privées pour aînés (2019, PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_SalubriteMV_FicheInformationVerificationVermine.pdf' },
+    en: { label: "Montreal public health, vermin in private seniors' residences (2019, PDF in French)", url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_SalubriteMV_FicheInformationVerificationVermine.pdf' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, résidences privées pour aînés', url: 'https://www.quebec.ca/habitation-territoire/location/residences-privees-aines' },
+    en: { label: "Gouvernement du Québec, private seniors' residences", url: 'https://www.quebec.ca/en/housing-territory/renting/private-seniors-residences' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, services de soutien à domicile', url: 'https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/services-soutien-domicile' },
+    en: { label: 'Gouvernement du Québec, programs and services for people losing their independence', url: 'https://www.quebec.ca/en/family-and-support-for-individuals/loss-of-independence/loss-of-independence' },
+  },
 ];
