@@ -51,8 +51,8 @@ const tinyAnts: Guide = {
         {
           heading: "Pourquoi il faut vérifier tout l'immeuble",
           blocks: [
-            "Une infestation de fourmis pharaons compte plusieurs nids, et les fourmis circulent entre eux le long des tuyaux et des fils. Si un logement est oublié, les autres se repeuplent à partir de là.",
-            "L'Office municipal d'habitation de Montréal demande à ses employés d'intervenir dès qu'il y a des fourmis pharaons dans un logement, peu importe le nombre. Pour la fourmi de pavé, l'Office intervient seulement quand il y en a beaucoup à l'intérieur.",
+            "Une infestation de [fourmis pharaon](pest/pharaoh-ants) compte plusieurs nids, et les fourmis circulent entre eux le long des tuyaux et des fils. Si un logement est oublié, les autres se repeuplent à partir de là.",
+            "L'Office municipal d'habitation de Montréal demande à ses employés d'intervenir dès qu'il y a des fourmis pharaon dans un logement, peu importe le nombre. Pour la fourmi de pavé, l'Office intervient seulement quand il y en a beaucoup à l'intérieur.",
             "Le traitement repose sur des appâts placés dans tout le bâtiment et remplacés jusqu'à ce que plus rien ne bouge. L'[Université Texas A&M](https://urbanentomology.tamu.edu/urban-pests/ants/pharoah/) parle de plusieurs mois, parfois d'un an, selon l'ampleur du problème. Traiter votre cuisine une seule fois laisserait les autres nids en place.",
           ],
         },
@@ -62,7 +62,7 @@ const tinyAnts: Guide = {
             {
               steps: [
                 "Photographiez la file et une fourmi de près. Notez les pièces, les heures et l'endroit où elles disparaissent.",
-                "Écrivez au propriétaire le jour même. Précisez qu'il s'agit peut-être de fourmis pharaons et qu'il ne faut pas vaporiser. Le guide [qui paie l'exterminateur](guide/who-pays-exterminator) contient un modèle d'avis.",
+                "Écrivez au propriétaire le jour même. Précisez qu'il s'agit peut-être de fourmis pharaon et qu'il ne faut pas vaporiser. Le guide [qui paie l'exterminateur](guide/who-pays-exterminator) contient un modèle d'avis.",
                 "Demandez aux voisins d'à côté, d'en haut et d'en bas s'ils en voient aussi.",
                 "Mettez le sucre, le gras et la nourriture des animaux dans des contenants fermés. Essuyez les surfaces à l'eau savonneuse. S'il y a déjà un appât, n'y touchez pas et ne lavez pas la piste qui y mène.",
                 "Laissez entrer le technicien à chaque visite, même si vous n'en voyez plus.",
@@ -89,7 +89,7 @@ const tinyAnts: Guide = {
       ],
       faqs: [
         {
-          question: 'Y a-t-il des fourmis pharaons à Montréal?',
+          question: 'Y a-t-il des fourmis pharaon à Montréal?',
           answer: "Oui, l'Office municipal d'habitation de Montréal leur consacre une fiche dans le guide de ses employés. On n'a trouvé aucun chiffre sur le nombre d'immeubles touchés. C'est une espèce introduite, qui vit ici dans les bâtiments chauffés.",
         },
         {
@@ -143,7 +143,7 @@ const tinyAnts: Guide = {
         {
           heading: 'Why the whole building has to be checked',
           blocks: [
-            'A pharaoh ant infestation has several nests, and the ants move between them along pipes and wires. If one apartment is missed, the others fill up again from there.',
+            'A [pharaoh ant](pest/pharaoh-ants) infestation has several nests, and the ants move between them along pipes and wires. If one apartment is missed, the others fill up again from there.',
             "Montreal's public housing office tells its staff to act as soon as there are pharaoh ants in a unit, whatever the number. For pavement ants, it acts only when there are a lot of them indoors.",
             'Treatment relies on bait placed throughout the building and replaced until nothing is moving. [Texas A&M University](https://urbanentomology.tamu.edu/urban-pests/ants/pharoah/) says that can take several months to a year, depending on how bad it is. Treating your kitchen once would leave the other nests in place.',
           ],

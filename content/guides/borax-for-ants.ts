@@ -72,7 +72,7 @@ const boraxForAnts: Guide = {
         {
           heading: "Les fourmis qui boudent l'appât sucré",
           blocks: [
-            "Les appâts liquides au borax sont souvent sucrés. Or les fourmis pharaons et les fourmis ravisseuses, deux des [très petites fourmis](guide/tiny-ants) de nos maisons, préfèrent le gras et les protéines toute l'année. Il se vend aussi des pièges au borax à base de beurre d'arachide, selon un [guide du gouvernement du Québec](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/controler-organismes-indesirables.pdf). Cherchez-en un homologué, sauf si quelqu'un est allergique aux arachides chez vous. En immeuble, avisez aussi le propriétaire.",
+            "Les appâts liquides au borax sont souvent sucrés. Or les fourmis pharaon et les fourmis ravisseuses, deux des [très petites fourmis](guide/tiny-ants) de nos maisons, préfèrent le gras et les protéines toute l'année. Il se vend aussi des pièges au borax à base de beurre d'arachide, selon un [guide du gouvernement du Québec](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/controler-organismes-indesirables.pdf). Cherchez-en un homologué, sauf si quelqu'un est allergique aux arachides chez vous. En immeuble, avisez aussi le propriétaire.",
             "Les [fourmis charpentières](pest/carpenter-ants) sont capricieuses aussi, et un appât sucré n'en vient pas toujours à bout. Il faut trouver le nid et le bois humide. Le guide pour [se débarrasser des fourmis charpentières](guide/get-rid-of-carpenter-ants) explique comment.",
           ],
         },

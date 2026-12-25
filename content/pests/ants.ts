@@ -29,7 +29,7 @@ const ants: Pest = {
         },
         {
           title: 'De petits cratères de sable',
-          text: "Vous en verrez entre les dalles du patio, dans l'asphalte ou au pied de la fondation. C'est la fourmi de pavé qui creuse son nid.",
+          text: "Vous en verrez entre les dalles du patio, dans l'asphalte ou au pied de la fondation. C'est la [fourmi de pavé](pest/pavement-ants) qui creuse son nid.",
         },
         {
           title: 'Une seule fourmi au printemps',
@@ -201,7 +201,7 @@ const ants: Pest = {
         },
         {
           title: 'Small craters of sand',
-          text: 'Look between patio slabs, in cracked asphalt and at the foot of the foundation. Pavement ants push the sand up as they dig.',
+          text: 'Look between patio slabs, in cracked asphalt and at the foot of the foundation. [Pavement ants](pest/pavement-ants) push the sand up as they dig.',
         },
         {
           title: 'A single ant in spring',

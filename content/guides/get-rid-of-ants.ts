@@ -9,7 +9,7 @@ const getRidOfAnts: Guide = {
     { label: 'Santé Canada, fourmis', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/fourmis.html' },
     { label: 'Health Canada, Boric acid and your health', url: 'https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html' },
     { label: 'CAA-Québec, la fourmi', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-insectes-nuisibles/la-fourmi' },
-    { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/pesticide-use' },
+    { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/using-pesticides' },
     { label: 'University of California IPM, Ants', url: 'https://ipm.ucanr.edu/PMG/PESTNOTES/pn7411.html' },
   ],
   text: {
@@ -33,7 +33,7 @@ const getRidOfAnts: Guide = {
                   ['Une file au même endroit chaque jour', 'Un nid établi, souvent dehors près de la fondation', 'Poser un appât sur la piste'],
                   ['Des fourmis en hiver, ou des fourmis ailées dans la maison', 'Un nid probablement dans le bâtiment', 'Poser un appât et faire inspecter'],
                   ['De grosses fourmis noires et du bran de scie', '[Fourmis charpentières](pest/carpenter-ants)', 'Chercher le nid et le bois humide'],
-                  ["Des fourmis jaunes d'environ 2 mm", 'Peut-être des fourmis pharaons', "Ne rien vaporiser, faire identifier l'espèce"],
+                  ["Des fourmis jaunes d'environ 2 mm", 'Peut-être des [fourmis pharaon](pest/pharaoh-ants)', "Ne rien vaporiser, faire identifier l'espèce"],
                 ],
               },
             },
@@ -80,7 +80,7 @@ const getRidOfAnts: Guide = {
         {
           heading: 'Si le nid est dehors',
           blocks: [
-            "De petits cratères de sable entre les dalles ou au pied de la fondation trahissent la fourmi de pavé. Loin de la maison, laissez-la tranquille. Près du mur, vous avez deux options sans pesticide.",
+            "De petits cratères de sable entre les dalles ou au pied de la fondation trahissent la [fourmi de pavé](pest/pavement-ants). Loin de la maison, laissez-la tranquille. Près du mur, vous avez deux options sans pesticide.",
             {
               list: [
                 "Inondez le nid avec le boyau d'arrosage, plusieurs fois. La colonie peut finir par s'installer plus loin.",
@@ -145,7 +145,7 @@ const getRidOfAnts: Guide = {
                   ['A line in the same place every day', 'An established nest, often outside near the foundation', 'Put bait on the trail'],
                   ['Ants in winter, or winged ants indoors', 'A nest that is probably in the building', 'Put out bait and get an inspection'],
                   ['Big black ants and sawdust', '[Carpenter ants](pest/carpenter-ants)', 'Look for the nest and the damp wood'],
-                  ['Yellow ants about 2 mm long', 'Possibly pharaoh ants', 'Spray nothing, get the species identified'],
+                  ['Yellow ants about 2 mm long', 'Possibly [pharaoh ants](pest/pharaoh-ants)', 'Spray nothing, get the species identified'],
                 ],
               },
             },
@@ -192,14 +192,14 @@ const getRidOfAnts: Guide = {
         {
           heading: 'If the nest is outside',
           blocks: [
-            'Small craters of sand between patio slabs or along the foundation are a sign of pavement ants. Far from the house, leave them be. Near the wall, you have two options without pesticide.',
+            'Small craters of sand between patio slabs or along the foundation are a sign of [pavement ants](pest/pavement-ants). Far from the house, leave them be. Near the wall, you have two options without pesticide.',
             {
               list: [
                 'Flood the nest with the garden hose, several times. The colony may end up moving farther away.',
                 'Pour boiling water and detergent down the hole. The colony shrinks for a while, then recovers. Wear closed shoes.',
               ],
             },
-            'Read the label before you put any insecticide on your yard. Montreal [banned 33 pesticide ingredients](https://montreal.ca/en/topics/pesticide-use) in 2022, and you could be fined.',
+            'Read the label before you put any insecticide on your yard. Montreal [banned 33 pesticide ingredients](https://montreal.ca/en/topics/using-pesticides) in 2022, and you could be fined.',
             'To keep them from finding the kitchen again, move the composter and firewood away from the wall and cut back branches that touch the house.',
           ],
         },

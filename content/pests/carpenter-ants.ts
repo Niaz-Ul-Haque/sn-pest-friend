@@ -25,7 +25,7 @@ const carpenterAnts: Pest = {
       signs: [
         {
           title: 'De petits tas de sciure',
-          text: "On dirait des copeaux de crayon, avec parfois des morceaux d'insectes dedans. Balayez, puis regardez le lendemain. Un tas qui revient au même endroit veut dire que des fourmis creusent tout près.",
+          text: "On dirait des copeaux de crayon, avec parfois des morceaux d'insectes dedans. Balayez, puis regardez le lendemain. Un tas qui revient au même endroit veut dire que des fourmis creusent tout près. De la poudre fine sous de petits trous ronds fait plutôt penser aux [lyctes](pest/powderpost-beetles).",
         },
         {
           title: "Des fourmis ailées à l'intérieur",
@@ -84,7 +84,7 @@ const carpenterAnts: Pest = {
             ],
           },
         },
-        "Si vous hésitez encore, notre page sur les [termites](pest/termites) compare aussi les insectes ailés. Pour une fourmi plus petite qui sort du patio, voyez plutôt les [fourmis de pavé](pest/ants).",
+        "Si vous hésitez encore, notre page sur les [termites](pest/termites) compare aussi les insectes ailés. Pour une fourmi plus petite qui sort du patio, voyez plutôt les [fourmis de pavé](pest/pavement-ants).",
       ],
       lifecycle: [
         {
@@ -188,7 +188,7 @@ const carpenterAnts: Pest = {
         },
         {
           question: 'Quels dégâts font-elles?',
-          answer: "Elles creusent les cadres de fenêtres, les marches, les portes creuses et parfois des poutres. Protégez-Vous note qu'il faut parfois remplacer le bois attaqué et refaire un mur ou un plafond. Plus on trouve le nid tôt, moins il y a de bois à changer.",
+          answer: "Elles creusent les cadres de fenêtres, les marches, les portes creuses et parfois des poutres. Protégez-Vous note qu'il faut parfois remplacer le bois attaqué et refaire un mur ou un plafond. Plus on trouve le nid tôt, moins il y a de bois à changer. Si vous venez d'acheter la maison, lisez le guide sur le [vice caché](guide/buying-house-pests).",
         },
         {
           question: 'Pourquoi reviennent-elles chaque année?',
@@ -219,7 +219,7 @@ const carpenterAnts: Pest = {
       signs: [
         {
           title: 'Small piles of sawdust',
-          text: 'It looks like pencil shavings, sometimes with bits of insect mixed in. Sweep it up and check the next day. If a pile comes back in the same place, ants are digging close by.',
+          text: 'It looks like pencil shavings, sometimes with bits of insect mixed in. Sweep it up and check the next day. If a pile comes back in the same place, ants are digging close by. Fine powder under small round holes suggests [powderpost beetles](pest/powderpost-beetles) instead.',
         },
         {
           title: 'Winged ants indoors',
@@ -278,7 +278,7 @@ const carpenterAnts: Pest = {
             ],
           },
         },
-        'If you are still unsure, our [termite](pest/termites) page compares the winged insects as well. For a smaller ant coming out of the patio, see [pavement ants](pest/ants).',
+        'If you are still unsure, our [termite](pest/termites) page compares the winged insects as well. For a smaller ant coming out of the patio, see [pavement ants](pest/pavement-ants).',
       ],
       lifecycle: [
         {
@@ -382,7 +382,7 @@ const carpenterAnts: Pest = {
         },
         {
           question: 'What damage do carpenter ants do?',
-          answer: 'They tunnel through window frames, steps, hollow doors and sometimes beams. Protégez-Vous notes that the damaged wood may have to be replaced and a wall or ceiling rebuilt. The sooner the nest is found, the less wood there is to replace.',
+          answer: 'They tunnel through window frames, steps, hollow doors and sometimes beams. Protégez-Vous notes that the damaged wood may have to be replaced and a wall or ceiling rebuilt. The sooner the nest is found, the less wood there is to replace. If you just bought the house, read our guide to [hidden defects](guide/buying-house-pests).',
         },
         {
           question: 'Why do they come back every year?',
