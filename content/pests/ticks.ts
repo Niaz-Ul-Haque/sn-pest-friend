@@ -17,9 +17,9 @@ const ticks: Pest = {
       description: "Toute l'île de Montréal est à risque pour la maladie de Lyme depuis 2024. Comment retirer une tique, quand appeler le 811 et quoi faire dans votre cour.",
       heading: 'Tiques à Montréal : les reconnaître et les retirer',
       summary: "Retirez la tique tout de suite avec une pince fine, gardez-la, puis appelez Info-Santé 811. La tique à pattes noires peut transmettre la maladie de Lyme, et toute l'île de Montréal est une zone à risque depuis 2024. Le risque est très faible si elle est restée accrochée moins de 24 heures.",
-      imageCaption: "Avant de se nourrir, une tique mesure de 1 à 3 mm. On la prend facilement pour un grain de beauté.",
+      imageCaption: "Avant de se nourrir, une tique mesure de 1 à 5 mm. On la prend facilement pour un grain de beauté.",
       facts: [
-        { label: 'Taille avant un repas', value: '1 à 3 mm' },
+        { label: 'Taille avant un repas', value: "1 à 5 mm, selon l'espèce et le stade" },
         { label: 'Active', value: 'Dès 4 °C, sans neige au sol' },
         { label: 'Lyme à Montréal', value: '161 cas déclarés en 2025' },
         { label: 'Après une piqûre', value: 'Info-Santé 811' },
@@ -139,9 +139,9 @@ const ticks: Pest = {
       description: 'The whole island of Montreal has been a Lyme disease risk zone since 2024. How to remove a tick, when to call 811 and what you can do in your yard.',
       heading: 'Ticks in Montreal: how to spot and remove them',
       summary: 'Remove the tick right away with fine tweezers, keep it, then call Info-Santé at 811. The blacklegged tick can carry Lyme disease, and the whole island of Montreal has been a risk zone since 2024. The risk is very low if it was attached for less than 24 hours.',
-      imageCaption: 'Before feeding, a tick is 1 to 3 mm long. It is easy to mistake for a mole.',
+      imageCaption: 'Before feeding, a tick is 1 to 5 mm long. It is easy to mistake for a mole.',
       facts: [
-        { label: 'Size before feeding', value: '1 to 3 mm' },
+        { label: 'Size before feeding', value: '1 to 5 mm, depending on species and stage' },
         { label: 'Active', value: 'From 4 °C, with no snow cover' },
         { label: 'Lyme in Montreal', value: '161 cases reported in 2025' },
         { label: 'After a bite', value: 'Info-Santé 811' },
