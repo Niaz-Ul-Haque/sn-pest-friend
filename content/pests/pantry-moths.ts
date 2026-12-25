@@ -66,7 +66,7 @@ const pantryMoths: Pest = {
         {
           table: {
             caption: 'Quel insecte est dans votre cuisine?',
-            head: ['', 'Mite alimentaire', 'Mite de vêtements', 'Mouche à fruits'],
+            head: ['Indice', 'Mite alimentaire', 'Mite de vêtements', 'Mouche à fruits'],
             rows: [
               ['Aspect', 'Papillon gris et brun cuivré', 'Papillon doré uni', 'Petite mouche aux yeux rouges'],
               ['Taille', '8 à 10 mm', '6 à 8 mm', '3 mm'],
@@ -204,7 +204,7 @@ const pantryMoths: Pest = {
         {
           table: {
             caption: 'Which insect is in your kitchen?',
-            head: ['', 'Pantry moth', 'Clothes moth', 'Fruit fly'],
+            head: ['Clue', 'Pantry moth', 'Clothes moth', 'Fruit fly'],
             rows: [
               ['Look', 'Grey and coppery brown moth', 'Plain gold moth', 'Tiny fly with red eyes'],
               ['Size', '8 to 10 mm', '6 to 8 mm', '3 mm'],

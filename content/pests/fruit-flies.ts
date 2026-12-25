@@ -58,7 +58,7 @@ const fruitFlies: Pest = {
         {
           table: {
             caption: 'Mouche à fruits, mouche de drain ou mouche du terreau',
-            head: ['', 'Mouche à fruits', 'Mouche de drain', 'Mouche du terreau (sciaride)'],
+            head: ['Indice', 'Mouche à fruits', 'Mouche de drain', 'Mouche du terreau (sciaride)'],
             rows: [
               ['Aspect', 'Brun clair, souvent les yeux rouges', 'Grise, poilue, ailes en forme de toit', 'Noire, mince, longues pattes'],
               ['Taille', '3 mm environ', '3 à 5 mm', '3 à 4 mm'],
@@ -188,7 +188,7 @@ const fruitFlies: Pest = {
         {
           table: {
             caption: 'Fruit fly, drain fly or fungus gnat',
-            head: ['', 'Fruit fly', 'Drain fly', 'Fungus gnat'],
+            head: ['Clue', 'Fruit fly', 'Drain fly', 'Fungus gnat'],
             rows: [
               ['Look', 'Light brown, usually red eyes', 'Grey, fuzzy, wings like a roof', 'Black, thin, long legs'],
               ['Size', 'About 3 mm', '3 to 5 mm', '3 to 4 mm'],

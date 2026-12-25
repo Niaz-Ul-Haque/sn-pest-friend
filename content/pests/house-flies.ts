@@ -59,7 +59,7 @@ const houseFlies: Pest = {
         {
           table: {
             caption: 'Mouche domestique, pollénie ou mouche de la viande',
-            head: ['', 'Mouche domestique', 'Pollénie du lombric', 'Mouche de la viande'],
+            head: ['Indice', 'Mouche domestique', 'Pollénie du lombric', 'Mouche de la viande'],
             rows: [
               ['Couleur', 'Grise, quatre rayures sur le dos', 'Gris foncé, poils dorés, ventre en damier', 'Bleu, vert ou cuivre métallique'],
               ['Taille', '4 à 7 mm', '8 à 10 mm', 'Comme la mouche domestique'],
@@ -182,7 +182,7 @@ const houseFlies: Pest = {
         {
           table: {
             caption: 'House fly, cluster fly or blow fly',
-            head: ['', 'House fly', 'Cluster fly', 'Blow fly'],
+            head: ['Clue', 'House fly', 'Cluster fly', 'Blow fly'],
             rows: [
               ['Colour', 'Grey, four stripes on the back', 'Dark grey, golden hairs, checkered belly', 'Metallic blue, green or copper'],
               ['Size', '4 to 7 mm', '8 to 10 mm', 'Similar to a house fly'],

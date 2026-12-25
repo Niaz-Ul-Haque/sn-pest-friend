@@ -59,7 +59,7 @@ const carpetBeetles: Pest = {
         {
           table: {
             caption: "Larve d'anthrène, larve de mite ou punaise de lit",
-            head: ['', "Larve d'anthrène", 'Larve de mite de vêtements', 'Punaise de lit'],
+            head: ['Indice', "Larve d'anthrène", 'Larve de mite de vêtements', 'Punaise de lit'],
             rows: [
               ['Aspect', 'Poilue, rayée de brun', 'Blanche et luisante, tête foncée', 'Plate, ovale, brune, sans touffes de poils'],
               ['Taille', '3 à 8 mm selon l\'espèce', '10 à 13 mm', '4 à 7 mm (adulte)'],
@@ -189,7 +189,7 @@ const carpetBeetles: Pest = {
         {
           table: {
             caption: 'Carpet beetle larva, clothes moth larva or bed bug',
-            head: ['', 'Carpet beetle larva', 'Clothes moth larva', 'Bed bug'],
+            head: ['Clue', 'Carpet beetle larva', 'Clothes moth larva', 'Bed bug'],
             rows: [
               ['Look', 'Hairy, striped brown', 'Shiny white with a dark head', 'Flat, oval, brown, no hair tufts'],
               ['Size', '3 to 8 mm, depending on species', '10 to 13 mm', '4 to 7 mm (adult)'],

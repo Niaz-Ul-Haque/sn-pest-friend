@@ -47,6 +47,7 @@ for (const [path, html] of pages) {
   if (!existsSync(`out${shareImage.replace(SITE_URL, '')}`)) report(`missing share image ${shareImage}`);
   if (alternates.get(`${path} x-default`) !== alternates.get(`${path} fr-CA`)) report('x-default is not the French page');
 
+  if (/<th[^>]*><\/th>/.test(html)) report('empty table heading');
   const ids = new Set(all(html, /\sid="([^"]*)"/g));
   if (ids.size !== all(html, /\sid="([^"]*)"/g).length) report('duplicate id');
   for (const target of all(html, /\s(?:href|src)="([^"]*)"/g)) {

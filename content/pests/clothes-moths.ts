@@ -58,7 +58,7 @@ const clothesMoths: Pest = {
         {
           table: {
             caption: 'Mite de vêtements ou mite alimentaire',
-            head: ['', 'Mite de vêtements', 'Mite alimentaire'],
+            head: ['Indice', 'Mite de vêtements', 'Mite alimentaire'],
             rows: [
               ['Où', 'Garde-robe, tiroirs, tapis de laine', 'Cuisine, garde-manger, plafond'],
               ['Ailes', 'Dorées, unies', 'Grises près du corps, brun cuivré au bout'],
@@ -189,7 +189,7 @@ const clothesMoths: Pest = {
         {
           table: {
             caption: 'Clothes moth or pantry moth',
-            head: ['', 'Clothes moth', 'Pantry moth'],
+            head: ['Clue', 'Clothes moth', 'Pantry moth'],
             rows: [
               ['Where', 'Closet, drawers, wool rugs', 'Kitchen, pantry, ceiling'],
               ['Wings', 'Gold, one colour', 'Grey near the body, coppery brown at the ends'],

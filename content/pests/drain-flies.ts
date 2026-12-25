@@ -57,7 +57,7 @@ const drainFlies: Pest = {
         {
           table: {
             caption: 'Quatre petites mouches qu\'on trouve près des éviers',
-            head: ['', 'Mouche de drain', 'Mouche à fruits', 'Mouche du terreau', 'Phoride'],
+            head: ['Indice', 'Mouche de drain', 'Mouche à fruits', 'Mouche du terreau', 'Phoride'],
             rows: [
               ['Aspect', 'Grise, poilue', 'Brun clair, souvent les yeux rouges', 'Noire, mince, longues pattes', 'Brun jaune, dos bossu'],
               ['Mouvement', 'Volette un peu, puis se pose', 'Plane au-dessus des aliments', 'Tourne autour des plantes', 'Court vite au lieu de voler'],
@@ -185,7 +185,7 @@ const drainFlies: Pest = {
         {
           table: {
             caption: 'Four small flies found near sinks',
-            head: ['', 'Drain fly', 'Fruit fly', 'Fungus gnat', 'Phorid fly'],
+            head: ['Clue', 'Drain fly', 'Fruit fly', 'Fungus gnat', 'Phorid fly'],
             rows: [
               ['Look', 'Grey, fuzzy', 'Light brown, usually red eyes', 'Black, thin, long legs', 'Yellowish brown, humped back'],
               ['Movement', 'Flutters briefly, then lands', 'Hovers over food', 'Circles plants', 'Runs fast instead of flying'],
