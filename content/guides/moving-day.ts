@@ -108,7 +108,7 @@ const movingDay: Guide = {
       faqs: [
         {
           question: 'Puis-je refuser un logement qui a des punaises de lit?',
-          answer: "Un locataire peut refuser un logement impropre à l'habitation, c'est-à-dire dont l'état menace sérieusement la santé ou la sécurité, selon le [Tribunal administratif du logement](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite). Mais le Tribunal a déjà jugé, en 2020, que des punaises de lit ne rendaient pas un logement impropre. Informez-vous auprès de lui avant de renoncer au bail.",
+          answer: "Un locataire peut refuser un logement impropre à l'habitation, c'est-à-dire dont l'état menace sérieusement la santé ou la sécurité, selon le [Tribunal administratif du logement](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite). Mais le Tribunal a déjà jugé que des punaises de lit ne rendaient pas un logement impropre. Informez-vous auprès de lui avant de renoncer au bail.",
         },
         {
           question: 'Les punaises de lit peuvent-elles se cacher dans une auto?',
@@ -214,7 +214,7 @@ const movingDay: Guide = {
       faqs: [
         {
           question: 'Can I refuse an apartment that has bed bugs?',
-          answer: "A tenant can refuse a dwelling that is unfit for habitation, meaning its condition is a serious threat to health or safety, according to Quebec's [housing tribunal](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite) (in French). In a 2020 case, though, the tribunal found that bed bugs did not make a dwelling unfit. Get information from the tribunal before you walk away from a lease.",
+          answer: "A tenant can refuse a dwelling that is unfit for habitation, meaning its condition is a serious threat to health or safety, according to Quebec's [housing tribunal](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite) (in French). In one case, though, the tribunal found that bed bugs did not make a dwelling unfit. Get information from the tribunal before you walk away from a lease.",
         },
         {
           question: 'Can bed bugs live in your car?',
