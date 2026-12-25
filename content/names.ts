@@ -117,14 +117,14 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     title: { fr: 'Mouches, mites et garde-manger', en: 'Flies, moths and pantry' },
     guides: [
       'small-flies', 'big-flies', 'get-rid-of-fruit-flies', 'bugs-in-food', 'get-rid-of-pantry-moths',
-      'get-rid-of-clothes-moths',
+      'get-rid-of-clothes-moths', 'worms-in-house',
     ],
   },
   {
     title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
     guides: [
       'small-bugs', 'get-rid-of-silverfish', 'spiders-in-quebec', 'winter-insects', 'wasp-nest',
-      'ground-wasp-nest', 'wasp-or-bee', 'diatomaceous-earth', 'pest-calendar',
+      'ground-wasp-nest', 'wasp-or-bee', 'holes-in-wood', 'diatomaceous-earth', 'pest-calendar',
     ],
   },
   {
