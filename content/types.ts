@@ -64,6 +64,7 @@ export interface PestText extends PageMeta {
   facts: Fact[];
   signs: Card[];
   actNow: RichString[];
+  treatmentHeading?: string;
   treatment: Block[];
   identification: Block[];
   lifecycle: Card[];
