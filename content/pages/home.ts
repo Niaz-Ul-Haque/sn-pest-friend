@@ -34,7 +34,7 @@ const { spiders, mice, wasps } = PRICES.apartment;
 export const HOME: Localized<HomeText> = {
   fr: {
     title: 'Exterminateur à Montréal et LaSalle | SN Pest Control',
-    description: 'Exterminateur établi à LaSalle. Punaises de lit, souris, rats, coquerelles et fourmis. Prix affichés, taxes incluses. Soumission gratuite : 514 582-4400.',
+    description: 'Gestion parasitaire à Montréal : punaises de lit, souris, rats, coquerelles et fourmis. Prix affichés, taxes incluses. Soumission gratuite : 514 582-4400.',
     heading: ['Votre', 'exterminateur', 'à Montréal'],
     lead: "Dites-nous ce que vous avez vu. On identifie le parasite, on vous donne le prix, puis on traite.",
     badges: ['Permis et assurances', 'Urgences 24 h sur 24', 'Depuis 2020'],
@@ -43,7 +43,7 @@ export const HOME: Localized<HomeText> = {
     services: {
       eyebrow: 'Services',
       title: 'Ce que nous traitons',
-      text: "Voici comment on s'y prend avec les parasites qu'on voit le plus souvent.",
+      text: "Notre service de gestion parasitaire commence par une inspection. Voici comment on s'y prend avec les parasites qu'on voit le plus souvent.",
       items: [
         {
           title: 'Punaises de lit',
@@ -144,10 +144,10 @@ export const HOME: Localized<HomeText> = {
     ],
   },
   en: {
-    title: 'Pest control in Montreal | SN Pest Control, LaSalle',
+    title: 'Pest control and exterminator in Montreal | SN Pest Control',
     description: 'Exterminator based in LaSalle. Bed bugs, mice, rats, cockroaches and ants. Prices posted, taxes included. Free quote anywhere in Montreal: 514 582-4400.',
     heading: ['Pest control in', 'Montreal', ''],
-    lead: 'Tell us what you saw. We identify the pest, give you the price, then treat it.',
+    lead: 'Tell our exterminators what you saw. They identify the pest, give you the price, then treat it.',
     badges: ['Licensed and insured', '24-hour emergency line', 'Since 2020'],
     pickerTitle: 'What did you see?',
     pickerNote: 'Starting price for an apartment, taxes included.',
