@@ -392,7 +392,8 @@ main:focus {
 }
 
 @media (min-width: 75rem) {
-  .menu-button {
+  .menu-button,
+  .phone-only {
     display: none;
   }
 

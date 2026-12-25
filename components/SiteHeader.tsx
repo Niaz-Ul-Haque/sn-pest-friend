@@ -11,6 +11,7 @@ import { ChevronDownIcon, PhoneIcon } from './icons';
 import LocalLink from './LocalLink';
 
 const NAV_PAGES = ['prices', 'areas', 'guides', 'commercial', 'contact'] as const;
+const PHONE_NAV_PAGES = ['cleaning', 'about', 'quote'] as const;
 
 export default function SiteHeader({ language, page }: { language: Language; page: PageRef }) {
   const ui = UI[language];
@@ -56,6 +57,9 @@ export default function SiteHeader({ language, page }: { language: Language; pag
             </Disclosure>
             {NAV_PAGES.map((navPage) => (
               <LocalLink key={navPage} language={language} to={navPage} className="nav-link">{ui[navPage]}</LocalLink>
+            ))}
+            {PHONE_NAV_PAGES.map((navPage) => (
+              <LocalLink key={navPage} language={language} to={navPage} className="nav-link phone-only">{ui[navPage]}</LocalLink>
             ))}
             <a href={pathTo(alternate, page)} className="nav-link" lang={LOCALES[alternate]} hrefLang={LOCALES[alternate]}>
               {ui.switchLanguage}
