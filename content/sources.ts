@@ -753,4 +753,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'La Presse canadienne, plaintes de rats à Montréal, août 2025 (en anglais)', url: 'https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/' },
     en: { label: 'The Canadian Press, rat complaints in Montreal, August 2025', url: 'https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/' },
   },
+  {
+    fr: { label: 'ICWDM, souris sylvestre et souris à pattes blanches (en anglais)', url: 'https://icwdm.org/species/rodents/deer-and-white-footed-mice/' },
+    en: { label: 'ICWDM, deer mice and white-footed mice', url: 'https://icwdm.org/species/rodents/deer-and-white-footed-mice/' },
+  },
+  {
+    fr: { label: 'Université de Californie, souris sylvestre (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/deer-mouse/' },
+    en: { label: 'University of California, deer mouse', url: 'https://ipm.ucanr.edu/home-and-landscape/deer-mouse/' },
+  },
+  {
+    fr: { label: 'Office québécois de la langue française, mulot', url: 'https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17067677/mulot' },
+    en: { label: 'Quebec language office, the word mulot (in French)', url: 'https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17067677/mulot' },
+  },
+  {
+    fr: { label: "Université d'État de New York, souris sylvestre (en anglais)", url: 'https://www.esf.edu/aec/adks/mammals/deer_mouse.php' },
+    en: { label: 'State University of New York, deer mouse', url: 'https://www.esf.edu/aec/adks/mammals/deer_mouse.php' },
+  },
+  {
+    fr: { label: 'PLoS ONE, souris à pattes blanches et souris sylvestre au sud du Québec, 2015 (en anglais)', url: 'https://doi.org/10.1371/journal.pone.0144112' },
+    en: { label: 'PLoS ONE, white-footed mouse and deer mouse in southern Quebec, 2015', url: 'https://doi.org/10.1371/journal.pone.0144112' },
+  },
 ];

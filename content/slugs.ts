@@ -157,6 +157,7 @@ export const GUIDE_SLUGS = {
   'condo-pests': { fr: 'parasites-dans-un-condo', en: 'pests-in-condo' },
   'buying-house-pests': { fr: 'parasites-et-achat-d-une-maison', en: 'pests-when-buying-a-house' },
   'rats-in-numbers': { fr: 'rats-a-montreal-en-chiffres', en: 'montreal-rats-in-numbers' },
+  'house-or-deer-mouse': { fr: 'souris-mulot-ou-souris-sylvestre', en: 'house-mouse-or-deer-mouse' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
