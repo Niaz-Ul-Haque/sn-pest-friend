@@ -1345,4 +1345,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Agence de la santé publique du Canada, les tiques', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/tiques-maladies-transmises/tiques.html' },
     en: { label: 'Public Health Agency of Canada, ticks', url: 'https://www.canada.ca/en/public-health/services/diseases/ticks-tick-borne-diseases/ticks.html' },
   },
+  {
+    fr: { label: 'MAPAQ, aide-mémoire pour les exploitants de la restauration, 4e édition (PDF)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/agriculture-pecheries-alimentation/alimentation/salubrite/MR_Exploitants_Restauration_MAPAQ.pdf' },
+    en: { label: 'MAPAQ, reference guide for restaurant operators, 4th edition (PDF, in French)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/agriculture-pecheries-alimentation/alimentation/salubrite/MR_Exploitants_Restauration_MAPAQ.pdf' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, inspection des établissements alimentaires', url: 'https://www.quebec.ca/sante/alimentation/surveillance-plaintes/inspection-etablissements-alimentaires' },
+    en: { label: 'Quebec government, inspection of food establishments (in French)', url: 'https://www.quebec.ca/sante/alimentation/surveillance-plaintes/inspection-etablissements-alimentaires' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, le milieu dans l'approche 5M", url: 'https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/etablissements-alimentaires/approche-5m/milieu' },
+    en: { label: 'Quebec government, the premises in the 5M approach (in French)', url: 'https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/etablissements-alimentaires/approche-5m/milieu' },
+  },
+  {
+    fr: { label: 'Données Québec, inspections des aliments et contrevenants à Montréal', url: 'https://www.donneesquebec.ca/recherche/dataset/vmtl-inspection-aliments-contrevenants' },
+    en: { label: 'Données Québec, food inspections and offenders in Montreal (in French)', url: 'https://www.donneesquebec.ca/recherche/dataset/vmtl-inspection-aliments-contrevenants' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, données ouvertes sur les contrevenants', url: 'https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants' },
+    en: { label: 'City of Montreal, open data on food offenders (in French)', url: 'https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants' },
+  },
 ];

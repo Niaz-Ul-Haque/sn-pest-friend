@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const restaurantPests: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'cockroaches',
   related: ['commercial', 'pest/cockroaches', 'pest/mice', 'pest/phorid-flies', 'guide/choose-exterminator'],
   sources: [
@@ -12,6 +12,7 @@ const restaurantPests: Guide = {
     { label: "Gouvernement du Québec, le milieu dans l'approche 5M", url: 'https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/etablissements-alimentaires/approche-5m/milieu' },
     { label: 'Données Québec, inspections des aliments et contrevenants à Montréal', url: 'https://www.donneesquebec.ca/recherche/dataset/vmtl-inspection-aliments-contrevenants' },
     { label: "Agence canadienne d'inspection des aliments, lutte antiparasitaire", url: 'https://inspection.canada.ca/fr/controles-preventifs/lutte-antiparasitaire' },
+    { label: 'Ville de Montréal, données ouvertes sur les contrevenants', url: 'https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants' },
   ],
   text: {
     fr: {
@@ -68,7 +69,8 @@ const restaurantPests: Guide = {
           heading: 'Après une mauvaise inspection',
           blocks: [
             "Quand l'inspecteur constate une infraction, il dresse un avis qui précise les correctifs à apporter. Si l'exploitant refuse de s'y conformer, il est poursuivi, et il est passible d'une amende s'il est reconnu coupable. C'est ainsi que la Ville décrit la suite sur [Données Québec](https://www.donneesquebec.ca/recherche/dataset/vmtl-inspection-aliments-contrevenants). Elle y publie la liste des établissements condamnés, avec le nom de l'exploitant et le montant de l'amende.",
-            "La poursuite peut être recommandée dès l'avis. C'est écrit sur des avis remis par la Ville en 2025 pour de la vermine, que le MAPAQ a rendus publics après des demandes d'accès à l'information. L'amende indiquée pour l'article 2.1.2 va de 1 000 $ à 30 000 $.",
+            "On a fait le compte dans les [données ouvertes de la Ville](https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants), version du 21 décembre 2026. Pour 2025, elles montrent 635 condamnations, toutes infractions confondues (un même établissement peut en avoir plusieurs), pour un total de 1 075 650 $. L'amende médiane est de 1 200 $. Parmi ces condamnations, 187 reposent sur le texte de l'article 2.1.2, avec une médiane de 2 000 $. Cet article vise les insectes, les rongeurs et leurs excréments, mais aussi les contaminants et les polluants. Le fichier ne dit pas combien de ces 187 cas concernaient des parasites.",
+            "La poursuite peut être recommandée dès l'avis. C'est écrit sur des avis remis par la Ville en 2025 pour de la vermine, que le MAPAQ a rendus publics après des demandes d'accès à l'information. Ces avis indiquent une amende de 1 000 $ à 30 000 $ pour l'article 2.1.2. Dans les jugements de 2025 pour cet article, une seule amende est de moins de 1 000 $, et la plus élevée est de 7 000 $.",
             "L'inspecteur peut également saisir des aliments, faire arrêter un appareil ou faire cesser l'exploitation. Un établissement qui accumule les manquements peut se voir imposer un plan de mesures correctives. Son permis peut aussi être suspendu, annulé ou ne pas être renouvelé, et la liste des permis suspendus est publique, selon le [gouvernement du Québec](https://www.quebec.ca/sante/alimentation/surveillance-plaintes/inspection-etablissements-alimentaires).",
             "Ce guide donne de l'information générale. Pour une question sur votre avis, appelez l'inspection des aliments au 514 280-4300. Pour le contester, consultez un avocat.",
           ],
@@ -177,7 +179,8 @@ const restaurantPests: Guide = {
           heading: 'After a bad inspection',
           blocks: [
             'An inspector who finds a violation writes a notice listing what has to be corrected. If the operator refuses to comply, they are prosecuted and face a fine if found guilty. That is how the City describes it on [Données Québec](https://www.donneesquebec.ca/recherche/dataset/vmtl-inspection-aliments-contrevenants) (in French). It publishes the list of convicted establishments there, with the name of the operator and the amount of the fine.',
-            'Prosecution can be recommended in the notice itself. That is written on notices the City issued in 2025 for vermin, which MAPAQ made public after access to information requests. The fine shown for section 2.1.2 is between $1,000 and $30,000.',
+            'We counted the entries in the [City\'s open data](https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants) (in French), in the version dated December 21, 2026. For 2025 it shows 635 convictions for all types of offences (one establishment can have several), with $1,075,650 in fines. The median fine is $1,200. Of those convictions, 187 rest on the wording of section 2.1.2, with a median of $2,000. That section covers insects, rodents and their droppings, and also contaminants and pollutants. The file does not say how many of the 187 cases involved pests.',
+            'Prosecution can be recommended in the notice itself. That is written on notices the City issued in 2025 for vermin, which MAPAQ made public after access to information requests. Those notices show a fine of $1,000 to $30,000 for section 2.1.2. In the 2025 judgments under that section, only one fine is below $1,000, and the highest is $7,000.',
             'Inspectors can also seize food, have an appliance shut down or stop the business from operating. A place that keeps breaking the rules can have a corrective action plan imposed on it. Its permit can also be suspended, cancelled or not renewed, and the list of suspended permits is public, according to the [Quebec government](https://www.quebec.ca/sante/alimentation/surveillance-plaintes/inspection-etablissements-alimentaires) (page in French).',
             'This guide is general information. For a question about your notice, call the food inspection team at 514 280-4300. To contest it, see a lawyer.',
           ],
