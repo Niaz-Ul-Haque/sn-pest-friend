@@ -28,6 +28,9 @@ import termites from './termites';
 import fieldMice from './field-mice';
 import pharaohAnts from './pharaoh-ants';
 import pavementAnts from './pavement-ants';
+import weevils from './weevils';
+import flourBeetles from './flour-beetles';
+import larderBeetles from './larder-beetles';
 
 export const PESTS: Record<PestKey, Pest> = {
   'bed-bugs': bedBugs,
@@ -58,4 +61,7 @@ export const PESTS: Record<PestKey, Pest> = {
   'field-mice': fieldMice,
   'pharaoh-ants': pharaohAnts,
   'pavement-ants': pavementAnts,
+  weevils,
+  'flour-beetles': flourBeetles,
+  'larder-beetles': larderBeetles,
 };

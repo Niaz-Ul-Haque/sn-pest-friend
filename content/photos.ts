@@ -102,6 +102,18 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Cinq termites pâles dans un morceau de bois rongé', en: 'Five pale termites in a piece of damaged wood' },
     credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Eastern_Subterranean_Termite_-_Reticulitermes_flavipes,_Meadowood_SRMA,_Mason_Neck,_Virginia_-_Flickr_-_Judy_Gallagher.jpg' },
   },
+  weevils: {
+    alt: { fr: 'Charançons des grains brun foncé sur des grains de blé', en: 'Dark brown granary weevils on wheat kernels' },
+    credit: { author: 'Tobias 67', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Sitophilus_granarius_TP03.jpg' },
+  },
+  'flour-beetles': {
+    alt: { fr: 'Tribolium rouge de la farine, petit coléoptère brun-roux, parmi des grains concassés', en: 'Red flour beetle, a small reddish-brown beetle, among bits of crushed grain' },
+    credit: { author: 'CSIRO', license: 'CC BY 3.0', url: 'https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_208_A_Grain_Pest_Triboleum_crstanium.jpg' },
+  },
+  'larder-beetles': {
+    alt: { fr: 'Dermeste du lard noir avec une large bande beige à points noirs, sur du bois', en: 'Black larder beetle with a wide tan band and black spots, on wood' },
+    credit: { author: 'AfroBrazilian', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Dermestes_lardarius_01.JPG' },
+  },
   'field-mice': {
     alt: { fr: 'Souris sylvestre au dos gris-brun et au ventre blanc, avec de grandes oreilles et une longue queue', en: 'Deer mouse with a grey-brown back, a white belly, large ears and a long tail' },
     credit: { author: 'Famartin', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:2026-04-16_22_42_28_Disoriented,_lethargic_deer_mouse_(likely_due_to_ingesting_rodenticide)_on_a_driveway_at_night_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg' },
