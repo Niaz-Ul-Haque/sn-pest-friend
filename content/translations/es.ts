@@ -1,36 +1,8 @@
 import { ADDRESS, EMAIL, EMAIL_LINK, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
-import { formatPercent, formatPrice } from '@/lib/format';
-import { FREQUENCY_DISCOUNTS, PRICES, SECOND_BED_BUG_TREATMENT, SEVERITY_MULTIPLIERS } from '@/lib/quote';
-import type { PackageId, ServiceId } from '@/lib/quote';
 import { LANDLORD_LETTER } from '../guides/who-pays-exterminator';
 import type { Translation } from './types';
 
-const price = (amount: number) => formatPrice('en', amount);
-const percent = (ratio: number) => formatPercent('en', ratio);
-const { apartment, townhouse, commercial, 'detached-small': house } = PRICES;
 const phone = `[${PHONE_NUMBER}](${PHONE_LINK})`;
-
-const PRICED_PESTS: [ServiceId, string][] = [
-  ['bed-bugs', '[Chinches de cama](pest/bed-bugs)'],
-  ['cockroaches', '[Cucarachas](pest/cockroaches)'],
-  ['mice', '[Ratones](pest/mice)'],
-  ['rats', '[Ratas](pest/rats)'],
-  ['ants', '[Hormigas](pest/ants)'],
-  ['carpenter-ants', 'Hormigas carpinteras'],
-  ['wasps', 'Avispas'],
-  ['fleas', 'Pulgas'],
-  ['spiders', 'Arañas'],
-  ['silverfish', 'Pececillos de plata'],
-  ['centipedes', 'Ciempiés'],
-  ['earwigs', 'Tijeretas'],
-  ['fruit-flies', 'Moscas de la fruta'],
-];
-
-const PRICED_PACKAGES: [PackageId, string][] = [
-  ['rodent-family', 'Ratones y ratas'],
-  ['general-guard', 'Hormigas, arañas y ratones'],
-  ['crawling-defense', 'Hormigas, arañas y cucarachas'],
-];
 
 const translation: Translation = {
   updated: '2026-12-25',
@@ -78,11 +50,11 @@ const translation: Translation = {
   pages: {
     home: {
       title: 'Exterminador en Montreal y LaSalle | SN Pest Control',
-      description: 'Exterminador en LaSalle, Montreal: chinches de cama, cucarachas, ratones, ratas y hormigas. Precios con impuestos incluidos. Cotización gratis: 514-582-4400.',
+      description: 'Exterminador en LaSalle, Montreal: chinches de cama, cucarachas, ratones, ratas y hormigas. La inspección y la cotización son gratis. Llame al 514-582-4400.',
       name: 'Inicio',
       cardText: 'Qué plagas tratamos, cómo es una visita y cómo contactarnos.',
       heading: 'Control de plagas y exterminador en Montreal',
-      summary: `SN Pest Control es una empresa pequeña de control de plagas, establecida en LaSalle desde 2020. Tratar un apartamento cuesta desde ${price(apartment.mice)} si son ratones, ratas, cucarachas u hormigas, y desde ${price(apartment['bed-bugs'])} si son chinches de cama, con impuestos incluidos. La inspección es gratis y usted sabe el precio antes de que empecemos.`,
+      summary: 'SN Pest Control es una empresa pequeña de control de plagas, establecida en LaSalle desde 2020. La inspección es gratis. El precio depende del trabajo que haga falta, y usted lo sabe antes de que empecemos.',
       imageAlt: 'SN Pest Control, exterminador en LaSalle, Montreal',
       sections: [
         {
@@ -111,7 +83,7 @@ const translation: Translation = {
                 'Si la plaga vuelve durante la garantía, regresamos sin costo.',
               ],
             },
-            'La garantía dura normalmente de 30 a 90 días, según la plaga, y se aplica solo si usted siguió los pasos de preparación. Vea también la lista de [precios](prices).',
+            'La garantía dura normalmente de 30 a 90 días, según la plaga, y se aplica solo si usted siguió los pasos de preparación.',
           ],
         },
         {
@@ -151,7 +123,7 @@ const translation: Translation = {
         },
         {
           question: '¿Cuánto cuesta un exterminador en Montreal?',
-          answer: `Con nosotros, un apartamento cuesta desde ${price(apartment.spiders)} para arañas, desde ${price(apartment.mice)} para ratones, ratas, cucarachas u hormigas, y desde ${price(apartment['bed-bugs'])} para chinches de cama o un avispero. Los impuestos están incluidos. Una infestación más grande cuesta más.`,
+          answer: 'Depende de lo que haya que hacer: qué plaga es, cuánta hay, el tamaño de la vivienda y los huecos que toque tapar. La inspección y la cotización son gratis, y puede decir que no. Aquí explicamos [de qué depende el precio](prices).',
         },
         {
           question: '¿Quién paga, el dueño o el inquilino?',
@@ -165,7 +137,7 @@ const translation: Translation = {
     },
     'pest/bed-bugs': {
       title: 'Exterminador de chinches de cama en Montreal',
-      description: `¿Puntos negros en el colchón o picaduras al despertar? Qué revisar, qué hacer esta noche y cómo tratamos las chinches. Desde ${price(apartment['bed-bugs'])}. 514-582-4400.`,
+      description: '¿Puntos negros en el colchón o picaduras al despertar? Qué revisar, qué hacer esta noche y cómo tratamos las chinches. Inspección gratis: 514-582-4400.',
       name: 'Chinches',
       cardText: 'Cómo encontrarlas, qué hacer esta noche y cómo preparar el apartamento.',
       heading: 'Tratamiento contra chinches de cama en Montreal',
@@ -227,7 +199,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            `Desde ${price(apartment['bed-bugs'])} en un apartamento y desde ${price(house['bed-bugs'])} en una casa, con impuestos incluidos. Un segundo tratamiento, si hace falta, cuesta ${price(SECOND_BED_BUG_TREATMENT)}. El monto depende del número de cuartos y de cuántas chinches haya. La garantía dura normalmente de 30 a 90 días.`,
+            'El precio depende del trabajo: en cuántos cuartos duerme alguien y cuántas chinches hay. A veces hace falta un segundo tratamiento. Pregúntenos si su precio ya lo incluye y cuándo se aplica la garantía, que dura normalmente de 30 a 90 días.',
           ],
         },
         {
@@ -254,7 +226,7 @@ const translation: Translation = {
     },
     'pest/cockroaches': {
       title: 'Exterminador de cucarachas en Montreal | SN Pest Control',
-      description: `¿Cucarachas en la cocina? Cómo reconocer la especie, dónde poner trampas adhesivas esta noche y cómo actúa el cebo en gel. Desde ${price(apartment.cockroaches)}. 514-582-4400.`,
+      description: '¿Cucarachas en la cocina? Cómo reconocer la especie, dónde poner trampas adhesivas esta noche y cómo actúa el cebo en gel. Llame al 514-582-4400.',
       name: 'Cucarachas',
       cardText: 'Dónde poner las trampas, por qué evitar el aerosol y cómo actúa el gel.',
       heading: 'Control de cucarachas en casas y apartamentos de Montreal',
@@ -320,7 +292,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            `Un apartamento cuesta desde ${price(apartment.cockroaches)}, con impuestos incluidos, y más si la infestación es grande o hay varios apartamentos. La garantía dura normalmente de 30 a 90 días. Vea todos los [precios](prices).`,
+            'Una infestación grande o que toca varios apartamentos pide más trabajo, y eso cambia el precio. La garantía dura normalmente de 30 a 90 días. Aquí explicamos [cómo se fija el precio](prices).',
           ],
         },
       ],
@@ -345,7 +317,7 @@ const translation: Translation = {
     },
     'pest/mice': {
       title: 'Exterminador de ratones en Montreal | SN Pest Control',
-      description: `¿Excrementos en la cocina o ruidos en la pared? Por dónde entran los ratones, qué hacer esta noche y cómo tapamos los huecos. Desde ${price(apartment.mice)}. 514-582-4400.`,
+      description: '¿Excrementos en la cocina o ruidos en la pared? Por dónde entran los ratones, qué hacer esta noche y cómo tapamos los huecos. Llame al 514-582-4400.',
       name: 'Ratones',
       cardText: 'Las señales, las trampas para esta noche y los huecos que hay que tapar.',
       heading: 'Control de ratones en apartamentos y casas de Montreal',
@@ -419,7 +391,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            `Desde ${price(apartment.mice)} por apartamento, con impuestos incluidos. El precio depende del tamaño del lugar, de cuántos ratones hay y de los huecos que hay que tapar. Si vuelven durante la garantía, normalmente de 30 a 90 días, regresamos sin costo. Vea la lista de [precios](prices).`,
+            'El precio se calcula según el tamaño del lugar, cuántos ratones hay y los huecos que hay que tapar. La inspección es gratis. Si los ratones vuelven durante la garantía, normalmente de 30 a 90 días, regresamos sin costo.',
           ],
         },
       ],
@@ -444,7 +416,7 @@ const translation: Translation = {
     },
     'pest/rats': {
       title: 'Exterminador de ratas en Montreal | SN Pest Control',
-      description: `¿Una rata en la pared, el sótano o el patio? Por dónde entró, quién debe actuar y cómo cerramos el paso. Desde ${price(apartment.rats)}, impuestos incluidos. 514-582-4400.`,
+      description: '¿Una rata en la pared, el sótano o el patio? Por dónde entró, quién debe actuar y cómo cerramos el paso. Línea de emergencia: 514-582-4400.',
       name: 'Ratas',
       cardText: 'Qué hacer si hay una rata adentro, de dónde viene y a quién llamar.',
       heading: 'Control de ratas en Montreal',
@@ -521,7 +493,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            `La inspección es gratis. El tratamiento cuesta desde ${price(apartment.rats)} por apartamento, con impuestos incluidos. Sube si es una casa, si hay muchas ratas o huecos en los cimientos. Si vuelven durante la garantía, normalmente de 30 a 90 días, regresamos sin costo. Vea los demás [precios](prices).`,
+            'La inspección es gratis. El monto cambia si es una casa en vez de un apartamento, si hay muchas ratas o si los cimientos tienen huecos. Si vuelven durante la garantía, normalmente de 30 a 90 días, regresamos sin costo.',
           ],
         },
       ],
@@ -546,7 +518,7 @@ const translation: Translation = {
     },
     'pest/ants': {
       title: 'Exterminador de hormigas en Montreal | SN Pest Control',
-      description: `¿Hormigas en la cocina? Siga la fila hasta el nido y no use aerosol. Tratamiento desde ${price(apartment.ants)} por apartamento, impuestos incluidos. Llame al 514-582-4400.`,
+      description: '¿Hormigas en la cocina? Siga la fila hasta el nido y no use aerosol. Puede mandarnos una foto para saber qué especie es. Llame al 514-582-4400.',
       name: 'Hormigas',
       cardText: 'Cómo encontrar el nido y saber si son hormigas carpinteras.',
       heading: 'Control de hormigas en casas y apartamentos de Montreal',
@@ -618,7 +590,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            `Tratar un apartamento cuesta desde ${price(apartment.ants)}, con impuestos incluidos. Depende de cuántas hormigas haya y de dónde esté el nido. Si vuelven durante la garantía, repetimos el tratamiento sin costo. La página de [precios](prices) incluye también casas y comercios.`,
+            'Para saber el precio hay que ver cuántas hormigas hay y dónde está el nido. Si vuelven durante la garantía, repetimos el tratamiento sin costo. Lea [cómo se fija el precio](prices).',
           ],
         },
       ],
@@ -642,50 +614,50 @@ const translation: Translation = {
       ],
     },
     prices: {
-      title: 'Precios de un exterminador en Montreal, por plaga',
-      description: 'Chinches, cucarachas, ratones, ratas y hormigas: nuestros precios iniciales, con impuestos incluidos, y lo que los hace subir. Cotización: 514-582-4400.',
+      title: 'Precio de un exterminador en Montreal: de qué depende',
+      description: 'El precio de un exterminador depende del trabajo. Qué cambia según la plaga, cómo pedirlo y cómo comparar dos cotizaciones. Llame al 514-582-4400.',
       name: 'Precios',
-      cardText: 'Lo que cuesta tratar cada plaga, con impuestos incluidos.',
+      cardText: 'De qué depende el precio y cómo comparar cotizaciones.',
       heading: 'Cuánto cuesta un exterminador en Montreal',
-      summary: `Un tratamiento en un apartamento cuesta desde ${price(apartment.spiders)} o ${price(apartment.mice)} para la mayoría de las plagas, y desde ${price(apartment['bed-bugs'])} para las chinches de cama o las avispas. Los impuestos están incluidos. Le confirmamos el monto después de la inspección, antes de empezar.`,
+      summary: 'El precio se determina según el trabajo que haga falta. Inspeccionamos gratis, le damos el precio y el tratamiento empieza solo si usted lo acepta.',
       imageAlt: 'SN Pest Control, exterminador en LaSalle, Montreal',
       sections: [
         {
-          heading: 'Precios iniciales por plaga',
+          heading: 'Por qué el precio depende del trabajo',
           blocks: [
-            {
-              table: {
-                caption: 'Precios iniciales, impuestos incluidos',
-                head: ['Plaga', 'Apartamento o condominio', 'Casa', 'Comercio'],
-                rows: PRICED_PESTS.map(([pest, name]) => [name, price(apartment[pest]), price(house[pest]), price(commercial[pest])]),
-              },
-            },
-            `Para chinches de cama, una casa adosada (townhouse) cuesta desde ${price(townhouse['bed-bugs'])}. Si hace falta un segundo tratamiento, son ${price(SECOND_BED_BUG_TREATMENT)}.`,
-            `Si su plaga no está en la tabla, llame al ${phone} o mande una foto [por WhatsApp](whatsapp) y le damos un precio.`,
+            'Dos viviendas con ratones pueden necesitar trabajos muy distintos. En una, entran por un solo hueco debajo del fregadero. En la otra, pasan por los cimientos y por la pared compartida con el vecino, y hacen falta varias visitas. Si escribiéramos un monto aquí, le daría una idea equivocada de su caso.',
+            'Nuestra [calculadora](quote), que está en inglés, da un estimado según sus respuestas. Sirve como punto de partida. El precio real puede ser más bajo o más alto.',
           ],
         },
         {
-          heading: 'Paquetes para más de una plaga',
-          blocks: [
-            {
-              table: {
-                caption: 'Precios de los paquetes, impuestos incluidos',
-                head: ['Plagas', 'Residencial', 'Comercio'],
-                rows: PRICED_PACKAGES.map(([id, name]) => [name, price(apartment[id]), price(commercial[id])]),
-              },
-            },
-            `Con un servicio regular, cada visita cuesta menos: ${percent(FREQUENCY_DISCOUNTS.seasonal)} menos con una visita por estación del año y ${percent(FREQUENCY_DISCOUNTS.monthly)} menos con una visita al mes.`,
-          ],
-        },
-        {
-          heading: 'Qué hace subir el precio',
+          heading: 'Qué cambia el trabajo según la plaga',
           blocks: [
             {
               list: [
-                `Cuántos insectos o roedores hay. Nuestra calculadora suma alrededor de ${percent(SEVERITY_MULTIPLIERS.medium - 1)} si usted ve varios y ${percent(SEVERITY_MULTIPLIERS.high - 1)} si los ve todos los días. El precio de los paquetes no cambia.`,
-                'El tamaño de la vivienda, sobre todo con las chinches de cama, porque hay que tratar cada cuarto donde duerme alguien.',
-                'El acceso. Un avispero en un tercer piso toma más tiempo.',
-                'Los huecos que hay que tapar. Cerrar el espacio alrededor de un tubo es rápido, pero unos cimientos agrietados son un trabajo aparte. Se lo decimos en la cotización.',
+                '[Chinches de cama](pest/bed-bugs): en cuántos cuartos duerme alguien, cómo está preparada la vivienda y cuántos tratamientos hay que prever.',
+                '[Ratones](pest/mice): las aberturas que hay que encontrar y tapar, y las visitas para revisar las trampas.',
+                '[Ratas](pest/rats): de dónde vienen, por ejemplo de los cimientos, de un espacio angosto debajo de la casa o de la alcantarilla.',
+                '[Cucarachas](pest/cockroaches): cuántos cuartos o apartamentos están afectados y las visitas de seguimiento.',
+                '[Hormigas](pest/ants): a qué distancia de la fila está el nido y en qué lugar.',
+                'Hormigas carpinteras: cómo llegar al nido, que suele estar en madera húmeda detrás de una pared o cerca de una ventana.',
+                'Avispas: a qué altura está el nido y en qué lugar, por ejemplo debajo de un balcón, dentro de una pared o en la tierra.',
+                'Pulgas: la superficie que hay que tratar, sobre todo las alfombras y los lugares donde duerme la mascota.',
+              ],
+            },
+            'Si su plaga no está en la lista, descríbala por teléfono o mande una foto [por WhatsApp](whatsapp).',
+          ],
+        },
+        {
+          heading: 'Qué sube o baja el precio en cualquier caso',
+          blocks: [
+            {
+              list: [
+                'Cuántos insectos o roedores hay. Un problema detectado a tiempo pide menos trabajo que una plaga que usted ve todos los días.',
+                'El tamaño de la vivienda. Pesa sobre todo con las chinches de cama, porque hay que tratar cada cuarto donde duerme alguien.',
+                'El acceso. Un avispero en un tercer piso o un espacio angosto debajo de la casa toman más tiempo.',
+                'Los huecos que hay que tapar. Cerrar el espacio alrededor de un tubo es rápido. Unos cimientos agrietados son un trabajo aparte, y se lo decimos en la cotización.',
+                'Cuántas plagas distintas hay. Si tiene ratones y hormigas, dígalo en la primera llamada para recibir un solo precio.',
+                'El servicio regular. Cada visita cuesta menos cuando vamos una vez por estación del año o una vez al mes.',
               ],
             },
           ],
@@ -693,34 +665,51 @@ const translation: Translation = {
         {
           heading: 'Cómo pedir su precio',
           blocks: [
-            'Llame o mande fotos y díganos en qué cuarto vio la plaga y desde cuándo. Atendemos en francés y en inglés.',
-            'También puede usar la [calculadora de precios](quote), que está en inglés. Da un estimado según sus respuestas. El precio se confirma después de ver la vivienda, y el tratamiento empieza solo si usted lo acepta.',
+            {
+              steps: [
+                `Llame al ${phone} o escriba [por WhatsApp](whatsapp). Cuente qué vio, en qué cuarto y desde cuándo. Una foto ayuda a reconocer la plaga. Atendemos en francés y en inglés.`,
+                'Inspeccionamos la vivienda. La inspección y la cotización son gratis.',
+                'Le damos el precio. Pregunte cuántas visitas incluye y qué cubre la garantía. Con las chinches de cama puede hacer falta un segundo tratamiento, así que pregunte también si está incluido y cuándo se aplica la garantía.',
+                'Usted decide. No empezamos nada antes de que acepte.',
+              ],
+            },
           ],
         },
         {
           heading: 'Cómo comparar dos cotizaciones',
           blocks: [
-            'Pregunte a cada empresa cuántas visitas cubre el precio, si incluye los impuestos, qué cubre la garantía y cuánto dura. Un precio bajo que cubre una sola visita puede salir más caro al final.',
-            'Pida también el número de permiso de la empresa.',
+            'Dos cifras solo se pueden comparar si cubren el mismo trabajo. Pregunte a cada empresa:',
+            {
+              list: [
+                'cuántas visitas incluye',
+                'si los impuestos ya están incluidos',
+                'qué cubre la garantía y cuánto dura',
+              ],
+            },
+            'Una cotización baja que cubre una sola visita puede salir más cara al final. Pida también el número de permiso de la empresa.',
           ],
         },
       ],
       faqs: [
         {
+          question: '¿Cuánto cuesta un exterminador en Montreal?',
+          answer: 'No hay una cifra igual para todos. Depende de la plaga, de cuántos insectos o roedores hay, del tamaño de la vivienda, del acceso y del número de visitas.',
+        },
+        {
           question: '¿La inspección es gratis?',
-          answer: 'Sí, la inspección y la cotización son gratis. Usted no está obligado a aceptar el precio.',
+          answer: 'Sí. No cobramos la inspección ni la cotización, y usted no está obligado a aceptar el precio.',
+        },
+        {
+          question: '¿El monto de la calculadora es el precio final?',
+          answer: 'No, es un estimado basado en sus respuestas. Confirmamos el precio después de ver la vivienda.',
         },
         {
           question: '¿Cómo puedo pagar?',
-          answer: 'En efectivo, con tarjeta de crédito, con tarjeta de débito o por transferencia electrónica. Se paga cuando termina el servicio.',
+          answer: 'En efectivo, con tarjeta de crédito o de débito, o por transferencia electrónica. Se paga cuando termina el servicio.',
         },
         {
           question: '¿Tiene que pagar el dueño del apartamento?',
           answer: 'La mayoría de las veces, sí. Lea [quién paga al exterminador](guide/who-pays-exterminator) antes de pagar usted, y avise al dueño por escrito.',
-        },
-        {
-          question: '¿Hay garantía?',
-          answer: 'Sí. Dura normalmente de 30 a 90 días, según la plaga. Si el problema vuelve en ese tiempo, regresamos sin costo. Se aplica solo si usted siguió los pasos de preparación.',
         },
       ],
     },

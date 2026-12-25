@@ -1,7 +1,4 @@
 import { ADDRESS, EMAIL, EMAIL_LINK, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
-import { formatPercent, formatPrice } from '@/lib/format';
-import { FREQUENCY_DISCOUNTS, PRICES, SECOND_BED_BUG_TREATMENT, SEVERITY_MULTIPLIERS } from '@/lib/quote';
-import type { PackageId, PropertyType, ServiceId } from '@/lib/quote';
 import { LANDLORD_LETTER } from '../guides/who-pays-exterminator';
 import type { Translation } from './types';
 
@@ -10,33 +7,6 @@ const DESCRIPTION_PHONE = '电话514-582-4400。';
 const WHO_PAYS = '[灭虫谁付钱](guide/who-pays-exterminator)';
 const POISON_CENTRE = '魁北克毒物控制中心（Centre antipoison）1 800 463-5060';
 const COMPANY_IMAGE = 'SN Pest Control，蒙特利尔灭虫公司';
-
-const price = (amount: number) => formatPrice('en', amount);
-const percent = (ratio: number) => formatPercent('en', ratio);
-const startingAt = (service: ServiceId, property: PropertyType = 'apartment') => `${price(PRICES[property][service])}起`;
-const pricesOf = (id: ServiceId | PackageId, properties: PropertyType[]) => properties.map((property) => price(PRICES[property][id]));
-
-const PRICED_PESTS: [ServiceId, string][] = [
-  ['bed-bugs', '[臭虫](pest/bed-bugs)'],
-  ['cockroaches', '[蟑螂](pest/cockroaches)'],
-  ['mice', '[老鼠](pest/mice)'],
-  ['rats', '[大老鼠](pest/rats)'],
-  ['ants', '[蚂蚁](pest/ants)'],
-  ['carpenter-ants', '木匠蚁'],
-  ['wasps', '黄蜂'],
-  ['fleas', '跳蚤'],
-  ['spiders', '蜘蛛'],
-  ['silverfish', '衣鱼'],
-  ['centipedes', '蚰蜒'],
-  ['earwigs', '蠼螋（夹板虫）'],
-  ['fruit-flies', '果蝇'],
-];
-
-const PRICED_PACKAGES: [PackageId, string][] = [
-  ['rodent-family', '老鼠和大老鼠'],
-  ['crawling-defense', '蚂蚁、蜘蛛和蟑螂'],
-  ['general-guard', '蚂蚁、蜘蛛和老鼠'],
-];
 
 const translation: Translation = {
   updated: '2026-12-25',
@@ -79,7 +49,7 @@ const translation: Translation = {
   pages: {
     home: {
       title: '蒙特利尔灭虫公司：臭虫、蟑螂、老鼠、蚂蚁',
-      description: `我们在蒙特利尔LaSalle，上门灭臭虫、蟑螂、老鼠和蚂蚁。蟑螂和老鼠${startingAt('mice')}，臭虫${startingAt('bed-bugs')}，都含税，检查和报价免费。${DESCRIPTION_PHONE}`,
+      description: `我们在蒙特利尔LaSalle，上门灭臭虫、蟑螂、老鼠和蚂蚁。检查和报价免费，开始处理之前您就知道价格。${DESCRIPTION_PHONE}`,
       name: '首页',
       cardText: '服务内容、上门流程、服务范围和联系方式。',
       heading: '蒙特利尔上门灭虫灭鼠',
@@ -114,9 +84,9 @@ const translation: Translation = {
           ],
         },
         {
-          heading: '大概要多少钱',
+          heading: '费用怎么算',
           blocks: [
-            `在公寓里处理老鼠、大老鼠、蟑螂或蚂蚁，${startingAt('mice')}。臭虫${startingAt('bed-bugs')}。价格都含税，虫害重的会贵一些。独立屋和商铺的起步价在[价格页](prices)。`,
+            '价格取决于要做多少工作：是什么虫、有多少、房子多大、有没有洞要堵。看过现场才能说准。[价格页](prices)讲了价格是怎么定的。',
           ],
         },
         {
@@ -162,7 +132,7 @@ const translation: Translation = {
     },
     'pest/bed-bugs': {
       title: '蒙特利尔灭臭虫（床虱）：怎么确认，怎么处理',
-      description: `床垫缝里的黑点、空虫壳和活虫，都是臭虫（床虱）的痕迹。公寓处理${startingAt('bed-bugs')}，含税，上门检查免费。${DESCRIPTION_PHONE}`,
+      description: `床垫缝里的黑点、空虫壳和活虫，都是臭虫（床虱）的痕迹。今晚别喷药，也别换房间睡。上门检查免费。${DESCRIPTION_PHONE}`,
       name: '臭虫',
       cardText: '床上有黑点或虫壳时，今晚该做什么，怎么准备处理。',
       heading: '家里有臭虫（bed bugs）怎么办',
@@ -215,7 +185,7 @@ const translation: Translation = {
         {
           heading: '价格和质保',
           blocks: [
-            `公寓${startingAt('bed-bugs')}，联排屋${startingAt('bed-bugs', 'townhouse')}，独立屋${startingAt('bed-bugs', 'detached-small')}，都含税。如果需要第二次处理，费用是${price(SECOND_BED_BUG_TREATMENT)}。房间多、虫害重，价格会高一些。检查完我们就报价，您同意了才开始。质保期一般是30到90天。`,
+            '价格按工作量定：有人睡的房间有几间、臭虫有多少。检查完我们报价，您同意了才开始。有时需要第二次处理，请问清楚您的价格包不包括、质保什么时候适用。质保期一般是30到90天。',
           ],
         },
         {
@@ -247,7 +217,7 @@ const translation: Translation = {
     },
     'pest/cockroaches': {
       title: '蒙特利尔灭蟑螂：厨房有小蟑螂怎么办',
-      description: `浅棕色、头后有两条深色纹的小蟑螂是德国小蠊。今晚先放粘板，不要喷药。公寓灭蟑螂${startingAt('cockroaches')}，含税，${DESCRIPTION_PHONE}`,
+      description: `浅棕色、头后有两条深色纹的小蟑螂是德国小蠊。今晚先放粘板，不要喷药，之后由我们用胶饵处理。${DESCRIPTION_PHONE}`,
       name: '蟑螂',
       cardText: '认出德国小蠊，先放粘板，再用胶饵处理。',
       heading: '厨房和浴室里的蟑螂怎么灭',
@@ -312,7 +282,7 @@ const translation: Translation = {
         {
           heading: '价格和质保',
           blocks: [
-            `公寓灭蟑螂${startingAt('cockroaches')}，含税。虫害重，或者要处理好几户，价格会高一些。质保期一般是30到90天。其他价格见[价格页](prices)。`,
+            '虫害重，或者要处理好几户，工作量大，价格也会高一些。质保期一般是30到90天。价格怎么定，见[价格页](prices)。',
           ],
         },
         {
@@ -344,7 +314,7 @@ const translation: Translation = {
     },
     'pest/mice': {
       title: '蒙特利尔灭鼠：公寓里有老鼠怎么办',
-      description: `水槽下、炉灶后有米粒大小的粪便，说明家里有老鼠。今晚贴着墙放老鼠夹，再把洞堵上。公寓灭鼠${startingAt('mice')}，含税，${DESCRIPTION_PHONE}`,
+      description: `水槽下、炉灶后有米粒大小的粪便，说明家里有老鼠。今晚贴着墙放老鼠夹，再把洞堵上。上门检查免费。${DESCRIPTION_PHONE}`,
       name: '老鼠',
       cardText: '粪便怎么认，老鼠夹怎么放，哪些洞要堵。',
       heading: '家里有老鼠：先放夹子，再堵洞',
@@ -414,7 +384,7 @@ const translation: Translation = {
         {
           heading: '价格和质保',
           blocks: [
-            `公寓灭鼠${startingAt('mice')}，含税，具体看房子大小、老鼠多少和要堵几个洞。检查和报价免费，电话${PHONE}。质保期一般是30到90天，这期间老鼠又出现，我们免费再来。`,
+            `价格看房子大小、老鼠多少和要堵几个洞。检查和报价免费，电话${PHONE}。质保期一般是30到90天，这期间老鼠又出现，我们免费再来。`,
           ],
         },
       ],
@@ -439,7 +409,7 @@ const translation: Translation = {
     },
     'pest/rats': {
       title: '蒙特利尔灭大老鼠：地下室、墙里、院子',
-      description: `粪便长13到20毫米，像橄榄核，是大老鼠留下的。我们找到入口，放老鼠夹，再把洞堵上。公寓${startingAt('rats')}，含税，${DESCRIPTION_PHONE}`,
+      description: `粪便长13到20毫米，像橄榄核，是大老鼠留下的。我们找到入口，放老鼠夹，再把洞堵上。上门检查免费。${DESCRIPTION_PHONE}`,
       name: '大老鼠',
       cardText: '先关上房门，找到入口，再放夹子和堵洞。',
       heading: '家里出现大老鼠（褐家鼠）怎么办',
@@ -521,7 +491,7 @@ const translation: Translation = {
         {
           heading: '价格和质保',
           blocks: [
-            `公寓${startingAt('rats')}，含税。独立屋、鼠害重，或者地基上有洞，价格会高一些。质保期一般是30到90天，这期间大老鼠又出现，我们免费再来。`,
+            '报价要看是公寓还是独立屋、鼠害有多重、地基上有没有洞。质保期一般是30到90天，这期间大老鼠又出现，我们免费再来。',
           ],
         },
       ],
@@ -546,7 +516,7 @@ const translation: Translation = {
     },
     'pest/ants': {
       title: '蒙特利尔灭蚂蚁：厨房有蚂蚁怎么办',
-      description: `厨房里有一队蚂蚁，先跟着它们找到出来的那条缝，不要喷药。公寓灭蚂蚁${startingAt('ants')}，含税，也可以发照片让我们认种类。${DESCRIPTION_PHONE}`,
+      description: `厨房里有一队蚂蚁，先跟着它们找到出来的那条缝，不要喷药。也可以发照片让我们认种类。${DESCRIPTION_PHONE}`,
       name: '蚂蚁',
       cardText: '跟着蚂蚁找到缝隙，用饵剂，不要喷药。',
       heading: '家里有蚂蚁：先找蚁巢，不要喷药',
@@ -617,7 +587,7 @@ const translation: Translation = {
         {
           heading: '价格，还有租客该做什么',
           blocks: [
-            `公寓灭蚂蚁${startingAt('ants')}，含税，要看蚂蚁多少和蚁巢的位置。质保期内蚂蚁又出现，我们免费再处理。想问价格，打${PHONE}，或者看[价格页](prices)。`,
+            `要看蚂蚁多少、蚁巢在哪里，才能定价。质保期内蚂蚁又出现，我们免费再处理。想问价格，打${PHONE}。`,
             `蚁巢可能在邻居的阳台下面或共用的墙里，可以问问邻居有没有看到。租客请书面通知房东，附上照片和日期。在魁北克一般由房东负责，见${WHO_PAYS}。`,
           ],
         },
@@ -642,84 +612,95 @@ const translation: Translation = {
       ],
     },
     prices: {
-      title: '蒙特利尔灭虫价格：臭虫、蟑螂、老鼠多少钱',
-      description: `公寓灭老鼠、蟑螂、蚂蚁${startingAt('mice')}，臭虫${startingAt('bed-bugs')}，都含税。公寓、独立屋和商铺的价格分开列出，虫子多或有洞要堵会贵一些。${DESCRIPTION_PHONE}`,
+      title: '蒙特利尔灭虫多少钱：价格怎么定',
+      description: `灭虫价格按实际工作量来定。看看每种虫害要考虑什么、怎么问价、怎么比较两家报价。${DESCRIPTION_PHONE}`,
       name: '价格',
-      cardText: '公寓、独立屋和商铺的起步价，都含税。',
+      cardText: '价格看什么、怎么问价、怎么比较报价。',
       heading: '灭虫要花多少钱',
-      summary: `公寓里的多数虫害${startingAt('spiders')}或${startingAt('mice')}，臭虫和黄蜂${startingAt('bed-bugs')}，都已含税。上门检查和报价免费。看过房子以后我们才定价，您同意了才开始处理。`,
+      summary: '价格要按实际的工作量来定。我们免费上门检查，然后报价，您接受了才开始处理。',
       imageAlt: COMPANY_IMAGE,
       sections: [
         {
-          heading: '各种虫害的起步价',
+          heading: '为什么价格要看工作量',
           blocks: [
-            {
-              table: {
-                caption: '起步价，已含税',
-                head: ['虫害或鼠害', '公寓或condo', '独立屋', '商铺'],
-                rows: PRICED_PESTS.map(([service, label]) => [label, ...pricesOf(service, ['apartment', 'detached-small', 'commercial'])]),
-              },
-            },
-            `臭虫在联排屋${startingAt('bed-bugs', 'townhouse')}。如果需要第二次处理，费用是${price(SECOND_BED_BUG_TREATMENT)}。`,
-            `表里没有的虫子，请打${PHONE}，或者[发张照片](whatsapp)，我们给您报价。`,
+            '同样是有老鼠的两套房子，要做的事可能差很多。一套是老鼠从水槽下面的一个洞进来。另一套是从地基和跟邻居共用的墙进来，要上门好几次。在这里写一个数字，只会让您估错自己家的情况。',
+            '我们的[网上报价工具](quote)（英文）按您填的内容给一个估算，只能当起点。实际价格可能更低，也可能更高。',
           ],
         },
         {
-          heading: '几种虫害一起处理的套餐',
-          blocks: [
-            {
-              table: {
-                caption: '套餐价，已含税',
-                head: ['套餐包含', '住宅', '商铺'],
-                rows: PRICED_PACKAGES.map(([id, label]) => [label, ...pricesOf(id, ['apartment', 'commercial'])]),
-              },
-            },
-            `定期上门，每次也便宜一些。每季来一次，每次减${percent(FREQUENCY_DISCOUNTS.seasonal)}。每月来一次，每次减${percent(FREQUENCY_DISCOUNTS.monthly)}。`,
-          ],
-        },
-        {
-          heading: '哪些情况会加价',
+          heading: '每种虫害要看什么',
           blocks: [
             {
               list: [
-                `虫子多。我们的[网上报价工具](quote)（英文）里，看到好几只大约加${percent(SEVERITY_MULTIPLIERS.medium - 1)}，天天看到大约加${percent(SEVERITY_MULTIPLIERS.high - 1)}。套餐价不变。`,
-                '房子大。这主要影响臭虫的价格，因为每个有人睡的房间都要处理。',
-                '位置不好够。三楼的黄蜂窝或房子底下的架空层，要花更多时间。',
-                '有洞要堵。堵水管边的缝很快，地基开裂是另外一项工程，我们会在报价里写明。',
+                '[臭虫](pest/bed-bugs)：有几个房间有人睡、房子准备得怎么样、预计要处理几次。',
+                '[老鼠](pest/mice)：要找出并堵上的口子，还有之后上门查看老鼠夹。',
+                '[大老鼠](pest/rats)：从哪里进来，比如地基、房子底下的架空层或下水道。',
+                '[蟑螂](pest/cockroaches)：有几个房间或几户受影响，还有后续上门。',
+                '[蚂蚁](pest/ants)：蚂蚁走的路线离蚁巢有多远，蚁巢在哪里。',
+                '木匠蚁：怎么够到蚁巢，它常在墙后面或窗户附近的潮湿木头里。',
+                '黄蜂：蜂窝有多高、在什么位置，比如阳台下、墙里或地里。',
+                '跳蚤：要处理多大面积，主要是地毯和宠物睡觉的地方。',
+              ],
+            },
+            `清单里没有的虫子，请打${PHONE}说一下情况，或者[发张照片](whatsapp)。`,
+          ],
+        },
+        {
+          heading: '哪些情况让价格高一些或低一些',
+          blocks: [
+            {
+              list: [
+                '虫子或老鼠的数量。发现得早，要做的工作比天天都看到时少。',
+                '房子大小。臭虫尤其如此，因为每个有人睡的房间都要处理。',
+                '位置好不好够到。三楼的黄蜂窝或房子底下的架空层，要花更多时间。',
+                '要堵的洞。堵水管边的缝很快，地基开裂是另外一项工程，我们会在报价里写明。',
+                '虫害有几种。家里同时有老鼠和蚂蚁，第一次打电话就说清楚，我们一起报价。',
+                '定期服务。每季或每月上门一次，每次的费用会低一些。',
               ],
             },
           ],
         },
         {
-          heading: '付款方式和比较报价',
+          heading: '怎么拿到报价',
           blocks: [
-            '现金、信用卡、借记卡或电子转账都可以，服务完成后付款。',
-            '比较两家报价时，问清楚价格包含几次上门、含不含税、质保管哪些情况、有多久，也问一下许可证号。有的报价很低，但只含一次上门，最后可能花得更多。',
+            {
+              steps: [
+                `打${PHONE}或者[发WhatsApp](whatsapp)，说明看到了什么、在哪个房间、有多久了。照片能帮我们认出是什么虫。电话和上门服务使用法语或英语。`,
+                '我们上门检查。检查和报价都免费。',
+                '我们报价。请问清楚包含几次上门、质保管哪些情况。臭虫有时需要第二次处理，也请问价格包不包括、质保什么时候适用。',
+                '由您决定。您接受之前，我们不会开始处理。',
+              ],
+            },
           ],
         },
         {
-          heading: '租客付钱之前先通知房东',
+          heading: '怎么比较两家报价',
           blocks: [
-            `在魁北克，灭虫费多数情况由房东付。自己掏钱之前，请先看${WHO_PAYS}，并书面通知房东。那一页有一封法文信，可以复制后寄给房东。`,
+            '问清楚价格包含几次上门、含不含税、质保管哪些情况、有多久。有的报价很低，但只含一次上门，最后可能花得更多。',
+            '也问一下公司的许可证号。',
           ],
         },
       ],
       faqs: [
+        {
+          question: '在蒙特利尔请人灭虫要多少钱？',
+          answer: '没有统一的数字。要看是什么虫、有多少、房子多大、位置好不好处理，还有要上门几次。检查之后，我们告诉您价格。',
+        },
         {
           question: '上门检查收费吗？',
           answer: '不收费，报价也免费。您可以不接受报价。',
         },
         {
           question: '网上算出来的就是最后的价格吗？',
-          answer: '那是按您的回答估算的。我们看过房子才确认价格，您接受了才开始处理。[报价工具](quote)只有英文和法文。',
+          answer: '不是，那是按您的回答估算的。我们看过房子才确认价格。',
         },
         {
-          question: '臭虫要处理几次？',
-          answer: `看有几个房间受影响、准备得怎样，还有邻居家的情况。虫卵可能在第一次之后孵化，所以有时需要第二次，费用是${price(SECOND_BED_BUG_TREATMENT)}。检查之后，我们会按您家的情况说明。`,
+          question: '怎么付款？',
+          answer: '现金、信用卡、借记卡或电子转账都可以，服务完成后付款。',
         },
         {
-          question: '有质保吗？',
-          answer: '有，一般是30到90天，看是哪种虫害或鼠害。这段时间里虫子或老鼠又出现，我们免费再来，条件是您按要求做了准备。',
+          question: '灭虫费应该房东付吗？',
+          answer: `在魁北克，多数情况下由房东付。自己掏钱之前，请先看${WHO_PAYS}，并书面通知房东。那一页有一封法文信，可以复制后寄给房东。`,
         },
       ],
     },
