@@ -18,6 +18,11 @@ import waspNest from './wasp-nest';
 import getRidOfFruitFlies from './get-rid-of-fruit-flies';
 import pestCalendar from './pest-calendar';
 import movingDay from './moving-day';
+import tinyAnts from './tiny-ants';
+import flyingAnts from './flying-ants';
+import getRidOfCarpenterAnts from './get-rid-of-carpenter-ants';
+import boraxForAnts from './borax-for-ants';
+import diatomaceousEarth from './diatomaceous-earth';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -38,6 +43,11 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-fruit-flies': getRidOfFruitFlies,
   'pest-calendar': pestCalendar,
   'moving-day': movingDay,
+  'tiny-ants': tinyAnts,
+  'flying-ants': flyingAnts,
+  'get-rid-of-carpenter-ants': getRidOfCarpenterAnts,
+  'borax-for-ants': boraxForAnts,
+  'diatomaceous-earth': diatomaceousEarth,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest);

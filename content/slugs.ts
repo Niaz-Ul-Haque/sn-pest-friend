@@ -78,6 +78,11 @@ export const GUIDE_SLUGS = {
   'get-rid-of-fruit-flies': { fr: 'comment-se-debarrasser-des-mouches-a-fruits', en: 'how-to-get-rid-of-fruit-flies' },
   'pest-calendar': { fr: 'calendrier-des-parasites-a-montreal', en: 'montreal-pest-calendar' },
   'moving-day': { fr: 'demenagement-et-punaises-de-lit', en: 'moving-without-bed-bugs' },
+  'tiny-ants': { fr: 'petites-fourmis-dans-la-maison', en: 'tiny-ants-in-house' },
+  'flying-ants': { fr: 'fourmis-volantes-dans-la-maison', en: 'flying-ants-in-house' },
+  'get-rid-of-carpenter-ants': { fr: 'comment-se-debarrasser-des-fourmis-charpentieres', en: 'how-to-get-rid-of-carpenter-ants' },
+  'borax-for-ants': { fr: 'borax-contre-les-fourmis', en: 'borax-for-ants' },
+  'diatomaceous-earth': { fr: 'terre-de-diatomee-contre-les-insectes', en: 'diatomaceous-earth-for-bugs' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;

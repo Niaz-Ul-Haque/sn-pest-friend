@@ -50,19 +50,28 @@ export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
 export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Rats et souris', en: 'Rats and mice' },
-    guides: ['get-rid-of-rats', 'get-rid-of-mice', 'mouse-or-rat-droppings', 'keep-rats-away', 'report-rats'],
+    guides: [
+      'get-rid-of-rats', 'get-rid-of-mice', 'mouse-or-rat-droppings', 'keep-rats-away', 'report-rats',
+    ],
   },
   {
     title: { fr: 'Punaises de lit et piqûres', en: 'Bed bugs and bites' },
-    guides: ['get-rid-of-bed-bugs', 'bed-bug-bites', 'bed-bug-eggs', 'prepare-bed-bug-treatment', 'moving-day'],
+    guides: [
+      'get-rid-of-bed-bugs', 'bed-bug-bites', 'bed-bug-eggs', 'prepare-bed-bug-treatment', 'moving-day',
+    ],
   },
   {
     title: { fr: 'Coquerelles et fourmis', en: 'Cockroaches and ants' },
-    guides: ['get-rid-of-cockroaches', 'identify-cockroaches', 'get-rid-of-ants'],
+    guides: [
+      'get-rid-of-cockroaches', 'identify-cockroaches', 'get-rid-of-ants', 'tiny-ants', 'flying-ants',
+      'get-rid-of-carpenter-ants', 'borax-for-ants',
+    ],
   },
   {
     title: { fr: 'Autres insectes et araignées', en: 'Other insects and spiders' },
-    guides: ['get-rid-of-fruit-flies', 'wasp-nest', 'pest-calendar'],
+    guides: [
+      'get-rid-of-fruit-flies', 'wasp-nest', 'diatomaceous-earth', 'pest-calendar',
+    ],
   },
   { title: { fr: 'Choisir et payer un exterminateur', en: 'Choosing and paying an exterminator' }, guides: ['who-pays-exterminator', 'choose-exterminator'] },
 ];
