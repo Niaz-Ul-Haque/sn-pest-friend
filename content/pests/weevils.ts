@@ -16,7 +16,7 @@ const weevils: Pest = {
       title: 'Charançon dans le riz ou la maison : quoi faire',
       description: "Un petit insecte brun à long museau dans le riz est un charançon. L'ACIA n'y voit aucun risque pour la santé. Comment trouver le sac, le jeter ou le congeler.",
       heading: 'Charançons dans le riz, les grains ou la maison',
-      summary: "Le charançon du riz est un coléoptère brun de 2 à 4 mm, avec un long museau. L'Agence canadienne d'inspection des aliments (ACIA) dit que les insectes trouvés dans la nourriture sèche ne posent aucun risque pour la santé. Trouvez le sac de grains touché, puis jetez-le ou congelez-le. Vous n'avez pas besoin d'insecticide.",
+      summary: "Le charançon du riz est un coléoptère brun de 2 à 4 mm, avec un long museau. L'Agence canadienne d'inspection des aliments (ACIA) dit que les insectes trouvés dans la nourriture sèche ne présentent aucun risque pour la santé. Trouvez le sac de grains touché, puis jetez-le ou congelez-le. Vous n'avez pas besoin d'insecticide.",
       imageCaption: "Le long museau du charançon lui sert à creuser les grains. C'est aussi ce qui le distingue des autres insectes du garde-manger.",
       facts: [
         { label: 'Taille', value: '2 à 4 mm, long museau' },

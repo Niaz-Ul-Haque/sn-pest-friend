@@ -19,7 +19,7 @@ const bugsInFood: Guide = {
       description: "Tribolium, charançon, mite ou psoque? Un tableau pour reconnaître la bibitte dans la farine ou le riz, l'avis de l'ACIA et combien de temps congeler le reste.",
       cardText: "Reconnaître l'insecte, savoir quoi jeter et combien de temps congeler le reste.",
       heading: "J'ai trouvé des bibittes dans la farine ou le riz",
-      summary: "L'Agence canadienne d'inspection des aliments (ACIA) dit que ces insectes ne posent aucun risque pour la santé. Jetez le paquet infesté, passez l'aspirateur dans l'armoire, puis congelez les aliments voisins au moins quatre jours à -18 °C avant de les ranger dans des pots étanches.",
+      summary: "L'Agence canadienne d'inspection des aliments (ACIA) dit que ces insectes ne présentent aucun risque pour la santé. Jetez le paquet infesté, passez l'aspirateur dans l'armoire, puis congelez les aliments voisins au moins quatre jours à -18 °C avant de les ranger dans des pots étanches.",
       sections: [
         {
           heading: 'Quel insecte avez-vous?',

@@ -87,7 +87,7 @@ const flourBeetles: Pest = {
         "Les joints et les trous de tablettes",
       ],
       health: [
-        "L'[Agence canadienne d'inspection des aliments](https://inspection.canada.ca/fr/salubrite-alimentaire-consommateurs/fiches-renseignements/produits-risques/problemes-courants-aliments/insectes-vivants-aliments-emballes) dit que les insectes trouvés dans les aliments emballés ne posent aucun risque pour la santé. L'Université d'État de l'Oregon précise qu'ils ne transmettent aucune maladie connue.",
+        "L'[Agence canadienne d'inspection des aliments](https://inspection.canada.ca/fr/salubrite-alimentaire-consommateurs/fiches-renseignements/produits-risques/problemes-courants-aliments/insectes-vivants-aliments-emballes) dit que les insectes trouvés dans les aliments emballés ne présentent aucun risque pour la santé. L'Université d'État de l'Oregon précise qu'ils ne transmettent aucune maladie connue.",
         "Si vous en avez trouvé un ou deux et que la farine sent normal, vous pouvez la tamiser, puis la cuire ou la congeler, selon la même université. Jetez une farine qui sent fort ou qui a rosi. Certaines personnes peuvent réagir aux morceaux d'insectes, selon l'[Université de l'Alaska](https://uaf.edu/ces/publications/database/insects-pests/pantry-pests.php). En cas de symptômes, appelez Info-Santé au 811, ou le 911 si la personne a du mal à respirer.",
       ],
       prevention: [
