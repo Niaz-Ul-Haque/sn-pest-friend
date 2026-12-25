@@ -139,7 +139,7 @@ const centipedes: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les scutigères?',
-          answer: "À partir de 100 $ pour un logement, taxes incluses. Si les pièges montrent des coquerelles, c'est leur traitement qu'il vous faut, à partir de 120 $. Voyez la page des [prix](prices).",
+          answer: "À partir de 100 $ pour un logement, taxes incluses. Si les pièges montrent des coquerelles, c'est [leur traitement](pest/cockroaches) qu'il vous faut, à partir de 120 $. Voyez la page des [prix](prices).",
         },
       ],
     },
@@ -271,7 +271,7 @@ const centipedes: Pest = {
         },
         {
           question: 'How much does house centipede treatment cost?',
-          answer: 'It starts at $100 for an apartment, taxes included. If the traps show cockroaches, you need cockroach treatment instead, which starts at $120. See the [prices](prices) page.',
+          answer: 'It starts at $100 for an apartment, taxes included. If the traps show cockroaches, you need [cockroach treatment](pest/cockroaches) instead, which starts at $120. See the [prices](prices) page.',
         },
       ],
     },

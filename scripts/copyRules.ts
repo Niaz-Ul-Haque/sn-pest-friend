@@ -64,7 +64,7 @@ export function overlapBetween(first: string, second: string): number {
 
 type Path = string[];
 
-function* textsIn(value: unknown, path: Path = []): Generator<[Path, string]> {
+export function* textsIn(value: unknown, path: Path = []): Generator<[Path, string]> {
   if (typeof value === 'string') yield [path, value];
   else if (value && typeof value === 'object') for (const [key, child] of Object.entries(value)) yield* textsIn(child, [...path, key]);
 }
@@ -80,14 +80,14 @@ const LENGTHS: Record<string, [number, number]> = { title: [25, 60], description
 export function problemsIn(content: unknown): string[] {
   const problems: string[] = [];
   for (const [path, text] of textsIn(content)) {
-    if (path.includes('sources') || /At$|^(published|updated|photo)$/.test(path.at(-1) ?? '')) continue;
+    if (path.includes('sources') || /At$|^(published|updated|photo|url)$/.test(path.at(-1) ?? '')) continue;
     const at = path.join('.');
     const report = (reason: string, found: string) => problems.push(`${at}: ${reason} "${found.trim()}"`);
     const isQuote = path.includes('reviews');
     const language = path.includes('fr') ? 'fr' : 'en';
     if (!isQuote) problems.push(...proseProblems(language, text.replace(/\]\([^)]*\)/g, ']')).map((problem) => `${at}: ${problem}`));
     for (const [, target] of text.matchAll(/\]\(([^)]*)\)/g)) {
-      if (!/^https:\/\//.test(target) && !PAGE_REFS.has(target)) report('unknown link', target);
+      if (!/^(https:\/\/|mailto:|tel:)/.test(target) && !PAGE_REFS.has(target)) report('unknown link', target);
     }
     const isPageMeta = path.length <= 3 && ['fr', 'en'].includes(path.at(-2) ?? '');
     const limits = isPageMeta && LENGTHS[path.at(-1) ?? ''];
