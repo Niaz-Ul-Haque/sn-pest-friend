@@ -234,7 +234,7 @@ const chooseExterminator: Guide = {
                 'Applying a pesticide while an occupant or a pet is still there.',
               ],
             },
-            'Montreal also has its own list of [33 banned pesticide ingredients](https://montreal.ca/en/topics/pesticide-use), several of them rodenticides.',
+            'Montreal also has its own list of [33 banned pesticide ingredients](https://montreal.ca/en/topics/using-pesticides), several of them rodenticides.',
           ],
         },
         {

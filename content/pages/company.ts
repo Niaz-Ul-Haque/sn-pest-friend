@@ -15,7 +15,7 @@ export const COMMERCIAL: Localized<PageText> = {
         heading: 'Restaurants et commerces alimentaires',
         blocks: [
           "Les coquerelles, les souris et les mouches cherchent de la chaleur, de l'eau et des miettes. On inspecte derrière les électros, sous les éviers, autour des drains et à la porte de livraison.",
-          "On travaille en dehors de vos heures d'ouverture quand c'est possible. Dites-nous vos heures quand vous appelez.",
+          "On travaille en dehors de vos heures d'ouverture quand c'est possible. Dites-nous vos heures quand vous appelez. Notre guide explique ce que l'inspecteur regarde dans un [restaurant](guide/restaurant-pests).",
         ],
       },
       {
@@ -64,7 +64,7 @@ export const COMMERCIAL: Localized<PageText> = {
         heading: 'Restaurants and food shops',
         blocks: [
           'Cockroaches, mice and flies all look for warmth, water and crumbs. We inspect behind appliances, under sinks, around drains and at the delivery door.',
-          'We work outside your opening hours when we can. Tell us your hours when you call.',
+          'We work outside your opening hours when we can. Tell us your hours when you call. Our guide covers what inspectors check in a [restaurant](guide/restaurant-pests).',
         ],
       },
       {

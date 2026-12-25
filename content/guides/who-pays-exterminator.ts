@@ -96,7 +96,7 @@ const whoPaysExterminator: Guide = {
           heading: 'Accès au logement et jour du traitement',
           blocks: [
             "Pour inspecter ou faire des travaux, le propriétaire donne un avis de 24 heures, verbal ou écrit. Les travaux se font entre 7 h et 19 h. Une réparation urgente ne demande pas d'avis ([règles du TAL](https://www.tal.gouv.qc.ca/fr/le-logement/acces-au-logement-et-visite)). Si un locataire refuse l'accès ou ne prépare rien, le TAL peut lui ordonner de collaborer.",
-            "Pendant l'application d'un pesticide, seules les personnes qui font le travail restent sur place. Les animaux sortent aussi. Après un traitement contre les punaises de lit, la [santé publique de Montréal](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/punaises-de-lit) recommande en général d'attendre au moins 6 heures. Ce délai peut monter à 12 heures pour les enfants et les personnes qui ont des problèmes respiratoires ou des allergies, et à 24 heures pour les bébés et les femmes enceintes. Si l'avis laissé par l'exterminateur donne une heure plus tardive, suivez l'avis.",
+            "Pendant l'application d'un pesticide, seules les personnes qui font le travail restent sur place. Les animaux sortent aussi. Après un traitement contre les punaises de lit, la [santé publique de Montréal](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/punaises-de-lit) recommande en général d'attendre au moins 6 heures. Ce délai peut monter à 12 heures pour les enfants et les personnes qui ont des problèmes respiratoires ou des allergies, et à 24 heures pour les bébés et les femmes enceintes. Si l'[avis laissé par l'exterminateur](guide/after-treatment) donne une heure plus tardive, suivez l'avis.",
             "Un propriétaire peut nous demander une [soumission gratuite](quote) pour un seul logement ou pour tout l'immeuble.",
           ],
         },
@@ -202,7 +202,7 @@ const whoPaysExterminator: Guide = {
           heading: 'Access and treatment day',
           blocks: [
             "To inspect or do work, a landlord gives 24 hours' notice, spoken or written. Work happens between 7 a.m. and 7 p.m. Urgent repairs need no notice ([TAL rules](https://www.tal.gouv.qc.ca/en/the-dwelling/access-to-the-dwelling-and-visiting-rights)). If a tenant refuses access or does not prepare the unit, the TAL can order them to cooperate.",
-            'Only the people doing the work stay inside while a pesticide is applied. Pets go out too. After a bed bug treatment, [Montreal public health](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/punaises-de-lit) generally recommends waiting at least 6 hours. That can go up to 12 hours for children and people with respiratory problems or allergies, and up to 24 hours for babies and pregnant women. If the notice your exterminator leaves gives a later time, follow the notice.',
+            'Only the people doing the work stay inside while a pesticide is applied. Pets go out too. After a bed bug treatment, [Montreal public health](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/punaises-de-lit) generally recommends waiting at least 6 hours. That can go up to 12 hours for children and people with respiratory problems or allergies, and up to 24 hours for babies and pregnant women. If the [notice your exterminator leaves](guide/after-treatment) gives a later time, follow the notice.',
             'Landlords can ask us for a [free quote](quote) for one unit or a whole building.',
           ],
         },
