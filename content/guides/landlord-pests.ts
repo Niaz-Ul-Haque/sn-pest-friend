@@ -230,7 +230,7 @@ const landlordPests: Guide = {
         },
         {
           question: 'Can my janitor do the treatment?',
-          answer: "Check first with Quebec's environment ministry at 1 800 561-1616. The [regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%202) (in French) has a D5 permit for applying pesticides for pest control in your own operations. In Diouf c. Étienne (2023), the landlord had let the janitor treat and hired an exterminator only when the city forced it. The TAL cut the rent by $200 a month and awarded $2,000.",
+          answer: "Check first with Quebec's environment ministry at 1 800 561-1616. The [regulation](https://www.legisquebec.gouv.qc.ca/en/document/cr/P-9.3,%20r.%202) (in French) has a D5 permit for applying pesticides for pest control in your own operations. In Diouf c. Étienne (2023), the landlord had let the janitor treat and hired an exterminator only when the city forced it. The TAL cut the rent by $200 a month and awarded $2,000.",
         },
         {
           question: 'Do I have to tell a future tenant about pests?',
