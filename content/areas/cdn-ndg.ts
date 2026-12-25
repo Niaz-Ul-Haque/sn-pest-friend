@@ -35,7 +35,7 @@ const cdnNdg: Area = {
           heading: "Un premier bail près de l'université",
           blocks: [
             "Si vous emménagez près de l'Université de Montréal, de HEC, de Polytechnique ou du campus Loyola, examinez le lit et le divan usagés sur le trottoir, avant de les monter. Regardez les coutures, le dessous du sommier et les trous de vis. Des points noirs ou des mues brunes veulent dire que le meuble reste dehors. Le guide sur [le déménagement et les punaises](guide/moving-day) explique comment s'y prendre avec les boîtes.",
-            "Lisez aussi votre bail. En novembre 2021, le Tribunal administratif du logement a déclaré sans effet une clause qui faisait payer le locataire si des [punaises de lit](pest/bed-bugs) apparaissaient dans les six mois suivant son arrivée (Sobsey c. Minto Apartment).",
+            "Lisez aussi votre bail. En mai 2022, le Tribunal administratif du logement a déclaré sans effet une clause qui faisait payer le locataire si des [punaises de lit](pest/bed-bugs) apparaissaient dans les six mois suivant son arrivée (Royer c. Groupe immobilier Eddy Savoie inc.).",
           ],
         },
         {
@@ -53,9 +53,9 @@ const cdnNdg: Area = {
           ],
         },
         {
-          heading: "Locataire, comme 73 % des ménages d'ici : l'avis écrit",
+          heading: "Locataires : avisez d'abord le propriétaire par écrit",
           blocks: [
-            "Près de trois ménages sur quatre louaient leur logement en 2016. Dans l'arrondissement, la Ville propose cet ordre :",
+            "En 2016, 73 % des ménages de l'arrondissement louaient leur logement. La Ville propose cet ordre :",
             {
               steps: [
                 'Avisez le propriétaire par texto, par courriel, en main propre contre signature, par courrier recommandé ou par huissier.',
@@ -63,7 +63,7 @@ const cdnNdg: Area = {
                 "S'il n'a rien fait, appelez le 311 et fournissez votre avis. Pour de l'aide avec la lettre, composez le 211.",
               ],
             },
-            "Un traitement commence à 120 $ pour les coquerelles ou les souris et à 150 $ pour les punaises de lit, taxes incluses. Les autres montants sont dans la page des [prix](prices).",
+            "Un traitement commence à 120 $ pour les coquerelles ou les souris et à 150 $ pour les punaises de lit, taxes incluses. Les autres montants sont sur la page des [prix](prices).",
           ],
         },
       ],
@@ -78,7 +78,7 @@ const cdnNdg: Area = {
         },
         {
           question: 'Pouvez-vous venir à NDG le jour même?',
-          answer: "Pour une urgence, comme un rat dans le logement, comptez de 2 à 4 heures. On est ouvert 7 jours sur 7, et la ligne d'urgence répond 24 heures sur 24.",
+          answer: "Pour une urgence, comme un rat dans le logement, comptez de 2 à 4 heures. On est ouverts 7 jours sur 7, et la ligne d'urgence répond 24 heures sur 24.",
         },
       ],
     },
@@ -105,7 +105,7 @@ const cdnNdg: Area = {
           heading: 'First lease near campus',
           blocks: [
             'If you are moving in near Université de Montréal, HEC, Polytechnique or Loyola, check the second-hand bed and couch on the sidewalk before you carry them up. Look along the seams, under the box spring and in the screw holes. If you see black dots or brown shed skins, leave the furniture outside. Our guide to [moving without bed bugs](guide/moving-day) covers the boxes.',
-            'Read the lease too. In November 2021 the Tribunal administratif du logement set aside a clause that made the tenant pay if [bed bugs](pest/bed-bugs) turned up within six months of moving in (Sobsey c. Minto Apartment).',
+            'Read the lease too. In May 2022 the Tribunal administratif du logement set aside a clause that made the tenant pay if [bed bugs](pest/bed-bugs) turned up within six months of moving in (Royer c. Groupe immobilier Eddy Savoie inc.).',
           ],
         },
         {

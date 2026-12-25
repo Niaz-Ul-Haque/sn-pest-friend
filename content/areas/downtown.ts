@@ -16,7 +16,7 @@ const downtown: Area = {
       title: 'Exterminateur centre-ville de Montréal : tours et condos',
       description: "Punaises de lit dans une tour, souris dans un condo du Vieux-Montréal, coquerelles près d'un resto : qui prévenir au centre-ville. 514 582-4400.",
       heading: 'Exterminateur au centre-ville de Montréal',
-      summary: "Donnez-nous l'étage, le numéro du logement et le nom du gestionnaire quand vous appelez au 514 582-4400. Dans une tour, il faut souvent entrer aussi chez les voisins, et c'est le gestionnaire qui a les clés. On vient de LaSalle, à environ 11 km de la Place Ville Marie.",
+      summary: "Dans une tour du centre-ville, il faut souvent entrer aussi chez les voisins, et c'est le gestionnaire qui a les clés. Donnez-nous son nom, l'étage et le numéro du logement quand vous nous appelez au 514 582-4400. On vient de LaSalle, à environ 11 km de la Place Ville Marie.",
       facts: [
         { label: 'Distance', value: 'Environ 11 km de LaSalle à la Place Ville Marie' },
         { label: 'Bâtiments typiques', value: "Tours et immeubles d'appartements" },
@@ -36,7 +36,7 @@ const downtown: Area = {
                   ["Un logement de l'OMHM", "Le centre d'appels, 514 872-6646", "L'Office envoie son propre exterminateur."],
                   ['Un condo', 'Le syndicat de copropriété, puis nous', 'Le syndicat ouvre les locaux techniques et parle aux voisins.'],
                   ['La cuisine ou la salle d\'un restaurant', "L'[inspection des aliments](https://montreal.ca/demarches/porter-plainte-contre-un-etablissement-alimentaire), 514 280-4300", 'Notez la date, l\'heure et l\'adresse.'],
-                  ['Un parc, une rue, une ruelle', 'Le 311', 'Le 514 872-0311 si votre téléphone est de l\'extérieur de Montréal.'],
+                  ['Un parc, une rue, une ruelle', 'Le 311', 'Le 514 872-0311 si vous appelez de l\'extérieur de Montréal.'],
                 ],
               },
             },
@@ -57,7 +57,7 @@ const downtown: Area = {
             {
               list: [
                 'Passez la literie et les vêtements à la sécheuse, au plus chaud, au moins 30 minutes. Si la buanderie est commune, transportez-les dans des sacs fermés.',
-                'Empilez les sacs propres dans le bain. La pièce est petite et on les déplace facilement.',
+                "Empilez les sacs propres dans le bain. S'il faut traiter cette pièce, ils se déplacent vite.",
                 "Demandez au concierge s'il faut réserver l'ascenseur ou prêter une clé.",
                 "Prévoyez où aller avec votre chat ou votre chien, car personne ne reste pendant l'application d'un pesticide.",
               ],
@@ -68,7 +68,7 @@ const downtown: Area = {
         {
           heading: 'Vieux-Montréal, Quartier chinois et chantier de la rue Guy',
           blocks: [
-            "Des magasins-entrepôts du Vieux-Montréal sont devenus des condos, des hôtels et des restaurants. On y cherche les anciens passages de tuyaux restés ouverts entre une cuisine et les étages. Les [coquerelles](pest/cockroaches) et les souris s'en servent. Les restaurateurs du Quartier chinois et des environs trouveront nos visites régulières sur la page [commerciale](commercial).",
+            "Des magasins-entrepôts du Vieux-Montréal sont devenus des condos, des hôtels et des restaurants. On y cherche les anciens passages de tuyaux restés ouverts entre une cuisine et les étages. Les [coquerelles](pest/cockroaches) et les souris s'en servent. Les restaurateurs du Quartier chinois et des environs trouveront nos visites régulières sur la page [pour les commerces](commercial).",
             "Sur Guy, entre William et René-Lévesque, la Ville refait des conduites de juin 2026 à décembre 2027. Si votre immeuble donne sur le chantier, demandez au gestionnaire de vérifier la porte du garage et le local à déchets, deux entrées faciles pour un [rat](pest/rats) délogé.",
           ],
         },
@@ -76,7 +76,7 @@ const downtown: Area = {
       faqs: [
         {
           question: 'Mon bail dit que je paie en cas de punaises de lit. Est-ce valide?',
-          answer: "Probablement pas. Le 17 novembre 2021, le Tribunal administratif du logement a annulé une clause de ce genre, qui mettait l'extermination aux frais de la locataire pendant ses six premiers mois. Votre propriétaire peut quand même vous réclamer les frais s'il prouve votre faute.",
+          answer: "Probablement pas. Le 2 mai 2022, le Tribunal administratif du logement a annulé une clause de ce genre, qui mettait l'extermination aux frais de la locataire pendant ses six premiers mois. Votre propriétaire peut quand même vous réclamer les frais s'il prouve votre faute.",
         },
         {
           question: "Le gestionnaire peut-il faire entrer un exterminateur sans m'avertir?",
@@ -152,7 +152,7 @@ const downtown: Area = {
       faqs: [
         {
           question: 'My lease says I pay if there are bed bugs. Is that valid?',
-          answer: 'Probably not. On November 17, 2021, the rental board (TAL) threw out a clause like that one, which put extermination at the tenant\'s expense for the first six months. Your landlord can still claim the cost by proving you were at fault.',
+          answer: 'Probably not. On May 2, 2022, the rental board (TAL) threw out a clause like that one, which put extermination at the tenant\'s expense for the first six months. Your landlord can still claim the cost by proving you were at fault.',
         },
         {
           question: 'Can the building manager let an exterminator in without telling me?',

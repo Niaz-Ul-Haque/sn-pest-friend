@@ -49,14 +49,14 @@ const montrealNord: Area = {
         {
           heading: 'Propriétaires et locataires : deux décisions utiles',
           blocks: [
-            "En 2018, le Tribunal administratif du logement a rappelé à un propriétaire qu'appeler un exterminateur ne suffit pas quand le problème revient sans cesse (Mabrouki c. Assad). Si vous avez un plex, faites inspecter tous les logements dès le premier signalement. Et quand un locataire refuse de préparer le sien, la Ville accepte que vous communiquiez avec elle.",
-            "Le locataire a aussi intérêt à parler vite. En 2023, des locataires qui avaient trop tardé à signaler des coquerelles ont dû rembourser une facture d'extermination de 605 $ (Grant c. 9462-0101 Québec inc.). Écrivez dès la première [souris](pest/mice) ou la première coquerelle. On explique [qui doit payer](guide/who-pays-exterminator) dans un guide.",
+            "En 2018, le Tribunal administratif du logement a rappelé à un propriétaire qu'appeler un exterminateur ne suffit pas quand le problème revient sans cesse (Sugisaka c. Freundlich). Si vous avez un plex, faites inspecter tous les logements dès le premier signalement. Et quand un locataire refuse de préparer le sien, la Ville accepte que vous communiquiez avec elle.",
+            "Le locataire a aussi intérêt à parler vite. En 2023, des locataires qui avaient trop tardé à signaler des coquerelles ont dû rembourser une facture d'extermination de 605 $ (Savard c. Clerveau). Écrivez dès la première [souris](pest/mice) ou la première coquerelle. Notre guide explique [qui doit payer](guide/who-pays-exterminator).",
           ],
         },
         {
           heading: 'Du boulevard Gouin au Quartier des fleurs',
           blocks: [
-            "La rivière des Prairies longe tout l'arrondissement, et plus d'une vingtaine de maisons du XIXe siècle bordent encore le boulevard Gouin. Dans une maison de cet âge, une fuite lente sous un toit ou une galerie suffit à attirer des [fourmis charpentières](pest/carpenter-ants), qui préfèrent le bois contenant 15 % d'eau ou plus. Si vous louez et que l'eau s'infiltre, vous pouvez appeler le 311 sans attendre les 10 jours, car c'est un cas prioritaire pour la Ville.",
+            "La rivière des Prairies longe tout l'arrondissement, et plus d'une vingtaine de maisons du 19e siècle bordent encore le boulevard Gouin. Dans une maison de cet âge, une fuite lente sous un toit ou une galerie suffit à attirer des [fourmis charpentières](pest/carpenter-ants), qui préfèrent le bois contenant 15 % d'eau ou plus. Si vous louez et que l'eau s'infiltre, vous pouvez appeler le 311 sans attendre les 10 jours, car c'est un cas prioritaire pour la Ville.",
             "Les rues du Quartier des fleurs, entre les boulevards Lacordaire et Sainte-Colette, comptent surtout des maisons unifamiliales. L'été, regardez sous les corniches et dans le cabanon pour les [nids de guêpes](pest/wasps). La Ville n'intervient pas sur un terrain privé. Un nid qui ne gêne personne peut rester là jusqu'en novembre ou décembre, quand il est vide, selon Santé Canada. S'il est à côté d'une porte, appelez-nous.",
           ],
         },
