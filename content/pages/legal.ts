@@ -327,7 +327,7 @@ export const TERMS: LegalPage = {
             'Si les parasites reviennent pendant la période de garantie, nous traitons de nouveau sans frais. La période varie selon le service, en général de 30 à 90 jours. Faites écrire la durée exacte dans votre contrat.',
             "Pour vous servir de la garantie, écrivez-nous ou appelez le [514 582-4400](tel:+15145824400). Dites-nous quand et où vous avez revu le parasite.",
             "La garantie ne s'applique pas si les consignes de préparation ou les consignes après le traitement n'ont pas été suivies.",
-            "Contre les [punaises de lit](pest/bed-bugs), un deuxième traitement peut être nécessaire. Il coûte 75 $. Avant d'accepter le prix, demandez-nous s'il est prévu dans votre cas et quand la garantie s'applique, puis faites écrire la réponse dans votre contrat.",
+            "Contre les [punaises de lit](pest/bed-bugs), un deuxième traitement peut être nécessaire. Avant d'accepter le prix, demandez-nous s'il comprend ce deuxième traitement, combien il coûterait sinon et quand la garantie s'applique, puis faites écrire la réponse dans votre contrat.",
             "Nous ne pouvons pas promettre qu'aucun parasite ne reviendra. Le résultat dépend du parasite, de l'étendue du problème, de la préparation et, dans un immeuble, des logements voisins.",
             'Nous garantissons aussi que :',
             {
@@ -485,7 +485,7 @@ export const TERMS: LegalPage = {
             'If the pests return during the warranty period, we treat again at no extra charge. The period varies by service, usually 30 to 90 days. Have the exact length written in your contract.',
             'To use the warranty, write to us or call [514 582-4400](tel:+15145824400). Tell us when and where you saw the pest again.',
             'The warranty does not apply if the preparation instructions or the instructions after treatment were not followed.',
-            'For [bed bugs](pest/bed-bugs), a second treatment may be needed. It costs $75. Before you accept the price, ask us whether your case includes one and when the warranty applies, then have the answer written in your contract.',
+            'For [bed bugs](pest/bed-bugs), a second treatment may be needed. Before you accept the price, ask us whether it includes that second treatment, what it would cost otherwise and when the warranty applies, then have the answer written in your contract.',
             'We cannot promise that no pest will ever come back. The result depends on the pest, the size of the problem, the preparation and, in a building, the units next door.',
             'We also warrant that:',
             {
