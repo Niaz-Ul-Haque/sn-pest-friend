@@ -48,6 +48,7 @@ export const PEST_NAMES: Record<PestKey, Localized> = {
   'odorous-house-ants': { fr: 'Fourmis odorantes', en: 'Odorous house ants' },
   'biting-midges': { fr: 'Brûlots', en: 'Biting midges' },
   'pantry-beetles': { fr: 'Coléoptères du garde-manger', en: 'Pantry beetles' },
+  mealworms: { fr: 'Ténébrions meuniers', en: 'Mealworm beetles' },
 };
 
 export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
@@ -62,7 +63,7 @@ export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
   {
     title: { fr: 'Coquerelles et garde-manger', en: 'Cockroaches and pantry' },
     pests: [
-      'cockroaches', 'pantry-moths', 'weevils', 'flour-beetles', 'pantry-beetles', 'larder-beetles',
+      'cockroaches', 'pantry-moths', 'weevils', 'flour-beetles', 'pantry-beetles', 'mealworms', 'larder-beetles',
     ],
   },
   {

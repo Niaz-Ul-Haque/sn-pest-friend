@@ -214,4 +214,8 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Stégobie des pharmacies brun rougeâtre au dos rayé, sur du bois usé', en: 'Reddish-brown drugstore beetle with a lined back on weathered wood' },
     credit: { author: 'AfroBrazilian', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Stegobium_paniceum_01.JPG' },
   },
+  mealworms: {
+    alt: { fr: 'Ténébrion meunier adulte, noir et luisant, sur une pierre grise', en: 'Shiny black adult mealworm beetle on grey stone' },
+    credit: { author: 'Donald Hobern', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Tenebrio_molitor_(28239146917).jpg' },
+  },
 };

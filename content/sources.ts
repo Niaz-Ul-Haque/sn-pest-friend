@@ -1113,4 +1113,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université de Californie, insectes du garde-manger (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/pantry-pests/' },
     en: { label: 'University of California, pantry pests', url: 'https://ipm.ucanr.edu/home-and-landscape/pantry-pests/' },
   },
+  {
+    fr: { label: 'Commission canadienne des grains, ténébrion meunier', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/tenebrion-meunier.html' },
+    en: { label: 'Canadian Grain Commission, yellow mealworm', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/yellow-mealworm.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, ténébrion obscur', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/tenebrion-obscur.html' },
+    en: { label: 'Canadian Grain Commission, dark mealworm', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/dark-mealworm.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, petit ténébrion mat', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/petit-tenebrion-mat.html' },
+    en: { label: 'Canadian Grain Commission, lesser mealworm', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/lesser-mealworm.html' },
+  },
+  {
+    fr: { label: "Université d'État de l'Iowa, ver de farine (en anglais)", url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/mealworm' },
+    en: { label: 'Iowa State University, mealworm', url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/mealworm' },
+  },
+  {
+    fr: { label: "Université d'État de l'Utah, ténébrions obscur et meunier (en anglais)", url: 'https://extension.usu.edu/planthealth/ipm/notes_nuisance/dark-yellow-mealworms' },
+    en: { label: 'Utah State University, dark and yellow mealworms', url: 'https://extension.usu.edu/planthealth/ipm/notes_nuisance/dark-yellow-mealworms' },
+  },
+  {
+    fr: { label: 'Université de Floride, ténébrion meunier (en anglais)', url: 'https://entnemdept.ufl.edu/projex/gallery/dl/Stored_Product_Pests/text/yellow_mealworm.htm' },
+    en: { label: 'University of Florida, yellow mealworm', url: 'https://entnemdept.ufl.edu/projex/gallery/dl/Stored_Product_Pests/text/yellow_mealworm.htm' },
+  },
 ];
