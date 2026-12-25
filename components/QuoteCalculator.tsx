@@ -43,23 +43,26 @@ function saveRequest(request: QuoteRequest) {
   }
 }
 
-function withServiceFromAddress(request: QuoteRequest): QuoteRequest {
+function initialRequest(): QuoteRequest {
+  const request = savedRequest() ?? EMPTY_REQUEST;
   const service = serviceFor(window.location.hash.slice(1));
-  return service && !request.services[service] ? { ...request, services: toggleService(request.services, service) } : request;
+  if (!service) return request;
+  window.history.replaceState(null, '', window.location.pathname);
+  return request.services[service] ? request : { ...request, services: toggleService(request.services, service) };
 }
 
 export default function QuoteCalculator({ language, text, serviceNames }: QuoteCalculatorProps) {
   const [request, setRequest] = useState(EMPTY_REQUEST);
   const [promoStatus, setPromoStatus] = useState('');
-  useEffect(() => setRequest((initial) => withServiceFromAddress(savedRequest() ?? initial)), []);
-  const quote = calculateQuote(request);
-  const regularTotalLabel = request.protection === 'none' ? text.totalPerVisit : text.totalFirstVisit;
-  const totalLabel = request.frequency === 'one-time' ? text.total : regularTotalLabel;
-  const change = (changes: Partial<QuoteRequest>) => {
-    const changed = { ...request, ...changes };
+  const update = (changed: QuoteRequest) => {
     setRequest(changed);
     saveRequest(changed);
   };
+  useEffect(() => update(initialRequest()), []);
+  const quote = calculateQuote(request);
+  const regularTotalLabel = request.protection === 'none' ? text.totalPerVisit : text.totalFirstVisit;
+  const totalLabel = request.frequency === 'one-time' ? text.total : regularTotalLabel;
+  const change = (changes: Partial<QuoteRequest>) => update({ ...request, ...changes });
   const price = (amount: number) => formatPrice(language, amount);
 
   const serviceLabel = (service: ServiceId, severity: Severity) => `${serviceNames[service]} (${text.severities[severity].toLowerCase()})`;
