@@ -99,7 +99,7 @@ const reportRats: Guide = {
         {
           heading: 'Quand les gens appellent le plus',
           blocks: [
-            "On a compté les demandes au 311 pour des rats à l'extérieur dans les [données ouvertes](https://donnees.montreal.ca/dataset/requete-311) de la Ville. Il y en a eu près de 1 400 en 2024 et environ 1 200 en 2025. Elles augmentent de mai à septembre, surtout en août, et sont au plus bas de décembre à février.",
+            "On a compté les demandes au 311 pour des rats à l'extérieur dans les [données ouvertes](https://donnees.montreal.ca/dataset/requete-311) de la Ville. Il y en a eu 1 036 en 2024 et 934 en 2025, sans les plaintes, les commentaires et les demandes d'information. Elles sont plus nombreuses de mai à septembre et au plus bas de décembre à février. Le détail par mois et par arrondissement est dans [les rats à Montréal en chiffres](guide/rats-in-numbers).",
             "Une rue avec peu de demandes peut quand même avoir des rats, si personne n'a appelé.",
           ],
         },
@@ -208,7 +208,7 @@ const reportRats: Guide = {
         {
           heading: 'When people call the most',
           blocks: [
-            "We counted the 311 requests about outdoor rats in the City's [open data](https://donnees.montreal.ca/dataset/requete-311). There were nearly 1,400 in 2024 and about 1,200 in 2025. They climb from May to September, peak in August, and are lowest from December to February.",
+            "We counted the 311 requests about outdoor rats in the City's [open data](https://donnees.montreal.ca/dataset/requete-311). There were 1,036 in 2024 and 934 in 2025, leaving out complaints, comments and requests for information. They are highest from May to September and lowest from December to February. The breakdown by month and borough is in [rats in Montreal in numbers](guide/rats-in-numbers).",
             'A street with few requests can still have rats if nobody called.',
           ],
         },

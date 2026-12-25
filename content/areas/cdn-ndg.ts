@@ -47,7 +47,7 @@ const cdnNdg: Area = {
         {
           heading: 'Rats : ce qui va au 311 et ce qui nous revient',
           blocks: [
-            "Les appels au 311 à propos des rats ont plus que triplé dans l'arrondissement de 2022 à 2024, selon [La Presse canadienne](https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/) (août 2025). Ce chiffre comprend aussi des commentaires et des demandes d'information. La Ville précise que les rats peuvent sortir quand on creuse ou qu'un égout est endommagé.",
+            "Les appels au 311 à propos des rats ont plus que triplé dans l'arrondissement de 2022 à 2024, selon [La Presse canadienne](https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/) (août 2025). Ce chiffre comprend aussi des commentaires et des demandes d'information. Les [demandes d'intervention seules](guide/rats-in-numbers) sont passées de 27 à 56. La Ville précise que les rats peuvent sortir quand on creuse ou qu'un égout est endommagé.",
             "Le quartier Namur-Hippodrome doit recevoir de 18 500 à 20 000 logements dans les prochaines années, sur 95 hectares. Si vous habitez le Triangle ou Mountain Sights, faites vérifier votre drain de plancher et vos fissures de fondation avant l'arrivée des pelles.",
             "Un rat dans un parc ou une ruelle se signale au 311. Dans un restaurant de l'avenue Victoria, la plainte va à l'inspection des aliments de la Ville. Dans votre cuisine ou votre sous-sol, appelez-nous. La marche à suivre complète est dans [signaler des rats à Montréal](guide/report-rats).",
           ],
@@ -117,7 +117,7 @@ const cdnNdg: Area = {
         {
           heading: 'Rats: when to call 311 and when to call us',
           blocks: [
-            'Calls to 311 about rats more than tripled in the borough between 2022 and 2024, [The Canadian Press](https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/) reported in August 2025. That number also includes comments and requests for information. The city does say rats can surface during digging or when a sewer is damaged.',
+            'Calls to 311 about rats more than tripled in the borough between 2022 and 2024, [The Canadian Press](https://globalnews.ca/news/11317813/rat-complaints-montreal-demand-action/) reported in August 2025. That number also includes comments and requests for information. [Service requests alone](guide/rats-in-numbers) went from 27 to 56. The city does say rats can surface during digging or when a sewer is damaged.',
             'The Namur-Hippodrome site is due to receive 18,500 to 20,000 homes over the coming years, on 95 hectares. If you live in the Triangle or Mountain Sights, have your floor drain and foundation cracks looked at before the excavators show up.',
             "Report a rat in a park or alley to 311. A rat in a Victoria Avenue restaurant is a matter for the city's food inspection division. For one in your kitchen or basement, call us. The full procedure is in [how to report rats in Montreal](guide/report-rats).",
           ],
