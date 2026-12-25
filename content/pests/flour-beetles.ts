@@ -14,7 +14,7 @@ const flourBeetles: Pest = {
   text: {
     fr: {
       title: 'Tribolium : petit insecte brun dans la farine',
-      description: "De petits insectes bruns dans la farine ou les armoires? Tribolium, cucujide ou stégobie : un tableau pour les distinguer, puis comment trouver le paquet.",
+      description: "Un insecte brun rougeâtre dans la farine? Reconnaissez le tribolium, trouvez le paquet d'où il vient, videz l'armoire et empêchez-le de revenir.",
       heading: 'Triboliums et petits insectes bruns dans la farine',
       summary: "Un petit insecte brun rougeâtre de 3 à 4 mm dans la farine est probablement un tribolium. Il ne transmet pas de maladie connue, mais il donne une mauvaise odeur à la farine. Jetez le paquet infesté, vérifiez les autres et passez l'aspirateur dans l'armoire.",
       imageCaption: "Le tribolium est plat, brun rougeâtre et sans museau. Il se glisse facilement sous le rabat d'un sac de farine.",
@@ -134,8 +134,8 @@ const flourBeetles: Pest = {
       ],
     },
     en: {
-      title: 'Flour beetles: tiny brown beetles in the kitchen',
-      description: 'Tiny brown beetles in your flour or cupboards? A table to tell flour, grain, drugstore and cigarette beetles apart, and how to find the source package.',
+      title: 'Flour beetles: reddish-brown bugs in your flour',
+      description: 'Reddish-brown beetles in your flour? How to recognize a flour beetle, find the package it comes from, clear the cupboard and stop it from coming back.',
       heading: 'Flour beetles and other tiny brown beetles in the kitchen',
       summary: 'A reddish-brown beetle 3 to 4 mm long in your flour is probably a flour beetle. It is not known to carry disease, but it makes flour smell bad. Throw out the infested package, check the others and vacuum the cupboard.',
       imageCaption: 'A flour beetle is flat and reddish brown, with no snout. It slips easily under the folded top of a flour bag.',
