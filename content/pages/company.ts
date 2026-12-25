@@ -1,15 +1,11 @@
-import { formatPercent } from '@/lib/format';
-import { FREQUENCY_DISCOUNTS } from '@/lib/quote';
 import type { Localized, PageText, PageMeta } from '../types';
-
-const { seasonal, monthly } = FREQUENCY_DISCOUNTS;
 
 export const COMMERCIAL: Localized<PageText> = {
   fr: {
     title: 'Exterminateur commercial Montréal : restos, plex',
-    description: 'Gestion parasitaire pour restaurants, commerces, bureaux et immeubles à logements à Montréal. À partir de 69 $ par visite, rabais pour un service régulier.',
+    description: 'Gestion parasitaire pour restaurants, commerces, bureaux et immeubles à logements à Montréal. Inspection gratuite et prix selon le travail à faire.',
     heading: 'Extermination pour commerces et immeubles',
-    summary: `On traite les restaurants, les commerces, les bureaux et les immeubles à logements du Grand Montréal. Une visite commence à 69 $, taxes incluses, et un service mensuel réduit le prix de ${formatPercent('fr', monthly)}.`,
+    summary: "On traite les restaurants, les commerces, les bureaux et les immeubles à logements du Grand Montréal. Le prix dépend du travail à faire, et chaque visite coûte moins cher avec un service régulier.",
     sections: [
       {
         heading: 'Restaurants et commerces alimentaires',
@@ -34,8 +30,8 @@ export const COMMERCIAL: Localized<PageText> = {
       {
         heading: 'Service régulier',
         blocks: [
-          `Une visite par saison coûte ${formatPercent('fr', seasonal)} de moins qu'une visite unique, et une visite par mois ${formatPercent('fr', monthly)} de moins. On vérifie les mêmes points à chaque passage pour repérer un problème avant qu'il grossisse.`,
-          'Voyez les [prix pour les commerces](prices) ou [demandez une soumission](quote).',
+          "Une visite faite chaque saison coûte moins cher qu'une visite unique, et une visite faite chaque mois encore moins. On vérifie les mêmes points à chaque passage pour repérer un problème avant qu'il grossisse.",
+          "Lisez [ce qui change le prix](prices) ou faites une [estimation en ligne](quote).",
         ],
       },
     ],
@@ -50,15 +46,15 @@ export const COMMERCIAL: Localized<PageText> = {
       },
       {
         question: "Combien coûte un contrat d'entretien?",
-        answer: 'Le prix de départ est de 69 $ à 100 $ par parasite et par visite, avant le rabais pour un service régulier. La taille du local et le nombre de parasites font varier le montant.',
+        answer: "Il est à déterminer selon le travail à faire : la taille du local, les parasites et la fréquence des visites. On inspecte d'abord, sans frais, puis on vous donne le prix par visite.",
       },
     ],
   },
   en: {
     title: 'Commercial pest control in Montreal: restaurants, plexes',
-    description: 'Pest control for restaurants, shops, offices and apartment buildings in Montreal. From $69 per visit, with a discount for regular service.',
+    description: 'Pest control for restaurants, shops, offices and apartment buildings in Montreal. Free inspection, and a price based on the work needed.',
     heading: 'Pest control for businesses and buildings',
-    summary: `We treat restaurants, shops, offices and apartment buildings across Greater Montreal. A visit starts at $69, taxes included, and monthly service takes ${formatPercent('en', monthly)} off.`,
+    summary: 'We treat restaurants, shops, offices and apartment buildings across Greater Montreal. The price depends on the work needed, and each visit costs less with regular service.',
     sections: [
       {
         heading: 'Restaurants and food shops',
@@ -83,8 +79,8 @@ export const COMMERCIAL: Localized<PageText> = {
       {
         heading: 'Regular service',
         blocks: [
-          `Compared with a one-time visit, each visit costs ${formatPercent('en', seasonal)} less on a seasonal plan and ${formatPercent('en', monthly)} less on a monthly plan. We check the same points each time so we can catch a problem while it is small.`,
-          'See [prices for businesses](prices) or [get a quote](quote).',
+          'A visit costs less on a seasonal plan than on its own, and less again on a monthly plan. We check the same points each time so we can catch a problem while it is small.',
+          'Read [what changes the price](prices) or get an [online estimate](quote).',
         ],
       },
     ],
@@ -99,7 +95,7 @@ export const COMMERCIAL: Localized<PageText> = {
       },
       {
         question: 'How much does a maintenance contract cost?',
-        answer: 'Starting prices run from $69 to $100 per pest, per visit, before the discount for regular service. The size of the space and the number of pests change the amount.',
+        answer: 'It is to be determined by the work needed: the size of the space, the pests and how often we visit. We inspect first, at no charge, then give you the price per visit.',
       },
     ],
   },
@@ -122,7 +118,7 @@ export const ABOUT: Localized<PageText> = {
         heading: 'Notre façon de travailler',
         blocks: [
           "On cherche d'abord d'où vient le problème. Tuer les souris dans la cuisine ne règle rien si elles entrent encore par le trou derrière la cuisinière.",
-          "Vous connaissez le prix avant le début du traitement. Les prix de départ sont [affichés sur le site](prices), taxes incluses.",
+          "Vous connaissez le prix avant le début du traitement. On le fixe après l'inspection, [selon le travail à faire](prices).",
           "On utilise des produits homologués par Santé Canada, selon leur étiquette. Le technicien vous dit combien de temps rester à l'extérieur et comment aérer au retour.",
         ],
       },
@@ -166,7 +162,7 @@ export const ABOUT: Localized<PageText> = {
         heading: 'How we work',
         blocks: [
           'We look for the source first. Killing the mice in the kitchen fixes nothing if they still get in through the hole behind the stove.',
-          'You know the price before treatment starts. Starting prices are [posted on the site](prices), taxes included.',
+          'You know the price before treatment starts. We set it after the inspection, [based on the work needed](prices).',
           'We use products registered by Health Canada and follow their labels. The technician tells you how long to stay out and how to air out your home when you return.',
         ],
       },
