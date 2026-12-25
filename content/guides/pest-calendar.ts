@@ -79,7 +79,7 @@ const pestCalendar: Guide = {
         {
           heading: 'Hiver : ce que vous voyez est déjà chez vous',
           blocks: [
-            "En janvier, des fourmis dans la cuisine ont presque sûrement leur nid dans le bâtiment chauffé. Selon [Protégez-Vous](https://www.protegez-vous.ca/habitation/fourmis-charpentieres), une colonie qui se promène sous votre toit l'hiver est assurément faite de fourmis charpentières. Faites inspecter sans attendre le printemps. Chez nous, [l'inspection est gratuite](quote).",
+            "En janvier, des fourmis dans la cuisine ont presque sûrement leur nid dans le bâtiment chauffé. Les grosses noires sont probablement des [fourmis charpentières](pest/carpenter-ants). Les petites sont d'une [autre espèce](pest/ants). Faites inspecter sans attendre le printemps. Chez nous, [l'inspection est gratuite](quote).",
             "Un nid de guêpes qui ne dérangeait personne se vide en novembre ou en décembre. On peut alors l'enlever avec peu de risque.",
             "Par une journée ensoleillée, des punaises de l'érable et des pollénies cachées dans les murs peuvent se réveiller et se rendre aux fenêtres. Aspirez-les, puis videz l'aspirateur dehors sans attendre, car les punaises en ressortent.",
           ],
@@ -176,7 +176,7 @@ const pestCalendar: Guide = {
         {
           heading: 'Winter: what you see is already inside',
           blocks: [
-            'Ants in the kitchen in January almost certainly have their nest in the heated building. According to the consumer magazine [Protégez-Vous](https://www.protegez-vous.ca/habitation/fourmis-charpentieres), a colony walking around under your roof in winter is sure to be carpenter ants. Get an inspection now instead of waiting for spring. [Ours is free](quote).',
+            'Ants in the kitchen in January almost certainly have their nest in the heated building. Big black ones are probably [carpenter ants](pest/carpenter-ants). Small ones are [another species](pest/ants). Get an inspection now instead of waiting for spring. [Ours is free](quote).',
             'A wasp nest that bothered nobody will be empty by November or December. You can then remove it with little risk.',
             'On a sunny day, boxelder bugs and cluster flies hidden in the walls may wake up and head for the windows. Vacuum them, then empty the vacuum outside right away, because the boxelder bugs crawl back out.',
           ],
