@@ -51,7 +51,7 @@ export default function SiteFooter({ language, page }: WithLanguage<SiteLanguage
             <ul className="footer-contact">
               <li><PhoneIcon size={18} /><a href={PHONE_LINK}>{PHONE_NUMBER}</a></li>
               <li><MailIcon size={18} /><a href={EMAIL_LINK}>{EMAIL}</a></li>
-              <li><MapPinIcon size={18} /><a href={GOOGLE_PROFILE.url}>{`${ADDRESS.street}, ${ADDRESS.city}, ${ADDRESS.province} ${ADDRESS.postalCode}`}</a></li>
+              <li><MapPinIcon size={18} /><a href={GOOGLE_PROFILE.url}><bdi>{`${ADDRESS.street}, ${ADDRESS.city}, ${ADDRESS.province} ${ADDRESS.postalCode}`}</bdi></a></li>
             </ul>
           </div>
           {columnsIn(language).map(([title, links]) => (
