@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfFleas: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'fleas',
   related: ['pest/fleas', 'guide/identify-bug-bites', 'guide/who-pays-exterminator', 'guide/moving-day', 'prices'],
   sources: [
@@ -73,7 +73,7 @@ const getRidOfFleas: Guide = {
           heading: "Quand l'aspirateur ne suffit pas",
           blocks: [
             "Si vous achetez un produit, cherchez le numéro d'homologation de Santé Canada sur l'étiquette et vérifiez qu'il est fait pour les tapis. Suivez cette étiquette à la lettre. Un produit pour les tapis ne va jamais sur l'animal. Ceux qui contiennent du méthoprène ou du pyriproxyfène empêchent les larves de grandir, mais ils ne tuent pas les adultes. Passez l'aspirateur avant, sortez tout le monde pendant l'application, et attendez plusieurs semaines avant d'en remettre.",
-            "Notre traitement commence à 120 $ pour un logement, taxes incluses. La page sur les [puces](pest/fleas) décrit comment on procède et comment se préparer. Si vous êtes locataire, lisez d'abord [qui paie l'exterminateur](guide/who-pays-exterminator), parce que ce n'est peut-être pas à vous de payer.",
+            "La page sur les [puces](pest/fleas) décrit comment on procède et comment se préparer. Si vous êtes locataire, lisez d'abord [qui paie l'exterminateur](guide/who-pays-exterminator), parce que ce n'est peut-être pas à vous de payer.",
           ],
         },
         {
@@ -165,7 +165,7 @@ const getRidOfFleas: Guide = {
           heading: 'When vacuuming is not enough',
           blocks: [
             'If you buy a product, look for the Health Canada registration number on the label and check that it is meant for carpets. Follow that label to the letter. A carpet product never goes on the animal. Products with methoprene or pyriproxyfen stop larvae from growing up, but they do not kill adults. Vacuum beforehand, keep people and pets out during the application, and wait several weeks before you apply it again.',
-            "Our treatment starts at $120 for a home, taxes included. The [flea](pest/fleas) page describes how we work and how to prepare. If you rent, first read [who pays the exterminator](guide/who-pays-exterminator), because the bill may not be yours.",
+            "The [flea](pest/fleas) page describes how we work and how to prepare. If you rent, first read [who pays the exterminator](guide/who-pays-exterminator), because the bill may not be yours.",
           ],
         },
         {

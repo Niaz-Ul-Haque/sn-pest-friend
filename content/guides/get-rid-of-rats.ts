@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfRats: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'rats',
   related: ['pest/rats', 'guide/keep-rats-away', 'guide/report-rats', 'guide/mouse-or-rat-droppings', 'prices'],
   sources: [
@@ -106,7 +106,7 @@ const getRidOfRats: Guide = {
                 "Vous n'avez aucun endroit hors de portée des enfants ou des animaux.",
               ],
             },
-            "Un rat dans le logement est une urgence : comptez de 2 à 4 heures. L'inspection est gratuite et le traitement commence à 120 $, taxes incluses. Voyez comment se déroule [l'extermination de rats](pest/rats) ou [demandez une soumission](quote).",
+            "Un rat dans le logement est une urgence : comptez de 2 à 4 heures. L'inspection est gratuite et on vous donne le prix avant de commencer. Voyez comment se déroule [l'extermination de rats](pest/rats) ou [demandez une soumission](quote).",
           ],
         },
       ],
@@ -221,7 +221,7 @@ const getRidOfRats: Guide = {
                 'You have nowhere to put traps that children or pets cannot reach.',
               ],
             },
-            'A rat inside your home is an emergency, so expect us in 2 to 4 hours. The inspection is free and treatment starts at $120, taxes included. Read how [rat extermination](pest/rats) works or [ask for a quote](quote).',
+            'A rat inside your home is an emergency, so expect us in 2 to 4 hours. The inspection is free and you get the price before we start. Read how [rat extermination](pest/rats) works or [ask for a quote](quote).',
           ],
         },
       ],

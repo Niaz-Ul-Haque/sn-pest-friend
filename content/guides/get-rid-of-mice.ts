@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfMice: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['pest/mice', 'guide/mouse-or-rat-droppings', 'guide/who-pays-exterminator', 'guide/pest-calendar', 'prices', 'guide/mice-in-car'],
   sources: [
@@ -115,7 +115,7 @@ const getRidOfMice: Guide = {
                 "Les trappes ne sont pas possibles à cause de jeunes enfants ou d'animaux.",
               ],
             },
-            "On inspecte gratuitement et on bouche les accès. Le [prix](prices) commence à 120 $, taxes incluses. [Demandez une soumission](quote) ou appelez-nous au 514 582-4400.",
+            "On inspecte gratuitement et on bouche les accès. Le [prix](prices) dépend entre autres de la taille du logement et du nombre d'ouvertures à fermer. [Demandez une soumission](quote) ou appelez-nous au 514 582-4400.",
           ],
         },
       ],
@@ -240,7 +240,7 @@ const getRidOfMice: Guide = {
                 'Traps are not possible because of young children or pets.',
               ],
             },
-            'We inspect for free and seal the entry points. The [price](prices) starts at $120, taxes included. [Ask for a quote](quote) or call 514 582-4400.',
+            'We inspect for free and seal the entry points. The [price](prices) depends partly on the size of the home and how many openings there are to close. [Ask for a quote](quote) or call 514 582-4400.',
           ],
         },
       ],

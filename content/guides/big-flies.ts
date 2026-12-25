@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const bigFlies: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'house-flies',
   related: ['pest/cluster-flies', 'pest/house-flies', 'guide/dead-mouse-smell', 'guide/compost-bin-maggots', 'guide/small-flies'],
   sources: [
@@ -83,7 +83,7 @@ const bigFlies: Guide = {
         {
           heading: 'Quand nous appeler',
           blocks: [
-            "Une visite est utile si des mouches brillantes continuent d'arriver après une semaine et que vous ne trouvez rien, si vous ramassez des dizaines de mouches lentes chaque semaine, ou si vous servez de la nourriture. L'inspection est gratuite, et le prix pour les mouches se donne par téléphone.",
+            "Une visite est utile si des mouches brillantes continuent d'arriver après une semaine et que vous ne trouvez rien, si vous ramassez des dizaines de mouches lentes chaque semaine, ou si vous servez de la nourriture. L'inspection est gratuite, et le prix dépend du travail à faire.",
             "Quand la source est une [souris](pest/mice), il y en a peut-être d'autres vivantes, et c'est elles qu'il faut régler. On ne s'occupe pas des animaux sauvages comme les [écureuils](guide/squirrels-in-attic), les [ratons laveurs](guide/raccoons) ou les [pigeons](guide/pigeons-on-balcony).",
           ],
         },
@@ -176,7 +176,7 @@ const bigFlies: Guide = {
         {
           heading: 'When to call us',
           blocks: [
-            'A visit is useful if shiny flies keep coming after a week and you cannot find anything, if you pick up dozens of slow flies every week, or if you serve food. The inspection is free, and the price for flies is given by phone.',
+            'A visit is useful if shiny flies keep coming after a week and you cannot find anything, if you pick up dozens of slow flies every week, or if you serve food. The inspection is free, and the price depends on the work needed.',
             'When the source is a [mouse](pest/mice), there may be live ones too, and those are the problem to fix. We do not handle wild animals such as [squirrels](guide/squirrels-in-attic), [raccoons](guide/raccoons) or [pigeons](guide/pigeons-on-balcony).',
           ],
         },

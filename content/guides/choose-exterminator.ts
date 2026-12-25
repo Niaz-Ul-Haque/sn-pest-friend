@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const chooseExterminator: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'rats',
   related: ['guide/who-pays-exterminator', 'prices', 'about', 'guide/prepare-bed-bug-treatment'],
   sources: [
@@ -67,7 +67,7 @@ const chooseExterminator: Guide = {
                 'Quand revenez-vous vérifier?',
               ],
             },
-            "On peut vous donner un prix de départ au téléphone. Méfiez-vous d'un prix final pour des punaises de lit ou des coquerelles si personne n'a vu le logement.",
+            "Au téléphone, une entreprise peut vous donner un ordre de grandeur. Méfiez-vous d'un prix final pour des punaises de lit ou des coquerelles si personne n'a vu le logement.",
           ],
         },
         {
@@ -122,7 +122,7 @@ const chooseExterminator: Guide = {
                 ],
               },
             },
-            "Chez nous, les [prix de départ](prices) sont affichés avec les taxes, l'inspection est gratuite et la garantie dure en général de 30 à 90 jours selon le parasite. Ce qu'elle couvre est écrit dans nos [conditions](terms).",
+            "Chez nous, l'inspection est gratuite, on donne le prix avant de commencer et la garantie dure en général de 30 à 90 jours selon le parasite. Ce qu'elle couvre est écrit dans nos [conditions](terms).",
           ],
         },
       ],
@@ -198,7 +198,7 @@ const chooseExterminator: Guide = {
                 'When are you coming back to check?',
               ],
             },
-            'A starting price by phone is normal. Be careful with a final price for bed bugs or cockroaches from someone who has not seen your place.',
+            'A rough figure by phone is normal. Be careful with a final price for bed bugs or cockroaches from someone who has not seen your place.',
           ],
         },
         {
@@ -253,7 +253,7 @@ const chooseExterminator: Guide = {
                 ],
               },
             },
-            'To compare with ours: our [starting prices](prices) are posted with taxes included, the inspection is free, and the warranty usually runs 30 to 90 days depending on the pest. What it covers is written in our [terms](terms).',
+            'To compare with ours: the inspection is free, you get the price before we start, and the warranty usually runs 30 to 90 days depending on the pest. What it covers is written in our [terms](terms).',
           ],
         },
       ],

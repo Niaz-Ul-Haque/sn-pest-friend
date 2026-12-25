@@ -94,7 +94,7 @@ const waspInWinter: Guide = {
           heading: 'Quand nous appeler',
           blocks: [
             "Une reine seule ne demande pas d'exterminateur. Appelez si vous voyez plusieurs guêpes par jour, si elles sortent toujours du même plafonnier ou de la même plinthe, ou si quelqu'un chez vous est allergique aux piqûres.",
-            "L'inspection est gratuite. Pour un nid de guêpes, le prix commence à 150 $, taxes incluses. [Envoyez-nous une photo](whatsapp) de la guêpe et de l'endroit où vous l'avez trouvée.",
+            "L'inspection est gratuite. [Envoyez-nous une photo](whatsapp) de la guêpe et de l'endroit où vous l'avez trouvée.",
           ],
         },
       ],
@@ -197,7 +197,7 @@ const waspInWinter: Guide = {
           heading: 'When to call us',
           blocks: [
             'A single queen does not need an exterminator. Call if you see several wasps a day, if they always come from the same ceiling light or baseboard, or if someone at home is allergic to stings.',
-            'The inspection is free. For a wasp nest, the price starts at $150, taxes included. [Send us a photo](whatsapp) of the wasp and the spot where you found it.',
+            'The inspection is free. [Send us a photo](whatsapp) of the wasp and the spot where you found it.',
           ],
         },
       ],

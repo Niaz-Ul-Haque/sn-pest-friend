@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfFruitFlies: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'fruit-flies',
   related: ['pest/fruit-flies', 'pest/drain-flies', 'pest/house-flies', 'prices'],
   sources: [
@@ -96,7 +96,7 @@ const getRidOfFruitFlies: Guide = {
           heading: 'Combien de temps ça prend',
           blocks: [
             "Un œuf éclot en un jour environ, et la larve mange pendant cinq ou six jours. Le cycle complet dure d'une à deux semaines selon la température. Il est donc normal de voir encore quelques mouches les premiers jours. Après deux semaines sans baisse, il reste une source quelque part.",
-            "Si vous avez tout nettoyé et que le test du drain est négatif, la source peut être dans un mur, sous un comptoir ou chez un voisin. On peut venir la chercher avec vous. Le traitement commence à 100 $, taxes incluses, et l'inspection est gratuite. Voyez notre page sur les [mouches à fruits](pest/fruit-flies) ou [demandez une soumission](quote).",
+            "Si vous avez tout nettoyé et que le test du drain est négatif, la source peut être dans un mur, sous un comptoir ou chez un voisin. On peut venir la chercher avec vous. L'inspection est gratuite. Voyez notre page sur les [mouches à fruits](pest/fruit-flies) ou [demandez une soumission](quote).",
           ],
         },
       ],
@@ -202,7 +202,7 @@ const getRidOfFruitFlies: Guide = {
           heading: 'How long it takes',
           blocks: [
             'An egg hatches in about a day, and the larva feeds for five or six days. The full cycle takes one to two weeks depending on the temperature. So a few flies in the first days are normal. If the number has not dropped after two weeks, there is still a source somewhere.',
-            'If everything is clean and the drain test shows nothing, the source may be in a wall, under a counter or at a neighbour\'s. We can come and look for it with you. Treatment starts at $100, taxes included, and the inspection is free. See our [fruit fly page](pest/fruit-flies) or [ask for a quote](quote).',
+            'If everything is clean and the drain test shows nothing, the source may be in a wall, under a counter or at a neighbour\'s. We can come and look for it with you. The inspection is free. See our [fruit fly page](pest/fruit-flies) or [ask for a quote](quote).',
           ],
         },
       ],

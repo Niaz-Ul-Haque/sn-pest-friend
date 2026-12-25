@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const ratOrMouse: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'rats',
   related: ['pest/rats', 'pest/mice', 'guide/mouse-or-rat-droppings', 'guide/mouse-traps', 'guide/rat-burrows'],
   sources: [
@@ -108,7 +108,7 @@ const ratOrMouse: Guide = {
         },
         {
           question: 'Est-ce que ça coûte plus cher de traiter des rats?',
-          answer: "Le prix de départ est le même chez nous, 120 $ taxes incluses. La suite dépend du nombre de visites et des accès à boucher. L'[inspection et la soumission](quote) sont gratuites.",
+          answer: "Pas nécessairement. Le prix dépend du travail à faire, surtout du nombre de visites et des accès à boucher. L'[inspection et la soumission](quote) sont gratuites.",
         },
       ],
     },
@@ -206,7 +206,7 @@ const ratOrMouse: Guide = {
         },
         {
           question: 'Does it cost more to treat rats?',
-          answer: 'Our starting price is the same for both, $120 with taxes included. After that it depends on the number of visits and the openings to seal. The [inspection and quote](quote) are free.',
+          answer: 'Not necessarily. The price depends on the work, mostly the number of visits and the openings to seal. The [inspection and quote](quote) are free.',
         },
       ],
     },

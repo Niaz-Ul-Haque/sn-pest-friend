@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const mouseTraps: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['guide/get-rid-of-mice', 'guide/seal-out-mice', 'guide/rodent-poison', 'guide/rat-or-mouse', 'pest/mice'],
   sources: [
@@ -101,7 +101,7 @@ const mouseTraps: Guide = {
           blocks: [
             "Une trappe ne ferme pas le trou. Si le passage vient du logement voisin ou du sous-sol commun, il en arrivera d'autres. Cherchez [par où elles entrent](guide/seal-out-mice) dès la première prise.",
             "Avant d'acheter du poison, lisez [ce qui est permis à Montréal](guide/rodent-poison). Une souris empoisonnée peut mourir dans un mur, et vous aurez alors l'odeur en plus.",
-            "Si vous en attrapez encore après deux ou trois semaines, écrivez-nous et dites combien vous en avez pris, et dans quelles pièces. L'inspection est gratuite, et le traitement des [souris](pest/mice) commence à 120 $, taxes incluses.",
+            "Si vous en attrapez encore après deux ou trois semaines, écrivez-nous et dites combien vous en avez pris, et dans quelles pièces. L'inspection est gratuite, et notre page sur les [souris](pest/mice) explique comment on les traite.",
           ],
         },
       ],
@@ -211,7 +211,7 @@ const mouseTraps: Guide = {
           blocks: [
             'A trap does not close the hole. If the route comes from the apartment next door or a shared basement, more mice will arrive. Look for [where they get in](guide/seal-out-mice) as soon as you catch the first one.',
             'Before you buy poison, read [what is allowed in Montreal](guide/rodent-poison). A poisoned mouse can die inside a wall, and then you have the smell as well.',
-            'If you are still catching mice after two or three weeks, write to us and say how many you caught, and in which rooms. The inspection is free, and treatment for [mice](pest/mice) starts at $120, taxes included.',
+            'If you are still catching mice after two or three weeks, write to us and say how many you caught, and in which rooms. The inspection is free, and our page on [mice](pest/mice) explains how we treat them.',
           ],
         },
       ],

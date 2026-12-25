@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const miceInWalls: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['guide/seal-out-mice', 'guide/mouse-traps', 'guide/rat-or-mouse', 'guide/rodent-poison', 'pest/mice'],
   sources: [
@@ -97,7 +97,7 @@ const miceInWalls: Guide = {
           heading: 'Quand nous appeler',
           blocks: [
             "Appelez-nous si vous entendez encore gratter après deux semaines de trappes, ou si un voisin entend la même chose. Dites-nous à quelle heure et dans quelles pièces, ça raccourcit la recherche.",
-            "L'inspection est gratuite. Le traitement des [souris](pest/mice) commence à 120 $, taxes incluses. Si vous louez, écrivez d'abord au propriétaire.",
+            "L'inspection est gratuite. Le prix du traitement des [souris](pest/mice) dépend entre autres des ouvertures à boucher. Si vous louez, écrivez d'abord au propriétaire.",
           ],
         },
       ],
@@ -203,7 +203,7 @@ const miceInWalls: Guide = {
           heading: 'When to call us',
           blocks: [
             'Call us if you still hear scratching after two weeks of trapping, or if a neighbour hears it too. Tell us what time and in which rooms, because it shortens the search.',
-            'The inspection is free. Treatment for [mice](pest/mice) starts at $120, taxes included. If you rent, write to your landlord first.',
+            'The inspection is free. The price of [mice](pest/mice) treatment depends partly on how many openings need sealing. If you rent, write to your landlord first.',
           ],
         },
       ],

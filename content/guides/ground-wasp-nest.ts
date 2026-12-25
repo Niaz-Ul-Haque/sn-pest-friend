@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const groundWaspNest: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'wasps',
   related: ['pest/wasps', 'guide/wasp-nest', 'guide/wasp-or-bee', 'guide/choose-exterminator', 'guide/pest-calendar'],
   sources: [
@@ -91,7 +91,7 @@ const groundWaspNest: Guide = {
                 ],
               },
             },
-            "Si vous appelez, le traitement des [guêpes](pest/wasps) commence à 150 $, taxes incluses. Dites-nous où est l'entrée et combien vous en avez vu.",
+            "Si vous appelez, dites-nous où est l'entrée des [guêpes](pest/wasps) et combien vous en avez vu.",
           ],
         },
         {
@@ -195,7 +195,7 @@ const groundWaspNest: Guide = {
                 ],
               },
             },
-            'If you do call, treatment for [wasps](pest/wasps) starts at $150, taxes included. Tell us where the entrance is and how many you saw.',
+            'If you do call, tell us where the [wasps](pest/wasps) get in and how many you saw.',
           ],
         },
         {

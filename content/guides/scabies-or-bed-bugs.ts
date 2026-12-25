@@ -82,7 +82,7 @@ const scabiesOrBedBugs: Guide = {
           heading: 'Si les signes pointent vers le lit',
           blocks: [
             "Inspectez les coutures du matelas avec une lampe de poche en suivant notre guide sur les [piqûres de punaises de lit](guide/bed-bug-bites). Si vous trouvez un insecte, gardez-le dans un pot fermé et [envoyez-nous une photo](whatsapp). Une photo des boutons ne nous permet pas de trancher.",
-            "Ne vaporisez rien avant de savoir. Si ce sont des [punaises de lit](pest/bed-bugs), l'inspection est gratuite et le traitement d'un logement commence à 150 $, taxes incluses. Si le lit est propre et que le médecin écarte la gale, un nid d'oiseaux près de la fenêtre peut aussi être en cause. Voyez notre page sur les [acariens d'oiseaux](pest/bird-mites).",
+            "Ne vaporisez rien avant de savoir. Si ce sont des [punaises de lit](pest/bed-bugs), l'inspection est gratuite et on vous donne le prix avant de traiter. Si le lit est propre et que le médecin écarte la gale, un nid d'oiseaux près de la fenêtre peut aussi être en cause. Voyez notre page sur les [acariens d'oiseaux](pest/bird-mites).",
           ],
         },
       ],
@@ -174,7 +174,7 @@ const scabiesOrBedBugs: Guide = {
           heading: 'If the signs point to the bed',
           blocks: [
             'Check the mattress seams with a flashlight, following our guide to [bed bug bites](guide/bed-bug-bites). If you find an insect, keep it in a closed jar and [send us a photo](whatsapp). A photo of the bumps is not enough for us to tell.',
-            'Do not spray anything until you know. If it is [bed bugs](pest/bed-bugs), the inspection is free and treatment for an apartment starts at $150, taxes included. If the bed is clean and the doctor rules out scabies, a bird nest near the window is another possible cause. See our page on [bird mites](pest/bird-mites).',
+            'Do not spray anything until you know. If it is [bed bugs](pest/bed-bugs), the inspection is free and we give you the price before treating. If the bed is clean and the doctor rules out scabies, a bird nest near the window is another possible cause. See our page on [bird mites](pest/bird-mites).',
           ],
         },
       ],

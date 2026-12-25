@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const bedBugBites: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'bed-bugs',
   related: ['pest/bed-bugs', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'pest/fleas', 'guide/who-pays-exterminator'],
   sources: [
@@ -89,7 +89,7 @@ const bedBugBites: Guide = {
           blocks: [
             "Ne vaporisez rien et continuez de dormir dans votre chambre. Un insecticide en vente libre peut rendre les punaises plus difficiles à éliminer, et elles peuvent vous suivre si vous allez dormir au salon.",
             "À Montréal, un locataire doit aviser son propriétaire tout de suite, et c'est au propriétaire d'appeler un exterminateur. S'il ne fait rien, appelez le 311. Notre guide explique [qui paie l'exterminateur](guide/who-pays-exterminator).",
-            "Passez ensuite aux étapes pour [se débarrasser des punaises de lit](guide/get-rid-of-bed-bugs), en commençant par le linge. Pour le traitement, voyez notre page sur les [punaises de lit](pest/bed-bugs). L'inspection est gratuite, et le traitement d'un logement commence à 150 $, taxes incluses.",
+            "Passez ensuite aux étapes pour [se débarrasser des punaises de lit](guide/get-rid-of-bed-bugs), en commençant par le linge. Pour le traitement, voyez notre page sur les [punaises de lit](pest/bed-bugs). L'inspection et la soumission sont gratuites.",
           ],
         },
       ],
@@ -191,7 +191,7 @@ const bedBugBites: Guide = {
           blocks: [
             'Do not spray anything, and keep sleeping in your own room. Store-bought insecticide can make bed bugs harder to get rid of, and they can follow you if you move to the couch.',
             'In Montreal, a tenant must tell the landlord right away and the landlord must call an exterminator. If nothing happens, call 311. Our guide explains [who pays the exterminator](guide/who-pays-exterminator).',
-            'Then start the steps to [get rid of bed bugs](guide/get-rid-of-bed-bugs), beginning with the laundry. For the treatment, see our [bed bug page](pest/bed-bugs). Inspection is free and treatment for an apartment starts at $150, taxes included.',
+            'Then start the steps to [get rid of bed bugs](guide/get-rid-of-bed-bugs), beginning with the laundry. For the treatment, see our [bed bug page](pest/bed-bugs). The inspection and the quote are free.',
           ],
         },
       ],

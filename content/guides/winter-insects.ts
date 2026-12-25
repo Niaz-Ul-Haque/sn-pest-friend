@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const winterInsects: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'boxelder-bugs',
   related: ['pest/house-flies', 'pest/boxelder-bugs', 'guide/bed-bug-look-alikes', 'guide/pest-calendar', 'guide/small-bugs', 'pest/ladybugs'],
   sources: [
@@ -98,7 +98,7 @@ const winterInsects: Guide = {
         {
           heading: 'Quand nous appeler',
           blocks: [
-            "Trois mouches par semaine en février ne valent pas une visite. Appelez si vous en ramassez des dizaines chaque semaine, si elles reviennent malgré le calfeutrage ou si vous ne savez pas ce que c'est. [Envoyez une photo](whatsapp), on vous dira quel insecte vous avez. L'inspection est gratuite et le prix des travaux se donne par téléphone.",
+            "Trois mouches par semaine en février ne valent pas une visite. Appelez si vous en ramassez des dizaines chaque semaine, si elles reviennent malgré le calfeutrage ou si vous ne savez pas ce que c'est. [Envoyez une photo](whatsapp), on vous dira quel insecte vous avez. L'inspection est gratuite et vous saurez le prix avant qu'on touche à quoi que ce soit.",
           ],
         },
       ],
@@ -201,7 +201,7 @@ const winterInsects: Guide = {
         {
           heading: 'When to call us',
           blocks: [
-            'Three flies a week in February are not worth a visit. Call if you are picking up dozens every week, if they come back after you have caulked, or if you cannot tell what they are. [Send us a photo](whatsapp) and we will tell you which insect you have. The inspection is free, and we give you a price for any work by phone.',
+            'Three flies a week in February are not worth a visit. Call if you are picking up dozens every week, if they come back after you have caulked, or if you cannot tell what they are. [Send us a photo](whatsapp) and we will tell you which insect you have. The inspection is free, and you will know the price before we touch anything.',
           ],
         },
       ],

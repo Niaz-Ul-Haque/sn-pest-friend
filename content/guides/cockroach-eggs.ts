@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const cockroachEggs: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'cockroaches',
   related: ['pest/cockroaches', 'guide/identify-cockroaches', 'guide/get-rid-of-cockroaches', 'guide/mouse-or-rat-droppings', 'guide/who-pays-exterminator'],
   sources: [
@@ -97,7 +97,7 @@ const cockroachEggs: Guide = {
           blocks: [
             "La femelle qui porte son étui mange peu et évite les endroits découverts. L'appât la manque souvent au premier passage, et elle peut porter ses œufs jusqu'à 30 jours. Vous pouvez donc voir des petites après un traitement qui a bien marché.",
             "Rutgers recommande de vérifier et de retraiter toutes les 2 à 4 semaines, jusqu'à ce qu'un mois complet passe sans en voir ni en capturer une seule. Gardez vos pièges au moins trois mois en tout, le temps qu'une génération passe de l'œuf à l'adulte.",
-            "Chez nous, le traitement d'un logement commence à 120 $, taxes incluses, et l'inspection est gratuite. La page sur les [coquerelles](pest/cockroaches) dit comment préparer la cuisine.",
+            "Chez nous, l'inspection est gratuite. La page sur les [coquerelles](pest/cockroaches) dit comment préparer la cuisine.",
           ],
         },
       ],
@@ -199,7 +199,7 @@ const cockroachEggs: Guide = {
           blocks: [
             'A female carrying an egg case eats little and stays out of the open. Bait often misses her the first time, and she can carry the eggs for up to 30 days. So small cockroaches can show up after a treatment that worked.',
             'Rutgers recommends checking and treating again every 2 to 4 weeks until a full month goes by with none seen or trapped. Keep your traps out for at least three months in all, which is about how long one generation takes to go from egg to adult.',
-            'Our treatment for an apartment starts at $120, taxes included, and the inspection is free. The [cockroach page](pest/cockroaches) explains how to get the kitchen ready.',
+            'Our inspection is free. The [cockroach page](pest/cockroaches) explains how to get the kitchen ready.',
           ],
         },
       ],

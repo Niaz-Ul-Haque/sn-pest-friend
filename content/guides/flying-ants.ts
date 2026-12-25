@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const flyingAnts: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'carpenter-ants',
   related: ['pest/carpenter-ants', 'guide/get-rid-of-carpenter-ants', 'pest/ants', 'pest/termites', 'guide/tiny-ants'],
   sources: [
@@ -94,7 +94,7 @@ const flyingAnts: Guide = {
           blocks: [
             "Une fois l'essaim aspiré, le calme revient et on croit le problème réglé. La colonie est encore là. Une colonie de fourmis charpentières a en général plusieurs années avant de produire des ailées.",
             "Pour des charpentières, suivez le guide sur la [recherche du nid](guide/get-rid-of-carpenter-ants). Pour des fourmis de pavé, un appât posé près de la fissure fonctionne souvent. La méthode est dans le guide pour [se débarrasser des fourmis](guide/get-rid-of-ants).",
-            "Notre inspection est gratuite. Pour les deux espèces, le traitement commence à 120 $, taxes incluses, et coûte plus cher s'il y a plusieurs nids ou si le nid est difficile à atteindre. Si vous louez, [avisez d'abord le propriétaire](guide/who-pays-exterminator) par écrit.",
+            "Notre inspection est gratuite. Pour les deux espèces, le prix du traitement dépend surtout du nombre de nids et de la difficulté à les atteindre. Si vous louez, [avisez d'abord le propriétaire](guide/who-pays-exterminator) par écrit.",
           ],
         },
       ],
@@ -197,7 +197,7 @@ const flyingAnts: Guide = {
           blocks: [
             'Once the swarm is vacuumed up, things go quiet and it looks finished. The colony is still there. A carpenter ant colony is usually several years old before it produces winged ants.',
             'For carpenter ants, follow our guide to [finding the nest](guide/get-rid-of-carpenter-ants). For pavement ants, bait placed near the crack often works, and the method is in our guide on [how to get rid of ants](guide/get-rid-of-ants).',
-            'Our inspection is free. For either ant, treatment starts at $120, taxes included, and costs more if there are several nests or the nest is hard to reach. If you rent, [notify your landlord](guide/who-pays-exterminator) in writing first.',
+            'Our inspection is free. For either ant, the price of treatment depends mostly on how many nests there are and how hard they are to reach. If you rent, [notify your landlord](guide/who-pays-exterminator) in writing first.',
           ],
         },
       ],

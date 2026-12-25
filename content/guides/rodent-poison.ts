@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const rodentPoison: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['pest/mice', 'pest/rats', 'guide/mouse-traps', 'guide/mice-in-walls', 'guide/seal-out-mice'],
   sources: [
@@ -91,7 +91,7 @@ const rodentPoison: Guide = {
                 "Dans un sous-sol non fini où des trappes bien placées ne suffisent pas, on peut ajouter un appât en station verrouillée. Laissez un exterminateur décider où.",
               ],
             },
-            "Chez nous, l'[inspection est gratuite](quote) et un traitement contre les souris ou les rats commence à 120 $, taxes incluses. Dites-nous si vous avez des enfants ou des animaux et on peut travailler avec des trappes seulement.",
+            "Chez nous, l'[inspection est gratuite](quote). Dites-nous si vous avez des enfants ou des animaux et on peut travailler avec des trappes seulement.",
           ],
         },
       ],
@@ -191,7 +191,7 @@ const rodentPoison: Guide = {
                 'If well-placed traps are not enough in an unfinished basement, bait in a locked station can be added. Let an exterminator decide where.',
               ],
             },
-            'Our [inspection is free](quote), and mouse or rat treatment starts at $120, taxes included. Tell us if you have children or pets and we can work with traps only.',
+            'Our [inspection is free](quote). Tell us if you have children or pets and we can work with traps only.',
           ],
         },
       ],

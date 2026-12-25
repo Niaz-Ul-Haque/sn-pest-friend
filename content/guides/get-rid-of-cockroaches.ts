@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfCockroaches: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'cockroaches',
   related: ['pest/cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'prices', 'guide/cockroach-eggs'],
   sources: [
@@ -105,7 +105,7 @@ const getRidOfCockroaches: Guide = {
                 "Quelqu'un chez vous fait de l'asthme. La poussière contaminée par leurs excréments peut l'aggraver.",
               ],
             },
-            "On place l'appât en gel dans les fissures et derrière les électros. Pour un logement, le prix commence à 120 $, taxes incluses, et l'inspection est gratuite. Vous pouvez [demander une soumission](quote) ou voir comment se passe un [traitement contre les coquerelles](pest/cockroaches).",
+            "On place l'appât en gel dans les fissures et derrière les électros. L'inspection est gratuite. Vous pouvez [demander une soumission](quote) ou voir comment se passe un [traitement contre les coquerelles](pest/cockroaches).",
           ],
         },
       ],
@@ -219,7 +219,7 @@ const getRidOfCockroaches: Guide = {
                 'Someone at home has asthma. Dust carrying their droppings can make it worse.',
               ],
             },
-            'We place gel bait in the cracks and behind the appliances. Treatment for an apartment starts at $120, taxes included, and the inspection is free. You can [ask for a quote](quote) or read how a [cockroach treatment](pest/cockroaches) works.',
+            'We place gel bait in the cracks and behind the appliances. The inspection is free. You can [ask for a quote](quote) or read how a [cockroach treatment](pest/cockroaches) works.',
           ],
         },
       ],

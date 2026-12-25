@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const buyingHousePests: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'carpenter-ants',
   related: ['pest/carpenter-ants', 'guide/get-rid-of-carpenter-ants', 'guide/holes-in-wood', 'guide/mouse-or-rat-droppings', 'guide/condo-pests'],
   sources: [
@@ -109,7 +109,7 @@ const buyingHousePests: Guide = {
         },
         {
           question: "Combien coûte l'extermination dans une maison?",
-          answer: "Chez nous, à partir de 120 $ pour des [souris](pest/mice) ou des [fourmis charpentières](pest/carpenter-ants), taxes incluses. Le montant ne comprend pas la réparation du bois. Les autres montants sont sur la page des [prix](prices).",
+          answer: "Ça dépend du parasite, de la taille de la maison, de l'accès aux nids et des trous à boucher. Le [calculateur](quote) donne une estimation, puis on confirme le prix après une inspection gratuite. La réparation du bois n'est pas comprise.",
         },
       ],
     },
@@ -208,7 +208,7 @@ const buyingHousePests: Guide = {
         },
         {
           question: 'How much does extermination cost in a house?',
-          answer: 'With us, from $120 for [mice](pest/mice) or [carpenter ants](pest/carpenter-ants), taxes included. That does not cover repairs to the wood. Other amounts are on the [prices](prices) page.',
+          answer: 'It depends on the pest, the size of the house, how easy the nests are to reach and the gaps that need sealing. The [calculator](quote) gives an estimate, and we confirm the price after a free inspection. Wood repairs are not included.',
         },
       ],
     },

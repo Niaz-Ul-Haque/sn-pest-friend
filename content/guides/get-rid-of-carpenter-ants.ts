@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfCarpenterAnts: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'carpenter-ants',
   related: ['pest/carpenter-ants', 'guide/flying-ants', 'guide/diatomaceous-earth', 'guide/choose-exterminator', 'prices'],
   sources: [
@@ -103,7 +103,7 @@ const getRidOfCarpenterAnts: Guide = {
                 "L'appât est en place depuis deux semaines et vous en voyez autant.",
               ],
             },
-            "Le traitement commence à 120 $, taxes incluses. Le prix monte s'il y a plusieurs nids ou si le nid est difficile à atteindre. La réparation du bois n'est pas comprise.",
+            "Le prix monte s'il y a plusieurs nids ou si le nid est difficile à atteindre. La réparation du bois n'est pas comprise.",
             "L'inspection est gratuite. Laissez vos bouts de ruban en place et gardez vos vidéos et un sachet de sciure. Ils nous aident à chercher au bon endroit. [Demandez une soumission](quote).",
           ],
         },
@@ -216,7 +216,7 @@ const getRidOfCarpenterAnts: Guide = {
                 'Bait has been out for two weeks and you see just as many.',
               ],
             },
-            'Treatment starts at $120, taxes included. The price goes up if there are several nests or the nest is hard to reach. Repairs to the wood are not part of it.',
+            'The price goes up if there are several nests or the nest is hard to reach. Repairs to the wood are not part of it.',
             'The inspection is free. Leave your pieces of tape up and keep your videos and a small bag of sawdust. They help us look in the right place. [Ask for a quote](quote).',
           ],
         },

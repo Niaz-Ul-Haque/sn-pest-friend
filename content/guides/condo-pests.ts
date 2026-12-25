@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const condoPests: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['guide/pests-from-neighbours', 'guide/who-pays-exterminator', 'guide/seal-out-mice', 'pest/cockroaches', 'pest/bed-bugs'],
   sources: [
@@ -103,7 +103,7 @@ const condoPests: Guide = {
         },
         {
           question: "Combien coûte le traitement d'un condo?",
-          answer: "Chez nous, à partir de 120 $ pour des [souris](pest/mice) ou des [coquerelles](pest/cockroaches), et à partir de 150 $ pour des [punaises de lit](pest/bed-bugs), taxes incluses. Pour plusieurs logements, le conseil peut demander une [soumission](quote) pour l'immeuble.",
+          answer: "Ça dépend du travail à faire : le parasite, le nombre de pièces et les ouvertures à boucher. Pour des [punaises de lit](pest/bed-bugs), chaque pièce où on dort est à traiter. Pour plusieurs logements, le conseil peut demander une [soumission](quote) pour l'immeuble.",
         },
         {
           question: "J'achète un condo. Comment savoir s'il y a eu des parasites?",
@@ -200,7 +200,7 @@ const condoPests: Guide = {
         },
         {
           question: 'How much does it cost to treat a condo?',
-          answer: 'With us, from $120 for [mice](pest/mice) or [cockroaches](pest/cockroaches), and from $150 for [bed bugs](pest/bed-bugs), taxes included. For several units, the board can ask for a [quote](quote) for the building.',
+          answer: 'It depends on the work: which pest, how many rooms and which openings need sealing. For [bed bugs](pest/bed-bugs), every room where someone sleeps has to be treated. For several units, the board can ask for a [quote](quote) for the building.',
         },
         {
           question: 'I am buying a condo. How do I find out about past pests?',

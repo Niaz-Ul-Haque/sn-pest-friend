@@ -103,7 +103,7 @@ const bugsInKitchen: Guide = {
           heading: 'Quand nous appeler',
           blocks: [
             "Appelez dès la première coquerelle. Pour des fourmis jaunes et minuscules, ou de grosses noires sous l'évier, appelez cette semaine. Les insectes du garde-manger et les petites mouches se règlent d'habitude sans exterminateur, sauf si vous avez tout nettoyé et qu'ils reviennent.",
-            "Dans un logement, le prix commence à 120 $ pour les coquerelles et les fourmis et à 100 $ pour les mouches à fruits, taxes incluses. [Envoyez-nous une photo](whatsapp) du piège, et on vous dira ce qui est collé dessus. Si vous louez, avertissez aussi le propriétaire par écrit et voyez [qui paie l'exterminateur](guide/who-pays-exterminator).",
+            "[Envoyez-nous une photo](whatsapp) du piège, et on vous dira ce qui est collé dessus. Si vous louez, avertissez aussi le propriétaire par écrit et voyez [qui paie l'exterminateur](guide/who-pays-exterminator).",
           ],
         },
       ],
@@ -215,7 +215,7 @@ const bugsInKitchen: Guide = {
           heading: 'When to call us',
           blocks: [
             'Call as soon as you see one cockroach. For tiny yellow ants, or big black ones under the sink, call this week. Pantry insects and small flies usually clear up without an exterminator, unless you have cleaned everything and they keep coming back.',
-            'For a home, prices start at $120 for cockroaches and ants and $100 for fruit flies, taxes included. [Send us a photo](whatsapp) of the trap and we will tell you what is stuck to it. If you rent, tell your landlord in writing too, and see [who pays the exterminator](guide/who-pays-exterminator).',
+            '[Send us a photo](whatsapp) of the trap and we will tell you what is stuck to it. If you rent, tell your landlord in writing too, and see [who pays the exterminator](guide/who-pays-exterminator).',
           ],
         },
       ],

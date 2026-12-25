@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfBedBugs: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'bed-bugs',
   related: ['pest/bed-bugs', 'guide/prepare-bed-bug-treatment', 'guide/bed-bug-bites', 'guide/bed-bug-eggs', 'guide/choose-exterminator', 'guide/bed-bug-heat-treatment'],
   sources: [
@@ -90,7 +90,7 @@ const getRidOfBedBugs: Guide = {
           heading: 'Quand appeler un exterminateur',
           blocks: [
             "Dès que vous avez une preuve. Dans un immeuble, les punaises passent d'un logement à l'autre par les tuyaux et les murs. Demandez qu'on inspecte aussi les voisins de chaque côté, au-dessus et au-dessous.",
-            "Notre inspection et notre soumission sont gratuites. Le traitement d'un logement commence à 150 $, taxes incluses, et un deuxième traitement, s'il en faut un, coûte 75 $. La page sur les [punaises de lit](pest/bed-bugs) décrit les méthodes, et notre [liste de préparation](guide/prepare-bed-bug-treatment) dit quoi faire avant notre visite.",
+            "Notre inspection et notre soumission sont gratuites. Un deuxième traitement est parfois nécessaire : demandez-nous si votre prix le comprend et quand la garantie s'applique. La page sur les [punaises de lit](pest/bed-bugs) décrit les méthodes, et notre [liste de préparation](guide/prepare-bed-bug-treatment) dit quoi faire avant notre visite.",
             "À Montréal, l'entreprise doit [déclarer chaque intervention à la Ville](https://montreal.ca/declarer-une-intervention-dextermination-de-punaises-de-lit) dans les 5 jours. Demandez-lui si elle le fait, et vérifiez son permis. Notre guide explique [comment choisir un exterminateur](guide/choose-exterminator).",
           ],
         },
@@ -202,7 +202,7 @@ const getRidOfBedBugs: Guide = {
           heading: 'When to call an exterminator',
           blocks: [
             'As soon as you have proof. In an apartment building, bed bugs travel between units along pipes and through walls. Ask for the neighbours on each side, above and below to be inspected too.',
-            'Our inspection and quote are free. Treatment for an apartment starts at $150, taxes included, and a second treatment, if you need one, is $75. The [bed bug page](pest/bed-bugs) describes the methods, and our [preparation checklist](guide/prepare-bed-bug-treatment) covers what to do before we arrive.',
+            'Our inspection and quote are free. A second treatment is sometimes needed, so ask us whether your price includes it and when the warranty applies. The [bed bug page](pest/bed-bugs) describes the methods, and our [preparation checklist](guide/prepare-bed-bug-treatment) covers what to do before we arrive.',
             'In Montreal, the company must [declare each job to the City](https://montreal.ca/en/declare-bedbug-extermination-work) within 5 days. Ask whether they do, and check their permit. Our guide explains [how to choose an exterminator](guide/choose-exterminator).',
           ],
         },

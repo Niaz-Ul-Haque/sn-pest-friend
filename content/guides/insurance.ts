@@ -95,7 +95,7 @@ const insurance: Guide = {
       faqs: [
         {
           question: "L'assurance rembourse-t-elle l'exterminateur?",
-          answer: "N'y comptez pas. Les textes qu'on a lus parlent de dommages aux biens, et aucun ne mentionne l'extermination parmi les frais remboursés. Chez nous, un traitement contre les souris ou les fourmis coûte à partir de 120 $, taxes incluses. Contre les punaises de lit, c'est à partir de 150 $. Tous les [prix](prices) sont en ligne.",
+          answer: "N'y comptez pas. Les textes qu'on a lus parlent de dommages aux biens, et aucun ne mentionne l'extermination parmi les frais remboursés. Chez nous, l'inspection et la soumission sont gratuites, donc vous connaissez le montant avant de décider.",
         },
         {
           question: "L'hôtel est-il payé si j'ai des punaises de lit?",
@@ -192,7 +192,7 @@ const insurance: Guide = {
       faqs: [
         {
           question: 'Will my insurance reimburse the exterminator?',
-          answer: 'Do not count on it. The texts we read are about damage to property, and none of them lists extermination among the costs that are paid back. With us, a treatment for mice or ants costs from $120, taxes included. For bed bugs it is from $150. All our [prices](prices) are online.',
+          answer: 'Do not count on it. The texts we read are about damage to property, and none of them lists extermination among the costs that are paid back. With us, the inspection and the quote are free, so you know the amount before you decide.',
         },
         {
           question: 'Is a hotel covered if I have bed bugs?',

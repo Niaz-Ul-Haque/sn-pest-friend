@@ -97,7 +97,7 @@ const miceInAttic: Guide = {
           heading: 'Quand nous appeler',
           blocks: [
             "Appelez si vous en prenez encore après deux semaines, si vous ne pouvez pas monter ou si vous ne trouvez pas l'entrée. Vous pouvez aussi [nous envoyer une photo des crottes](whatsapp), avec une pièce de monnaie à côté.",
-            "L'[inspection est gratuite](quote). Le traitement des [souris](pest/mice) commence à 120 $, taxes incluses.",
+            "L'[inspection est gratuite](quote). On vous donne le prix du traitement des [souris](pest/mice) avant de commencer.",
           ],
         },
       ],
@@ -203,7 +203,7 @@ const miceInAttic: Guide = {
           heading: 'When to call us',
           blocks: [
             'Call if you are still catching mice after two weeks, if you cannot get up there or if you cannot find the way in. You can also [send us a photo of the droppings](whatsapp) with a coin beside them.',
-            'The [inspection is free](quote). Treatment for [mice](pest/mice) starts at $120, taxes included.',
+            'The [inspection is free](quote). We give you the price of the [mice](pest/mice) treatment before we start.',
           ],
         },
       ],

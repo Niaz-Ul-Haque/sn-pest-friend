@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const sealOutMice: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['guide/mouse-traps', 'guide/mice-in-walls', 'guide/get-rid-of-mice', 'guide/who-pays-exterminator', 'pest/mice', 'guide/mice-in-car'],
   sources: [
@@ -102,7 +102,7 @@ const sealOutMice: Guide = {
             "À Montréal, le [règlement sur la salubrité](https://portail-m4s.s3.montreal.ca/pdf/reglement_sur_la_salubrite_et_lentretien_des_logements_-_ville_de_montreal.pdf) exige que le toit, les murs extérieurs, la fondation, les portes et les fenêtres soient étanches. La [santé publique](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf) demande au propriétaire de boucher les trous et les fissures du bâtiment.",
             "Si vous louez, écrivez-lui rapidement. Joignez une photo de chaque trou avec un crayon à côté, pour montrer la grosseur. La [Ville de Montréal](https://montreal.ca/demander-une-inspection-dans-un-logement) demande aux locataires de ne pas régler eux-mêmes un problème de vermine, car c'est au propriétaire de faire venir un exterminateur. En attendant, un tampon de laine d'acier autour d'un tuyau peut dépanner. Demandez-lui avant de percer ou de cimenter. S'il ne répond pas, voyez [qui paie et quoi faire](guide/who-pays-exterminator).",
             "[En condo](guide/condo-pests), la structure et les corridors font généralement partie des parties communes, que le [syndicat](https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Documents/publications/Guide-Explicatif-Mesures-Copropriete-Divise.pdf) doit entretenir.",
-            "Quand on traite un logement, on bouche les trous qu'on peut atteindre. L'[inspection est gratuite](quote), et le traitement commence à 120 $, taxes incluses.",
+            "Quand on traite un logement, on bouche les trous qu'on peut atteindre. L'[inspection est gratuite](quote), et la soumission aussi.",
           ],
         },
       ],
@@ -213,7 +213,7 @@ const sealOutMice: Guide = {
             'In Montreal, the [housing by-law](https://portail-m4s.s3.montreal.ca/pdf/reglement_sur_la_salubrite_et_lentretien_des_logements_-_ville_de_montreal.pdf) (in French) requires the roof, outside walls, foundation, doors and windows to be weathertight. [Public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf) (in French) asks landlords to fill the holes and cracks in the building.',
             'If you rent, write to your landlord quickly. Send a photo of each hole with a pencil beside it to show the size. The [City of Montreal](https://montreal.ca/en/request-dwelling-inspection) tells tenants not to fix a pest problem themselves, because the landlord has to bring in an exterminator. Meanwhile, a wad of steel wool around a pipe can help. Ask before you drill or use cement. If you get no answer, see [who pays and what to do](guide/who-pays-exterminator).',
             '[In a condo](guide/condo-pests), the structure and the hallways are usually common areas, and the [syndicate](https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Documents/publications/Guide-Explicatif-Mesures-Copropriete-Divise.pdf) (in French) has to maintain them.',
-            'When we treat a home, we seal the holes we can reach. The [inspection is free](quote), and treatment starts at $120, taxes included.',
+            'When we treat a home, we seal the holes we can reach. The [inspection is free](quote), and so is the quote.',
           ],
         },
       ],

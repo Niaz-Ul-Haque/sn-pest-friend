@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const spidersInQuebec: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'spiders',
   related: ['pest/spiders', 'guide/identify-bug-bites', 'guide/bed-bug-bites', 'pest/centipedes'],
   sources: [
@@ -93,7 +93,7 @@ const spidersInQuebec: Guide = {
         {
           heading: "Faut-il s'en débarrasser?",
           blocks: [
-            "Pour une araignée seule, prenez un verre et un carton. Santé Canada déconseille d'éliminer toutes les araignées avec des produits chimiques, parce qu'elles mangent des insectes. Un traitement a du sens quand les toiles reviennent chaque semaine dans plusieurs pièces. Il coûte à partir de 100 $ pour un logement, taxes incluses. L'inspection est gratuite, et les autres montants sont sur la page des [prix](prices).",
+            "Pour une araignée seule, prenez un verre et un carton. Santé Canada déconseille d'éliminer toutes les araignées avec des produits chimiques, parce qu'elles mangent des insectes. Un traitement a du sens quand les toiles reviennent chaque semaine dans plusieurs pièces. Son prix dépend de la taille du logement et de l'accès aux endroits à traiter. L'inspection est gratuite, et le [calculateur](quote) donne une estimation.",
           ],
         },
       ],
@@ -191,7 +191,7 @@ const spidersInQuebec: Guide = {
         {
           heading: 'Do you need to get rid of them?',
           blocks: [
-            'For a single spider, use a glass and a piece of cardboard. Health Canada advises against using chemicals to eliminate every spider, because spiders eat insects. Treatment makes sense when webs come back every week in several rooms. It costs from $100 for an apartment, taxes included. The inspection is free, and the other amounts are on our [prices](prices) page.',
+            'For a single spider, use a glass and a piece of cardboard. Health Canada advises against using chemicals to eliminate every spider, because spiders eat insects. Treatment makes sense when webs come back every week in several rooms. The price depends on the size of the home and how easy the spots are to reach. The inspection is free, and the [calculator](quote) gives an estimate.',
           ],
         },
       ],

@@ -88,7 +88,7 @@ const buzzingInWall: Guide = {
         {
           heading: 'Si ce sont des guêpes',
           blocks: [
-            "On traite le nid par l'entrée des guêpes, et on la laisse ouverte tant qu'il en sort. Le prix commence à 150 $, taxes incluses. [Envoyez-nous la vidéo](whatsapp) avec la hauteur du trou.",
+            "On traite le nid par l'entrée des guêpes, et on la laisse ouverte tant qu'il en sort. Le prix dépend entre autres de la hauteur du trou. [Envoyez-nous la vidéo](whatsapp) en précisant cette hauteur.",
             "Pour un nid dans un mur, appelez au lieu d'attendre l'hiver. Après les premières gelées, les dernières guêpes explorent le côté chaud du mur et sortent parfois dans la maison, selon l'[Université d'État de l'Iowa](https://yardandgarden.extension.iastate.edu/article/1995/10-13-1995/moreyell.html).",
             "Une fois la colonie morte, bouchez la fente. Un nid laissé dans le mur peut attirer des [anthrènes](pest/carpet-beetles). Dans un très gros nid, les guêpes mortes peuvent pourrir et tacher le mur, selon Penn State.",
           ],
@@ -187,7 +187,7 @@ const buzzingInWall: Guide = {
         {
           heading: 'If they are wasps',
           blocks: [
-            'We treat the nest through the hole the wasps use, and leave it open as long as any come out. The price starts at $150, taxes included. [Send us the video](whatsapp) and tell us how high the hole is.',
+            'We treat the nest through the hole the wasps use, and leave it open as long as any come out. The price depends partly on how high the hole is. [Send us the video](whatsapp) and tell us the height.',
             'If the nest is in a wall, call instead of waiting for winter. After the first frosts, the last wasps explore the warm side of the wall and sometimes come out inside the house, according to [Iowa State University](https://yardandgarden.extension.iastate.edu/article/1995/10-13-1995/moreyell.html).',
             'Once the colony is dead, close the gap. A nest left in the wall can attract [carpet beetles](pest/carpet-beetles). In a very large nest, the dead wasps can rot and stain the wall, according to Penn State.',
           ],

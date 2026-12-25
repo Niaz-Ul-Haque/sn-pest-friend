@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const smallFlies: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'drain-flies',
   related: ['pest/fruit-flies', 'pest/drain-flies', 'pest/fungus-gnats', 'pest/phorid-flies', 'guide/big-flies'],
   sources: [
@@ -87,7 +87,7 @@ const smallFlies: Guide = {
         {
           heading: 'Quand un exterminateur est utile',
           blocks: [
-            "Ces mouches demandent rarement un exterminateur, et celles des plantes presque jamais. Une visite se justifie si vous avez fait les tests sans trouver la source, ou si vous tenez un commerce où l'on sert à manger. Le service pour les mouches à fruits commence à 100 $, taxes incluses, et le prix pour les autres se donne par téléphone.",
+            "Ces mouches demandent rarement un exterminateur, et celles des plantes presque jamais. Une visite se justifie si vous avez fait les tests sans trouver la source, ou si vous tenez un commerce où l'on sert à manger. L'inspection est gratuite, et le prix dépend de la source qu'on doit régler.",
             "Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour savoir laquelle vous avez.",
           ],
         },
@@ -185,7 +185,7 @@ const smallFlies: Guide = {
         {
           heading: 'When an exterminator is useful',
           blocks: [
-            'These flies rarely need an exterminator, and the ones in plants almost never do. A visit makes sense if you did the tests and found no source, or if you run a business that serves food. Fruit fly service starts at $100, taxes included, and the price for the others is given by phone.',
+            'These flies rarely need an exterminator, and the ones in plants almost never do. A visit makes sense if you did the tests and found no source, or if you run a business that serves food. The inspection is free, and the price depends on what the source turns out to be.',
             'A photo sent [on WhatsApp](whatsapp) is often enough to find out which one you have.',
           ],
         },

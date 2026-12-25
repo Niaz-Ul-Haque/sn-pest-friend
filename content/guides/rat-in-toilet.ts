@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const ratInToilet: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'rats',
   related: ['pest/rats', 'guide/keep-rats-away', 'guide/report-rats', 'guide/rat-burrows', 'guide/who-pays-exterminator'],
   sources: [
@@ -59,7 +59,7 @@ const ratInToilet: Guide = {
           heading: "Ce que fait le plombier, ce que fait l'exterminateur",
           blocks: [
             "Le plombier cherche l'ouverture. Il passe une caméra dans le drain et le branchement, bouche les raccords abandonnés et vérifie les clapets.",
-            "L'exterminateur s'occupe du rat qui est sorti et de ceux qui vivent peut-être déjà dans les murs ou au sous-sol. On inspecte, on pose des trappes ou des stations verrouillées et on bouche les accès dans le bâtiment. On ne répare pas les égouts. Le traitement des [rats](pest/rats) commence à 120 $, taxes incluses.",
+            "L'exterminateur s'occupe du rat qui est sorti et de ceux qui vivent peut-être déjà dans les murs ou au sous-sol. On inspecte, on pose des trappes ou des stations verrouillées et on bouche les accès dans le bâtiment. On ne répare pas les égouts. Voyez notre page sur les [rats](pest/rats).",
           ],
         },
         {
@@ -153,7 +153,7 @@ const ratInToilet: Guide = {
           heading: 'What the plumber does and what the exterminator does',
           blocks: [
             'The plumber looks for the opening. That means running a camera down the drain and the sewer line, capping old connections and checking the valves.',
-            'The exterminator deals with the rat that got out and with any others already living in the walls or the basement. We inspect, set traps or locked bait stations, and seal the ways in from inside the building. We do not repair sewers. Treatment for [rats](pest/rats) starts at $120, taxes included.',
+            'The exterminator deals with the rat that got out and with any others already living in the walls or the basement. We inspect, set traps or locked bait stations, and seal the ways in from inside the building. We do not repair sewers. See our page on [rats](pest/rats).',
           ],
         },
         {

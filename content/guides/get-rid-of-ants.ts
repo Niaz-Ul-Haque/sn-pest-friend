@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const getRidOfAnts: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'ants',
   related: ['pest/ants', 'pest/carpenter-ants', 'guide/pest-calendar', 'prices'],
   sources: [
@@ -102,7 +102,7 @@ const getRidOfAnts: Guide = {
                 "Vous vivez en immeuble et le voisin en a aussi.",
               ],
             },
-            "Chez nous, le traitement commence à 120 $ pour un logement, taxes incluses. La page sur les [fourmis](pest/ants) explique comment on cherche le nid. Vous pouvez aussi [demander une soumission](quote) en ligne.",
+            "La page sur les [fourmis](pest/ants) explique comment on cherche le nid. Vous pouvez aussi [demander une soumission](quote) en ligne.",
           ],
         },
       ],
@@ -214,7 +214,7 @@ const getRidOfAnts: Guide = {
                 'You live in an apartment building and the neighbour has them too.',
               ],
             },
-            'Our treatment starts at $120 for an apartment, taxes included. The page on [ants](pest/ants) explains how we look for the nest. You can also [get a quote](quote) online.',
+            'The page on [ants](pest/ants) explains how we look for the nest. You can also [get a quote](quote) online.',
           ],
         },
       ],

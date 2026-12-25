@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const mouseOrRatDroppings: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'mice',
   related: ['pest/mice', 'pest/rats', 'guide/get-rid-of-mice', 'guide/get-rid-of-rats', 'guide/identify-cockroaches'],
   sources: [
@@ -105,7 +105,7 @@ const mouseOrRatDroppings: Guide = {
           heading: 'Après le nettoyage',
           blocks: [
             "Suivez les étapes pour [se débarrasser des souris](guide/get-rid-of-mice) ou pour [se débarrasser des rats](guide/get-rid-of-rats), car les trappes ne sont pas les mêmes.",
-            "Appelez-nous si les crottes reviennent après deux semaines de trappes ou si ce sont des crottes de rat. L'[inspection est gratuite](quote). Le traitement commence à 120 $ pour les [souris](pest/mice) comme pour les [rats](pest/rats), taxes incluses.",
+            "Appelez-nous si les crottes reviennent après deux semaines de trappes ou si ce sont des crottes de rat. L'[inspection est gratuite](quote), pour les [souris](pest/mice) comme pour les [rats](pest/rats).",
           ],
         },
       ],
@@ -218,7 +218,7 @@ const mouseOrRatDroppings: Guide = {
           heading: 'After the clean-up',
           blocks: [
             'Once you know which animal you have, follow the steps to [get rid of mice](guide/get-rid-of-mice) or to [get rid of rats](guide/get-rid-of-rats), because the traps are different.',
-            'Call us if droppings keep coming back after two weeks of trapping, or if they are from a rat. The [inspection is free](quote). Treatment starts at $120 for [mice](pest/mice) and for [rats](pest/rats), taxes included.',
+            'Call us if droppings keep coming back after two weeks of trapping, or if they are from a rat. The [inspection is free](quote), for [mice](pest/mice) and for [rats](pest/rats).',
           ],
         },
       ],

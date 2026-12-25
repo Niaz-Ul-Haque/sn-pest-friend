@@ -82,7 +82,7 @@ const bitesOnDarkSkin: Guide = {
         {
           heading: 'Si vous trouvez des punaises de lit',
           blocks: [
-            "Ne vaporisez rien et, si vous êtes locataire, avisez le propriétaire tout de suite. Le guide pour [se débarrasser des punaises de lit](guide/get-rid-of-bed-bugs) donne les étapes dans l'ordre. L'inspection est gratuite, et notre traitement contre les [punaises de lit](pest/bed-bugs) commence à 150 $ par logement, taxes incluses.",
+            "Ne vaporisez rien et, si vous êtes locataire, avisez le propriétaire tout de suite. Le guide pour [se débarrasser des punaises de lit](guide/get-rid-of-bed-bugs) donne les étapes dans l'ordre. Notre traitement contre les [punaises de lit](pest/bed-bugs) commence par une inspection gratuite.",
           ],
         },
       ],
@@ -173,7 +173,7 @@ const bitesOnDarkSkin: Guide = {
         {
           heading: 'If you find bed bugs',
           blocks: [
-            'Do not spray anything and, if you rent, tell your landlord right away. The guide to [getting rid of bed bugs](guide/get-rid-of-bed-bugs) gives the steps in order. Inspection is free, and our [bed bug](pest/bed-bugs) treatment starts at $150 for an apartment, taxes included.',
+            'Do not spray anything and, if you rent, tell your landlord right away. The guide to [getting rid of bed bugs](guide/get-rid-of-bed-bugs) gives the steps in order. Our [bed bug](pest/bed-bugs) treatment begins with a free inspection.',
           ],
         },
       ],

@@ -86,7 +86,7 @@ const bedBugProducts: Guide = {
           blocks: [
             "Si vous êtes locataire, avisez votre propriétaire avant d'acheter quoi que ce soit. La [Ville de Montréal](https://montreal.ca/articles/comment-se-debarrasser-des-punaises-de-lit-98709) demande aux locataires de ne pas régler le problème eux-mêmes, et c'est au propriétaire de faire venir un exterminateur. Notre guide explique [qui paie](guide/who-pays-exterminator).",
             "Commencez par une housse pour le matelas, une pour le sommier et un intercepteur par patte de lit. Ils servent encore après le passage d'un exterminateur. Un nettoyeur à vapeur vaut la peine si vous avez un divan ou un sommier en tissu à traiter.",
-            "Comparez ensuite le total avec le prix d'un traitement. Chez nous, un appartement coûte à partir de 150 $, taxes incluses, et l'inspection est gratuite. La page sur les [punaises de lit](pest/bed-bugs) décrit ce qu'on fait sur place.",
+            "Comparez ensuite le total avec une soumission pour un traitement. La nôtre est gratuite, comme l'inspection, et le prix dépend entre autres du nombre de pièces où on dort. La page sur les [punaises de lit](pest/bed-bugs) décrit ce qu'on fait sur place.",
           ],
         },
       ],
@@ -181,7 +181,7 @@ const bedBugProducts: Guide = {
           blocks: [
             'If you rent, tell your landlord before you buy anything. The [City of Montreal](https://montreal.ca/en/articles/how-to-get-rid-bed-bugs-98709) asks tenants not to deal with the problem on their own, and the landlord has to call an exterminator. Our guide explains [who pays](guide/who-pays-exterminator).',
             'Start with one encasement for the mattress, one for the box spring and an interceptor for each bed leg. You will still use them after an exterminator has been. A steam cleaner is worth it if you have a fabric couch or box spring to treat.',
-            'Then compare the total with the price of a treatment. Ours starts at $150 for an apartment, taxes included, and the inspection is free. The [bed bug page](pest/bed-bugs) describes what we do on site.',
+            'Then compare the total with a quote for treatment. Ours is free, like the inspection, and the price depends partly on how many rooms people sleep in. The [bed bug page](pest/bed-bugs) describes what we do on site.',
           ],
         },
       ],

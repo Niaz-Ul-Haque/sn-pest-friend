@@ -90,7 +90,7 @@ const miceInBasement: Guide = {
           heading: 'Quand nous appeler',
           blocks: [
             "Appelez si vous en prenez encore après deux semaines, ou si l'entrée est cachée derrière un mur fini. Attendez notre visite avant de couper le gypse. Si les crottes mesurent 13 mm ou plus, vous avez un [rat](pest/rats), et il est peut-être passé par un tuyau d'égout brisé.",
-            "Si vous louez, écrivez d'abord au propriétaire. Autrement, l'[inspection est gratuite](quote), et le traitement des [souris](pest/mice) commence à 120 $, taxes incluses.",
+            "Si vous louez, écrivez d'abord au propriétaire. Autrement, [demandez une soumission](quote). L'inspection pour les [souris](pest/mice) est gratuite.",
           ],
         },
       ],
@@ -189,7 +189,7 @@ const miceInBasement: Guide = {
           heading: 'When to call us',
           blocks: [
             'Call if you are still catching mice after two weeks, or if the way in is hidden behind a finished wall. Wait for our visit before you cut the drywall. If the droppings are 13 mm or longer, you have a [rat](pest/rats), and it may have come through a broken sewer pipe.',
-            'If you rent, write to your landlord first. Otherwise, the [inspection is free](quote), and treatment for [mice](pest/mice) starts at $120, taxes included.',
+            'If you rent, write to your landlord first. Otherwise, [ask for a quote](quote). The [mice](pest/mice) inspection is free.',
           ],
         },
       ],

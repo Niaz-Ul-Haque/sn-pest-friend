@@ -2,7 +2,7 @@ import type { Guide } from '../types';
 
 const bedBugsInCouch: Guide = {
   published: '2026-12-24',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   photo: 'bed-bugs',
   related: ['pest/bed-bugs', 'guide/moving-day', 'guide/bed-bug-look-alikes', 'guide/get-rid-of-bed-bugs', 'guide/hotel-bed-bugs'],
   sources: [
@@ -83,7 +83,7 @@ const bedBugsInCouch: Guide = {
           blocks: [
             "Rarement, si le tissu est intact. Le [gouvernement du Québec](https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/proceder-a-l-extermination-de-punaises-de-lit) conseille de traiter sur place un meuble en bon état et de jeter celui qui est abîmé. Par un trou ou une déchirure, les punaises peuvent aller pondre dans la bourrure, où on les atteint mal.",
             "S'il doit partir, emballez-le dans du plastique scellé, tailladez le tissu et écrivez « punaises » dessus. À Montréal, un meuble rembourré est [refusé à la collecte des encombrants](https://montreal.ca/articles/quoi-deposer-la-collecte-des-encombrants-et-residus-de-construction-100924), sauf à Saint-Laurent. Vous pouvez l'apporter à l'écocentre, où il ne sera pas recyclé. En dernier recours, il part avec les ordures. Appelez d'abord le 311, dites que le meuble est infesté et demandez quoi en faire dans votre arrondissement.",
-            "Attendez que l'infestation soit complètement réglée avant d'acheter le suivant. Notre page sur les [punaises de lit](pest/bed-bugs) décrit le traitement et le prix de départ.",
+            "Attendez que l'infestation soit complètement réglée avant d'acheter le suivant. Notre page sur les [punaises de lit](pest/bed-bugs) décrit comment on les traite.",
           ],
         },
         {
@@ -187,7 +187,7 @@ const bedBugsInCouch: Guide = {
           blocks: [
             'Rarely, if the fabric is intact. The [Quebec government](https://www.quebec.ca/en/housing-territory/healthy-living-environment/exterminating-bed-bugs) says to treat furniture that is in good shape and discard what is damaged. Through a hole or a tear, bed bugs can get into the stuffing and lay eggs there, where they are hard to reach.',
             'If it has to go, wrap it in sealed plastic, slash the fabric and write "bed bugs" on it. Montreal [refuses upholstered furniture in the bulky item collection](https://montreal.ca/en/articles/items-can-be-disposed-bulky-objects-and-construction-material-100924), except in Saint-Laurent. You can take it to an ecocentre, where it will not be recycled. As a last resort it goes out with the garbage. Call 311 first, say the furniture is infested and ask what your borough wants you to do.',
-            'Wait until the infestation is fully under control before you buy the next one. Our [bed bug page](pest/bed-bugs) covers the treatment and the starting price.',
+            'Wait until the infestation is fully under control before you buy the next one. Our [bed bug page](pest/bed-bugs) describes how we treat them.',
           ],
         },
         {
