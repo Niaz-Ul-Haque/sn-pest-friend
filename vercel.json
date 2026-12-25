@@ -125,6 +125,136 @@
       "source": "/pests/wasps/",
       "destination": "/parasites/guepes/",
       "permanent": true
+    },
+    {
+      "source": "/pests/ants.html",
+      "destination": "/parasites/fourmis/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/bed-bugs.html",
+      "destination": "/parasites/punaises-de-lit/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/cockroaches.html",
+      "destination": "/parasites/coquerelles/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/fleas.html",
+      "destination": "/parasites/puces/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/flies.html",
+      "destination": "/parasites/mouches-domestiques/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/mice.html",
+      "destination": "/parasites/souris/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/mosquitoes.html",
+      "destination": "/parasites/moustiques/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/moths.html",
+      "destination": "/parasites/mites-de-vetements/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/rats.html",
+      "destination": "/parasites/rats/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/spiders.html",
+      "destination": "/parasites/araignees/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/termites.html",
+      "destination": "/parasites/termites/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/ticks.html",
+      "destination": "/parasites/tiques/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/wasps.html",
+      "destination": "/parasites/guepes/",
+      "permanent": true
+    },
+    {
+      "source": "/pests.html",
+      "destination": "/parasites/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/index.html",
+      "destination": "/parasites/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/beetles.html",
+      "destination": "/parasites/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/mites.html",
+      "destination": "/parasites/",
+      "permanent": true
+    },
+    {
+      "source": "/pests/bees.html",
+      "destination": "/guides/guepe-ou-abeille/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/index.html",
+      "destination": "/guides/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post.html",
+      "destination": "/guides/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/admin/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/quote-calculator.html",
+      "destination": "/soumission/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/politique-de-confidentialite/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service.html",
+      "destination": "/conditions-utilisation/",
+      "permanent": true
     }
   ],
   "rewrites": [

@@ -1,6 +1,6 @@
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { PHONE_LINK } from '../constants/contact.ts';
-import { PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
+import { GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
 import { TRANSLATED_SOURCES } from '../content/sources.ts';
 import { overlapBetween, proseProblems } from './copyRules.ts';
 
@@ -10,14 +10,28 @@ const POISON_CONTROL_LINK = 'tel:+18004635060';
 const MAX_AREA_OVERLAP = 0.12;
 const MIN_WORDS = 80;
 const OLD_PESTS = 'ants bed-bugs boxelder-bugs carpet-beetles centipedes cockroaches drain-flies earwigs fleas fruit-flies hornets house-flies mice mosquitoes moths rats silverfish spiders termites ticks wasps';
-const RENAMED_PESTS: Record<string, keyof typeof PEST_SLUGS> = { moths: 'clothes-moths' };
+const OLD_PEST_FILES = 'ants bed-bugs cockroaches fleas flies mice mosquitoes moths rats spiders termites ticks wasps';
+const RENAMED_PESTS: Record<string, keyof typeof PEST_SLUGS> = { moths: 'clothes-moths', flies: 'house-flies' };
 const pestDirectory = `/${SECTION_SLUGS.pests.fr}/`;
+const guideDirectory = `/${SECTION_SLUGS.guides.fr}/`;
+const pestPage = (pest: string) => `${pestDirectory}${PEST_SLUGS[RENAMED_PESTS[pest] ?? pest as keyof typeof PEST_SLUGS].fr}/`;
 const EXPECTED_REDIRECTS = {
   '/pests/': pestDirectory,
   '/quote-calculator/': `/${SECTION_SLUGS.quote.fr}/`,
   '/privacy-policy/': `/${SECTION_SLUGS.privacy.fr}/`,
   '/terms-of-service/': `/${SECTION_SLUGS.terms.fr}/`,
-  ...Object.fromEntries(OLD_PESTS.split(' ').map((pest) => [`/pests/${pest}/`, `${pestDirectory}${PEST_SLUGS[RENAMED_PESTS[pest] ?? pest as keyof typeof PEST_SLUGS].fr}/`])),
+  ...Object.fromEntries(OLD_PESTS.split(' ').map((pest) => [`/pests/${pest}/`, pestPage(pest)])),
+  ...Object.fromEntries(OLD_PEST_FILES.split(' ').map((pest) => [`/pests/${pest}.html`, pestPage(pest)])),
+  ...Object.fromEntries(['/pests.html', '/pests/index.html', '/pests/beetles.html', '/pests/mites.html'].map((file) => [file, pestDirectory])),
+  '/pests/bees.html': `${guideDirectory}${GUIDE_SLUGS['wasp-or-bee'].fr}/`,
+  '/blog/index.html': guideDirectory,
+  '/blog/post.html': guideDirectory,
+  '/index.html': '/',
+  '/admin/index.html': '/',
+  '/contact.html': `/${SECTION_SLUGS.contact.fr}/`,
+  '/quote-calculator.html': `/${SECTION_SLUGS.quote.fr}/`,
+  '/privacy-policy.html': `/${SECTION_SLUGS.privacy.fr}/`,
+  '/terms-of-service.html': `/${SECTION_SLUGS.terms.fr}/`,
 };
 
 const officialUrls = (language: 'fr' | 'en') => new Set(TRANSLATED_SOURCES.filter(({ fr, en }) => fr.url !== en.url).map((page) => page[language].url));
