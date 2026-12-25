@@ -17,7 +17,7 @@ const boxelderBugs: Pest = {
       description: "Les insectes noir et rouge sur un mur au soleil sont sans doute des punaises de l'érable. Elles ne piquent pas. Comment les garder dehors à l'automne.",
       heading: "Punaise de l'érable : reconnaître ces insectes noir et rouge",
       summary: "Des insectes noirs à lignes rouges, en groupe sur un mur ensoleillé, sont probablement des punaises de l'érable. Elles ne piquent pas, n'abîment pas la maison et n'ont aucun lien avec les punaises de lit. Aspirez celles qui sont entrées et bouchez les fentes avant septembre.",
-      imageCaption: "Les yeux rouges et les lignes rouges sur le dos la rendent facile à reconnaître.",
+      imageCaption: "La punaise de l'érable se reconnaît à ses yeux rouges et aux lignes rouges sur son dos.",
       facts: [
         { label: 'Taille', value: 'Environ 13 mm' },
         { label: 'Couleur', value: 'Noire, avec des lignes rouges' },
@@ -27,7 +27,7 @@ const boxelderBugs: Pest = {
       signs: [
         { title: 'Un groupe sur le mur au soleil', text: "Elles se réchauffent sur les façades au sud et à l'ouest, parfois par centaines, les belles journées d'automne." },
         { title: 'De petites bêtes toutes rouges', text: "Ce sont les jeunes. On les voit l'été sur les érables et par terre, là où les graines sont tombées." },
-        { title: 'Une visiteuse en janvier', text: "Quand il fait doux et que le soleil chauffe le mur, une punaise qui hiverne dans le mur sort près d'une fenêtre." },
+        { title: 'Une visiteuse en janvier', text: "Quand il fait doux et que le soleil chauffe le mur, une punaise qui y hiverne sort près d'une fenêtre." },
         { title: 'Des taches sur un rideau', text: 'Leurs excréments tachent les tissus. Une punaise écrasée laisse aussi une marque rouge.' },
       ],
       actNow: [
@@ -86,7 +86,7 @@ const boxelderBugs: Pest = {
         {
           heading: 'Pourquoi elles choisissent votre maison',
           blocks: [
-            "Il leur faut du soleil, un érable dans le secteur et une fente. L'arbre n'est pas forcément chez vous : elles peuvent voler jusqu'à trois kilomètres. Leur nombre change beaucoup d'une année à l'autre et monte après un été chaud et sec.",
+            "Il leur faut du soleil, un érable dans le secteur et une fente. L'arbre n'est pas nécessairement chez vous : elles peuvent voler jusqu'à trois kilomètres. Leur nombre change beaucoup d'une année à l'autre et monte après un été chaud et sec.",
             "Une façade au sud chauffe plus longtemps en octobre, et c'est là qu'elles se posent. Votre voisin d'en face, côté nord, n'en voit peut-être aucune.",
           ],
         },
@@ -107,7 +107,7 @@ const boxelderBugs: Pest = {
           answer: "Non. Les deux portent le même nom courant, et c'est à peu près tout. La [punaise de lit](pest/bed-bugs) est brune, deux fois plus petite et sans ailes. Elle se cache près du lit et boit du sang.",
         },
         {
-          question: 'Comment se débarrasser des punaises rouges et noires sur la maison?',
+          question: 'Comment se débarrasser des punaises rouge et noir sur la maison?',
           answer: "Un jet d'eau les fait tomber du mur. Vous pouvez aussi les balayer dans un seau d'eau savonneuse. D'autres reviendront tant qu'il fera soleil, alors mettez surtout du temps sur les fentes et les moustiquaires.",
         },
         {
@@ -141,13 +141,13 @@ const boxelderBugs: Pest = {
       actNow: [
         'Vacuum up the ones indoors, then empty the vacuum right away into a sealed bag. Otherwise they crawl back out.',
         'Try not to crush them on painted walls or curtains, because they stain.',
-        'Outside, knock them off the wall with a strong jet of water, if it is not freezing.',
+        'Outside, knock them off the wall with a strong jet of water, if the temperature is above freezing.',
         'Look for the way in: a window frame, a torn screen, a vent without mesh, a crack in the siding.',
       ],
       treatment: [
-        'Most of the time you do not need an exterminator. A vacuum and a tube of caulking do more for this problem than a product does. The University of New Hampshire generally does not recommend insecticide for this insect.',
+        'Most of the time you do not need an exterminator. A vacuum and a tube of caulking do more for this problem than a pesticide does. The University of New Hampshire generally does not recommend insecticide for this insect.',
         'Be careful with American advice online. Some of it suggests carbaryl, an insecticide that cannot be sold or used in Montreal.',
-        'Call us if you are not sure what you have, or if they get in every fall and you cannot find where. A photo on WhatsApp is often enough to identify them. If needed, we come and look at the wall. The inspection is free, and the price of any work is given by phone at 514 582-4400.',
+        'Call us if you are not sure what you have, or if they get in every fall and you cannot find where. A photo on WhatsApp is often enough to identify them. If needed, we come and look at the wall. The inspection is free, and we give you a price for any work by phone at 514 582-4400.',
       ],
       identification: [
         'A boxelder bug is long and flat, with three red lines behind the head and a red edge along the wings. The young are almost all red and have no wings. The name comes from the boxelder, better known in Canada as the Manitoba maple. Some people call them maple bugs.',
@@ -157,10 +157,10 @@ const boxelderBugs: Pest = {
             head: ['Clue', 'Boxelder bug', 'Bed bug', 'Stink bug'],
             rows: [
               ['Size', 'About 13 mm', '4 to 7 mm', '12 to 17 mm'],
-              ['Look', 'Black with red lines, long', 'Brown, oval and flat, no wings', 'Marbled brown, shaped like a shield'],
+              ['Appearance', 'Black with red lines, long', 'Brown, oval and flat, no wings', 'Marbled brown, shaped like a shield'],
               ['Where', 'Sunny walls, windows', 'Mattress, box spring, baseboards', 'Windows and walls in fall'],
               ['Food', 'Maple leaves, flowers and seeds', 'Blood, at night', 'Fruit, vegetables, ornamental plants'],
-              ['Trouble', 'Stains', 'Bites, and it multiplies indoors', 'Bad smell when disturbed'],
+              ['Nuisance', 'Stains', 'Bites, and it multiplies indoors', 'Bad smell when disturbed'],
             ],
           },
         },

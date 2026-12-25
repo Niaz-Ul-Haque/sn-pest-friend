@@ -31,7 +31,7 @@ const booklice: Pest = {
         },
         {
           title: 'Toujours dans le même coin humide',
-          text: "Une fenêtre où l'eau perle, un mur derrière un meuble, une boîte de livres au sous-sol. Le coin humide est le vrai problème.",
+          text: "Une fenêtre où l'eau perle, un mur derrière un meuble, une boîte de livres au sous-sol. C'est l'humidité qu'il faut régler.",
         },
         {
           title: 'Dans un paquet de farine ou de céréales',
@@ -135,10 +135,10 @@ const booklice: Pest = {
       ],
     },
     en: {
-      title: 'Booklice: Tiny Tan Bugs on Books and Windows',
+      title: 'Booklice: tiny tan bugs on books and windows',
       description: 'Tiny tan bugs, 1 to 2 mm, on a book, window or wall are often booklice. They do not bite. They eat mould, and dry air gets rid of them without a spray.',
       heading: 'Booklice (psocids) in your home',
-      summary: 'Booklice are tan insects, 1 to 2 mm long, that eat mould. They do not bite and they are not true lice. They cannot survive more than three weeks in dry air, so a dehumidifier often solves it with no insecticide.',
+      summary: 'Booklice are tan insects, 1 to 2 mm long, that eat mould. They do not bite and they are not true lice. They cannot survive more than three weeks in dry air, so a dehumidifier often solves the problem without insecticide.',
       imageCaption: 'An adult booklouse is 1 to 2 mm long.',
       facts: [
         { label: 'Size', value: '1 to 2 mm' },
@@ -157,7 +157,7 @@ const booklice: Pest = {
         },
         {
           title: 'In a bag of flour or cereal',
-          text: 'The flour or rice took on moisture and mould you cannot see started growing. That is what they are eating.',
+          text: 'The flour or rice absorbed moisture, and mould too small to see started growing in it. That is what they are eating.',
         },
         {
           title: 'More of them in spring and summer',
@@ -167,14 +167,14 @@ const booklice: Pest = {
       actNow: [
         'Vacuum up the insects, then wipe the surface and dry it.',
         'Catch one on clear tape and take a close photo. That lets you rule out a bed bug.',
-        'Check the humidity with a gauge. If it reads over 50%, run a dehumidifier in the room with the door closed.',
+        'Check the room with a humidity gauge. If it reads over 50%, run a dehumidifier in the room with the door closed.',
         'Pull furniture and books away from the outside wall so air can move behind them.',
         'Throw out any flour, rice or cereal that has them, and keep the rest in tightly closed jars.',
       ],
       treatment: [
         'Booklice rarely call for an exterminator. [Penn State](https://extension.psu.edu/booklice) says fixing the water problem works better than pesticide. A spray kills the ones it touches, the mould stays, and more of them come back.',
         'Call us if you are not sure they are booklice, especially if you find them near the bed, or if they are still around after a month of dry air. We identify the insect, look for the source of the damp and tell you if a treatment would change anything. If one is needed, the product is registered by Health Canada and applied according to its label, and everyone leaves while we do it.',
-        'We have no posted price for this, so we give it to you by phone. Send a sharp photo on WhatsApp first, because it may save you the visit. If we do come, keep a few insects on tape and do not clean the area the day before.',
+        'We have no posted price for this, so we quote it by phone. Send a clear photo on WhatsApp first, because it may save you a visit. If we do come, keep a few insects on tape and do not clean the area the day before.',
       ],
       identification: [
         'Indoor booklice are soft, flat and wingless. The head is almost as wide as the body, with long thin antennae. People sometimes mistake them for newly hatched bed bugs, which are about the same size.',
@@ -194,7 +194,7 @@ const booklice: Pest = {
       ],
       lifecycle: [
         { title: 'Eggs', text: 'The female lays one egg at a time, up to two a day, and hides it under debris. In many species she does not need a male.' },
-        { title: 'Young', text: 'They look like smaller, paler adults and go through four stages.' },
+        { title: 'Young booklice', text: 'They look like smaller, paler adults and go through four stages.' },
         { title: 'Adults', text: 'In very humid air they can live six months to a year.' },
         { title: 'Speed', text: 'Under a month from egg to adult in warm conditions, more than three months in cool ones.' },
       ],
@@ -214,7 +214,7 @@ const booklice: Pest = {
         { title: 'Stay under 50%', text: 'Below 50% humidity, mould does not grow and booklice stop developing. In winter that is also the most Montreal public health recommends.' },
         { title: 'Use your fans', text: 'Run the range hood and bathroom fan, and avoid drying laundry inside the apartment.' },
         { title: 'Give walls some air', text: 'Leave a few centimetres between large furniture and outside walls, especially in a basement bedroom.' },
-        { title: 'Repair leaks', text: 'Pipe, roof or window seal: as long as water gets in, the air stays damp.' },
+        { title: 'Repair leaks', text: 'Check pipes, the roof and window seals. As long as water gets in, the air stays damp.' },
         { title: 'Raise your plants', text: 'An air space under the pots keeps mould from starting on the windowsill.' },
       ],
       extraSections: [

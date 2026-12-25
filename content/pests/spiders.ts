@@ -31,7 +31,7 @@ const spiders: Pest = {
         },
         {
           title: 'Des petits sacs bruns',
-          text: "Des boules de 6 à 9 mm, à l'enveloppe papier, accrochées dans la toile. Chacune contient de 140 à 380 œufs, alors aspirez-les en premier.",
+          text: "Des boules de 6 à 9 mm qui ont l'air d'être en papier, accrochées dans la toile. Chacune contient de 140 à 380 œufs, alors aspirez-les en premier.",
         },
         {
           title: 'Une grosse araignée qui court au sol',
@@ -45,7 +45,7 @@ const spiders: Pest = {
       actNow: [
         "Passez l'aspirateur sur les toiles, les sacs d'œufs et les araignées, puis videz le contenant dehors.",
         "Pour une araignée seule, posez un verre dessus, glissez une feuille de papier dessous et sortez-la.",
-        "Le soir, éteignez l'entrée et regardez si la lumière du balcon passe sous la porte. Si oui, une araignée passe aussi.",
+        "Le soir, éteignez dans l'entrée et regardez si la lumière du balcon passe sous la porte. Si oui, une araignée passe aussi.",
         'Ramassez ce qui traîne sur le plancher du sous-sol et du garage, surtout les boîtes de carton.',
         "Éteignez les lumières extérieures la nuit. Elles attirent les insectes, et les araignées tissent là où il y en a.",
       ],
@@ -72,14 +72,14 @@ const spiders: Pest = {
               ['Araignée domestique', '5 à 6 mm (femelle)', 'Désordonnée, dans un coin', 'Sous-sol, vide sanitaire, fenêtres'],
               ['Araignée de cave', '7 à 8 mm, pattes avant de 50 mm', "Fils emmêlés, l'araignée pend à l'envers", 'Coins frais et humides'],
               ['Araignée loup', "Jusqu'à 30 mm", 'Aucune, elle chasse au sol', 'Plancher du sous-sol, garage, jardin'],
-              ['Dolomède', "Jusqu'à 75 mm de largeur", 'Aucune', "Chalets et bord de l'eau"],
+              ['Dolomède', "Jusqu'à 75 mm avec les pattes", 'Aucune', "Chalets et bord de l'eau"],
             ],
           },
         },
         "L'araignée de cave tremble dans sa toile quand on l'approche. On la confond avec le faucheux, qui a lui aussi de très longues pattes, mais dont le corps est d'un seul morceau. Le faucheux ne fait pas de soie et n'est pas une araignée.",
       ],
       lifecycle: [
-        { title: 'Œufs', text: "Une araignée domestique peut faire une douzaine de sacs d'œufs dans sa vie. Aspirer les sacs compte plus que d'écraser les adultes." },
+        { title: 'Œufs', text: "Une araignée domestique peut faire une douzaine de sacs d'œufs dans sa vie. Il est plus utile d'aspirer les sacs que d'écraser les adultes." },
         { title: 'Petits', text: "La femelle de l'araignée loup traîne son sac d'œufs avec elle, puis transporte ses petits sur son dos pendant l'été." },
         { title: 'Adultes', text: "Nées au printemps, beaucoup d'araignées atteignent leur pleine taille en août et en septembre. C'est à ce moment-là qu'on les remarque." },
         { title: 'Hiver', text: "Dehors, le froid en tue beaucoup et les œufs prennent la relève au printemps. Dans un bâtiment chauffé, l'araignée de cave vit à l'année." },
@@ -101,7 +101,7 @@ const spiders: Pest = {
         { title: 'Fermez le bas des portes', text: "Posez un coupe-froid ou un balai de porte, sans oublier la porte du garage." },
         { title: 'Réparez les moustiquaires', text: 'Un trou ou un cadre mal ajusté laisse entrer les araignées et ce qu\'elles mangent.' },
         { title: "Changez l'éclairage extérieur", text: 'Une ampoule jaune ou un détecteur de mouvement attire moins d\'insectes près de la porte.' },
-        { title: 'Coupez leur nourriture', text: "Réglez les [mouches à fruits](pest/fruit-flies), les [fourmis](pest/ants) ou les [cloportes](pest/woodlice), et les araignées perdent leur raison de rester." },
+        { title: 'Éliminez ce qu\'elles mangent', text: "Réglez les [mouches à fruits](pest/fruit-flies), les [fourmis](pest/ants) ou les [cloportes](pest/woodlice), et les araignées n'auront plus de raison de rester." },
         { title: 'Dégagez les murs extérieurs', text: 'Éloignez le bois de chauffage et taillez les branches qui touchent la maison.' },
       ],
       extraSections: [
@@ -132,11 +132,11 @@ const spiders: Pest = {
         },
         {
           question: "Pourquoi y a-t-il plus d'araignées à l'automne?",
-          answer: "Deux raisons s'additionnent. Les araignées nées au printemps ont atteint leur taille adulte, donc vous les voyez mieux. Et les araignées loups cherchent un endroit chaud pour l'hiver.",
+          answer: "Les araignées nées au printemps ont atteint leur taille adulte, donc vous les voyez mieux. De leur côté, les araignées loups cherchent un endroit chaud pour l'hiver.",
         },
         {
           question: "Que faire en cas de piqûre d'araignée?",
-          answer: "Une araignée mord, elle ne pique pas. Mettez de la glace dans une serviette sur la morsure et appelez le Centre antipoison du Québec au 1 800 463-5060. Allez à l'hôpital si la douleur est intense ou si vous vous sentez mal. Une photo de l'araignée aide à savoir laquelle c'était.",
+          answer: "Mettez de la glace dans une serviette sur la morsure et appelez le Centre antipoison du Québec au 1 800 463-5060. Allez à l'hôpital si la douleur est intense ou si vous vous sentez mal. Une photo de l'araignée aide à savoir laquelle c'était.",
         },
         {
           question: 'Faut-il tuer les araignées dans la maison?',
@@ -149,7 +149,7 @@ const spiders: Pest = {
       ],
     },
     en: {
-      title: 'House Spiders and Wolf Spiders in Montreal',
+      title: 'House spiders and wolf spiders in Montreal',
       description: 'A big brown spider in the basement, or webs that keep coming back: how to tell which one it is, whether it can hurt you and when treatment is worth it.',
       heading: 'Spiders in your Montreal home',
       summary: 'Spiders in Montreal homes rarely bite and do not spread disease. Vacuum the webs and egg sacs, dry out the basement and close the gaps under your doors. Only pay for a treatment if they keep coming back in several rooms.',
@@ -163,7 +163,7 @@ const spiders: Pest = {
       signs: [
         {
           title: 'Webs that keep coming back',
-          text: 'The common house spider often drops its web and spins a new one right beside it. A ceiling full of webs can be the work of a few spiders.',
+          text: 'The common house spider often abandons its web and spins a new one right beside it. A ceiling full of webs can be the work of a few spiders.',
         },
         {
           title: 'Small brown sacs',
@@ -171,7 +171,7 @@ const spiders: Pest = {
         },
         {
           title: 'A big spider running on the floor',
-          text: 'Brown, fast and no web anywhere. It is probably a wolf spider that came in under a door or through a gap. They do not settle in houses.',
+          text: 'If it is brown and fast and has no web, it is probably a wolf spider that came in under a door or through a gap. They do not settle in houses.',
         },
         {
           title: 'Dead insects under the web',
@@ -199,7 +199,7 @@ const spiders: Pest = {
         },
       ],
       identification: [
-        'Look at the web before you look at the spider. Its shape settles the question most of the time.',
+        'Look at the web before you look at the spider. Its shape usually tells you which spider it is.',
         {
           table: {
             caption: 'Common spiders in Quebec homes',
@@ -229,7 +229,7 @@ const spiders: Pest = {
         'Firewood and stacks of boxes',
       ],
       health: [
-        "Spiders run long before they bite, and the fangs of many species cannot get through skin. From 2009 to 2014, Quebec's poison centre took 140 calls about possible spider bites. Six were put down to a black widow or a brown recluse, and none of the six was severe, according to the [INSPQ](https://www.inspq.qc.ca/sites/default/files/toxicologie-clinique/bit/2015bit_v31_n1_p_16-22.pdf), Quebec's public health institute.",
+        "Spiders run long before they bite, and the fangs of many species cannot get through skin. From 2009 to 2014, the Quebec Poison Control Centre took 140 calls about possible spider bites. Six were attributed to a black widow or a brown recluse, and none of the six was severe, according to the [INSPQ](https://www.inspq.qc.ca/sites/default/files/toxicologie-clinique/bit/2015bit_v31_n1_p_16-22.pdf), Quebec's public health institute.",
         'The same report says most marks blamed on spiders turn out to be something else. If you wake up with several itchy bumps, check for [bed bugs](guide/bed-bug-bites) first.',
       ],
       prevention: [
@@ -251,7 +251,7 @@ const spiders: Pest = {
         {
           heading: 'Black widows and brown recluses in Quebec',
           blocks: [
-            'The northern black widow does live here. In 2018 the [Montreal Insectarium](https://newswire.ca/news-releases/the-northern-black-widow-spider-is-now-established-in-quebec-690380991.html) reported finds in the wild at three places in southern Quebec. It is shiny black, with a broken red hourglass and a row of red dots on its back. It stays under old stumps and in dark, quiet corners. The Insectarium calls its bites extremely rare and says people have no grounds for worry.',
+            'The northern black widow does live here. In 2018 the [Montreal Insectarium](https://newswire.ca/news-releases/the-northern-black-widow-spider-is-now-established-in-quebec-690380991.html) reported finds in the wild at three places in southern Quebec. It is shiny black, with a broken red hourglass and a row of red dots on its back. It stays under old stumps and in dark, quiet corners. The Insectarium calls its bites extremely rare and says there is no need to worry.',
             'Black widows also turn up now and then in imported grapes. Take the grapes off the stem and wash them before giving them to a child.',
             'The brown recluse belongs to the central and southern United States. [Penn State](https://extension.psu.edu/brown-recluse-spiders) lists sixteen states where it is established, and none of them borders Quebec. Anywhere else, it has travelled in moving boxes or furniture.',
           ],
@@ -272,7 +272,7 @@ const spiders: Pest = {
         },
         {
           question: 'What should I do about a spider bite?',
-          answer: "Put ice wrapped in a towel on the bite and call Quebec's poison centre at 1 800 463-5060. Go to the hospital if the pain is severe or you feel unwell. A photo of the spider helps work out which one it was.",
+          answer: "Put ice wrapped in a towel on the bite and call the Quebec Poison Control Centre at 1 800 463-5060. Go to the hospital if the pain is severe or you feel unwell. A photo of the spider helps work out which one it was.",
         },
         {
           question: 'Should I kill the spiders in my house?',
@@ -280,7 +280,7 @@ const spiders: Pest = {
         },
         {
           question: 'How much does spider treatment cost?',
-          answer: 'Ours starts at $100 for an apartment, taxes included. The inspection and quote are free. Every starting price is on our [prices](prices) page.',
+          answer: 'It starts at $100 for an apartment, taxes included. The inspection and quote are free. Every starting price is on our [prices](prices) page.',
         },
       ],
     },

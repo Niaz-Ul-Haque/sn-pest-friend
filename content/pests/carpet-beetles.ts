@@ -43,14 +43,14 @@ const carpetBeetles: Pest = {
       ],
       actNow: [
         "Suivez les larves et les peaux jusqu'à leur nourriture : tapis de laine, manteau rangé, coussin de plumes, poils de chat sous le divan, insectes morts.",
-        "Mettez ce qui est irrécupérable dans un sac fermé et sortez-le aux ordures.",
+        "Mettez ce qui est irrécupérable dans un sac fermé et mettez-le aux ordures.",
         "Lavez à l'eau chaude tout ce qui le supporte. Le reste va au nettoyage à sec, ou au congélateur pendant deux semaines dans un sac scellé.",
         "Passez l'aspirateur sous les meubles, dans les garde-robes et le long des plinthes. Videz-le dehors tout de suite, car il peut contenir des œufs.",
-        "Repassez-le souvent pendant le mois qui suit. Les œufs mettent de 10 à 20 jours à éclore.",
+        "Repassez l'aspirateur souvent pendant le mois qui suit. Les œufs mettent de 10 à 20 jours à éclore.",
       ],
       treatment: [
         "Deux ou trois adultes sur un rebord de fenêtre ne demandent pas d'exterminateur. Appelez-nous si les larves reviennent après un vrai ménage, si vous ne trouvez pas ce qu'elles mangent ou si un tapis mur à mur est touché dans plus d'une pièce.",
-        "On confirme d'abord l'insecte, souvent à partir d'une peau vide. Ensuite on cherche la source, qui n'est pas toujours un tissu : un nid d'oiseau dans un mur ou une [souris](pest/mice) morte sous un plancher nourrit aussi des larves. Quand un traitement est justifié, on applique un produit homologué par Santé Canada dans les fissures, le long des plinthes et sous les bords du tapis. On ne vaporise ni les vêtements ni la literie : ils se lavent.",
+        "On confirme d'abord l'insecte, souvent à partir d'une peau vide. Ensuite, on cherche la source, qui n'est pas toujours un tissu : un nid d'oiseau dans un mur ou une [souris](pest/mice) morte sous un plancher nourrit aussi des larves. Quand un traitement est justifié, on applique un produit homologué par Santé Canada dans les fissures, le long des plinthes et sous les bords du tapis. On ne vaporise ni les vêtements ni la literie : ils se lavent.",
         "Les personnes et les animaux sortent pendant l'application, et on vous donne l'heure du retour. Pour les anthrènes, le prix se donne au téléphone. L'inspection et la soumission sont gratuites : [envoyez-nous une photo](contact) de la larve ou de la peau.",
       ],
       identification: [
@@ -129,7 +129,7 @@ const carpetBeetles: Pest = {
         },
         {
           question: "Combien de temps faut-il pour s'en débarrasser?",
-          answer: "Plusieurs semaines au moins, parfois des mois, parce qu'une larve peut vivre jusqu'à 21 mois. Une fois la source enlevée, posez un piège collant sur les rebords de fenêtre et continuez l'aspirateur. Si vous ne trouvez plus ni larve ni peau fraîche, le ménage a porté.",
+          answer: "Plusieurs semaines au moins, parfois des mois, parce qu'une larve peut vivre jusqu'à 21 mois. Une fois la source enlevée, posez un piège collant sur les rebords de fenêtre et continuez de passer l'aspirateur. Si vous ne trouvez plus ni larve ni peau fraîche, le ménage a fonctionné.",
         },
         {
           question: 'Faut-il jeter un tapis infesté?',
@@ -145,7 +145,7 @@ const carpetBeetles: Pest = {
       title: 'Carpet beetle larvae in Montreal: how to get rid of them',
       description: 'Hairy larvae in a rug or drawer? Carpet beetles eat wool and pet hair but do not bite. How to find the source, what to wash or freeze, and when to call.',
       heading: 'Carpet beetles: spot the larvae and get rid of them',
-      summary: 'Carpet beetles are small beetles whose hairy larvae eat wool, fur, feathers and pet hair. Find what they are eating, wash it hot or freeze it for two weeks, then vacuum hard along the baseboards.',
+      summary: 'Carpet beetles are small beetles whose hairy larvae eat wool, fur, feathers and pet hair. Find what they are eating, wash it hot or freeze it for two weeks, then vacuum thoroughly along the baseboards.',
       imageCaption: 'The adult is about 2.5 mm long. Its striped, hairy larva is what makes holes in fabric.',
       facts: [
         { label: 'Size', value: 'Adult about 2.5 mm, larva 3 to 8 mm' },
@@ -160,7 +160,7 @@ const carpetBeetles: Pest = {
         },
         {
           title: 'Empty skins',
-          text: 'Larvae shed as they grow. The skins are brown, bristly and light as onion peel.',
+          text: 'Larvae shed their skin as they grow. The skins are brown, bristly and light as onion peel.',
         },
         {
           title: 'One large chewed patch',
@@ -181,7 +181,7 @@ const carpetBeetles: Pest = {
       treatment: [
         'Two or three adults on a windowsill do not call for an exterminator. Call us if larvae come back after a proper cleaning, if you cannot find what they are eating, or if wall-to-wall carpet is affected in more than one room.',
         'We confirm the insect first, often from an empty skin. Then we look for the source, which is not always fabric: a bird nest in a wall or a dead [mouse](pest/mice) under a floor feeds larvae too. If treatment makes sense, we apply a product registered by Health Canada in cracks, along baseboards and under the carpet edges. We do not spray clothing or bedding. Those get washed.',
-        'People and pets go out during the application, and we tell you when to come back. The price for carpet beetles is given by phone. The inspection and quote are free: [send us a photo](contact) of the larva or the skin.',
+        'People and pets leave during the application, and we tell you when to come back. We give the price for carpet beetles by phone. The inspection and quote are free. [Send us a photo](contact) of the larva or the skin.',
       ],
       identification: [
         'The adult looks like a tiny ladybug speckled black, white and dark yellow. A close relative, the black carpet beetle, is oval, shiny and up to 5 mm long. Its larva is smooth, narrows toward the back and ends in a tuft of long hairs.',
@@ -191,9 +191,9 @@ const carpetBeetles: Pest = {
             caption: 'Carpet beetle larva, clothes moth larva or bed bug',
             head: ['Clue', 'Carpet beetle larva', 'Clothes moth larva', 'Bed bug'],
             rows: [
-              ['Look', 'Hairy, striped brown', 'Shiny white with a dark head', 'Flat, oval, brown, no hair tufts'],
+              ['Appearance', 'Hairy, striped brown', 'Shiny white with a dark head', 'Flat, oval, brown, no hair tufts'],
               ['Size', '3 to 8 mm, depending on species', '10 to 13 mm', '4 to 7 mm (adult)'],
-              ['Traces', 'Empty bristly skins', 'Silk tubes or cases', 'Black dots on the mattress'],
+              ['What it leaves behind', 'Empty bristly skins', 'Silk tubes or cases', 'Black dots on the mattress'],
               ['Feeds on', 'Wool, feathers, pet hair', 'Wool, fur, feathers', 'Blood'],
               ['Bites', 'No', 'No', 'Yes, mostly at night'],
             ],
@@ -215,7 +215,7 @@ const carpetBeetles: Pest = {
         'Old bird or wasp nests in a wall or attic',
       ],
       health: [
-        'Carpet beetles do not bite or feed on blood. The hairs on the larva can cause an allergic reaction, though: itchy bumps that pass for flea or bed bug bites. In 2020, doctors in Nice, France, saw 11 people from seven families with this problem. None had bed bugs, and all of them healed after medical treatment and a deep clean, without insecticide.',
+        'Carpet beetles do not bite or feed on blood. The hairs on the larva can cause an allergic reaction, though, with itchy bumps that look like flea or bed bug bites. In 2020, doctors in Nice, France, saw 11 people from seven families with this problem. None had bed bugs, and all of them recovered after medical treatment and a deep clean, without insecticide.',
         'Look for the insect before you decide it is bed bugs. Our guide to [bed bug bites](guide/bed-bug-bites) shows where to check on a bed. For a health question, call Info-Santé at 811.',
       ],
       prevention: [
@@ -263,7 +263,7 @@ const carpetBeetles: Pest = {
         },
         {
           question: 'Do I have to throw out an infested rug?',
-          answer: 'Rarely. Dry cleaning or hot water kills eggs, larvae and adults. Throw it out only if the wool is too eaten to be worth the cleaning bill.',
+          answer: 'Rarely. Dry cleaning or hot water kills eggs, larvae and adults. Throw it out only if the wool is too far gone to be worth the cleaning bill.',
         },
         {
           question: 'Can carpet beetle larvae be in my bed?',

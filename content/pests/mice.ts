@@ -26,7 +26,7 @@ const mice: Pest = {
       ],
       signs: [
         {
-          title: 'Crottes en grain de riz',
+          title: 'Crottes grosses comme un grain de riz',
           text: "On les trouve sous l'évier, derrière la cuisinière, dans le tiroir du bas et au fond du garde-manger. Au-delà de 19 mm, ce sont des [crottes de rat](guide/mouse-or-rat-droppings).",
         },
         {
@@ -43,7 +43,7 @@ const mice: Pest = {
       ],
       actNow: [
         "Tirez la cuisinière et le frigo, ouvrez l'armoire sous l'évier et repérez les crottes. C'est là qu'iront les trappes.",
-        'Posez des trappes à ressort par paires, à 3 cm l\'une de l\'autre et à 3 m au plus entre les paires. Le bout avec l\'appât touche le mur.',
+        'Posez les trappes à ressort deux par deux, à 3 cm l\'une de l\'autre. Laissez au plus 3 m entre les paires. Le bout avec l\'appât touche le mur.',
         "Mettez un tout petit peu de beurre d'arachide sur chaque trappe. Une boule de coton marche aussi, parce que les femelles en font leur nid.",
         'Rangez les céréales, le riz et la nourriture pour animaux dans des contenants de métal ou de verre.',
         "Si vous louez, écrivez au propriétaire aujourd'hui. L'extermination est [sa responsabilité par défaut](guide/who-pays-exterminator).",
@@ -60,7 +60,7 @@ const mice: Pest = {
             'Gardez les animaux dans une autre pièce.',
           ],
         },
-        "Un suivi peut être nécessaire, parce que des jeunes encore au nid sortent après les premières prises. Santé Canada conseille de réinstaller les trappes 2 à 3 semaines plus tard pour les attraper.",
+        "Un suivi peut être nécessaire, parce que les jeunes restés au nid sortent après les premières prises. Santé Canada conseille de réinstaller les trappes 2 à 3 semaines plus tard pour les attraper.",
         "Dans un immeuble, on peut recommander de vérifier aussi les logements voisins. Si les souris reviennent pendant la garantie, en général de 30 à 90 jours, on retourne sur place sans frais.",
       ],
       identification: [
@@ -102,11 +102,11 @@ const mice: Pest = {
           title: 'Bouchez les trous de 6 mm et plus',
           text: "C'est la largeur d'un crayon. La laine d'acier calée avec du calfeutrant convient aux petits trous. La mousse, le plastique et le bois ne tiennent pas, parce que les souris rongent à travers.",
         },
-        { title: 'Refaites le bas des portes', text: 'Posez un coupe-froid en métal à la porte de balcon, à celle du sous-sol et au garage.' },
+        { title: 'Calfeutrez le bas des portes', text: 'Posez un coupe-froid en métal à la porte de balcon, à celle du sous-sol et au garage.' },
         { title: 'Rangez la nourriture', text: 'Un contenant de verre ou de métal arrête une souris. Un sac refermé avec une pince ne la gêne pas.' },
         { title: 'Faites le tour avant octobre', text: "Les souris cherchent la chaleur aux premiers froids de l'automne. Le [calendrier des parasites](guide/pest-calendar) dit quoi vérifier chaque saison." },
         { title: 'Éloignez le bois de chauffage', text: "Gardez-le à 30 cm du sol et loin du mur. Coupez l'herbe haute autour de la maison." },
-        { title: 'Videz les coins oubliés', text: "Remplacez les cartons du sous-sol par des bacs de plastique avec couvercle. Elles déchiquètent le carton pour leur nid." },
+        { title: 'Videz les coins oubliés', text: "Remplacez les cartons du sous-sol par des bacs de plastique avec couvercle. Les souris déchiquètent le carton pour faire leur nid." },
       ],
       extraSections: [
         {
@@ -151,7 +151,7 @@ const mice: Pest = {
         },
         {
           question: 'Quel est le meilleur appât pour une trappe à souris?',
-          answer: "Le beurre d'arachide, en très petite quantité, pour que la souris doive tirer dessus. Le coton et la soie dentaire attirent les femelles qui font un nid. Placez la trappe à angle droit avec le mur, le bout avec l'appât collé dessus.",
+          answer: "Le beurre d'arachide, en très petite quantité, pour que la souris doive tirer dessus. Le coton et la soie dentaire attirent les femelles qui font un nid. Placez la trappe à angle droit avec le mur, l'appât du côté du mur.",
         },
         {
           question: 'Les appareils à ultrasons fonctionnent-ils contre les souris?',
@@ -167,12 +167,12 @@ const mice: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur de souris à Montréal?',
-          answer: "À partir de 120 $ pour un logement, taxes incluses. Le montant monte avec la taille des lieux, le nombre de souris et les trous à boucher. Consultez les [prix](prices) ou demandez une [soumission](quote).",
+          answer: "À partir de 120 $ pour un logement, taxes incluses. Le prix monte avec la grandeur du logement, le nombre de souris et les trous à boucher. Consultez les [prix](prices) ou demandez une [soumission](quote).",
         },
       ],
     },
     en: {
-      title: 'Mouse Exterminator Montreal | SN Pest Control',
+      title: 'Mouse exterminator in Montreal | SN Pest Control',
       description: 'Droppings in the kitchen or scratching in the wall? See how mice get into a Montreal plex and what to do tonight. From $120, taxes included. 514 582-4400.',
       heading: 'Mouse extermination in Montreal',
       summary: 'If you saw a mouse, look for droppings 3 to 6 mm long under the sink and behind the stove. If you find some, set traps along the walls tonight. Then every gap over 6 mm has to be sealed, or more mice will come in.',
@@ -239,7 +239,7 @@ const mice: Pest = {
         'The deer mouse is the main carrier of hantavirus in Canada, so wear a mask when you clean up after one. If you think you have [a rat](pest/rats), measure the droppings.',
       ],
       lifecycle: [
-        { title: 'Birth', text: '18 to 21 days after mating. A litter has 5 or 6 pups.' },
+        { title: 'Birth', text: 'Pups are born 18 to 21 days after mating. A litter has 5 or 6.' },
         { title: 'Maturity', text: 'A mouse can breed at 5 or 6 weeks old.' },
         { title: 'Breeding', text: 'A female has 5 to 10 litters a year. In a heated home with food around, she does not stop for winter.' },
         { title: 'Lifespan', text: 'Usually 9 to 12 months.' },
@@ -254,18 +254,18 @@ const mice: Pest = {
       ],
       health: [
         'For most people the risk is low. Mice foul food with urine and droppings, and their allergens can [make asthma worse](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).',
-        'Hantavirus is rare. Quebec has recorded six cases since 2005. People mostly catch it by breathing dust from infected droppings in a closed space. Symptoms start 1 to 8 weeks later with fever, headache and muscle aches. If that happens after you cleaned up droppings, see a doctor quickly and mention it.',
+        'Hantavirus is rare. Quebec has recorded six cases since 2005. People mostly catch it by breathing dust from infected droppings in a closed space. Symptoms start 1 to 8 weeks later with fever, headache and muscle aches. If that happens after you cleaned up droppings, see a doctor promptly and mention it.',
       ],
       prevention: [
         {
           title: 'Seal holes of 6 mm or more',
           text: 'That is the width of a pencil. Steel wool held with caulk works for small holes. Foam, plastic and wood do not last, because mice chew through them.',
         },
-        { title: 'Redo the door bottoms', text: 'Put metal weather stripping on the balcony door, the basement door and the garage.' },
+        { title: 'Seal the bottoms of doors', text: 'Put metal weatherstripping on the balcony door, the basement door and the garage door.' },
         { title: 'Put food away', text: 'A glass or metal container stops a mouse. A bag with a clip on it does not.' },
         { title: 'Do a check before October', text: 'Mice look for warmth when the first cold days of fall arrive. The [pest calendar](guide/pest-calendar) lists what to check each season.' },
         { title: 'Move the firewood', text: 'Keep it 30 cm off the ground and away from the wall. Cut any tall grass around the house.' },
-        { title: 'Empty the forgotten corners', text: 'Swap basement cardboard boxes for plastic bins with lids. Mice shred cardboard for nests.' },
+        { title: 'Clear out cluttered corners', text: 'Swap cardboard boxes in the basement for plastic bins with lids. Mice shred cardboard to make nests.' },
       ],
       extraSections: [
         {
@@ -274,7 +274,7 @@ const mice: Pest = {
             'A mouse fits through a 6 mm hole. Duplexes and triplexes often have some around the plumbing, and mice follow the pipes from one floor to the next. We check these spots first:',
             {
               list: [
-                'around the pipes under the sink, behind the toilet and at the water entry',
+                'around the pipes under the sink, behind the toilet and where the water line comes in',
                 'the gas line and outlet behind the stove',
                 'the dryer vent',
                 'the sill of the balcony door and of the basement door',
@@ -292,7 +292,7 @@ const mice: Pest = {
             {
               steps: [
                 'Open the windows and leave the room for 30 minutes.',
-                'Put on rubber or plastic gloves, and a mask if the room is closed in.',
+                'Put on rubber or plastic gloves, and a mask if you are in an enclosed space.',
                 'Soak the droppings with disinfectant or a fresh mix of one part bleach to nine parts water. Wait 10 minutes. Never mix bleach with another cleaner.',
                 'Pick everything up with paper towels and put them in a covered garbage bin.',
                 'Disinfect the floor, shelves and counters around the area.',
@@ -322,11 +322,11 @@ const mice: Pest = {
         },
         {
           question: 'Are bait stations dangerous for children and pets?',
-          answer: 'The bait is toxic to them too. That is why Quebec requires solid bait in a station that people and pets cannot open. Tell us if you have young children or animals, and we can work with traps instead.',
+          answer: 'Yes, the bait is toxic to them too. That is why Quebec requires solid bait in a station that people and pets cannot open. Tell us if you have young children or animals, and we can work with traps instead.',
         },
         {
           question: 'How much does a mouse exterminator cost in Montreal?',
-          answer: 'From $120 for an apartment, taxes included. The size of the place, the number of mice and the holes to seal raise the amount. See our [prices](prices) or ask for a [quote](quote).',
+          answer: 'From $120 for an apartment, taxes included. The price depends on the size of the place, the number of mice and how many holes need sealing. See our [prices](prices) or ask for a [quote](quote).',
         },
       ],
     },

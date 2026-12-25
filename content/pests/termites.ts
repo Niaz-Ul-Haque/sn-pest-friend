@@ -43,7 +43,7 @@ const termites: Pest = {
         },
         {
           title: 'Des tubes de terre sur la fondation',
-          text: "Ce signe-là pointe vraiment vers des termites. Ils construisent ces tunnels entre le sol et le bois. Ne les grattez pas et prenez une photo avec une pièce de monnaie à côté.",
+          text: "Ce signe-là fait vraiment penser à des termites. Ils construisent ces tunnels entre le sol et le bois. Ne les grattez pas et prenez une photo avec une pièce de monnaie à côté.",
         },
       ],
       actNow: [
@@ -68,7 +68,7 @@ const termites: Pest = {
         "Si l'insecte ressemble vraiment à un termite, faites confirmer l'espèce par un entomologiste avant tout traitement. Un cas à Montréal serait assez inhabituel pour mériter un deuxième avis. On n'affiche pas de prix pour les termites, alors appelez-nous si vous en êtes là.",
       ],
       identification: [
-        "Une loupe ou le zoom du téléphone suffit. Trois endroits comptent : le milieu du corps, les antennes et la longueur des ailes.",
+        "Une loupe ou le zoom du téléphone suffit. Regardez le milieu du corps, les antennes et la longueur des ailes.",
         {
           table: {
             caption: 'Fourmi charpentière, petite fourmi ailée ou termite',
@@ -83,7 +83,7 @@ const termites: Pest = {
             ],
           },
         },
-        "Des ailées dans la maison en hiver sont presque sûrement des fourmis charpentières qui nichent dans le bâtiment. Si elles sont petites et sortent d'une fente du plancher au rez-de-chaussée, voyez la page sur les [fourmis](pest/ants).",
+        "Des insectes ailés dans la maison en hiver sont presque sûrement des fourmis charpentières qui nichent dans le bâtiment. Si elles sont petites et sortent d'une fente du plancher au rez-de-chaussée, voyez la page sur les [fourmis](pest/ants).",
       ],
       lifecycle: [
         {
@@ -106,7 +106,7 @@ const termites: Pest = {
         'Dans du bois humide au sous-sol ou au vide sanitaire',
       ],
       health: [
-        "Aucune de nos sources ne décrit de risque pour la santé. Les termites abîment le bois. Les fourmis charpentières aussi, et le bois humide qui les attire mérite d'être réparé dans tous les cas.",
+        "On n'a trouvé aucun risque documenté pour la santé. Les termites abîment le bois. Les fourmis charpentières aussi, et le bois humide qui les attire mérite d'être réparé dans tous les cas.",
       ],
       prevention: [
         {
@@ -122,7 +122,7 @@ const termites: Pest = {
           text: "Les termites de l'Ontario sont arrivés à Toronto dans des matériaux transportés par bateau. Avant de rentrer un vieux meuble ou du bois récupéré, cherchez des galeries et de la terre séchée.",
         },
         {
-          title: 'Laissez faire le traitement préventif',
+          title: 'Oubliez le traitement préventif',
           text: "Rien ne justifie de traiter le sol contre un insecte dont la présence n'est pas confirmée ici. Gardez plutôt cet argent pour une gouttière ou un cadre de fenêtre.",
         },
       ],
@@ -174,21 +174,21 @@ const termites: Pest = {
       ],
     },
     en: {
-      title: 'Termites in Montreal? More Likely Carpenter Ants',
+      title: 'Termites in Montreal: more likely carpenter ants',
       description: 'No official source confirms that termites are established in Montreal. Compare the insect, the wings and the sawdust before you pay for a treatment.',
       heading: 'Termites in Montreal: what you probably saw',
       summary: 'We found no official source confirming an established termite population in Montreal. Sawdust, hollow wood or winged insects at a window usually come from [carpenter ants](pest/carpenter-ants). Keep one of the insects and have it identified before you pay for anything.',
       imageCaption: 'The eastern subterranean termite is pale and has no ant-like waist. In Canada it lives mostly in southern Ontario.',
       facts: [
         { label: 'Established in Montreal', value: 'Not confirmed' },
-        { label: 'Where in Canada', value: 'Southern Ontario, British Columbia and Manitoba' },
+        { label: 'Where in Canada', value: 'The south of Ontario, British Columbia and Manitoba' },
         { label: 'Appearance', value: 'Pale, 5 to 15 mm' },
         { label: 'Often mistaken for', value: 'Carpenter ants' },
       ],
       signs: [
         {
           title: 'Small piles of sawdust',
-          text: 'Think carpenter ants. They dig into wood and push the debris out. Termites eat the wood and do not leave piles of sawdust.',
+          text: 'This usually means carpenter ants. They dig into wood and push the debris out. Termites eat the wood and do not leave piles of sawdust.',
         },
         {
           title: 'Winged insects at the window',
@@ -215,7 +215,7 @@ const termites: Pest = {
         'Do not sign up for a termite treatment until the insect has been identified.',
       ],
       treatment: [
-        'We start by naming the insect. A good photo is sometimes enough. If it is not, we come and look at the wood, and the inspection is free.',
+        'We start by identifying the insect. A good photo is sometimes enough. If it is not, we come and look at the wood, and the inspection is free.',
         'If they are carpenter ants, we look for the nest and for the water that softened the wood. That treatment starts at $120, taxes included.',
         'Keep these for us:',
         {
@@ -229,7 +229,7 @@ const termites: Pest = {
         'If the insect really does look like a termite, have an entomologist confirm the species before any treatment. A case in Montreal would be unusual enough to deserve a second opinion. We do not post a price for termites, so call us if it comes to that.',
       ],
       identification: [
-        'A magnifying glass or your phone zoom will do. Check three places: the middle of the body, the antennae and the length of the wings.',
+        'A magnifying glass or the zoom on your phone will do. Check three places: the middle of the body, the antennae and the length of the wings.',
         {
           table: {
             caption: 'Carpenter ant, small winged ant or termite',
@@ -284,14 +284,14 @@ const termites: Pest = {
         },
         {
           title: 'Skip the preventive treatment',
-          text: 'Nothing justifies treating the soil against an insect that is not confirmed here. Put that money into a gutter or a window frame.',
+          text: 'There is no reason to treat the soil for an insect that is not confirmed here. Spend the money on fixing a gutter or a window frame.',
         },
       ],
       extraSections: [
         {
           heading: 'Termites in Canada',
           blocks: [
-            'The Canadian Conservation Institute, a federal body, limits the hazard to southern Ontario, southern British Columbia and southern Manitoba. Health Canada also writes that termites are found only in certain areas of the country.',
+            'The Canadian Conservation Institute, a federal body, limits the hazard to southern Ontario, southern British Columbia and southern Manitoba. Health Canada also says that termites are found only in certain areas of the country.',
             'In the east, the species reached Toronto between 1935 and 1938. A Western University study published in 2012 sampled Greater Toronto, Elora, Fergus, Kincardine, Guelph and Leamington. All of them are in Ontario.',
             'One source is less precise. The Canadian Encyclopedia says the species lives in many densely populated areas of eastern Canada and does not name Quebec. That is why we write "not confirmed".',
           ],
@@ -326,11 +326,11 @@ const termites: Pest = {
         },
         {
           question: 'Do I need a yearly termite inspection?',
-          answer: 'Nothing justifies one in Montreal, where no population is confirmed. A walk around the house in spring to find soft wood, leaks and sawdust will do you more good.',
+          answer: 'No. There is no confirmed termite population in Montreal. A walk around the house in spring to find soft wood, leaks and sawdust will do you more good.',
         },
         {
           question: 'Who can identify an insect I found at home?',
-          answer: 'Send us a clear photo on WhatsApp. If the insect damaged your property, the [City of Montreal](https://montreal.ca/en/topics/insect-pests) also points people to "Ask our experts", a service run by Espace pour la vie.',
+          answer: 'Send us a clear photo on WhatsApp. If the insect damaged your property, the [City of Montreal](https://montreal.ca/en/topics/insect-pests) also points people to "Ask our experts", a service run by Space for Life.',
         },
       ],
     },

@@ -29,7 +29,7 @@ const drainFlies: Pest = {
         },
         {
           title: 'Un vol court et maladroit',
-          text: 'Elles sont actives après la tombée du jour. Dérangées, elles font un petit bond en zigzag et se reposent un peu plus loin.',
+          text: 'Elles sont actives après la tombée du jour. Dérangées, elles font un petit bond en zigzag et se posent un peu plus loin.',
         },
         {
           title: "Un drain lent ou qui sent mauvais",
@@ -50,7 +50,7 @@ const drainFlies: Pest = {
       treatment: [
         "Une brosse rigide règle la plupart des cas, et un pesticide est rarement utile. Un insecticide ne doit jamais aller dans un drain. En vaporiser dans la pièce tue les adultes du jour, pas ceux de demain.",
         "Appelez un plombier avant nous si le drain est bouché, si un tuyau fuit derrière un mur ou si l'eau remonte au sous-sol. Aucun traitement ne tient tant que la fuite nourrit les larves.",
-        "On devient utile quand vous avez nettoyé et que les mouches restent. On vérifie que ce sont bien des psychodes, on teste les drains, le pied de la toilette et les coins humides, puis on vous dit s'il faut un traitement ou un plombier. Dans un immeuble, la source peut être chez le voisin ou dans une colonne commune. Le prix se donne par téléphone. [Une photo](contact) suffit souvent pour savoir par où commencer.",
+        "Appelez-nous si vous avez nettoyé et que les mouches restent. On vérifie que ce sont bien des psychodes, on teste les drains, le pied de la toilette et les coins humides, puis on vous dit s'il faut un traitement ou un plombier. Dans un immeuble, la source peut être chez le voisin ou dans une colonne commune. Le prix se donne par téléphone. [Une photo](contact) suffit souvent pour savoir par où commencer.",
       ],
       identification: [
         "Regardez les ailes. La mouche de drain les a larges, ovales et couvertes de poils, comme un papillon de nuit.",
@@ -86,7 +86,7 @@ const drainFlies: Pest = {
         "Quelques personnes sensibles y sont allergiques. Pour une question de santé, Info-Santé répond au 811.",
       ],
       prevention: [
-        { title: "Une fois par semaine, de l'eau partout", text: "Le drain du sous-sol, la douche d'amis, l'évier de l'atelier. Une minute chacun." },
+        { title: "Une fois par semaine, de l'eau partout", text: "Le drain du sous-sol, la douche des invités, l'évier de l'atelier. Une minute chacun." },
         { title: 'Une fois par mois, la brosse', text: 'Démontez la grille de la douche et le bouchon du lavabo avant que le dépôt redevienne épais.' },
         { title: 'Réparez les fuites', text: 'Un robinet qui goutte ou un joint de toilette usé garde un coin mouillé en permanence.' },
         { title: "Baissez l'humidité", text: "Un déshumidificateur au sous-sol et un ventilateur dans la salle de bain aident aussi contre les [poissons d'argent](pest/silverfish)." },
@@ -110,7 +110,7 @@ const drainFlies: Pest = {
         {
           heading: "Pourquoi l'eau de Javel ne marche pas",
           blocks: [
-            "Les larves vivent dans un dépôt collant que le liquide n'arrive pas à décoller, et les poils des adultes repoussent l'eau. Selon Alabama Extension, l'eau de Javel, l'eau bouillante, le vinaigre et le bicarbonate ne fonctionnent pas et peuvent abîmer le tuyau.",
+            "Les larves vivent dans un dépôt collant que le liquide n'arrive pas à décoller, et les poils des adultes repoussent l'eau. Selon Alabama Extension, un service universitaire américain, l'eau de Javel, l'eau bouillante, le vinaigre et le bicarbonate ne fonctionnent pas et peuvent abîmer le tuyau.",
             "Ne mélangez jamais de l'eau de Javel et de l'ammoniaque. La réaction dégage un gaz toxique.",
           ],
         },
@@ -169,7 +169,7 @@ const drainFlies: Pest = {
         },
       ],
       actNow: [
-        'Dry around each drain and put clear tape over it, sticky side down. Leave a small gap for air and wait a few days. The drain with flies stuck to the tape is the one.',
+        'Dry around each drain and put clear tape over it, sticky side down. Leave a small gap for air and wait a few days. The drain with flies stuck to the tape is the one to clean.',
         'Take out the drain cover, the stopper and the pivot rod under the sink, and clean them. Slime clings there first.',
         'Scrub the walls of the pipe with a stiff long-handled brush. Do the overflow hole too.',
         'Pour in an enzyme or foaming cleaner as the label says, at night, so it can work while nobody runs the water.',
@@ -178,7 +178,7 @@ const drainFlies: Pest = {
       treatment: [
         'A stiff brush solves most cases, and pesticide is rarely useful. Insecticide must never go down a drain. Spraying the room kills the adults you see today and does nothing about the ones due tomorrow.',
         'Call a plumber before you call us if the drain is blocked, a pipe is leaking behind a wall or water is backing up in the basement. No treatment holds while a leak keeps feeding the larvae.',
-        'We are useful when you have cleaned and the flies are still there. We confirm that they are drain flies, test the drains, the base of the toilet and the damp corners, then tell you whether you need treatment or a plumber. In an apartment building, the source may be next door or in a shared stack. The price is given by phone. [A photo](contact) is often enough to know where to start.',
+        'Call us when you have cleaned and the flies are still there. We confirm that they are drain flies, test the drains, the base of the toilet and the damp corners, then tell you whether you need treatment or a plumber. In an apartment building, the source may be next door or in a shared stack. We give the price by phone. [A photo](contact) is often enough to know where to start.',
       ],
       identification: [
         'Look at the wings. On a drain fly they are wide, oval and covered in hair, like those of a moth.',
@@ -187,7 +187,7 @@ const drainFlies: Pest = {
             caption: 'Four small flies found near sinks',
             head: ['Clue', 'Drain fly', 'Fruit fly', 'Fungus gnat', 'Phorid fly'],
             rows: [
-              ['Look', 'Grey, fuzzy', 'Light brown, usually red eyes', 'Black, thin, long legs', 'Yellowish brown, humped back'],
+              ['Appearance', 'Grey, fuzzy', 'Light brown, usually red eyes', 'Black, thin, long legs', 'Yellowish brown, humped back'],
               ['Movement', 'Flutters briefly, then lands', 'Hovers over food', 'Circles plants', 'Runs fast instead of flying'],
               ['Source', 'Slime in a drain', 'Fruit, bottles, compost', 'Wet soil', 'Decaying matter, leaking sewer pipe'],
             ],
@@ -196,8 +196,8 @@ const drainFlies: Pest = {
         'If they circle the counter instead of sitting on the wall, read our [fruit flies](pest/fruit-flies) page. Both kinds can breed in a kitchen sink.',
       ],
       lifecycle: [
-        { title: 'Egg', text: 'A female lays 30 to 100 on the damp slime. They hatch in about two days.' },
-        { title: 'Larva', text: 'A legless worm 8 to 10 mm long that breathes through a tube poked out of the slime. This stage takes 8 to 15 days.' },
+        { title: 'Egg', text: 'A female lays 30 to 100 eggs on the damp slime. They hatch in about two days.' },
+        { title: 'Larva', text: 'A legless, worm-like larva 8 to 10 mm long. It breathes through a tube poked out of the slime. This stage takes 8 to 15 days.' },
         { title: 'Pupa', text: 'It stays in the drain for a day or two.' },
         { title: 'Adult', text: 'It lives about two weeks if it can drink, and mates within hours of coming out.' },
       ],
@@ -214,8 +214,8 @@ const drainFlies: Pest = {
         'A few sensitive people are allergic to them. For a health question, call Info-Santé at 811.',
       ],
       prevention: [
-        { title: 'Water down every drain, weekly', text: 'The basement drain, the guest shower, the workshop sink. A minute each.' },
-        { title: 'The brush, monthly', text: 'Take off the shower cover and the sink stopper before the slime gets thick again.' },
+        { title: 'Run water in every drain weekly', text: 'Do the basement drain, the guest shower and the workshop sink for a minute each.' },
+        { title: 'Brush the drains monthly', text: 'Take off the shower drain cover and the sink stopper before the slime gets thick again.' },
         { title: 'Fix leaks', text: 'A dripping tap or a worn toilet seal keeps one spot wet around the clock.' },
         { title: 'Bring the humidity down', text: 'A basement dehumidifier and a bathroom fan also help against [silverfish](pest/silverfish).' },
       ],

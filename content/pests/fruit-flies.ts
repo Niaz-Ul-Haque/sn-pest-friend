@@ -160,7 +160,7 @@ const fruitFlies: Pest = {
         },
         {
           title: 'A cloud when you open a bin',
-          text: 'Brown bin, recycling or the returnable empties: if they come out in a group, they are breeding in there.',
+          text: 'If they come out in a group from the brown bin, the recycling or your empties, they are breeding in there.',
         },
         {
           title: 'Small worms in soft fruit',
@@ -180,17 +180,17 @@ const fruitFlies: Pest = {
       ],
       treatment: [
         'You can fix most cases yourself for the price of a bottle of vinegar. Our [step-by-step guide](guide/get-rid-of-fruit-flies) covers the full cleanup. A visit is worth paying for when the flies return afterward, when you cannot find the source, or when you run a café, bar or restaurant.',
-        'The technician looks for where they are breeding, including behind counters, in floor drains and under appliances, and shows you what to clean or repair. Insecticide kills the flies in the air, but more hatch as long as the source is there. That is why we deal with the source first. If we apply a product, it is registered by Health Canada, and everyone goes out in the meantime, pets included.',
+        'The technician looks for where they are breeding, including behind counters, in floor drains and under appliances, and shows you what to clean or repair. Insecticide kills the flies in the air, but more hatch as long as the source is there. That is why we deal with the source first. If we apply a product, it is registered by Health Canada, and everyone leaves during the application, pets included.',
         'Treatment starts at $100 for an apartment, taxes included. Other amounts are on the [prices](prices) page.',
       ],
       identification: [
-        'Three small flies live in our homes, and each has its own source. Look at one up close before you clean anything.',
+        'Three kinds of small fly are common indoors, and each has its own source. Look at one up close before you clean anything.',
         {
           table: {
             caption: 'Fruit fly, drain fly or fungus gnat',
             head: ['Clue', 'Fruit fly', 'Drain fly', 'Fungus gnat'],
             rows: [
-              ['Look', 'Light brown, usually red eyes', 'Grey, fuzzy, wings like a roof', 'Black, thin, long legs'],
+              ['Appearance', 'Light brown, usually red eyes', 'Grey, fuzzy, wings held like a roof', 'Black, thin, long legs'],
               ['Size', 'About 3 mm', '3 to 5 mm', '3 to 4 mm'],
               ['Where you see it', 'Fruit bowl, garbage, sink', 'Bathroom walls and mirror', 'Potted plants, windows'],
               ['Where it breeds', 'Fermenting food and liquids', 'Slime inside the drain', 'Wet potting soil'],
@@ -201,16 +201,16 @@ const fruitFlies: Pest = {
         'If it is fuzzy and sits on the bathroom wall, go to our [drain flies](pest/drain-flies) page. A bigger fly, 4 mm or more, may be a [house fly](pest/house-flies).',
       ],
       lifecycle: [
-        { title: 'Egg', text: 'A female can lay about 500 on the surface of fermenting food. They hatch in about a day.' },
+        { title: 'Egg', text: 'A female can lay about 500 eggs on the surface of fermenting food. They hatch in about a day.' },
         { title: 'Larva', text: 'It feeds for five or six days, then looks for a drier spot.' },
         { title: 'Pupa', text: 'It looks like a small brown seed stuck to the side of a bin or jar.' },
-        { title: 'Adult', text: 'In warm weather, barely a week has passed since the egg was laid. Two days later it can breed.' },
+        { title: 'Adult', text: 'In warm weather, an egg becomes an adult in barely a week. Two days later it can breed.' },
       ],
       hidingPlaces: [
         'Fruit bowl, garden tomatoes, the bag of potatoes or onions',
         'Brown bin, countertop compost pail and open garbage can',
         'Cans and bottles saved for the deposit',
-        'Kitchen drain, garbage disposal and floor drain',
+        'Kitchen drain, garburator and floor drain',
         'A mop, sponge or cloth left wet',
         'Juice spilled under the fridge or stove',
       ],
@@ -220,7 +220,7 @@ const fruitFlies: Pest = {
       ],
       prevention: [
         { title: 'Empty the compost often', text: 'In summer, take the countertop pail out every day, or keep scraps in the freezer until collection.' },
-        { title: 'Rinse your empties', text: 'A little leftover beer or juice is enough. Rinse returnables and bring them back every week.' },
+        { title: 'Rinse your empties', text: 'A little leftover beer or juice is enough for them. Rinse returnables and bring them back every week.' },
         { title: 'Check the harvest', text: 'Garden tomatoes, grapes and squash sometimes come in with eggs on them. Eat or refrigerate anything split.' },
         { title: 'Use fine screens', text: 'Fruit flies can get through ordinary screens. A tight 16-mesh screen stops more of them.' },
         { title: 'Keep the sink clean', text: 'Brush the inside of the drain and do not leave dishes soaking overnight.' },
@@ -267,7 +267,7 @@ const fruitFlies: Pest = {
         },
         {
           question: 'How much does a fruit fly exterminator cost?',
-          answer: 'With us, from $100 for an apartment, taxes included. Try the cleanup and the trap for two weeks first. If they are still there, [ask for a quote](quote). It is free.',
+          answer: 'It starts at $100 for an apartment, taxes included. Try the cleanup and the trap for two weeks first. If they are still there, [ask for a quote](quote). It is free.',
         },
       ],
     },

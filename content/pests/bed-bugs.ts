@@ -49,16 +49,16 @@ const bedBugs: Pest = {
         "Laissez le matelas et le divan où ils sont. Les déplacer, ou aller dormir au salon, peut étendre le problème à une autre pièce.",
       ],
       treatment: [
-        "On inspecte le lit, les divans, les plinthes et les prises de courant pour savoir jusqu'où elles se sont rendues. Dans un immeuble, on recommande aussi de vérifier les logements de chaque côté, au-dessus et en dessous. On vous propose ensuite la chaleur, un traitement chimique ou les deux, avec le prix.",
+        "On inspecte le lit, les divans, les plinthes et les prises de courant pour savoir jusqu'où les punaises se sont rendues. Dans un immeuble, on recommande aussi de vérifier les logements de chaque côté, au-dessus et en dessous. On vous propose ensuite la chaleur, un traitement chimique ou les deux, avec le prix.",
         "Les produits qu'on applique sont homologués par Santé Canada et utilisés selon leur étiquette. Personnes et animaux doivent être sortis pendant l'application. La santé publique de Montréal conseille d'attendre au moins 6 heures avant de rentrer, jusqu'à 12 heures pour les enfants et les personnes qui ont des allergies ou des problèmes respiratoires, et jusqu'à 24 heures pour les bébés et les femmes enceintes. Le technicien vous donne l'heure exacte pour le produit utilisé.",
-        'La préparation fait une grande différence. Voici le minimum, et la liste complète est dans [comment préparer le logement](guide/prepare-bed-bug-treatment).',
+        'Voici le minimum à faire avant notre visite. La liste complète est dans [comment préparer le logement](guide/prepare-bed-bug-treatment).',
         {
           list: [
             'Passez literie, vêtements et rideaux à la sécheuse, puis gardez-les dans des sacs fermés.',
             'Videz les tiroirs et les garde-robes des chambres.',
             'Éloignez les meubles des murs.',
             "Passez l'aspirateur sur le matelas, le sommier et les plinthes, puis jetez le sac dans un autre sac fermé.",
-            "Dites-nous si vous avez des animaux, un aquarium ou une personne qui se déplace difficilement.",
+            "Dites-nous s'il y a chez vous des animaux, un aquarium ou une personne qui se déplace difficilement.",
           ],
         },
         "Au retour, aérez et ne marchez pas pieds nus pendant 48 heures. Un œuf peut éclore jusqu'à 17 jours après la ponte, alors un deuxième traitement peut être nécessaire. Il coûte 75 $. La garantie dure en général de 30 à 90 jours.",
@@ -97,8 +97,8 @@ const bedBugs: Pest = {
         'Valises, sacs, livres et réveille-matin',
       ],
       health: [
-        "Les punaises de lit ne sont pas reconnues pour transmettre des maladies, selon Santé Canada. Leurs piqûres démangent et peuvent mettre jusqu'à 14 jours à paraître. Évitez de vous gratter pour ne pas les infecter. Une réaction grave est rare. Si la peau s'infecte ou enfle beaucoup, appelez Info-Santé au 811.",
-        "Le manque de sommeil et l'anxiété sont les effets les plus courants. En avoir ne veut pas dire que votre logement est sale. C'est la chaleur et le sang qui les attirent.",
+        "Les punaises de lit ne sont pas reconnues pour transmettre des maladies, selon Santé Canada. Leurs piqûres démangent et peuvent mettre jusqu'à 14 jours à paraître. Évitez de vous gratter pour ne pas les infecter. Les réactions graves sont rares. Si la peau s'infecte ou enfle beaucoup, appelez Info-Santé au 811.",
+        "Le manque de sommeil et l'anxiété sont les effets les plus courants. Avoir des punaises ne veut pas dire que votre logement est sale. La chaleur et le sang les attirent.",
         "Les mauvais produits font aussi des dégâts. La santé publique de Montréal déconseille les insecticides en vente libre, qui peuvent irriter la peau et les poumons et faire fuir les punaises ailleurs dans l'immeuble. Pour une exposition à un pesticide, appelez le Centre antipoison au 1 800 463-5060.",
       ],
       prevention: [
@@ -121,13 +121,13 @@ const bedBugs: Pest = {
                 rows: [
                   ['Principe', "On chauffe la pièce jusqu'à une température mortelle", 'On applique un insecticide dans les fissures, le cadre de lit et les plinthes'],
                   ['Œufs', "Meurent si l'endroit où ils sont atteint environ 50 °C", 'Résistent à plusieurs produits, donc un suivi est souvent nécessaire'],
-                  ['Après le traitement', "Aucune protection : une punaise qui revient peut s'installer", 'Certains produits agissent encore pendant un certain temps'],
+                  ['Après le traitement', "Aucune protection : une punaise qui revient peut s'installer", 'Certains produits restent actifs quelque temps'],
                   ['Points faibles', 'Coins froids, bas des murs, piles de vêtements', 'Punaises résistantes, fissures oubliées'],
                   ['À prévoir', 'Sortir plantes, médicaments, aérosols et bougies', "Vider les tiroirs et attendre l'heure de retour"],
                 ],
               },
             },
-            "Aucune des deux méthodes ne marche seule. L'aspirateur, la sécheuse et la vérification des voisins restent nécessaires. N'essayez pas de chauffer la pièce vous-même : l'agence américaine EPA avertit que c'est dangereux et que ça ne fonctionne pas.",
+            "Aucune des deux méthodes ne suffit à elle seule. L'aspirateur, la sécheuse et la vérification des logements voisins restent nécessaires. N'essayez pas de chauffer la pièce vous-même : l'agence américaine EPA avertit que c'est dangereux et que ça ne fonctionne pas.",
           ],
         },
         {
@@ -142,7 +142,7 @@ const bedBugs: Pest = {
           heading: 'Déclaration obligatoire à la Ville',
           blocks: [
             "À Montréal, un exterminateur doit [déclarer chaque traitement de punaises de lit](https://montreal.ca/demarches/declarer-une-intervention-dextermination-de-punaises-de-lit) à la Ville dans un délai de 5 jours. Le locataire n'a pas de formulaire à remplir.",
-            "Le propriétaire avisé doit appeler un exterminateur tout de suite et lui donner accès à tout l'immeuble. S'il ne bouge pas, le locataire peut appeler le 311.",
+            "Un propriétaire qui a reçu l'avis doit appeler un exterminateur tout de suite et lui donner accès à tout l'immeuble. S'il ne bouge pas, le locataire peut appeler le 311.",
           ],
         },
       ],
@@ -174,8 +174,8 @@ const bedBugs: Pest = {
       ],
     },
     en: {
-      title: 'Bed Bug Exterminator Montreal | SN Pest Control',
-      description: 'Black spots on the mattress or bites when you wake up? The signs to check, what to do tonight, and heat or chemical treatment. From $150. 514 582-4400.',
+      title: 'Bed bug exterminator in Montreal | SN Pest Control',
+      description: 'Black spots on the mattress or bites in the morning? Signs to check, what to do tonight and how to choose between heat and chemicals. From $150. 514 582-4400.',
       heading: 'Bed bug extermination in Montreal',
       summary: 'A live bug, an empty skin or black dots along the mattress seams mean you have bed bugs. Keep sleeping in the same bedroom, do not spray anything and put one bug in a clear bag. Then call us for a free inspection.',
       imageCaption: 'Before a meal a bed bug is flat and brown. Afterward it is longer and dark red.',
@@ -190,7 +190,7 @@ const bedBugs: Pest = {
           title: 'Black dots on the mattress',
           text: 'These are droppings. You see them on the seams, box spring and sheets, and they look like marks from a felt pen.',
         },
-        { title: 'Empty skins', text: 'A young bed bug molts five times before it is an adult. The pale, light skins stay in the folds of the mattress.' },
+        { title: 'Empty skins', text: 'A young bed bug moults five times before it is an adult. The pale, light skins stay in the folds of the mattress.' },
         {
           title: 'Eggs stuck in place',
           text: 'White, about 1 mm long, glued into a crack or fold. Our guide to [bed bug eggs](guide/bed-bug-eggs) shows where to look.',
@@ -199,20 +199,20 @@ const bedBugs: Pest = {
         { title: 'Small blood stains', text: 'Dots of dried blood on the sheet or pillowcase where you slept.' },
         {
           title: 'Bites in the morning',
-          text: 'They look like mosquito bites and are not enough to be sure. About 3 people in 10 do not react at all. Compare them with [other bites](guide/bed-bug-bites).',
+          text: 'They look like mosquito bites, so they are not proof on their own. About 3 people in 10 do not react at all. Compare them with [other bites](guide/bed-bug-bites).',
         },
       ],
       actNow: [
         'Take a flashlight. Check the seams and underside of the mattress, the box spring, the headboard and then the baseboards.',
-        'If you find an insect, slip it into a Ziploc-type bag and take a photo. Send it to us on WhatsApp.',
+        'If you find an insect, slip it into a resealable bag and take a photo. Send it to us on WhatsApp.',
         'If you rent, tell your landlord in writing today. The City of Montreal asks tenants not to treat the problem themselves.',
         'Put sheets and clothes in closed bags before they leave the bedroom. Run them in the dryer on the hottest cycle for at least 30 minutes.',
         'Leave the mattress and sofa where they are. Moving them, or going to sleep in the living room, can spread the problem to another room.',
       ],
       treatment: [
         'We check the bed, sofas, baseboards and electrical outlets to see how far they have spread. In an apartment building, we also recommend checking the units on each side, above and below. Then we suggest heat, a chemical treatment or both, with the price.',
-        'The products we apply are registered by Health Canada and used according to the label. People and pets must be out during the application. Montreal public health advises waiting at least 6 hours before going back in, up to 12 hours for children and people with allergies or breathing problems, and up to 24 hours for babies and pregnant women. The technician gives you the exact time for the product used.',
-        'Preparation makes a big difference. This is the minimum, and the full list is in [how to prepare your home](guide/prepare-bed-bug-treatment).',
+        'The products we apply are registered by Health Canada and used according to the label. People and pets must be out during the application. Montreal public health advises waiting at least 6 hours before going back in, up to 12 hours for children and people with allergies or breathing problems, and up to 24 hours for babies and pregnant women. The technician tells you exactly when you can go back in, based on the product used.',
+        'Your home has to be ready before we start. This is the minimum, and the full list is in [how to prepare your home](guide/prepare-bed-bug-treatment).',
         {
           list: [
             'Put bedding, clothes and curtains through the dryer, then keep them in closed bags.',
@@ -234,7 +234,7 @@ const bedBugs: Pest = {
               ['Size', '4 to 7 mm', '1 to 4 mm', 'About 3 mm'],
               ['Shape', 'Oval and flat', 'Flat, wingless', 'Round, like a tiny ladybug'],
               ['Colour', 'Brown, red after a meal', 'Dark brown to reddish brown', 'Black, or patchy white and brown'],
-              ['Movement', 'Walks', 'Jumps up to 20 cm high', 'Walks, often along window sills'],
+              ['Movement', 'Walks', 'Jumps up to 20 cm high', 'Walks, often along windowsills'],
               ['Where you find it', 'Mattress, box spring, headboard', 'On the pet and its bed', 'Rugs, closets, wool'],
               ['What gives it away', 'Black dots along the seams', "Black specks in the pet's fur", 'Hairy larvae and holes in wool'],
             ],
@@ -244,9 +244,9 @@ const bedBugs: Pest = {
       ],
       lifecycle: [
         { title: 'Egg', text: 'It hatches 6 to 17 days after it is laid. The warmer the bedroom, the faster it goes.' },
-        { title: 'Young', text: 'It is 1.5 mm long when it hatches and needs a blood meal before each of its five molts.' },
+        { title: 'Young bed bug', text: 'It is 1.5 mm long when it hatches and needs a blood meal before each of its five moults.' },
         { title: 'Adult', text: 'It is ready to breed after 5 to 8 weeks. A female lays 1 to 7 eggs a day, about 150 to 200 in her life.' },
-        { title: 'Without feeding', text: 'It lasts several months, sometimes more than a year in the cold. Leaving home for a few weeks does not fix anything.' },
+        { title: 'Without feeding', text: 'It survives several months, sometimes more than a year in the cold. Leaving home for a few weeks will not fix anything.' },
       ],
       hidingPlaces: [
         'Mattress seams, handles and underside',
@@ -259,13 +259,13 @@ const bedBugs: Pest = {
       ],
       health: [
         'Bed bugs are not known to spread disease, according to Health Canada. Their bites itch and can take up to 14 days to show. Try not to scratch, so they do not get infected. A severe reaction is rare. If the skin becomes infected or swells a lot, call Info-Santé at 811.',
-        'Poor sleep and anxiety are the most common effects. Having them does not mean your home is dirty. They come for warmth and blood.',
-        'The wrong product does harm too. Montreal public health advises against over-the-counter insecticides, which can irritate skin and lungs and drive the bugs into other parts of the building. If someone is exposed to a pesticide, call the poison centre at 1 800 463-5060.',
+        'Poor sleep and anxiety are the most common effects. Having bed bugs does not mean your home is dirty. They are drawn by warmth and blood.',
+        'The wrong product does harm too. Montreal public health advises against over-the-counter insecticides, which can irritate skin and lungs and drive the bugs into other parts of the building. If someone is exposed to a pesticide, call the Quebec Poison Control Centre at 1 800 463-5060.',
       ],
       prevention: [
         { title: 'Be careful with used furniture', text: 'Leave mattresses, box springs and sofas on the curb. If you do take a used piece, check every crack with a flashlight and steam it if the finish allows.' },
         { title: 'Bag everything before a move', text: 'Close clothes and bedding in bags and look over the truck before you load it. Our guide to [moving without bed bugs](guide/moving-day) goes through the steps.' },
-        { title: 'Keep the suitcase up', text: 'At a hotel, leave it on the rack or in the bathtub, never on the bed. Back home, unpack on a hard floor and put the clothes through the dryer.' },
+        { title: 'Keep your suitcase off the bed', text: 'At a hotel, leave it on the rack or in the bathtub, never on the bed. Back home, unpack on a hard floor and put the clothes through the dryer.' },
         { title: 'Close bags at the laundromat', text: 'Carry laundry in a closed bag both ways. Do not put anything down on the chairs or sofas.' },
         { title: 'Isolate the bed', text: 'Keep it 15 cm from the wall and put interceptors under the legs. A bed bug cover on the mattress and box spring makes checking easier.' },
         { title: 'Leave fewer hiding spots', text: 'Clear out the space under the bed and caulk the cracks around the baseboards.' },
@@ -288,15 +288,15 @@ const bedBugs: Pest = {
                 ],
               },
             },
-            'Neither works alone. You still need the vacuum, the dryer and a check of the neighbours. Do not try to heat the room yourself. The US Environmental Protection Agency warns that it is dangerous and does not work.',
+            'Neither works alone. You still need the vacuum, the dryer and a check of the neighbouring units. Do not try to heat the room yourself. The US Environmental Protection Agency warns that it is dangerous and does not work.',
           ],
         },
         {
-          heading: 'If you still see some after treatment',
+          heading: 'If you still see bed bugs after treatment',
           blocks: [
             'It can happen in the days that follow. Eggs may have hatched, and some products take time to act. Write down the date and place, keep the bug in a bag and let us know.',
             'Until then, keep sleeping in your bed, leave the interceptors in place and do not wash treated surfaces without checking with us. Do not add store-bought insecticide.',
-            'Montreal public health considers a treatment successful when three follow-up inspections, 14 days apart, find no bed bugs. When one fails, the usual causes are incomplete preparation, neighbouring units treated at a different time or bugs brought back in from outside.',
+            'Montreal public health considers a treatment successful when three follow-up inspections, 14 days apart, find no bed bugs. When a treatment fails, the usual causes are incomplete preparation, neighbouring units treated at a different time or bugs brought back in from outside.',
           ],
         },
         {
@@ -310,7 +310,7 @@ const bedBugs: Pest = {
       faqs: [
         {
           question: 'How many visits does it take to get rid of bed bugs?',
-          answer: 'It depends on how many rooms are affected, the preparation and the neighbours. We plan a second treatment if needed, because eggs can hatch after the first. The inspection is how we give you an answer for your own home.',
+          answer: 'It depends on how many rooms are affected, the preparation and the neighbours. We plan a second treatment if needed, because eggs can hatch after the first. After the inspection, we can tell you what to expect in your home.',
         },
         {
           question: 'Does the dryer kill bed bugs?',
@@ -330,7 +330,7 @@ const bedBugs: Pest = {
         },
         {
           question: 'How much does bed bug treatment cost?',
-          answer: 'From $150 for an apartment, taxes included, and $75 for a second treatment. The number of rooms and the size of the infestation change the amount. You get the price after the inspection, before we start.',
+          answer: 'From $150 for an apartment, taxes included, and $75 for a second treatment. The price depends on the number of rooms and the size of the infestation. You get the price after the inspection, before we start.',
         },
       ],
     },

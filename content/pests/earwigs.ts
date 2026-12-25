@@ -51,7 +51,7 @@ const earwigs: Pest = {
       treatment: [
         "Quelques perce-oreilles en juin ne justifient pas un traitement. Ils sont entrés par erreur. Santé Canada recommande de s'attaquer à la source, dehors, parce que c'est la solution qui dure.",
         "Appelez-nous si vous en trouvez chaque jour malgré les pièges, dans plusieurs pièces ou dans les lits. On fait le tour de la fondation, on repère les accès et les endroits humides, puis on applique au besoin un produit homologué par Santé Canada le long des plinthes et des tuyaux. Tout le monde sort pendant l'application. Le meilleur moment est juin ou le début de juillet, quand ils sont jeunes. Plus tard en été, ça fonctionne moins bien.",
-        "Dehors, la [Ville de Montréal](https://montreal.ca/en/topics/pesticide-use) encadre l'usage des pesticides et en interdit plusieurs. On commence donc par les pièges et le nettoyage. Pour la visite, dégagez un passage le long des murs, à l'intérieur comme à l'extérieur, et gardez une photo des endroits où vous en trouvez.",
+        "Dehors, la [Ville de Montréal](https://montreal.ca/sujets/utilisation-des-pesticides) encadre l'usage des pesticides et en interdit plusieurs. On commence donc par les pièges et le nettoyage. Pour la visite, dégagez un passage le long des murs, à l'intérieur comme à l'extérieur, et gardez une photo des endroits où vous en trouvez.",
       ],
       identification: [
         "Le perce-oreille est brun rougeâtre, luisant et aplati, avec des pattes jaunâtres. Ses antennes font environ la moitié de la longueur du corps. Il a des ailes, mais vole rarement.",
@@ -89,10 +89,10 @@ const earwigs: Pest = {
       ],
       prevention: [
         { title: 'Asséchez le pied du mur', text: 'Réparez les gouttières et les robinets extérieurs qui coulent, et envoyez l\'eau loin de la fondation.' },
-        { title: 'Dégagez la fondation', text: 'Tassez les feuilles, le bois et les pots à l\'écart du mur. Le compost aussi.' },
+        { title: 'Dégagez la fondation', text: 'Éloignez les feuilles, le bois et les pots du mur. Le compost aussi.' },
         { title: 'Bouchez le bas des portes', text: "Posez un coupe-froid neuf sur la porte-patio et la porte du sous-sol. Si vous voyez le jour en dessous, ils passent." },
         { title: 'Calfeutrez avant juin', text: 'Fermez les fentes autour des fenêtres du sous-sol et des tuyaux qui traversent le mur.' },
-        { title: 'Piégez tôt', text: "Commencez au printemps. Les jeunes sont regroupés près du nid et il y en a moins à attraper en juillet." },
+        { title: 'Piégez tôt', text: "Commencez au printemps. Les jeunes sont regroupés près du nid et il vous en restera moins à attraper en juillet." },
       ],
       extraSections: [
         {
@@ -105,7 +105,7 @@ const earwigs: Pest = {
                 "Gardez un peu d'huile au fond d'une boîte de thon et enfoncez-la dans la terre jusqu'au rebord. L'odeur de poisson les attire.",
               ],
             },
-            "Relevez les pièges le matin et videz-les dans l'eau savonneuse. N'en mettez pas à l'huile dans la maison : Santé Canada déconseille les appâts à l'intérieur.",
+            "Relevez les pièges le matin et videz-les dans l'eau savonneuse. Ne mettez pas de piège à l'huile dans la maison : Santé Canada déconseille les appâts à l'intérieur.",
           ],
         },
         {
@@ -119,7 +119,7 @@ const earwigs: Pest = {
       faqs: [
         {
           question: 'Est-ce que les perce-oreilles entrent dans les oreilles?',
-          answer: "Non, c'est une vieille croyance. Ils cherchent des petites cavités sombres, et l'Insectarium admet que l'un d'eux s'est peut-être déjà réfugié dans une oreille par exception. Votre oreille ne fait pas partie de leurs habitats.",
+          answer: "Non, c'est une vieille croyance. Ils cherchent de petites cavités sombres, et l'Insectarium admet que l'un d'eux s'est peut-être déjà réfugié dans une oreille par exception.",
         },
         {
           question: 'Est-ce que les perce-oreilles pincent?',
@@ -144,7 +144,7 @@ const earwigs: Pest = {
       ],
     },
     en: {
-      title: 'Earwigs in the House: What to Do in Montreal',
+      title: 'Earwigs in the house: what to do in Montreal',
       description: 'Earwigs do not crawl into ears and mostly eat garden debris. How to trap them, when they come inside Montreal homes and which gaps to close first.',
       heading: 'Earwigs in the house and garden',
       summary: 'An earwig can pinch if you pick it up, but it is not after your ears. It lives outdoors and gets inside by accident, mostly in June and July. Set traps near the foundation, clear away damp debris and close the gap under your doors.',
@@ -158,7 +158,7 @@ const earwigs: Pest = {
       signs: [
         {
           title: 'Pincers at the back end',
-          text: 'No other insect in your house has them like this. Two brown pincers at the rear means earwig.',
+          text: 'No other insect in your house has them like this. Two brown pincers at the rear mean it is an earwig.',
         },
         {
           title: 'One or two each morning, same spot',
@@ -182,8 +182,8 @@ const earwigs: Pest = {
       ],
       treatment: [
         'A few earwigs in June are not worth a treatment. They came in by mistake. Health Canada recommends dealing with the source outside because that is the fix that lasts.',
-        'Call us if you find them every day despite the traps, in several rooms or in the beds. We walk the foundation, find the openings and the damp spots, then apply a product registered by Health Canada along baseboards and pipes if it is needed. Everyone leaves during the application. June and early July are the best time, while the earwigs are young. Later in the summer it works less well.',
-        'Outdoors, the [City of Montreal](https://montreal.ca/en/topics/pesticide-use) regulates pesticides and bans several of them, so we start with traps and cleanup. For the visit, clear a path along the walls inside and out, and keep a photo of where you find them.',
+        'Call us if you find them every day despite the traps, in several rooms or in the beds. We walk around the foundation, find the openings and the damp spots, then apply a product registered by Health Canada along baseboards and pipes if it is needed. Everyone leaves during the application. June and early July are the best time, while the earwigs are young. Later in the summer it works less well.',
+        'Outdoors, the [City of Montreal](https://montreal.ca/en/topics/pesticide-use) regulates pesticides and bans several of them, so we start with traps and cleanup. For the visit, clear a path along the walls inside and out, and take photos of where you find them.',
       ],
       identification: [
         'Earwigs are reddish brown, shiny and flat, with yellowish legs. Their antennae are about half as long as the body. They have wings but rarely fly.',
@@ -199,7 +199,7 @@ const earwigs: Pest = {
             ],
           },
         },
-        'The cockroach is the mix-up to avoid. An earwig lives outside, while a cockroach breeds in your kitchen. If you are not sure, send us a photo on WhatsApp.',
+        'Do not mistake a cockroach for an earwig. An earwig lives outside, while a cockroach breeds in your kitchen. If you are not sure, send us a photo on WhatsApp.',
       ],
       lifecycle: [
         { title: 'Eggs', text: 'The female lays 30 to 55 eggs in a hole in the ground and guards them. In cold soil they take about 70 days to hatch.' },
@@ -221,7 +221,7 @@ const earwigs: Pest = {
       ],
       prevention: [
         { title: 'Dry out the base of the wall', text: 'Fix leaking gutters and outdoor taps, and send the water away from the foundation.' },
-        { title: 'Clear the foundation', text: 'Keep leaves, wood and pots off the wall. Compost too.' },
+        { title: 'Clear the foundation', text: 'Keep leaves, wood, pots and compost away from the wall.' },
         { title: 'Close the gap under doors', text: 'Put new weatherstripping on the patio door and basement door. If you can see daylight underneath, earwigs fit through.' },
         { title: 'Caulk before June', text: 'Seal around basement windows and any pipe that goes through the wall.' },
         { title: 'Trap early', text: 'Start in spring. The young are still close to the nest, and there will be fewer to catch in July.' },
@@ -237,13 +237,13 @@ const earwigs: Pest = {
                 'Leave a little oil in the bottom of a tuna can and sink it into the soil up to the rim. The fish smell draws them.',
               ],
             },
-            'Check the traps in the morning and empty them into soapy water. Keep the oil ones outside: Health Canada advises against using baits in the home.',
+            'Check the traps in the morning and empty them into soapy water. Keep the oil ones outside, because Health Canada advises against earwig baits in the home.',
           ],
         },
         {
           heading: 'Earwigs in the garden',
           blocks: [
-            'Earwigs eat tender shoots and petals, but they also eat aphids and slug eggs. Penn State rates their garden damage as usually minimal. Space for Life suggests bringing their numbers down without trying to wipe them out.',
+            'Earwigs eat tender shoots and petals, but they also eat aphids and slug eggs. Penn State says their garden damage is usually minimal. Space for Life suggests bringing their numbers down without trying to wipe them out.',
             'If your seedlings are vanishing, go out with a flashlight before you blame them. Planting early helps too, since the plants are bigger by the time earwigs emerge in June.',
           ],
         },
@@ -251,7 +251,7 @@ const earwigs: Pest = {
       faqs: [
         {
           question: 'Do earwigs go in your ears?',
-          answer: 'No, that is an old superstition. They look for small dark spaces, and the Insectarium grants that one may have ended up in an ear at some point. Ears are not where they live.',
+          answer: 'No, that is an old superstition. They look for small dark spaces, and the Insectarium admits that one may have ended up in an ear at some point. Ears are not where they live.',
         },
         {
           question: 'Do earwigs pinch?',

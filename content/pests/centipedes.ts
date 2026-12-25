@@ -78,7 +78,7 @@ const centipedes: Pest = {
         'Fissures de la dalle de béton et joints de dilatation',
         'Pourtour de la pompe de puisard',
         "Drains de plancher dont le siphon est à sec",
-        'Murs de blocs de béton, surtout où un tuyau les traverse',
+        'Murs de blocs de béton, surtout là où un tuyau les traverse',
         'Derrière les plinthes de la salle de bain',
         "Vide sanitaire et écorce du bois de chauffage",
       ],
@@ -144,21 +144,21 @@ const centipedes: Pest = {
       ],
     },
     en: {
-      title: 'House Centipedes in Montreal: Harmless or Not?',
+      title: 'House centipedes in Montreal: bites and what to do',
       description: 'That fast, leggy thing on the basement wall is a house centipede. Whether it bites, why it is there and what to do before you pay anyone to treat it.',
       heading: 'House centipedes in Montreal homes',
-      summary: 'The leggy creature that shoots across the basement wall is a house centipede. It does not go after people and rarely gets through skin. Seeing them often means the room is damp and has insects to eat. Start by drying it out.',
+      summary: 'The long-legged bug that runs across the basement wall is a house centipede. It does not go after people, and its bite rarely breaks the skin. Seeing them often means the room is damp and has insects to eat. Start by drying it out.',
       imageCaption: 'A house centipede has 15 pairs of long, banded legs.',
       facts: [
         { label: 'Size', value: '2.5 to 5 cm, not counting legs' },
         { label: 'Legs', value: '15 pairs, banded' },
-        { label: 'Danger', value: 'Bites are rare, like a bee sting' },
+        { label: 'Danger', value: 'Bites are rare and feel like a bee sting' },
         { label: 'Where', value: 'Basement, bathroom, floor drains' },
       ],
       signs: [
         {
           title: 'A dash when the light goes on',
-          text: 'They come out at night. You mostly meet them on the way down to the basement or into the bathroom, already running for a crack.',
+          text: 'They come out at night. You mostly see them when you go down to the basement or into the bathroom, as they run for a crack.',
         },
         {
           title: 'Small ones with fewer legs',
@@ -235,7 +235,7 @@ const centipedes: Pest = {
               list: [
                 'Silverfish or booklice: the room is too humid.',
                 'Woodlice: the foundation is wet or cracked.',
-                'Small tan cockroaches with two dark lines behind the head: call us, they multiply fast.',
+                'Small tan cockroaches with two dark lines behind the head: call us, because they multiply fast.',
                 'Nothing on the traps: probably a few centipedes passing through.',
               ],
             },
@@ -244,14 +244,14 @@ const centipedes: Pest = {
         {
           heading: 'If you rent',
           blocks: [
-            "You cannot vacuum your way out of a water leak or a sweating wall. Montreal public health asks tenants to tell the landlord quickly about any water getting in, and asks landlords to find the source and fix it. Write to yours with a photo of the wall and the reading from your humidity gauge. Our guide covers [who pays the exterminator](guide/who-pays-exterminator) if it comes to that.",
+            "A vacuum will not fix a water leak or a sweating wall. Montreal public health asks tenants to tell the landlord quickly about any water getting in, and asks landlords to find the source and fix it. Write to yours with a photo of the wall and the reading from your humidity gauge. Our guide covers [who pays the exterminator](guide/who-pays-exterminator) if it comes to that.",
           ],
         },
       ],
       faqs: [
         {
           question: 'Are house centipedes dangerous?',
-          answer: 'No. They have venom to stop insects, but their fangs rarely get through human skin. At worst it hurts like a bee sting for a few hours.',
+          answer: 'No. They have venom to paralyze insects, but their fangs rarely get through human skin. At worst it hurts like a bee sting for a few hours.',
         },
         {
           question: 'Why are there centipedes in my basement?',
@@ -263,7 +263,7 @@ const centipedes: Pest = {
         },
         {
           question: 'Can a house centipede get in my bed?',
-          answer: 'It can climb walls, so yes, but there is nothing there for it. It is after insects and moisture. Pull the bed away from the wall if the idea bothers you.',
+          answer: 'It is possible, since they climb walls, but there is nothing for them in a bed. They are after insects and moisture. Pull the bed away from the wall if the idea bothers you.',
         },
         {
           question: 'Are they dangerous to my cat or dog?',
@@ -271,7 +271,7 @@ const centipedes: Pest = {
         },
         {
           question: 'How much does house centipede treatment cost?',
-          answer: 'It starts at $100 for an apartment, taxes included. If the traps show cockroaches, you need that treatment instead, which starts at $120. See the [prices](prices) page.',
+          answer: 'It starts at $100 for an apartment, taxes included. If the traps show cockroaches, you need cockroach treatment instead, which starts at $120. See the [prices](prices) page.',
         },
       ],
     },

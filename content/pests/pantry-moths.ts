@@ -49,7 +49,7 @@ const pantryMoths: Pest = {
         'Rangez le reste dans du verre, du métal ou du plastique rigide à couvercle étanche.',
       ],
       treatment: [
-        "On préfère vous le dire avant que vous payiez : une infestation de mites alimentaires se règle en trouvant le bon sac. Un insecticide n'atteint pas les larves dans un emballage, et il n'a rien à faire près de la nourriture.",
+        "Une infestation de mites alimentaires se règle en trouvant le bon sac, et vous pouvez le faire sans nous. Un insecticide n'atteint pas les larves dans un emballage, et il n'a rien à faire près de la nourriture.",
         'Appelez-nous si :',
         {
           list: [
@@ -187,7 +187,7 @@ const pantryMoths: Pest = {
         'Store the rest in glass, metal or hard plastic with a tight lid.',
       ],
       treatment: [
-        'We would rather tell you before you pay: a pantry moth problem is solved by finding the right bag. Insecticide cannot reach larvae inside a package, and it has no business near food.',
+        'A pantry moth problem is solved by finding the infested bag, and we would rather tell you that before you pay. Insecticide cannot reach larvae inside a package, and it should not be used near food.',
         'Call us if:',
         {
           list: [
@@ -197,7 +197,7 @@ const pantryMoths: Pest = {
             'it is a grocery store, restaurant or warehouse. See our page for [businesses](commercial).',
           ],
         },
-        'We then inspect the kitchen and what surrounds it: behind appliances, under cabinet kickboards, the basement storage, and sometimes an old rodent nest full of grain. The price is given by phone and the quote is free.',
+        'We then check behind the appliances, under the cabinet kickplates, in basement storage and sometimes in an old rodent nest full of grain. We give the price by phone, and the quote is free.',
       ],
       identification: [
         'At rest, a pantry moth folds its wings along its body. The front third is pale grey and the rest is coppery brown. If your moth is one solid colour and came out of a closet, it is a [clothes moth](pest/clothes-moths), and the fix is completely different.',
@@ -206,7 +206,7 @@ const pantryMoths: Pest = {
             caption: 'Which insect is in your kitchen?',
             head: ['Clue', 'Pantry moth', 'Clothes moth', 'Fruit fly'],
             rows: [
-              ['Look', 'Grey and coppery brown moth', 'Plain gold moth', 'Tiny fly with red eyes'],
+              ['Appearance', 'Grey and coppery brown moth', 'Plain gold moth', 'Tiny fly with red eyes'],
               ['Size', '8 to 10 mm', '6 to 8 mm', '3 mm'],
               ['Where', 'Pantry, ceiling', 'Closet, wool rugs', 'Fruit, compost, empty bottles'],
               ['Source', 'Dry food', 'Wool, fur, feathers', 'Anything fermenting'],
@@ -214,7 +214,7 @@ const pantryMoths: Pest = {
             ],
           },
         },
-        'Tiny flies circling the fruit bowl have their own page: [fruit flies](pest/fruit-flies).',
+        'For tiny flies circling the fruit bowl, see our [fruit flies](pest/fruit-flies) page.',
       ],
       lifecycle: [
         { title: 'Egg', text: 'A female lays 200 to 300 eggs right on the food. They are too small for you to see.' },
@@ -236,9 +236,9 @@ const pantryMoths: Pest = {
       ],
       prevention: [
         { title: 'Check the package in the store', text: 'Leave a punctured or webbed bag on the shelf. Eggs often come home with the groceries.' },
-        { title: 'Freeze the big bags', text: 'Four to seven days at -18 °C when you bring them home, then into a container.' },
+        { title: 'Freeze the big bags', text: 'Freeze them for four to seven days at -18 °C when you bring them home, then move them into a container.' },
         { title: 'Pick the right jar', text: 'Glass, metal or thick plastic. Larvae can chew through a zip bag.' },
-        { title: 'Buy two to four months at a time', text: "Last year's forgotten flour is the most ordinary source there is." },
+        { title: 'Buy two to four months at a time', text: "Flour forgotten since last year is the most common source." },
         { title: 'Watch the pet food', text: 'Kibble and birdseed sit in one place for a long time. Keep them in a pail with a tight lid.' },
       ],
       extraSections: [
@@ -256,7 +256,7 @@ const pantryMoths: Pest = {
             {
               list: [
                 'Throw out anything with threads, larvae or clumps.',
-                'Freeze normal-looking products that sat nearby, four to seven days at -18 °C. An entomologist at the Montreal Insectarium suggests alternating one or two stays in the freezer with a few days at room temperature.',
+                'Freeze normal-looking products that sat nearby for four to seven days at -18 °C. An entomologist at the Montreal Insectarium suggests alternating one or two stays in the freezer with a few days at room temperature.',
                 'Keep cans and screw-top glass jars once you have wiped them.',
               ],
             },

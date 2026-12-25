@@ -50,7 +50,7 @@ const woodlice: Pest = {
         "Pendant la prochaine pluie, regardez où l'eau tombe des gouttières et si elle reste contre la fondation.",
       ],
       treatment: [
-        "Traiter des cloportes est de l'argent gaspillé dans la plupart des cas, et on aime mieux vous le dire avant que vous appeliez. [Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html) ne recommande pas d'insecticide à l'intérieur, parce qu'ils se déshydratent tout seuls. L'[Université du Kentucky](https://entomology.mgcafe.uky.edu/ef439) ajoute que les produits appliqués dehors règlent rarement un problème qui revient, tant que l'eau reste là.",
+        "Traiter des cloportes, c'est de l'argent gaspillé dans la plupart des cas, et on aime mieux vous le dire avant que vous appeliez. [Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html) ne recommande pas d'insecticide à l'intérieur, parce qu'ils se déshydratent tout seuls. L'[Université du Kentucky](https://entomology.mgcafe.uky.edu/ef439) ajoute que les produits appliqués dehors règlent rarement un problème qui revient, tant que l'eau reste là.",
         "Une visite devient utile quand ils sont nombreux malgré un sous-sol asséché, quand vous ne trouvez pas par où ils entrent, ou quand d'autres bestioles sont apparues en même temps. On inspecte la fondation, les fenêtres et le bois humide, et on vous dit ce qu'il faut boucher. Si un produit est justifié, il est homologué par Santé Canada et on l'applique aux points d'entrée. Tout le monde sort pendant l'application.",
         "Les cloportes ne sont pas dans notre liste de prix. Décrivez la situation au téléphone ou envoyez une photo, et on vous donne un montant. Avant la visite, dégagez le bas des murs du sous-sol et notez où l'eau s'infiltre.",
       ],
@@ -86,7 +86,7 @@ const woodlice: Pest = {
       ],
       health: [
         "Selon Santé Canada, les cloportes ne mordent pas, ne piquent pas, ne transmettent aucune maladie et ne s'attaquent ni à la nourriture, ni aux vêtements, ni au bois. Un enfant ou un chat peut en toucher un sans danger.",
-        "L'eau qui les attire mérite plus d'attention. Un sous-sol assez humide pour les garder en vie peut aussi faire pousser de la moisissure et ramollir le bois, ce qui intéresse les [fourmis charpentières](pest/carpenter-ants).",
+        "Un sous-sol assez humide pour les garder en vie peut aussi faire pousser de la moisissure et ramollir le bois, ce qui intéresse les [fourmis charpentières](pest/carpenter-ants).",
       ],
       prevention: [
         { title: "Éloignez l'eau du mur", text: "Rallongez les descentes de gouttière et refaites la pente pour que la pluie coule loin de la maison." },
@@ -139,12 +139,12 @@ const woodlice: Pest = {
         },
         {
           question: 'Faut-il un exterminateur pour des cloportes?',
-          answer: "Rarement. Appelez-nous s'il en entre beaucoup malgré un sous-sol sec, ou si vous n'êtes pas certain de ce que vous voyez. L'inspection et la soumission sont gratuites, et le prix vous est donné par téléphone.",
+          answer: "Rarement. Appelez-nous s'il en entre beaucoup malgré un sous-sol sec, ou si vous n'êtes pas certain de ce que vous voyez. L'inspection et la soumission sont gratuites, et on vous donne le prix au téléphone.",
         },
       ],
     },
     en: {
-      title: 'Woodlice in Montreal Basements: What to Do',
+      title: 'Woodlice in Montreal basements: what to do',
       description: 'Woodlice (sowbugs and pillbugs) do not bite or eat your house. If they stay alive in your Montreal basement, it is too damp. Where to look for the water.',
       heading: 'Woodlice, sowbugs and pillbugs in the basement',
       summary: 'Woodlice are small grey crustaceans that do not bite or damage a house. In a dry room they die within days. If you see live ones every week, look for a leak, a crack or rotting wood. A broom is enough for the ones already inside.',
@@ -170,7 +170,7 @@ const woodlice: Pest = {
         },
         {
           title: 'Woodlice in soft wood',
-          text: 'They eat wood that is already rotten. Push a screwdriver in: if the wood gives, it needs replacing and the water needs finding.',
+          text: 'They eat wood that is already rotten. Push a screwdriver in. If the wood gives, replace it and find where the water comes from.',
         },
       ],
       actNow: [
@@ -181,9 +181,9 @@ const woodlice: Pest = {
         'Next time it rains, watch where the gutters empty and whether water sits against the foundation.',
       ],
       treatment: [
-        'Most of the time, treating woodlice is a waste of money, and we would rather say so before you call. [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html) does not recommend indoor insecticide because they dehydrate without any help. The [University of Kentucky](https://entomology.mgcafe.uky.edu/ef439) adds that spraying outdoors is unlikely to fix a recurring problem while the moisture is still there.',
-        'A visit helps when there are many of them in a basement you have already dried out, when you cannot find the way in, or when other creatures showed up at the same time. We check the foundation, the windows and any damp wood, and tell you what to seal. If a product is justified, it is registered by Health Canada and we apply it at the entry points. Everyone leaves during the application.',
-        'Woodlice are not on our price list. Describe what you see by phone or send a photo, and we will give you an amount. Before the visit, clear the base of the basement walls and note where water gets in.',
+        'Most of the time, treating woodlice is a waste of money. [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html) does not recommend indoor insecticide because they dry out on their own. The [University of Kentucky](https://entomology.mgcafe.uky.edu/ef439) adds that spraying outdoors is unlikely to fix a recurring problem while the moisture is still there.',
+        'A visit helps when there are many of them in a basement you have already dried out, when you cannot find the way in, or when other bugs showed up at the same time. We check the foundation, the windows and any damp wood, and tell you what to seal. If a product is justified, it is registered by Health Canada and we apply it at the entry points. Everyone leaves during the application.',
+        'Woodlice are not on our price list. Describe what you see by phone or send a photo, and we will give you a price. Before the visit, clear the base of the basement walls and note where water gets in.',
       ],
       identification: [
         'A woodlouse is oval and grey, with a rounded back made of overlapping plates and seven pairs of legs. It is a crustacean, closer to a shrimp than to an insect. Two kinds live around houses.',
@@ -217,14 +217,14 @@ const woodlice: Pest = {
       ],
       health: [
         'Health Canada says woodlice do not bite, sting or spread disease, and do not infest food, clothing or wood. A child or a cat can touch one without any trouble.',
-        'The water that draws them deserves more attention. A basement damp enough to keep them alive can also grow mould and soften wood, and soft wood attracts [carpenter ants](pest/carpenter-ants).',
+        'A basement damp enough to keep them alive can also grow mould and soften wood, and soft wood attracts [carpenter ants](pest/carpenter-ants).',
       ],
       prevention: [
         { title: 'Send water away from the wall', text: 'Extend the downspouts and regrade so rain runs away from the house.' },
         { title: 'Pull the mulch back', text: 'Cornell suggests a strip of crushed stone 45 to 90 cm wide, with no plants, along the foundation.' },
-        { title: 'Seal the foundation', text: 'Cracks, gaps around pipes, basement window frames. Get it done before fall.' },
+        { title: 'Seal the foundation', text: 'Fill cracks and the gaps around pipes and basement window frames before fall.' },
         { title: 'Dry the basement', text: 'Run a dehumidifier or a small fan, and keep boxes on shelves.' },
-        { title: 'Replace rotten wood', text: 'Doorsills, window frames, the bottom step: as long as there is soft, wet wood, they have something to eat.' },
+        { title: 'Replace rotten wood', text: 'Check doorsills, window frames and the bottom step. As long as there is soft, wet wood, they have something to eat.' },
       ],
       extraSections: [
         {
@@ -262,7 +262,7 @@ const woodlice: Pest = {
         },
         {
           question: 'Do woodlice eat the wood in my house?',
-          answer: 'They eat wood that is already rotten and leave sound wood alone. The water did the damage. If you find sawdust or holes in a beam, think of [carpenter ants](pest/carpenter-ants) and call us.',
+          answer: 'They eat wood that is already rotten and leave sound wood alone. The water did the damage. If you find sawdust or holes in a beam, it may be [carpenter ants](pest/carpenter-ants), so call us.',
         },
         {
           question: 'How do I get rid of woodlice naturally?',

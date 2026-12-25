@@ -54,7 +54,7 @@ const clothesMoths: Pest = {
         "Vous sortez avec vos animaux pendant l'application, et le technicien vous dit quand revenir. Le prix pour les mites n'est pas affiché : on vous le donne [au téléphone](contact) après quelques questions sur les pièces touchées.",
       ],
       identification: [
-        "On distingue les deux mites par l'endroit où vous les voyez et par la couleur des ailes. La mite de vêtements ne s'intéresse pas à votre farine, et la mite alimentaire laisse vos chandails tranquilles.",
+        "Pour distinguer les deux mites, regardez où elles sont et la couleur de leurs ailes. La mite de vêtements ne s'intéresse pas à votre farine, et la mite alimentaire laisse vos chandails tranquilles.",
         {
           table: {
             caption: 'Mite de vêtements ou mite alimentaire',
@@ -115,7 +115,7 @@ const clothesMoths: Pest = {
           heading: 'Cèdre et lavande',
           blocks: [
             "L'huile du cèdre peut tuer de très petites larves, pas les grosses, et elle s'épuise après quelques années. Un coffre protège surtout parce qu'il ferme bien. Québec le déconseille d'ailleurs pour les textiles de valeur : ce bois est acide et peut jaunir le tissu.",
-            "Protégez-Vous suggère des sachets de lavande, une odeur que les mites n'aiment pas. On n'a trouvé aucune source qui dit que la lavande tue les larves déjà installées. Lavez d'abord, parfumez ensuite si vous aimez l'odeur.",
+            "Protégez-Vous suggère des sachets de lavande, une odeur que les mites n'aiment pas. À notre connaissance, rien ne montre que la lavande tue les larves déjà installées. Lavez d'abord, parfumez ensuite si vous aimez l'odeur.",
           ],
         },
       ],
@@ -175,14 +175,14 @@ const clothesMoths: Pest = {
       actNow: [
         'Take everything out of the affected closet. Check each piece of wool, silk, fur and down, seams included.',
         'Wash what can take it at 49 °C or hotter for 20 to 30 minutes. Send the rest to the dry cleaner or the freezer.',
-        'Brush whatever you cannot wash or freeze outside, in the sun. Work on the folds and pockets.',
+        'If something cannot be washed or frozen, brush it outside in the sun. Work on the folds and pockets.',
         'Vacuum shelves, cracks, baseboards and the heating vent, then empty the vacuum outside.',
         'Put back treated clothes only, in garment bags or closed bins.',
       ],
       treatment: [
         'Three chewed sweaters and one closet to empty is a job you can do yourself. The dry cleaner and the vacuum will handle it. A visit makes sense when moths are in several rooms, in wall-to-wall wool carpet or in upholstered furniture, or when they come back after a full cleaning.',
-        'On site, we look for whatever is feeding them outside the closet. An old wasp nest, dead insects in a wall or dog hair packed under a baseboard is enough. If needed, we treat cracks and carpet edges with a product registered by Health Canada. No insecticide goes on clothing or bedding.',
-        'You and your pets go out during the application, and the technician tells you when to return. We do not post a price for moths. You get it [by phone](contact) after a few questions about the rooms affected.',
+        'On site, we look for whatever is feeding them outside the closet. An old wasp nest, dead insects in a wall or dog hair packed under a baseboard is enough to feed them. If needed, we treat cracks and carpet edges with a product registered by Health Canada. No insecticide goes on clothing or bedding.',
+        'You and your pets leave during the application, and the technician tells you when to return. We do not post a price for moths. You get it [by phone](contact) after a few questions about the rooms affected.',
       ],
       identification: [
         'You can tell the two moths apart by where you see them and by the colour of the wings. A clothes moth has no interest in your flour, and a pantry moth leaves your sweaters alone.',
@@ -203,7 +203,7 @@ const clothesMoths: Pest = {
         'No silk, but brown hairy skins? You probably have [carpet beetles](pest/carpet-beetles).',
       ],
       lifecycle: [
-        { title: 'Egg', text: 'A female lays 40 to 50 over two or three weeks. In warm weather they hatch in 4 to 10 days.' },
+        { title: 'Egg', text: 'A female lays 40 to 50 eggs over two or three weeks. In warm weather they hatch in 4 to 10 days.' },
         { title: 'Larva', text: 'It feeds for anywhere between 35 days and two and a half years, depending on temperature and food.' },
         { title: 'Cocoon', text: 'It lasts 8 to 10 days in summer and 3 to 4 weeks in winter.' },
         { title: 'Moth', text: 'It makes no holes. The female lays her eggs near wool, then dies. A heated home sees about two generations a year.' },
@@ -218,11 +218,11 @@ const clothesMoths: Pest = {
       ],
       health: [
         'Clothes moths do not bite. They damage clothing, rugs and the occasional piano.',
-        'The product people buy to chase them off causes more trouble. The Quebec government advises against mothballs because they are dangerous to your health. They only kill inside an airtight container. Hung in a closet, they let larvae keep eating while you breathe the fumes.',
+        'Do not use mothballs. The Quebec government advises against them because they are dangerous to your health. They only kill inside an airtight container. Hung in a closet, they let larvae keep eating while you breathe the fumes.',
       ],
       prevention: [
         { title: 'Wash before storing', text: 'Larvae prefer fabric stained with sweat or food. A coat worn all winter gets cleaned before it goes to the back of the closet.' },
-        { title: 'Seal it', text: 'A plastic bin with a gasket or a tightly closed garment bag protects better than any smell.' },
+        { title: 'Seal it', text: 'A plastic bin with a gasket or a tightly closed garment bag protects better than any scented product.' },
         { title: 'Quarantine second-hand finds', text: 'A thrift store coat or a wool rug goes to the cleaner or the freezer before it goes near your closet.' },
         { title: 'Move your woollens around', text: 'Two or three times a year, take them out, shake them and brush them in daylight.' },
         { title: 'Set a pheromone trap', text: 'It attracts males only. It will not end an infestation, but it tells you early that one has started.' },
@@ -245,7 +245,7 @@ const clothesMoths: Pest = {
         {
           heading: 'Cedar and lavender',
           blocks: [
-            'Cedar oil can kill very small larvae but does nothing to the big ones, and it wears out after several years. A chest protects mostly because it closes tightly. Quebec advises against cedar for valuable textiles: the wood is acidic and can yellow the fabric.',
+            'Cedar oil can kill very small larvae but does nothing to the big ones, and it loses strength after a few years. A chest protects mostly because it closes tightly. Quebec advises against cedar for valuable textiles because the wood is acidic and can yellow the fabric.',
             'The consumer magazine Protégez-Vous suggests lavender sachets, a smell moths dislike. We found no source saying lavender kills larvae that have already moved in. Wash first, then add a sachet if you like the smell.',
           ],
         },

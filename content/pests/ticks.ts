@@ -16,7 +16,7 @@ const ticks: Pest = {
       title: 'Tiques à Montréal : quoi faire après une piqûre',
       description: "Toute l'île de Montréal est à risque pour la maladie de Lyme depuis 2024. Comment retirer une tique, quand appeler le 811 et quoi faire dans votre cour.",
       heading: 'Tiques à Montréal : les reconnaître et les retirer',
-      summary: "La tique à pattes noires peut transmettre la maladie de Lyme, et toute l'île de Montréal est une zone à risque depuis 2024. Retirez-la tout de suite avec une pince fine, gardez-la, puis appelez Info-Santé 811. Le risque est très faible si elle est restée accrochée moins de 24 heures.",
+      summary: "Retirez la tique tout de suite avec une pince fine, gardez-la, puis appelez Info-Santé 811. La tique à pattes noires peut transmettre la maladie de Lyme, et toute l'île de Montréal est une zone à risque depuis 2024. Le risque est très faible si elle est restée accrochée moins de 24 heures.",
       imageCaption: "Avant de se nourrir, une tique mesure de 1 à 3 mm. On la prend facilement pour un grain de beauté.",
       facts: [
         { label: 'Taille avant un repas', value: '1 à 3 mm' },
@@ -32,7 +32,7 @@ const ticks: Pest = {
       ],
       actNow: [
         "Saisissez la tique avec un tire-tique ou une pince à sourcils, le plus près possible de la peau. N'utilisez pas vos doigts et ne pressez pas son abdomen.",
-        "Tirez doucement et sans arrêter, sans tourner. Si la tête reste dans la peau et ne vient pas avec la pince, laissez-la et laissez la peau guérir.",
+        "Tirez doucement et sans arrêter, sans tourner. Si la tête reste dans la peau et ne vient pas avec la pince, n'insistez pas et laissez la peau guérir.",
         "Lavez la peau et vos mains à l'eau et au savon.",
         "Mettez la tique au réfrigérateur dans un contenant fermé, comme un flacon à pilules vide. Notez la date, le lieu et l'endroit du corps.",
         "Appelez Info-Santé 811 ou parlez vite à un pharmacien. Selon la situation, vous pourriez recevoir un antibiotique préventif.",
@@ -80,11 +80,11 @@ const ticks: Pest = {
       ],
       prevention: [
         { title: 'Couvrez vos jambes', text: "Pantalon long et clair, bas de pantalon dans les chaussettes, souliers fermés. Une tique se voit mieux sur un tissu pâle." },
-        { title: 'DEET ou icaridine', text: "Ce sont les deux ingrédients que Québec conseille contre les tiques. L'eucalyptus citron et l'huile de soya ne conviennent pas pour elles." },
+        { title: 'DEET ou icaridine', text: "Ce sont les deux ingrédients que Québec conseille contre les tiques. L'eucalyptus citron et l'huile de soya ne conviennent pas contre les tiques." },
         { title: 'Marchez au milieu du sentier', text: "Les tiques attendent dans les herbes, sur les côtés. Le conseil vaut aussi pour le chien." },
         { title: 'Douche dans les deux heures', text: "Elle décroche les tiques qui ne sont pas encore fixées et vous donne l'occasion d'examiner votre peau. Faites pareil avec les enfants à l'heure du bain." },
         { title: 'Vêtements à la sécheuse', text: "Dix minutes à température élevée suffisent. Si le linge est trop sale, lavez-le d'abord à l'eau chaude, puis séchez-le à température élevée au moins 60 minutes." },
-        { title: "Brossez l'animal", text: "Vérifiez-le dans les deux heures après la promenade et demandez au vétérinaire un produit contre les tiques. Le même rendez-vous peut régler les [puces](pest/fleas)." },
+        { title: "Brossez l'animal", text: "Examinez-le dans les deux heures qui suivent la promenade et demandez au vétérinaire un produit contre les tiques. Le même rendez-vous peut régler les [puces](pest/fleas)." },
       ],
       extraSections: [
         {
@@ -118,7 +118,7 @@ const ticks: Pest = {
         },
         {
           question: 'Combien de temps une tique doit-elle rester accrochée pour transmettre la maladie de Lyme?',
-          answer: "Sous les 24 heures, le risque est très faible, même dans un secteur touché. Il monte plus elle reste longtemps. Comme on ignore souvent à quelle heure elle s'est accrochée, retirez-la tout de suite et appelez le 811.",
+          answer: "À moins de 24 heures, le risque est très faible, même dans un secteur touché. Plus elle reste longtemps, plus il augmente. Comme on ignore souvent à quelle heure elle s'est accrochée, retirez-la tout de suite et appelez le 811.",
         },
         {
           question: 'Peut-on vaporiser de la perméthrine sur ses vêtements au Canada?',
@@ -126,7 +126,7 @@ const ticks: Pest = {
         },
         {
           question: 'Peut-on avoir une infestation de tiques dans la maison?',
-          answer: "La tique à pattes noires vit dehors, dans les endroits humides. Celle que vous trouvez à l'intérieur est arrivée sur un animal, un vêtement ou un sac. Enlevez-la, vérifiez tout le monde et passez les vêtements à la sécheuse. Si vous voyez plusieurs petits insectes bruns près du lit, pensez plutôt aux punaises de lit.",
+          answer: "Pas avec la tique à pattes noires, qui vit dehors, dans les endroits humides. Celle que vous trouvez à l'intérieur est arrivée sur un animal, un vêtement ou un sac. Enlevez-la, vérifiez tout le monde et passez les vêtements à la sécheuse. Si vous voyez plusieurs petits insectes bruns près du lit, pensez plutôt aux punaises de lit.",
         },
         {
           question: 'Faut-il faire analyser la tique?',
@@ -138,11 +138,11 @@ const ticks: Pest = {
       title: 'Ticks in Montreal: what to do after a bite',
       description: 'The whole island of Montreal has been a Lyme disease risk zone since 2024. How to remove a tick, when to call 811 and what you can do in your yard.',
       heading: 'Ticks in Montreal: how to spot and remove them',
-      summary: 'The blacklegged tick can carry Lyme disease, and the whole island of Montreal has been a risk zone since 2024. Remove it right away with fine tweezers, keep it, then call Info-Santé 811. The risk is very low if it was attached for less than 24 hours.',
+      summary: 'Remove the tick right away with fine tweezers, keep it, then call Info-Santé at 811. The blacklegged tick can carry Lyme disease, and the whole island of Montreal has been a risk zone since 2024. The risk is very low if it was attached for less than 24 hours.',
       imageCaption: 'Before feeding, a tick is 1 to 3 mm long. It is easy to mistake for a mole.',
       facts: [
         { label: 'Size before feeding', value: '1 to 3 mm' },
-        { label: 'Active', value: 'From 4°C, with no snow cover' },
+        { label: 'Active', value: 'From 4 °C, with no snow cover' },
         { label: 'Lyme in Montreal', value: '161 cases reported in 2025' },
         { label: 'After a bite', value: 'Info-Santé 811' },
       ],
@@ -157,12 +157,12 @@ const ticks: Pest = {
         'Pull gently and steadily, without twisting. If the head stays in the skin and will not come out with the tweezers, leave it and let the skin heal.',
         'Wash the skin and your hands with soap and water.',
         'Put the tick in the fridge in a closed container, such as an empty pill bottle. Write down the date, the place and the part of the body.',
-        'Call Info-Santé 811 or talk to a pharmacist soon. Depending on the situation, you may be given a preventive antibiotic.',
+        'Call Info-Santé at 811 or talk to a pharmacist as soon as you can. Depending on the situation, you may be given a preventive antibiotic.',
       ],
       treatmentHeading: 'What we can do for you',
       treatment: [
         'We do not sell yard spraying for ticks. The City of Montreal restricts outdoor pesticide use, and none of the steps Quebec recommends around the home call for a pesticide. You will find them further down, in the section about your yard.',
-        "What we can do is look at a photo. Send it on WhatsApp and we will tell you if it looks like a tick, a [bed bug](pest/bed-bugs) or something else. To find out which species of tick you have, use [eTick](https://www.etick.ca/), a public service run by Bishop's University that works from photos. Do not wait for the answer to call 811.",
+        "We can look at a photo, though. Send it on WhatsApp and we will tell you if it looks like a tick, a [bed bug](pest/bed-bugs) or something else. To find out which species of tick you have, use [eTick](https://www.etick.ca/), a public service run by Bishop's University that works from photos. Do not wait for the answer to call 811.",
         'If you keep finding small bugs at home and cannot tell what they are, call us at 514 582-4400. If we need to come over, we give you the price on the phone.',
       ],
       identification: [
@@ -183,10 +183,10 @@ const ticks: Pest = {
         'A tick that has fed looks different. It gets paler and rounder, then turns grey-brown, so the sizes and colours in the table only hold for an unfed tick.',
       ],
       lifecycle: [
-        { title: 'Larva', text: 'The smallest stage. It has to feed on blood before it can move on to the next one, and so does the nymph.' },
-        { title: 'Nymph', text: 'The size of a poppy seed and busiest in spring and summer. People often miss it, so it tends to stay attached longer.' },
-        { title: 'Adult', text: 'About as big as a sesame seed and easier to notice. Fall is its season.' },
-        { title: 'In winter', text: 'A tick can move as soon as it is 4°C. It cannot get through snow cover, but a December thaw on bare ground is enough.' },
+        { title: 'Larva', text: 'This is the smallest stage. It has to feed on blood before it can move on to the next one, and so does the nymph.' },
+        { title: 'Nymph', text: 'It is the size of a poppy seed and most active in spring and summer. People often miss it, so it tends to stay attached longer.' },
+        { title: 'Adult', text: 'It is about the size of a sesame seed, so it is easier to notice. It is most active in fall.' },
+        { title: 'In winter', text: 'A tick can move as soon as it is 4 °C. It cannot get through snow cover, but a December thaw on bare ground is enough.' },
       ],
       hidingPlaces: [
         'Tall grass along trails',
@@ -197,13 +197,13 @@ const ticks: Pest = {
       ],
       health: [
         'After a bite, the risk of Lyme disease is very low if the tick was attached for less than 24 hours. It goes up after that.',
-        'Between 60 and 80% of infected people get a rash. Fatigue, fever and muscle aches can come with it. Call 811 or see a doctor if the rash reaches 5 cm, lasts more than 48 hours, or if other symptoms show up in the days, weeks or months that follow. Lyme disease is treated with antibiotics, and most people recover quickly and fully.',
+        'Between 60 and 80% of infected people get a rash. Fatigue, fever and muscle aches can come with it. Call 811 or see a doctor if the rash reaches 5 cm or lasts more than 48 hours, or if other symptoms show up in the days, weeks or months that follow. Lyme disease is treated with antibiotics, and most people recover quickly and fully.',
         'The same tick can also spread anaplasmosis and, more rarely, babesiosis. Anaplasmosis causes fever, headaches and muscle pain 5 to 21 days after the bite. Mention the bite to whoever treats you.',
       ],
       prevention: [
         { title: 'Cover your legs', text: 'Long, light-coloured pants tucked into your socks, and closed shoes. A tick shows up better on pale fabric.' },
         { title: 'DEET or icaridin', text: 'These are the two ingredients Quebec recommends for ticks. Lemon eucalyptus and soybean oil repellents are not suitable for them.' },
-        { title: 'Walk mid-trail', text: 'Ticks wait in the grass on the sides. The same goes for your dog.' },
+        { title: 'Walk in the middle of the trail', text: 'Ticks wait in the grass on the sides. The same goes for your dog.' },
         { title: 'Shower within two hours', text: 'It washes off ticks that have not attached yet and gives you a chance to check your skin. Do the same for kids at bath time.' },
         { title: 'Put clothes in the dryer', text: 'Ten minutes on high heat is enough. If the clothes are too dirty for that, wash them in hot water first, then dry them on high for at least 60 minutes.' },
         { title: 'Brush your pet', text: 'Check it within two hours of the walk and ask your vet for a tick product. The same appointment can take care of [fleas](pest/fleas).' },
@@ -248,7 +248,7 @@ const ticks: Pest = {
         },
         {
           question: 'Can ticks infest a house?',
-          answer: 'Blacklegged ticks live outdoors in damp places. One you find inside came in on a pet, on clothing or on a bag. Remove it, check everyone and run the clothes through the dryer. If you see several small brown insects near a bed, think of bed bugs instead.',
+          answer: 'Not blacklegged ticks. They live outdoors in damp places. One you find inside came in on a pet, on clothing or on a bag. Remove it, check everyone and run the clothes through the dryer. If you see several small brown insects near a bed, check for bed bugs instead.',
         },
         {
           question: 'Should I get the tick tested?',

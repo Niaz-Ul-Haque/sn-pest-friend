@@ -16,7 +16,7 @@ const houseFlies: Pest = {
       title: 'Mouches domestiques et pollénies à Montréal : que faire',
       description: "Des mouches dans la maison en été, ou de grosses mouches lentes aux fenêtres en hiver? Ce n'est pas la même espèce. Reconnaître la vôtre et s'en débarrasser.",
       heading: "Mouches dans la maison, l'été comme l'hiver",
-      summary: "L'été, la mouche domestique vient des déchets : nettoyez les poubelles et réparez les moustiquaires. L'hiver, les grosses mouches lentes aux fenêtres sont des pollénies, entrées à l'automne pour hiberner dans les murs. Elles ne se reproduisent pas chez vous. Passez l'aspirateur et scellez la façade avant la fin de l'été.",
+      summary: "L'été, la mouche domestique vient des déchets : nettoyez les poubelles et réparez les moustiquaires. L'hiver, les grosses mouches lentes aux fenêtres sont des pollénies, entrées à l'automne pour hiberner dans les murs. Elles ne se reproduisent pas chez vous. Passez l'aspirateur et scellez la façade avant la mi-août.",
       imageCaption: "La mouche domestique a quatre rayures foncées sur le dos. La pollénie a plutôt des poils dorés.",
       facts: [
         { label: 'Mouche domestique', value: '4 à 7 mm, rapide, surtout l\'été' },
@@ -139,7 +139,7 @@ const houseFlies: Pest = {
       title: 'House flies and cluster flies in Montreal: what to do',
       description: 'Flies in the house in summer, or big slow flies at the window in winter? They are different species. How to tell which one you have and get rid of it.',
       heading: 'Flies in the house, summer and winter',
-      summary: 'In summer, house flies come from garbage: clean the bins and fix the screens. In winter, big slow flies at the window are cluster flies that moved into the walls in fall to hibernate. They do not breed in your home. Vacuum them up, then seal the outside before the end of next summer.',
+      summary: 'In summer, house flies come from garbage, so clean the bins and fix the screens. In winter, big slow flies at the window are cluster flies that moved into the walls in fall to hibernate. They do not breed in your home. Vacuum them up, then seal the outside before the end of next summer.',
       imageCaption: 'House flies have four dark stripes on the back. Cluster flies have golden hairs there instead.',
       facts: [
         { label: 'House fly', value: '4 to 7 mm, fast, mostly in summer' },
@@ -173,9 +173,9 @@ const houseFlies: Pest = {
         'Check the screens, weatherstripping and door sweeps.',
       ],
       treatment: [
-        'A few cluster flies a week in winter is a job for the vacuum, and no visit will stop them from leaving the wall that day. In summer, a clean bin and a good screen beat insecticide. The University of Maryland does not recommend spraying it inside the home for flies.',
+        'A few cluster flies a week in winter is a job for the vacuum, and no visit will stop them from leaving the wall that day. In summer, a clean bin and a good screen beat insecticide. The University of Maryland does not recommend spraying insecticide indoors for flies.',
         'A visit is worth paying for in three situations: dozens of cluster flies every week, metallic flies you cannot trace, or a business that prepares food.',
-        'We identify the fly, look for its way in or its food, and show you which gaps to seal around windows and under the eaves. If the attic or cracks need treatment, we use a product registered by Health Canada, and you stay out with your pets for as long as we tell you. The price is given by phone and the [quote](quote) is free.',
+        'We identify the fly, look for its way in or its food, and show you which gaps to seal around windows and under the eaves. If the attic or cracks need treatment, we use a product registered by Health Canada, and you stay out with your pets for as long as we tell you. We give the price by phone, and the [quote](quote) is free.',
       ],
       identification: [
         'Season and speed are often enough. To be certain, look at the wings of one that has landed.',
@@ -195,10 +195,10 @@ const houseFlies: Pest = {
         'A 3 mm fly circling fruit is a [fruit fly](pest/fruit-flies). If it is fuzzy and sits on the bathroom wall, it is a [drain fly](pest/drain-flies).',
       ],
       lifecycle: [
-        { title: 'Eggs', text: 'A house fly lays 75 to 150 at a time in something moist. They hatch in 8 to 20 hours.' },
+        { title: 'Eggs', text: 'A house fly lays 75 to 150 eggs at a time in something moist. They hatch in 8 to 20 hours.' },
         { title: 'Maggots', text: 'They feed for three to seven days, then crawl toward a dry spot.' },
-        { title: 'Pupae', text: 'Small brown barrels. The adult comes out after three days in the heat, or up to four weeks later if it is cool.' },
-        { title: 'Cluster flies do it differently', text: 'They lay eggs in soil, and their larvae live off earthworms. Adults come into your home in late summer to spend the winter.' },
+        { title: 'Pupae', text: 'They look like small brown barrels. The adult comes out after three days in warm weather, or up to four weeks later if it is cool.' },
+        { title: 'Cluster flies are different', text: 'They lay eggs in soil, and their larvae live off earthworms. Adults come into your home in late summer to spend the winter.' },
       ],
       hidingPlaces: [
         'Cluster flies: attic, walls, closets and rooms you rarely use',
@@ -215,7 +215,7 @@ const houseFlies: Pest = {
         { title: 'Seal the outside before mid-August', text: 'Caulk around windows, gaps in the siding and under the eaves. After that, cluster flies start looking for shelter.' },
         { title: 'Screen the soffit vents', text: 'Insect screening behind the vents blocks a common way into the attic and keeps the air moving.' },
         { title: 'Replace torn screens', text: 'A mesh of 14 to 16 strands per inch stops most flies.' },
-        { title: 'Wash the bins', text: 'A bit of liquid at the bottom is enough for eggs. In summer, rinse the brown bin after each collection.' },
+        { title: 'Wash the bins', text: 'A bit of liquid at the bottom is enough for flies to lay eggs in. In summer, rinse the brown bin after each collection.' },
         { title: 'Leave the lawn alone', text: 'Killing earthworms to get rid of cluster flies harms the soil. Health Canada advises against it.' },
       ],
       extraSections: [
@@ -224,7 +224,7 @@ const houseFlies: Pest = {
           blocks: [
             'They have been in your walls for months. In late summer, cluster flies sun themselves on south and west walls, then squeeze into any small opening when the sun goes down. A mild day or a heated wall wakes them, and light draws them to the window.',
             'They do not eat, lay eggs or breed inside the house, so the ones you see were already there in fall. Keep the vacuum handy, or put a trap made for these flies in the window.',
-            'The caulking happens outside, the following summer. [Boxelder bugs](pest/boxelder-bugs) use the same openings, so you will be dealing with two problems at once.',
+            'Do the caulking outside the following summer. [Boxelder bugs](pest/boxelder-bugs) use the same openings, so you will deal with two problems at once.',
           ],
         },
         {
@@ -242,7 +242,7 @@ const houseFlies: Pest = {
         },
         {
           question: 'How do I get rid of cluster flies?',
-          answer: 'Use the vacuum now and caulking next summer. Insecticide makes sense only for a serious infestation. Check that the label has a Health Canada PCP number and lists flies.',
+          answer: 'Use the vacuum now and caulking next summer. Insecticide makes sense only for a serious infestation. Check that the label has a Health Canada registration (PCP) number and lists flies.',
         },
         {
           question: 'Why do I suddenly have so many flies?',

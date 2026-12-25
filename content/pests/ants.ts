@@ -42,7 +42,7 @@ const ants: Pest = {
         },
         {
           title: "Des fourmis ailées à l'intérieur",
-          text: 'Les ailes poussent aux fourmis qui vont se reproduire. Si elles sortent dans la maison, le nid y est probablement aussi.',
+          text: 'Seules les fourmis qui vont se reproduire ont des ailes. Si elles sortent dans la maison, le nid y est probablement aussi.',
         },
         {
           title: 'De la sciure au pied du mur',
@@ -68,7 +68,7 @@ const ants: Pest = {
             "Dites-nous s'il y a déjà eu une fuite ou un dégât d'eau.",
           ],
         },
-        "Après la visite, laissez l'appât en place même si vous voyez encore des fourmis autour. Santé Canada recommande de le garder au moins deux semaines. Si elles reviennent pendant la garantie, on retraite sans frais.",
+        "Après la visite, laissez l'appât en place même si vous voyez encore des fourmis autour. Santé Canada recommande de le garder au moins deux semaines. Si elles reviennent pendant la garantie, on refait le traitement sans frais.",
       ],
       identification: [
         "Regardez la taille avant la couleur. La fourmi charpentière est l'une des plus grosses au Québec, et sa présence veut souvent dire que du bois est humide quelque part. La fourmi de pavé salit un comptoir, mais elle n'abîme pas la charpente.",
@@ -108,7 +108,7 @@ const ants: Pest = {
       hidingPlaces: [
         'Sous les dalles du patio, le pavé et les marches de béton',
         'Dans les fissures de la fondation',
-        'Derrière les plinthes et dans les murs vides',
+        'Derrière les plinthes et dans le creux des murs',
         "Autour de l'évier, où elles trouvent de l'eau",
         'Sous une pierre ou une bûche dans la cour',
       ],
@@ -122,7 +122,7 @@ const ants: Pest = {
           text: 'Gardez les aliments dans du verre ou du plastique rigide avec un couvercle. Une boîte de céréales entamée suffit à nourrir une file.',
         },
         {
-          title: "Enlevez l'eau",
+          title: "Ne laissez pas d'eau",
           text: "Réparez le robinet qui goutte et essuyez le fond de l'évier le soir.",
         },
         {
@@ -167,11 +167,11 @@ const ants: Pest = {
         },
         {
           question: 'Est-ce que le borax tue les fourmis?',
-          answer: "Il peut en tuer, mais ne préparez pas le mélange vous-même. Santé Canada demande de [ne pas fabriquer de pesticide maison avec de l'acide borique](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html), et le borax peut en produire. Prenez un appât homologué, déjà dosé et dans une station fermée.",
+          answer: "Il peut en tuer, mais ne préparez pas le mélange vous-même. Santé Canada demande de [ne pas fabriquer de pesticide maison avec de l'acide borique](https://www.canada.ca/fr/sante-canada/services/securite-produits-et-substances-chimiques/acide-borique.html), et le borax peut en produire. Prenez un appât homologué, déjà dosé et dans une station fermée.",
         },
         {
           question: "Pourquoi j'ai des fourmis en hiver?",
-          answer: "Parce que le nid est probablement dans le bâtiment, au chaud. Si elles sont grosses et noires, ce sont presque sûrement des fourmis charpentières. Il vaut la peine de faire inspecter la maison avant le printemps.",
+          answer: "Parce que le nid est probablement dans le bâtiment, au chaud. Si elles sont grosses et noires, ce sont presque sûrement des fourmis charpentières. Faites inspecter la maison avant le printemps.",
         },
         {
           question: "L'eau bouillante détruit-elle le nid?",
@@ -184,7 +184,7 @@ const ants: Pest = {
       ],
     },
     en: {
-      title: 'Ant Exterminator Montreal | SN Pest Control',
+      title: 'Ant exterminator in Montreal | SN Pest Control',
       description: 'Ants in the kitchen? Follow the line back to the nest and put the spray away. Treatment starts at $120, taxes included. Call us at 514 582-4400.',
       heading: 'Ants in your home in Montreal',
       summary: 'A line of ants runs between the nest and something they are eating. Follow it to the crack they come out of, put the food away and do not spray, because insecticide can split one colony into several. If they are big and black, go to our page on [carpenter ants](pest/carpenter-ants).',
@@ -218,20 +218,20 @@ const ants: Pest = {
         },
         {
           title: 'Sawdust at the foot of a wall',
-          text: 'Pavement ants do not leave any. Small piles that come back after you sweep suggest carpenter ants.',
+          text: 'Pavement ants do not leave sawdust. Small piles that come back after you sweep suggest carpenter ants.',
         },
       ],
       actNow: [
         'Follow the line before you wipe it up. Take a photo of the exact spot where the ants disappear.',
         'Move sugar, honey, cereal and dry pet food into closed containers. Set the cat bowl in a shallow dish of water.',
-        'Put the spray can away. It kills the ants you can see, the queen stays alive, and it spoils the bait we would use next.',
+        'Put the spray can away. It kills the ants you can see but leaves the queen alive, and it spoils the bait we would use next.',
         'Wipe the counters, take out the garbage and rinse the recycling tonight.',
-        '[Send us a photo](contact) of one ant next to a coin. Its size helps us name the species.',
+        '[Send us a photo](contact) of one ant next to a coin. Its size helps us identify the species.',
       ],
       treatment: [
         'We identify the species first, then follow the trail to the nest. A nest under the patio and a nest inside a kitchen wall are different jobs, so we check indoors and out.',
         'Inside, we mostly work with bait. Workers carry it home and share it, which is why it has to act slowly. Our products are registered by Health Canada and used according to the label. When we apply a pesticide, people and pets leave, and we tell you what time you can go back in.',
-        'Before we visit:',
+        'Before we arrive:',
         {
           list: [
             'Empty the cabinet under the sink and clear the baseboards where you see ants.',
@@ -307,7 +307,7 @@ const ants: Pest = {
         },
         {
           title: 'Trim what touches the wall',
-          text: 'A branch leaning on the house is a bridge for ants, carpenter ants above all.',
+          text: 'A branch leaning on the house is a bridge for ants, especially carpenter ants.',
         },
       ],
       extraSections: [
@@ -339,7 +339,7 @@ const ants: Pest = {
         },
         {
           question: 'Does borax kill ants?',
-          answer: 'It can kill some, but do not mix it yourself. Health Canada says [not to make homemade pesticides with boric acid](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html), and borax can produce it. Buy a registered bait that is already dosed and comes in a closed station.',
+          answer: 'It can kill some, but do not mix it yourself. Health Canada says [not to make homemade pesticides with boric acid](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html), and borax can produce it. Buy a registered bait that comes pre-measured in a closed station.',
         },
         {
           question: 'Why do I have ants in winter?',
@@ -351,7 +351,7 @@ const ants: Pest = {
         },
         {
           question: 'How much does an ant exterminator cost?',
-          answer: 'With us, treating an apartment starts at $120, taxes included. The amount depends on how many ants there are and where the nest is. The rest of our prices are on the [prices](prices) page.',
+          answer: 'Treatment for an apartment starts at $120, taxes included. The price depends on how many ants there are and where the nest is. The rest of our prices are on the [prices](prices) page.',
         },
       ],
     },

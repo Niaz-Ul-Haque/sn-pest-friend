@@ -37,8 +37,8 @@ const carpenterAnts: Pest = {
           text: "Vous en croisez une ou deux dans la salle de bain ou sous l'évier, tard, quand la lumière est restée éteinte.",
         },
         {
-          title: 'Un bruit sec dans le mur',
-          text: "C'est un froissement léger, plus facile à entendre la nuit. Collez l'oreille au mur près de l'endroit où vous trouvez la sciure.",
+          title: 'Un froissement dans le mur',
+          text: "Il est léger et plus facile à entendre la nuit. Collez l'oreille au mur près de l'endroit où vous trouvez la sciure.",
         },
         {
           title: 'De petites fentes dans une moulure',
@@ -58,7 +58,7 @@ const carpenterAnts: Pest = {
       ],
       treatment: [
         "On vous demande d'abord où et à quelle heure vous les voyez, et s'il y a déjà eu un dégât d'eau. On inspecte ensuite les endroits humides, le grenier, le sous-sol et le tour de la maison. La colonie mère est souvent dehors, dans une souche ou un arbre, et celle de la maison est un nid satellite. On cherche donc les deux.",
-        "Quand le nid est accessible, on le traite directement. Sinon, on place un appât sur leurs pistes et les ouvrières le rapportent au nid. Selon l'université NC State, il faut compter de 7 à 10 jours avant de voir nettement moins de fourmis. Nos produits sont homologués par Santé Canada, et tout le monde sort pendant l'application d'un pesticide, animaux compris.",
+        "Quand le nid est accessible, on le traite directement. Sinon, on place un appât sur leurs pistes et les ouvrières le rapportent au nid. Selon l'Université d'État de la Caroline du Nord, il faut compter de 7 à 10 jours avant de voir nettement moins de fourmis. Nos produits sont homologués par Santé Canada, et tout le monde sort pendant l'application d'un pesticide, animaux compris.",
         'Pour préparer la visite :',
         {
           list: [
@@ -68,7 +68,7 @@ const carpenterAnts: Pest = {
             "Préparez la liste des fuites et des rénovations dont vous vous souvenez, même les vieilles.",
           ],
         },
-        "Après, laissez l'appât et les fourmis mortes où ils sont. D'autres fourmis peuvent les rapporter au nid, et le produit avec. L'autre moitié du travail est la réparation du bois et de la fuite, expliquée plus bas.",
+        "Après, laissez l'appât et les fourmis mortes où ils sont. D'autres fourmis peuvent les rapporter au nid, et le produit avec. Il reste ensuite à réparer le bois et la fuite, comme on l'explique plus bas.",
       ],
       identification: [
         "La fourmi charpentière noire est foncée au complet. La rouge a le devant du corps brun rougeâtre. Les ouvrières d'un même nid n'ont pas toutes la même taille, alors une petite à côté d'une grosse ne veut pas dire deux espèces.",
@@ -114,7 +114,7 @@ const carpenterAnts: Pest = {
         'Dehors : souches, arbres morts, bûches et cordes de bois',
       ],
       health: [
-        "Santé Canada parle de dégâts au bois et ne signale pas de maladie liée à ces fourmis. Le risque est pour la maison. Elles commencent dans du bois humide, et une grosse colonie peut continuer dans du bois sain.",
+        "Santé Canada parle de dégâts au bois et ne signale pas de maladie liée à ces fourmis. C'est la maison qui est à risque. Les fourmis commencent dans du bois humide, et une grosse colonie peut continuer dans du bois sain.",
         "Leur présence peut aussi révéler une fuite. Si le nid est près d'une douche ou d'une fenêtre, vérifiez les joints et le bois autour.",
       ],
       prevention: [
@@ -152,7 +152,7 @@ const carpenterAnts: Pest = {
               steps: [
                 "Réglez la source d'eau. Rien d'autre ne tient si le bois continue de se mouiller.",
                 "Ouvrez ce qu'il faut pour voir l'étendue des dégâts. Il faut parfois enlever une moulure, un bout de gypse ou un morceau de revêtement.",
-                "Remplacez le bois mou ou vidé. Pour une poutre ou une solive, faites évaluer la pièce par un entrepreneur en structure.",
+                "Remplacez le bois mou ou vidé. Pour une poutre ou une solive, faites-la évaluer par un entrepreneur en structure.",
                 "Laissez sécher et aérez avant de refermer.",
                 "Calfeutrez, puis surveillez l'endroit au printemps suivant.",
               ],
@@ -206,8 +206,8 @@ const carpenterAnts: Pest = {
       ],
     },
     en: {
-      title: 'Carpenter Ants in Montreal: Signs, Damage, Treatment',
-      description: 'Big black ants, sawdust or winged ants indoors in winter? How the nest is found, what to repair afterwards, and our starting price of $120, taxes included.',
+      title: 'Carpenter ants in Montreal: signs and treatment',
+      description: 'Big black ants, sawdust or winged ants indoors in winter? How the nest is found, what to repair afterward, and our starting price of $120, taxes included.',
       heading: 'Carpenter ants in the house',
       summary: 'Big black ants indoors in winter, or winged ants inside at any time, probably mean there is a nest in the structure. They hollow out damp wood without eating it. You need to find the nest, treat it, then fix whatever is wetting the wood.',
       imageCaption: 'The black carpenter ant is one of the largest ants in Quebec. It has a very narrow waist and bent antennae.',
@@ -262,7 +262,7 @@ const carpenterAnts: Pest = {
             'List the leaks and renovations you remember, old ones too.',
           ],
         },
-        'Afterwards, leave the bait and the dead ants where they are. Other ants may carry them back to the nest, and the product goes with them. The other half of the job is repairing the leak and the wood, which we explain below.',
+        'Afterward, leave the bait and the dead ants where they are. Other ants may carry them back to the nest, and the product goes with them. The other half of the job is repairing the leak and the wood, which we explain below.',
       ],
       identification: [
         'The black carpenter ant is dark all over. The red one has a reddish-brown front half. Workers from the same nest come in different sizes, so a small one beside a big one does not mean two species.',
@@ -330,7 +330,7 @@ const carpenterAnts: Pest = {
         },
         {
           title: 'Look after balconies',
-          text: 'Repaint them regularly and replace one rotten board before the rest goes too.',
+          text: 'Repaint them regularly and replace a rotten board before the others go too.',
         },
         {
           title: 'Seal the openings',
@@ -344,7 +344,7 @@ const carpenterAnts: Pest = {
             'If the wall is still wet, another nest can replace the one we treated. Health Canada recommends fixing the moisture and replacing decayed or infested wood.',
             {
               steps: [
-                'Stop the water. No other repair lasts if the wood keeps getting wet.',
+                'Fix the source of the water. No other repair will last if the wood keeps getting wet.',
                 'Open up enough to see how far the damage goes. You may have to take off some trim, drywall or siding.',
                 'Replace wood that is soft or hollow. For a beam or a joist, have a structural contractor look at it.',
                 'Let everything dry and air out before closing the wall.',
@@ -379,11 +379,11 @@ const carpenterAnts: Pest = {
         },
         {
           question: 'Do carpenter ants eat wood?',
-          answer: 'No. They hollow it out to live in and throw the sawdust away. They eat insects, sweet liquids and whatever they find in the kitchen.',
+          answer: 'No. They hollow it out to live in and push the sawdust out. They eat insects, sweet liquids and whatever they find in the kitchen.',
         },
         {
           question: 'What damage do carpenter ants do?',
-          answer: 'They tunnel through window frames, steps, hollow doors and sometimes beams. Protégez-Vous notes that the attacked wood may have to be replaced and a wall or ceiling rebuilt. The sooner the nest is found, the less wood there is to change.',
+          answer: 'They tunnel through window frames, steps, hollow doors and sometimes beams. Protégez-Vous notes that the damaged wood may have to be replaced and a wall or ceiling rebuilt. The sooner the nest is found, the less wood there is to replace.',
         },
         {
           question: 'Why do they come back every year?',
