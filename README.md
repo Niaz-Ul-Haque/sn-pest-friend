@@ -1,87 +1,41 @@
-# SN Pest Control - Next.js
+# SN Pest Control website
 
-A bilingual (English/French) pest control website built with Next.js 15 and React 19.
+Bilingual site for SN Pest Control (SilverNest), an exterminator in LaSalle, Montreal. It is live at https://www.silvernestpestcontrol.com.
 
-## Tech Stack
+French pages are at the root and English pages are under `/en/`. Next.js exports the whole site as static files, and Vercel publishes every push to `main`.
 
-- **Framework:** Next.js 15.1.0
-- **React:** 19.0.0
-- **TypeScript:** 5.7.0
-- **Styling:** CSS (global styles)
-- **Deployment:** Vercel (static export)
+## Commands
 
-## Getting Started
+| Command | What it does |
+| --- | --- |
+| `npm install` | Installs the dependencies |
+| `npm run dev` | Starts a local copy at http://localhost:3000 |
+| `npm test` | Checks the price calculator, the copy rules and the types |
+| `npm run build` | Builds the site into `out/`, then checks every page |
 
-### Install dependencies
+Tests and checks need Node.js 24, because Node runs the TypeScript files directly.
 
-```bash
-npm install
-```
+## Where things are
 
-### Run development server
+| Folder | Contents |
+| --- | --- |
+| `app/` | Routes only. `(fr)` holds the French pages and `en` the English ones |
+| `views/` | One file per kind of page |
+| `components/` | Parts shared by the pages |
+| `content/` | All the text, in both languages |
+| `lib/` | Prices, links, metadata and structured data |
+| `constants/contact.ts` | Phone number, address, hours and Google rating |
+| `scripts/` | The checks that `npm test` and `npm run build` run |
 
-```bash
-npm run dev
-```
+## Common edits
 
-Open [http://localhost:3000](http://localhost:3000) to view the site.
+- Phone number, hours or Google review count: `constants/contact.ts`, plus the matching text in `content/ui.ts` and `content/pages/home.ts`.
+- Prices: `lib/quote.ts`. The pest pages, the price page and the calculator all read from it. Some descriptions also quote a starting price; `npm test` lists the ones that no longer match.
+- Text of a pest, area or guide: the file with its name in `content/pests`, `content/areas` or `content/guides`. Change `updated` when the facts change.
+- New pest, area or guide: add its web address to `content/slugs.ts`, create the content file, and add it to the `index.ts` beside it. TypeScript lists anything that is missing.
 
-### Build for production
+## What the checks catch
 
-```bash
-npm run build
-```
+`npm test` fails if a text breaks the writing rules in `scripts/copyRules.ts`: long dashes, emojis, filler words, claims a pest control company cannot make in Quebec, French spacing, a price that is not in the price list, or a section that exists in only one language.
 
-The static site will be exported to the `out/` folder.
-
-## Project Structure
-
-```
-├── app/                    # Next.js App Router
-│   ├── globals.css        # Global styles
-│   ├── layout.tsx         # Root layout
-│   ├── page.tsx           # Homepage
-│   ├── pests/             # Pest pages
-│   │   ├── page.tsx       # Pest library index
-│   │   └── [slug]/        # Dynamic pest pages
-│   ├── privacy-policy/    # Privacy policy page
-│   └── terms-of-service/  # Terms of service page
-├── components/            # Reusable components
-│   ├── Header.tsx
-│   ├── Footer.tsx
-│   ├── Breadcrumbs.tsx
-│   ├── BackToTop.tsx
-│   ├── SkipLink.tsx
-│   └── LanguageSwitcher.tsx
-├── contexts/              # React contexts
-│   └── LanguageContext.tsx
-├── data/                  # Data files
-│   └── pests.ts          # Pest information
-└── public/               # Static assets
-    ├── images/
-    ├── admin/            # Decap CMS
-    ├── robots.txt
-    ├── sitemap.xml
-    └── site.webmanifest
-```
-
-## Features
-
-- 🌐 Bilingual support (English/French)
-- 📱 Responsive design
-- ♿ Accessibility features (skip links, ARIA)
-- 🔍 SEO optimized with JSON-LD schemas
-- 📄 Static site generation for fast loading
-- 🎨 Original design preserved from HTML/CSS migration
-
-## Pages
-
-- **Homepage** - Main landing page with services overview
-- **Pest Library** - Index of all pest types
-- **Individual Pest Pages** - Detailed info for 8 pests (bed bugs, rats, mice, cockroaches, ants, wasps, spiders, fleas)
-- **Privacy Policy** - Legal privacy information
-- **Terms of Service** - Legal terms
-
-## Deployment
-
-This project is configured for Vercel deployment with static export. Simply connect your repository to Vercel for automatic deployments.
+`npm run build` fails if a page has a broken link, a missing image, a duplicate title, a wrong language link, or if two area pages share too much text.
