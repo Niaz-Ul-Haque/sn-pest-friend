@@ -10,6 +10,7 @@ const hantavirus: Guide = {
     { label: 'Agence de la santé publique du Canada, hantavirus', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus.html' },
     { label: "Agence de la santé publique du Canada, prévention de l'hantavirus", url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/prevention-infection-hantavirus.html' },
     { label: 'Agence de la santé publique du Canada, pour les professionnels de la santé', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/pour-professionnels-sante-traitant-infection-hantavirus.html' },
+    { label: 'CDC, How to Clean Up After Rodents', url: 'https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html' },
     { label: 'Emerging Infectious Diseases, Hantavirus Cardiopulmonary Syndrome in Canada', url: 'https://wwwnc.cdc.gov/eid/article/26/12/20-2808_article' },
     { label: 'Organisation mondiale de la Santé, Andes hantavirus, 2 July 2026', url: 'https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611' },
   ],
@@ -51,7 +52,7 @@ const hantavirus: Guide = {
           blocks: [
             "La souris sylvestre est la principale porteuse au Canada. La souris à pattes blanches et le campagnol à dos roux peuvent aussi l'avoir. La souris commune, celle qu'on trouve presque toujours dans un logement de Montréal, n'est pas dans la liste de l'Agence de la santé publique du Canada.",
             "Regardez le ventre et les pattes. Ils sont blancs chez la souris sylvestre et la souris à pattes blanches. La souris commune a le ventre gris-brun, un peu plus pâle que le dos. La page sur les [souris](pest/mice) compare la souris commune et la souris sylvestre dans un tableau.",
-            "Vous ne pouvez pas savoir quelle espèce a laissé une crotte. Prenez donc les mêmes précautions partout, et soyez plus prudent dans un chalet, une remise ou un garage près d'un boisé.",
+            "Vous ne pouvez pas savoir quelle espèce a laissé une crotte. Prenez donc les mêmes précautions partout, et soyez plus prudent dans un chalet, une remise ou un garage près d'un boisé. Pour des crottes dans l'auto, voyez les [souris dans la voiture](guide/mice-in-car).",
           ],
         },
         {
@@ -66,7 +67,7 @@ const hantavirus: Guide = {
           blocks: [
             {
               steps: [
-                "Ouvrez les portes et les fenêtres, puis sortez pendant 30 minutes.",
+                "Ouvrez les portes et les fenêtres, puis sortez pendant [30 minutes](https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html).",
                 "Mettez des gants de caoutchouc ou de plastique. Dans un endroit fermé, ajoutez un masque N95.",
                 "Mouillez bien les crottes et les nids avec un désinfectant, ou une part d'eau de Javel dans neuf parts d'eau. Attendez 10 minutes. Ne mélangez jamais l'eau de Javel avec un autre nettoyant.",
                 "Ramassez avec des essuie-tout et mettez le tout dans deux sacs fermés.",
@@ -147,7 +148,7 @@ const hantavirus: Guide = {
           blocks: [
             'The deer mouse is the main carrier in Canada. The white-footed mouse and the red-backed vole can have it too. The house mouse, which is almost always the one in a Montreal home, is not on the Public Health Agency of Canada\'s list.',
             'Look at the belly and feet. They are white on a deer mouse and a white-footed mouse. A house mouse has a grey-brown belly, a little paler than its back. The page on [mice](pest/mice) compares house mice and deer mice in a table.',
-            'You cannot tell which species left a dropping. Take the same precautions everywhere, and be more careful in a cottage, a shed or a garage near woods.',
+            'You cannot tell which species left a dropping. Take the same precautions everywhere, and be more careful in a cottage, a shed or a garage near woods. For droppings in the car, see [mice in your car](guide/mice-in-car).',
           ],
         },
         {
@@ -162,7 +163,7 @@ const hantavirus: Guide = {
           blocks: [
             {
               steps: [
-                'Open the doors and windows, then stay out for 30 minutes.',
+                'Open the doors and windows, then stay out for [30 minutes](https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html).',
                 'Put on rubber or plastic gloves. In a closed space, add an N95 mask.',
                 'Soak the droppings and nests with a disinfectant, or with one part bleach in nine parts water. Wait 10 minutes. Never mix bleach with another cleaner.',
                 'Pick everything up with paper towels and seal it in two bags.',
