@@ -1,8 +1,7 @@
-import { formatPrice } from '@/lib/format';
-import { PRICES } from '@/lib/quote';
 import type { ServiceId } from '@/lib/quote';
-import { PEST_NAMES } from '../names';
-import type { Block, Language, Localized, PageMeta, Section } from '../types';
+import type { Localized, PageMeta, Section } from '../types';
+import { UI } from '../ui';
+import { pestTable } from './prices';
 
 interface IndexText extends PageMeta {
   heading: string;
@@ -10,15 +9,7 @@ interface IndexText extends PageMeta {
   sections?: Section[];
 }
 
-const URGENT_PESTS: ServiceId[] = ['rats', 'mice', 'bed-bugs', 'cockroaches', 'ants', 'wasps'];
-
-const priceTable = (language: Language, caption: string, head: string[]): Block => ({
-  table: {
-    caption,
-    head,
-    rows: URGENT_PESTS.map((pest) => [`[${PEST_NAMES[pest][language]}](pest/${pest})`, formatPrice(language, PRICES.apartment[pest])]),
-  },
-});
+const COMMON_PESTS: ServiceId[] = ['rats', 'mice', 'bed-bugs', 'cockroaches', 'ants', 'wasps'];
 
 export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>> = {
   pests: {
@@ -46,13 +37,13 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
           heading: 'Quand on peut venir',
           blocks: [
             "Un rat dans la cuisine ou un nid de guêpes près d'une porte n'attend pas. La ligne d'urgence répond 24 heures sur 24, et on arrive de 2 à 4 heures plus tard dans le Grand Montréal.",
-            "Pour une visite ordinaire, on est ouverts de 8 h à 18 h en semaine et de 8 h à 19 h la fin de semaine.",
+            `Pour une visite ordinaire, on est ouverts de ${UI.fr.weekdayHours} en semaine et de ${UI.fr.weekendHours} la fin de semaine.`,
           ],
         },
         {
           heading: 'Combien ça coûte',
           blocks: [
-            priceTable('fr', 'Prix de départ en appartement, taxes incluses', ['Parasite', 'À partir de']),
+            pestTable('fr', 'Prix de départ en appartement, taxes incluses', ['Parasite', 'À partir de'], COMMON_PESTS, ['apartment']),
             "L'inspection et la soumission sont gratuites. Pour une maison ou un commerce, consultez les [prix](prices) ou faites une [estimation en ligne](quote).",
           ],
         },
@@ -63,7 +54,7 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
               list: [
                 "Ce que vous avez vu, dans quelle pièce et depuis quand. Une photo envoyée par WhatsApp nous aide à identifier le parasite.",
                 "Votre adresse, l'étage et le type de logement.",
-                'Si vous louez. Le propriétaire doit souvent [payer le traitement](guide/who-pays-exterminator).',
+                'Dites-nous si vous louez. Le propriétaire doit souvent [payer le traitement](guide/who-pays-exterminator).',
                 "S'il y a des enfants, des animaux ou un aquarium chez vous.",
               ],
             },
@@ -85,13 +76,13 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
           heading: 'When we can come',
           blocks: [
             'A rat in the kitchen or a wasp nest by the door cannot wait. The emergency line answers 24 hours a day, and we arrive 2 to 4 hours later in Greater Montreal.',
-            'For a regular visit, we are open from 8 a.m. to 6 p.m. on weekdays and from 8 a.m. to 7 p.m. on weekends.',
+            `For a regular visit, we are open from ${UI.en.weekdayHours} on weekdays and from ${UI.en.weekendHours} on weekends.`,
           ],
         },
         {
           heading: 'What it costs',
           blocks: [
-            priceTable('en', 'Starting prices for an apartment, taxes included', ['Pest', 'From']),
+            pestTable('en', 'Starting prices for an apartment, taxes included', ['Pest', 'From'], COMMON_PESTS, ['apartment']),
             'The inspection and quote are free. For a house or a business, see our [prices](prices) or get an [online estimate](quote).',
           ],
         },
@@ -102,7 +93,7 @@ export const INDEXES: Record<'pests' | 'areas' | 'guides', Localized<IndexText>>
               list: [
                 'What you saw, in which room and since when. A photo sent on WhatsApp helps us identify the pest.',
                 'Your address, the floor and the type of home.',
-                'If you rent. The landlord often has to [pay for the treatment](guide/who-pays-exterminator).',
+                'Tell us if you rent. The landlord often has to [pay for the treatment](guide/who-pays-exterminator).',
                 'If there are children, pets or an aquarium in your home.',
               ],
             },

@@ -7,14 +7,15 @@ import { QUOTE } from './quote';
 
 const { spiders, mice, wasps } = PRICES.apartment;
 
-function pestTable(language: Language, caption: string, head: string[]): Block {
-  const cell = (property: PropertyType, service: ServiceId) => formatPrice(language, PRICES[property][service]);
+const PRICED_PROPERTIES: PropertyType[] = ['apartment', 'detached-small', 'commercial'];
+
+export function pestTable(language: Language, caption: string, head: string[], services: readonly ServiceId[] = SERVICE_IDS, properties = PRICED_PROPERTIES): Block {
   return {
     table: {
       caption,
       head,
-      rows: SERVICE_IDS.map((service) => [
-        `[${PEST_NAMES[service][language]}](pest/${service})`, cell('apartment', service), cell('detached-small', service), cell('commercial', service),
+      rows: services.map((service) => [
+        `[${PEST_NAMES[service][language]}](pest/${service})`, ...properties.map((property) => formatPrice(language, PRICES[property][service])),
       ]),
     },
   };
@@ -62,7 +63,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         blocks: [
           {
             list: [
-              `Le nombre de parasites. Notre calculateur ajoute environ ${extra('fr', 'medium')} quand vous en voyez plusieurs et ${extra('fr', 'high')} quand vous en voyez tous les jours.`,
+              `Le nombre de parasites. Notre calculateur ajoute environ ${extra('fr', 'medium')} quand vous en voyez plusieurs et ${extra('fr', 'high')} quand vous en voyez tous les jours. Le prix d'un forfait ne change pas.`,
               'La taille du logement, surtout pour les punaises de lit, parce que chaque pièce où on dort doit être traitée.',
               "L'accès. Un nid de guêpes au troisième étage ou un vide sanitaire demande plus de temps.",
               "Les trous à boucher. Fermer l'espace autour d'un tuyau va vite, mais une fondation fissurée est un travail à part. On vous le dit dans la soumission.",
