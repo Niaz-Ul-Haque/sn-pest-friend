@@ -4,7 +4,7 @@ const identifyBugBites: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'mosquitoes',
-  related: ['guide/bed-bug-bites', 'pest/fleas', 'pest/ticks', 'pest/spiders', 'guide/bed-bug-look-alikes'],
+  related: ['guide/bed-bug-bites', 'pest/bed-bugs', 'pest/fleas', 'pest/ticks', 'pest/spiders', 'guide/bed-bug-look-alikes'],
   sources: [
     { label: 'INSPQ, les punaises de lit : retour vers le futur?', url: 'https://www.inspq.qc.ca/bise/les-punaises-de-lit-retour-vers-le-futur' },
     { label: "INSPQ, soigner une piqûre d'insecte", url: 'https://www.inspq.qc.ca/node/670856' },
