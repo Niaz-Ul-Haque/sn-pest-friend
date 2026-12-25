@@ -49,16 +49,16 @@ const fruitFlies: Pest = {
         'Testez le drain avec un sac transparent pendant la nuit. La méthode est plus bas.',
       ],
       treatment: [
-        "Vous pouvez régler la plupart des cas vous-même, pour le prix d'un pot de vinaigre. Notre [guide étape par étape](guide/get-rid-of-fruit-flies) détaille le grand ménage. Une visite vaut son prix quand les mouches reviennent après, quand la source est introuvable ou quand vous tenez un café, un bar ou un restaurant.",
+        "Vous pouvez régler la plupart des cas vous-même, pour le prix d'un pot de vinaigre. Notre [guide étape par étape](guide/get-rid-of-fruit-flies) détaille le grand ménage. Une visite vaut son prix quand les mouches reviennent après, quand la source est introuvable ou quand vous tenez un café, un bar ou un [restaurant](guide/restaurant-pests).",
         "Le technicien cherche l'endroit où elles pondent, y compris derrière les comptoirs, dans les drains de plancher et sous les électros. Il vous montre quoi nettoyer ou réparer. Un insecticide tue les mouches qui volent, mais d'autres naissent tant que la source est là. C'est pourquoi on règle la source en premier. Si on applique un produit, il est homologué par Santé Canada, et tout le monde sort pendant ce temps, animaux compris.",
         "Le traitement commence à 100 $ pour un logement, taxes incluses. Les autres montants sont sur la page des [prix](prices).",
       ],
       identification: [
-        "Trois petites mouches vivent dans nos logements, et chacune a sa source. Regardez l'insecte de près avant de nettoyer quoi que ce soit.",
+        "Quatre petites mouches vivent dans nos logements, et chacune a sa source. Le tableau en compare trois. La quatrième, le [phoride](pest/phorid-flies), a le dos bossu et court au lieu de s'envoler. Regardez l'insecte de près avant de nettoyer quoi que ce soit.",
         {
           table: {
-            caption: 'Mouche à fruits, mouche de drain ou mouche du terreau',
-            head: ['Indice', 'Mouche à fruits', 'Mouche de drain', 'Mouche du terreau (sciaride)'],
+            caption: 'Mouche à fruits, mouche de drain ou mouche de terreau',
+            head: ['Indice', 'Mouche à fruits', 'Mouche de drain', 'Mouche de terreau (sciaride)'],
             rows: [
               ['Aspect', 'Brun clair, souvent les yeux rouges', 'Grise, poilue, ailes en forme de toit', 'Noire, mince, longues pattes'],
               ['Taille', '3 mm environ', '3 à 5 mm', '3 à 4 mm'],
@@ -179,12 +179,12 @@ const fruitFlies: Pest = {
         'Test the drain overnight with a clear bag. The method is further down.',
       ],
       treatment: [
-        'You can fix most cases yourself for the price of a bottle of vinegar. Our [step-by-step guide](guide/get-rid-of-fruit-flies) covers the full cleanup. A visit is worth paying for when the flies return afterward, when you cannot find the source, or when you run a café, bar or restaurant.',
+        'You can fix most cases yourself for the price of a bottle of vinegar. Our [step-by-step guide](guide/get-rid-of-fruit-flies) covers the full cleanup. A visit is worth paying for when the flies return afterward, when you cannot find the source, or when you run a café, bar or [restaurant](guide/restaurant-pests).',
         'The technician looks for where they are breeding, including behind counters, in floor drains and under appliances, and shows you what to clean or repair. Insecticide kills the flies in the air, but more hatch as long as the source is there. That is why we deal with the source first. If we apply a product, it is registered by Health Canada, and everyone leaves during the application, pets included.',
         'Treatment starts at $100 for an apartment, taxes included. Other amounts are on the [prices](prices) page.',
       ],
       identification: [
-        'Three kinds of small fly are common indoors, and each has its own source. Look at one up close before you clean anything.',
+        'Four kinds of small fly are common indoors, and each has its own source. The table compares three of them. The fourth, the [phorid fly](pest/phorid-flies), has a humped back and runs instead of flying off. Look at one up close before you clean anything.',
         {
           table: {
             caption: 'Fruit fly, drain fly or fungus gnat',

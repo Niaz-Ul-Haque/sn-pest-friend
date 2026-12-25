@@ -34,7 +34,7 @@ const houseFlies: Pest = {
         },
         {
           title: 'Des asticots dans un bac',
-          text: 'Blanc crème, sans pattes, longs de 7 à 10 mm. Les mouches pondent dans ce bac, et de nouveaux adultes en sortiront sous peu.',
+          text: 'Blanc crème, sans pattes, longs de 7 à 10 mm. Les mouches pondent dans [ce bac](guide/compost-bin-maggots), et de nouveaux adultes en sortiront sous peu.',
         },
         {
           title: 'Des mouches bleu ou vert métallique',
@@ -85,7 +85,7 @@ const houseFlies: Pest = {
       ],
       health: [
         "La mouche domestique marche sur les déchets, puis sur votre nourriture. Elle peut transporter des bactéries comme la salmonelle et E. coli. Couvrez les plats et essuyez le comptoir avant de cuisiner.",
-        "Selon Santé Canada, la pollénie ne pose habituellement pas de risque pour la santé. Elle tache les murs et les rideaux. Celles qui meurent dans un mur peuvent attirer des dermestes, de petits coléoptères qui se promènent ensuite dans la maison.",
+        "Selon Santé Canada, la pollénie ne pose habituellement pas de risque pour la santé. Elle tache les murs et les rideaux. Celles qui meurent dans un mur peuvent attirer des [dermestes](pest/larder-beetles), de petits coléoptères qui se promènent ensuite dans la maison.",
       ],
       prevention: [
         { title: "Scellez la façade avant la mi-août", text: "Calfeutrez le tour des fenêtres, les fentes du revêtement et le dessous de la corniche. Après, les pollénies commencent à chercher un abri." },
@@ -98,7 +98,7 @@ const houseFlies: Pest = {
         {
           heading: 'De grosses mouches lentes en plein hiver',
           blocks: [
-            "Elles sont dans vos murs depuis des mois. À la fin de l'été, les pollénies se chauffent sur les façades sud et ouest, puis se glissent dans la moindre ouverture quand le soleil baisse. Une journée douce ou un mur chauffé les réveille, et la lumière les attire vers la fenêtre.",
+            "Elles sont dans vos murs depuis des mois. À la fin de l'été, les [pollénies](pest/cluster-flies) se chauffent sur les façades sud et ouest, puis se glissent dans la moindre ouverture quand le soleil baisse. Une journée douce ou un mur chauffé les réveille, et la lumière les attire vers la fenêtre.",
             "Elles ne mangent pas, ne pondent pas et ne se reproduisent pas dans la maison. Celles que vous voyez étaient donc déjà là à l'automne. Gardez l'aspirateur à portée de main, ou posez à la fenêtre un piège conçu pour ces mouches.",
             "Le calfeutrage se fait dehors, l'été suivant. Les [punaises de l'érable](pest/boxelder-bugs) entrent par les mêmes ouvertures, alors vous réglerez deux problèmes à la fois.",
           ],
@@ -106,7 +106,7 @@ const houseFlies: Pest = {
         {
           heading: 'Des mouches bleues ou vertes apparues d\'un coup',
           blocks: [
-            "Cherchez un animal mort. Une [souris](pest/mice) empoisonnée ou coincée dans un mur attire ces mouches, qui peuvent compléter leur cycle en deux à quatre semaines. Une odeur près d'une plinthe ou d'une trappe d'entretoit aide à la situer.",
+            "Cherchez un animal mort. Une [souris](pest/mice) empoisonnée ou coincée dans un mur attire ces mouches, qui peuvent compléter leur cycle en 10 à 20 jours. Une odeur près d'une plinthe ou d'une trappe d'entretoit aide à la situer.",
             "Quand la carcasse est retirée ou desséchée, les mouches cessent. Si vous n'avez pas accès à l'endroit, appelez-nous : il faut aussi trouver par où l'animal est entré.",
           ],
         },
@@ -122,7 +122,7 @@ const houseFlies: Pest = {
         },
         {
           question: "J'ai plein de mouches tout à coup. Que se passe-t-il?",
-          answer: "Regardez leur couleur. Grises et rapides, elles viennent d'un déchet ou d'une moustiquaire ouverte. Bleues ou vertes, elles viennent souvent d'un animal mort. Grosses, lentes et à la fenêtre, ce sont des pollénies qui se réveillent.",
+          answer: "Regardez leur couleur. Grises et rapides, elles viennent d'un déchet ou d'une moustiquaire ouverte. Bleues ou vertes, elles viennent souvent d'un animal mort. Grosses, lentes et à la fenêtre, ce sont des pollénies qui se réveillent. Notre guide sur les [grosses mouches](guide/big-flies) les compare.",
         },
         {
           question: 'Est-ce que les mouches domestiques piquent?',
@@ -157,7 +157,7 @@ const houseFlies: Pest = {
         },
         {
           title: 'Maggots in a bin',
-          text: 'Creamy white, legless, 7 to 10 mm long. Flies are breeding in that bin and new adults will come out soon.',
+          text: 'Creamy white, legless, 7 to 10 mm long. Flies are breeding in [that bin](guide/compost-bin-maggots) and new adults will come out soon.',
         },
         {
           title: 'Metallic blue or green flies',
@@ -208,7 +208,7 @@ const houseFlies: Pest = {
       ],
       health: [
         'House flies walk on garbage and then on your food. They can carry bacteria such as Salmonella and E. coli. Cover dishes and wipe the counter before you cook.',
-        'Health Canada says cluster flies are not usually a health hazard. They stain walls and curtains. The ones that die inside a wall can attract larder beetles, which then wander through the house.',
+        'Health Canada says cluster flies are not usually a health hazard. They stain walls and curtains. The ones that die inside a wall can attract [larder beetles](pest/larder-beetles), which then wander through the house.',
       ],
       prevention: [
         { title: 'Seal the outside before mid-August', text: 'Caulk around windows, gaps in the siding and under the eaves. After that, cluster flies start looking for shelter.' },
@@ -221,7 +221,7 @@ const houseFlies: Pest = {
         {
           heading: 'Big slow flies in the middle of winter',
           blocks: [
-            'They have been in your walls for months. In late summer, cluster flies sun themselves on south and west walls, then squeeze into any small opening when the sun goes down. A mild day or a heated wall wakes them, and light draws them to the window.',
+            'They have been in your walls for months. In late summer, [cluster flies](pest/cluster-flies) sun themselves on south and west walls, then squeeze into any small opening when the sun goes down. A mild day or a heated wall wakes them, and light draws them to the window.',
             'They do not eat, lay eggs or breed inside the house, so the ones you see were already there in fall. Keep the vacuum handy, or put a trap made for these flies in the window.',
             'Do the caulking outside the following summer. [Boxelder bugs](pest/boxelder-bugs) use the same openings, so you will deal with two problems at once.',
           ],
@@ -229,7 +229,7 @@ const houseFlies: Pest = {
         {
           heading: 'Blue or green flies that show up all at once',
           blocks: [
-            'Look for a dead animal. A [mouse](pest/mice) poisoned or trapped in a wall attracts these flies, which can complete their cycle in two to four weeks. A smell near a baseboard or the attic hatch helps you find it.',
+            'Look for a dead animal. A [mouse](pest/mice) poisoned or trapped in a wall attracts these flies, which can complete their cycle in 10 to 20 days. A smell near a baseboard or the attic hatch helps you find it.',
             'Once the carcass is removed or dried out, the flies stop. If you cannot reach the spot, call us, because someone also has to find how the animal got in.',
           ],
         },
@@ -245,7 +245,7 @@ const houseFlies: Pest = {
         },
         {
           question: 'Why do I suddenly have so many flies?',
-          answer: 'Check their colour. Grey and fast means garbage or an open screen. Blue or green often means a dead animal. Big, slow and at the window means cluster flies waking up.',
+          answer: 'Check their colour. Grey and fast means garbage or an open screen. Blue or green often means a dead animal. Big, slow and at the window means cluster flies waking up. Our guide to [big flies](guide/big-flies) compares them.',
         },
         {
           question: 'Do house flies bite?',

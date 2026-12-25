@@ -57,7 +57,7 @@ const drainFlies: Pest = {
         {
           table: {
             caption: 'Quatre petites mouches qu\'on trouve près des éviers',
-            head: ['Indice', 'Mouche de drain', 'Mouche à fruits', 'Mouche du terreau', 'Phoride'],
+            head: ['Indice', 'Mouche de drain', 'Mouche à fruits', 'Mouche de terreau', 'Phoride'],
             rows: [
               ['Aspect', 'Grise, poilue', 'Brun clair, souvent les yeux rouges', 'Noire, mince, longues pattes', 'Brun jaune, dos bossu'],
               ['Mouvement', 'Volette un peu, puis se pose', 'Plane au-dessus des aliments', 'Tourne autour des plantes', 'Court vite au lieu de voler'],
@@ -126,7 +126,7 @@ const drainFlies: Pest = {
         },
         {
           question: 'Est-ce que les mouches de drain indiquent un tuyau brisé?',
-          answer: "Parfois. Un grand nombre de petites mouches au rez-de-chaussée ou au sous-sol, malgré des drains propres, peut venir d'une conduite brisée sous le bâtiment. C'est surtout vrai des phorides, qui courent au lieu de voler. Demandez alors une inspection à un plombier.",
+          answer: "Parfois. Un grand nombre de petites mouches au rez-de-chaussée ou au sous-sol, malgré des drains propres, peut venir d'une conduite brisée sous le bâtiment. C'est surtout vrai des [phorides](pest/phorid-flies), qui courent au lieu de voler. Demandez alors une inspection à un plombier.",
         },
         {
           question: 'Combien de temps faut-il pour en venir à bout?',
@@ -254,7 +254,7 @@ const drainFlies: Pest = {
         },
         {
           question: 'Do drain flies mean a broken pipe?',
-          answer: 'Sometimes. A large number of small flies on the ground floor or in the basement, even with clean drains, can come from a broken line under the building. That applies mostly to phorid flies, the ones that run instead of flying. Have a plumber inspect it.',
+          answer: 'Sometimes. A large number of small flies on the ground floor or in the basement, even with clean drains, can come from a broken line under the building. That applies mostly to [phorid flies](pest/phorid-flies), the ones that run instead of flying. Have a plumber inspect it.',
         },
         {
           question: 'How long does it take to get rid of drain flies?',
