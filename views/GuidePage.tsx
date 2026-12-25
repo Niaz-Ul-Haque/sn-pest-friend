@@ -27,7 +27,7 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
           language={language}
           heading={text.heading}
           summary={text.summary}
-          figure={<PestFigure language={language} pest={photo} />}
+          figure={<PestFigure language={language} photo={photo} />}
         />
         <div className="container narrow">
           <JumpLinks label={ui.pest.onThisPage} headings={text.sections.map(({ heading }) => heading)} />

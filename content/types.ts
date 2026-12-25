@@ -1,4 +1,4 @@
-import type { AreaKey, PageRef, PestKey } from './slugs';
+import type { AreaKey, PageRef, PestKey, PhotoKey } from './slugs';
 
 export type Language = 'fr' | 'en';
 export type Localized<T = string> = Record<Language, T>;
@@ -98,7 +98,7 @@ export interface GuideText extends PageText {
 export interface Guide {
   published: string;
   updated: string;
-  photo: PestKey;
+  photo: PhotoKey;
   related: PageRef[];
   sources: Source[];
   text: Localized<GuideText>;

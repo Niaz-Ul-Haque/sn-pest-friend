@@ -36,7 +36,7 @@ function PestPage({ language, pest }: { language: Language; pest: PestKey }) {
           language={language}
           heading={text.heading}
           summary={text.summary}
-          figure={<PestFigure language={language} pest={pest} caption={text.imageCaption} />}
+          figure={<PestFigure language={language} photo={pest} caption={text.imageCaption} />}
         >
           <p className="price-line">
             <strong><PriceFrom language={language} pest={pest} /></strong>{' '}

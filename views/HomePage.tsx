@@ -47,7 +47,7 @@ export function homePage(language: Language) {
               {PICKER_PESTS.map((pest) => (
                 <li key={pest}>
                   <LocalLink language={language} to={`pest/${pest}`}>
-                    <PestPhoto pest={pest} alt="" size="thumbnail" />
+                    <PestPhoto photo={pest} alt="" size="thumbnail" />
                     <span><strong>{PEST_NAMES[pest][language]}</strong><PriceFrom language={language} pest={pest} short /></span>
                   </LocalLink>
                 </li>

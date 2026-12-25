@@ -104,6 +104,7 @@ export const GUIDE_SLUGS = {
 
 export type SectionKey = keyof typeof SECTION_SLUGS;
 export type PestKey = keyof typeof PEST_SLUGS;
+export type PhotoKey = PestKey | 'bats' | 'japanese-beetles' | 'pigeons' | 'raccoons' | 'red-ants' | 'skunks' | 'squirrels';
 export type AreaKey = keyof typeof AREA_SLUGS;
 export type GuideKey = keyof typeof GUIDE_SLUGS;
 export type PageRef = SectionKey | `pest/${PestKey}` | `area/${AreaKey}` | `guide/${GuideKey}`;

@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
-import type { AreaKey, PestKey } from '@/content/slugs';
+import type { AreaKey, PestKey, PhotoKey } from '@/content/slugs';
 import type { Card, Fact, Faq, Language, RichString, Section, Source, WithLanguage } from '@/content/types';
 import { TRANSLATED_SOURCES } from '@/content/sources';
 import { UI } from '@/content/ui';
@@ -34,8 +34,8 @@ const PHOTO_SIZES = {
   hero: '(max-width: 992px) 100vw, 600px',
 };
 
-export function PestPhoto({ pest, alt, size }: { pest: PestKey; alt: string; size: keyof typeof PHOTO_SIZES }) {
-  const source = (suffix = '') => `/images/pests/${pest}${suffix}.webp`;
+export function PestPhoto({ photo, alt, size }: { photo: PhotoKey; alt: string; size: keyof typeof PHOTO_SIZES }) {
+  const source = (suffix = '') => `/images/pests/${photo}${suffix}.webp`;
   return (
     <img
       src={source(size === 'thumbnail' ? '-112' : '')}
@@ -50,12 +50,12 @@ export function PestPhoto({ pest, alt, size }: { pest: PestKey; alt: string; siz
   );
 }
 
-export function PestFigure({ language, pest, caption }: WithLanguage & { pest: PestKey; caption?: string }) {
-  const { alt, credit } = PEST_PHOTOS[pest];
+export function PestFigure({ language, photo, caption }: WithLanguage & { photo: PhotoKey; caption?: string }) {
+  const { alt, credit } = PEST_PHOTOS[photo];
   const licenseUrl = licenseLink(credit.license);
   return (
     <figure className="figure">
-      <PestPhoto pest={pest} alt={typeset(language, alt[language])} size="hero" />
+      <PestPhoto photo={photo} alt={typeset(language, alt[language])} size="hero" />
       <figcaption>
         {caption && <>{typeset(language, caption)} </>}
         <small>
@@ -150,7 +150,7 @@ export function PestCards({ language, pests }: WithLanguage & { pests: PestKey[]
     <ul className="pest-grid">
       {pests.map((pest) => (
         <li key={pest} className="pest-card">
-          <PestPhoto pest={pest} alt="" size="card" />
+          <PestPhoto photo={pest} alt="" size="card" />
           <div>
             <h3><LocalLink language={language} to={`pest/${pest}`}>{PEST_NAMES[pest][language]}</LocalLink></h3>
             <p><PriceFrom language={language} pest={pest} /></p>

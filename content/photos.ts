@@ -1,7 +1,7 @@
-import type { PestKey } from './slugs';
+import type { PhotoKey } from './slugs';
 import type { Photo } from './types';
 
-export const PEST_PHOTOS: Record<PestKey, Photo> = {
+export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
   'bed-bugs': {
     alt: { fr: 'Punaise de lit brune et ovale, vue de côté sur la peau', en: 'Brown, oval bed bug seen from the side on skin' },
     credit: { author: 'Piotr Naskrecki, CDC/Harvard University', license: 'Public domain', url: 'https://commons.wikimedia.org/wiki/File:Adult_bed_bug,_Cimex_lectularius.jpg' },
@@ -101,5 +101,33 @@ export const PEST_PHOTOS: Record<PestKey, Photo> = {
   termites: {
     alt: { fr: 'Cinq termites pâles dans un morceau de bois rongé', en: 'Five pale termites in a piece of damaged wood' },
     credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Eastern_Subterranean_Termite_-_Reticulitermes_flavipes,_Meadowood_SRMA,_Mason_Neck,_Virginia_-_Flickr_-_Judy_Gallagher.jpg' },
+  },
+  'red-ants': {
+    alt: { fr: 'Fourmi rouge européenne sur une feuille verte', en: 'European fire ant on a green leaf' },
+    credit: { author: 'Kjetil Fjellheim', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Hage-eitermaur_(Myrmica_rubra)_(4728934718).jpg' },
+  },
+  raccoons: {
+    alt: { fr: 'Raton laveur à la queue rayée qui marche sur des pavés, à Montréal', en: 'Raccoon with a ringed tail walking on paving stones in Montreal' },
+    credit: { author: 'Autharite', license: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Montreal_DSC04578_(22222071749).jpg' },
+  },
+  squirrels: {
+    alt: { fr: "Écureuil gris dans l'herbe au parc Jarry, à Montréal", en: 'Grey squirrel in the grass at Jarry Park in Montreal' },
+    credit: { author: 'Guilhem Vellut', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Squirrel_@_Parc_Jarry_@_Montr%C3%A9al_(30446158881).jpg' },
+  },
+  skunks: {
+    alt: { fr: "Mouffette rayée noire et blanche qui marche dans l'herbe courte", en: 'Black and white striped skunk walking through short grass' },
+    credit: { author: 'USFWS Mountain-Prairie', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Striped_skunk,_close_(21303507080).jpg' },
+  },
+  bats: {
+    alt: { fr: 'Grande chauve-souris brune sur une roche, les ailes repliées', en: 'Big brown bat on a rock with its wings folded' },
+    credit: { author: 'John MacGregor', license: 'Public domain', url: 'https://commons.wikimedia.org/wiki/File:Big_brown_bat_crawl.png' },
+  },
+  pigeons: {
+    alt: { fr: "Pigeon gris foncé posé sur le rebord d'un immeuble", en: 'Dark grey pigeon sitting on a building ledge' },
+    credit: { author: 'Jacob Spinks', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Feral_Pigeon_(11240920163).jpg' },
+  },
+  'japanese-beetles': {
+    alt: { fr: 'Scarabée japonais au thorax vert métallique et aux élytres cuivrés, sur une feuille', en: 'Japanese beetle with a metallic green thorax and copper wing covers, on a leaf' },
+    credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Japanese_Beetle_-_Popillia_japonica,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg' },
   },
 };
