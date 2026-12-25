@@ -121,6 +121,8 @@ export const GUIDE_SLUGS = {
   'get-rid-of-fleas': { fr: 'comment-se-debarrasser-des-puces', en: 'how-to-get-rid-of-fleas' },
   'remove-tick': { fr: 'comment-enlever-une-tique', en: 'how-to-remove-a-tick' },
   'get-rid-of-silverfish': { fr: 'comment-se-debarrasser-des-poissons-d-argent', en: 'how-to-get-rid-of-silverfish' },
+  'get-rid-of-pantry-moths': { fr: 'comment-se-debarrasser-des-mites-alimentaires', en: 'how-to-get-rid-of-pantry-moths' },
+  'get-rid-of-clothes-moths': { fr: 'comment-se-debarrasser-des-mites-de-vetements', en: 'how-to-get-rid-of-clothes-moths' },
   'small-flies': { fr: 'petites-mouches-dans-la-maison', en: 'tiny-flies-in-house' },
   'big-flies': { fr: 'grosses-mouches-dans-la-maison', en: 'big-flies-in-house' },
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },

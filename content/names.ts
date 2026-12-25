@@ -115,7 +115,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Mouches, mites et garde-manger', en: 'Flies, moths and pantry' },
     guides: [
-      'small-flies', 'big-flies', 'get-rid-of-fruit-flies', 'bugs-in-food',
+      'small-flies', 'big-flies', 'get-rid-of-fruit-flies', 'bugs-in-food', 'get-rid-of-pantry-moths',
+      'get-rid-of-clothes-moths',
     ],
   },
   {
