@@ -29,6 +29,11 @@ const seen = { title: new Map<string, string>(), description: new Map<string, st
 const alternates = new Map<string, string>();
 const mainTexts = new Map<string, string>();
 
+for (const path of pages.keys()) {
+  const parent = path.replace(/[^/]+\/$/, '');
+  if (parent.length > 1 && !pages.get(parent)?.includes(`href="${path}"`)) problems.push(`${path} is not linked from ${parent}`);
+}
+
 for (const [path, html] of pages) {
   const report = (problem: string) => problems.push(`${path} ${problem}`);
   const one = (name: string, pattern: RegExp) => {
