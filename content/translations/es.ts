@@ -48,7 +48,7 @@ const translation: Translation = {
     whatsappMessages: {
       general: 'Hola, tengo un problema de plagas. Esto es lo que vi / Hi, I have a pest problem. Here is what I saw: ',
       photo: 'Hola, le mando una foto. ¿Me puede decir qué es? / Hi, here is a photo. Can you tell me what this is? ',
-      about: (page) => `Hola, leí la página "${page}" en español. Esto es lo que vi / Hi, I read the page "${page}" in Spanish. Here is what I saw: `,
+      about: (page, pageInEnglish) => `Hola, leí la página "${page}" en español. Esto es lo que vi / Hi, I read the page "${pageInEnglish}" in Spanish. Here is what I saw: `,
     },
     emergency: 'Emergencias las 24 horas:',
     emergencyLabel: 'Emergencia',
