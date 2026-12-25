@@ -929,4 +929,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Regroupement des comités logement et associations de locataires du Québec', url: 'https://rclalq.qc.ca/comites-logement/' },
     en: { label: "RCLALQ, Quebec coalition of housing committees and tenants' associations", url: 'https://rclalq.qc.ca/en/' },
   },
+  {
+    fr: { label: "Santé Canada, modifications à l'homologation des pesticides contenant des pyréthrines", url: 'https://www.canada.ca/fr/sante-canada/services/publications/securite-produits/modifications-homologation-pesticides-contenant-pyrethrines-usages-non-agricoles.html' },
+    en: { label: 'Health Canada, changes to the registration of pyrethrins pesticides', url: 'https://www.canada.ca/en/health-canada/services/publications/product-safety/changes-registration-pyrethrins-pesticides-non-agricultural-uses.html' },
+  },
+  {
+    fr: { label: 'BMC Public Health, essai de bombes insecticides dans des logements infestés, 2019 (en anglais)', url: 'https://doi.org/10.1186/s12889-018-6371-z' },
+    en: { label: 'BMC Public Health, study of bug bombs in infested homes (2019)', url: 'https://doi.org/10.1186/s12889-018-6371-z' },
+  },
+  {
+    fr: { label: 'Journal of Economic Entomology, bombes insecticides contre les punaises de lit, 2012 (en anglais)', url: 'https://doi.org/10.1603/ec12037' },
+    en: { label: 'Journal of Economic Entomology, foggers against bed bugs (2012)', url: 'https://doi.org/10.1603/ec12037' },
+  },
+  {
+    fr: { label: 'CDC, maladies et blessures liées aux bombes insecticides, 2018 (en anglais)', url: 'https://doi.org/10.15585/mmwr.mm6704a4' },
+    en: { label: 'CDC, illnesses and injuries related to total release foggers (2018)', url: 'https://doi.org/10.15585/mmwr.mm6704a4' },
+  },
 ];
