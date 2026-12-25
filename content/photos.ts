@@ -114,6 +114,18 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Dermeste du lard noir avec une large bande beige à points noirs, sur du bois', en: 'Black larder beetle with a wide tan band and black spots, on wood' },
     credit: { author: 'AfroBrazilian', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Dermestes_lardarius_01.JPG' },
   },
+  'cluster-flies': {
+    alt: { fr: 'Mouche de grenier grise aux poils dorés sur le thorax, posée sur du bois', en: 'Grey cluster fly with golden hairs on its thorax, resting on wood' },
+    credit: { author: 'Alvesgaspar', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Pollenia_June_2011-1.jpg' },
+  },
+  'fungus-gnats': {
+    alt: { fr: 'Mouche de terreau noire aux longues pattes et aux ailes transparentes', en: 'Black fungus gnat with long legs and clear wings' },
+    credit: { author: 'AfroBrazilian', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Bradysia_sp._02.JPG' },
+  },
+  'phorid-flies': {
+    alt: { fr: 'Petite mouche brune de la famille des phorides, vue du dessus', en: 'Small brown phorid fly seen from above' },
+    credit: { author: 'Katja Schulz', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Scuttle_Fly_(48453821081).jpg' },
+  },
   'field-mice': {
     alt: { fr: 'Souris sylvestre au dos gris-brun et au ventre blanc, avec de grandes oreilles et une longue queue', en: 'Deer mouse with a grey-brown back, a white belly, large ears and a long tail' },
     credit: { author: 'Famartin', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:2026-04-16_22_42_28_Disoriented,_lethargic_deer_mouse_(likely_due_to_ingesting_rodenticide)_on_a_driveway_at_night_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg' },

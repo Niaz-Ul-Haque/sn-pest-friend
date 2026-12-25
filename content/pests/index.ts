@@ -31,6 +31,9 @@ import pavementAnts from './pavement-ants';
 import weevils from './weevils';
 import flourBeetles from './flour-beetles';
 import larderBeetles from './larder-beetles';
+import clusterFlies from './cluster-flies';
+import fungusGnats from './fungus-gnats';
+import phoridFlies from './phorid-flies';
 
 export const PESTS: Record<PestKey, Pest> = {
   'bed-bugs': bedBugs,
@@ -64,4 +67,7 @@ export const PESTS: Record<PestKey, Pest> = {
   weevils,
   'flour-beetles': flourBeetles,
   'larder-beetles': larderBeetles,
+  'cluster-flies': clusterFlies,
+  'fungus-gnats': fungusGnats,
+  'phorid-flies': phoridFlies,
 };
