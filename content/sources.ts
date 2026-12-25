@@ -1053,4 +1053,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Journal of Allergy and Clinical Immunology, appât et asthme chez l'enfant (2017, en anglais)", url: 'https://doi.org/10.1016/j.jaci.2016.10.019' },
     en: { label: 'Journal of Allergy and Clinical Immunology, bait and asthma in children (2017)', url: 'https://doi.org/10.1016/j.jaci.2016.10.019' },
   },
+  {
+    fr: { label: 'Entomofaune du Québec, liste des fourmis du Québec (PDF)', url: 'https://mississippientomologicalmuseum.org.msstate.edu/Researchtaxapages/Formicidaepages/ant_pubs_other_authors/QuebecAntsFrancoer2010.pdf' },
+    en: { label: 'Entomofaune du Québec, list of Quebec ants (PDF, in French)', url: 'https://mississippientomologicalmuseum.org.msstate.edu/Researchtaxapages/Formicidaepages/ant_pubs_other_authors/QuebecAntsFrancoer2010.pdf' },
+  },
+  {
+    fr: { label: "Université d'État de l'Utah, fourmi odorante (en anglais)", url: 'https://extension.usu.edu/planthealth/research/odorous-house-ant' },
+    en: { label: 'Utah State University, odorous house ant', url: 'https://extension.usu.edu/planthealth/research/odorous-house-ant' },
+  },
+  {
+    fr: { label: 'Penn State, fourmi odorante (en anglais)', url: 'https://extension.psu.edu/odorous-house-ant' },
+    en: { label: 'Penn State Extension, odorous house ant', url: 'https://extension.psu.edu/odorous-house-ant' },
+  },
+  {
+    fr: { label: 'Université du Kentucky, contrôle des fourmis à la maison (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef619' },
+    en: { label: 'University of Kentucky, ant control for householders', url: 'https://entomology.mgcafe.uky.edu/ef619' },
+  },
 ];

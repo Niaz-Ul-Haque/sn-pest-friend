@@ -202,4 +202,8 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Scarabée japonais au thorax vert métallique et aux élytres cuivrés, sur une feuille', en: 'Japanese beetle with a metallic green thorax and copper wing covers, on a leaf' },
     credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Japanese_Beetle_-_Popillia_japonica,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg' },
   },
+  'odorous-house-ants': {
+    alt: { fr: 'Petite fourmi odorante noire aux pattes brunes sur du béton', en: 'Small black odorous house ant with brown legs on concrete' },
+    credit: { author: 'Jake N.', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Tapinoma_sessile_248007299.jpg' },
+  },
 };
