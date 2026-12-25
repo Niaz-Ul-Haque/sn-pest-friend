@@ -154,6 +154,7 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   outremont: { fr: 'Outremont et Mont-Royal', en: 'Outremont and Mount Royal' },
   rosemont: { fr: 'Rosemont et La Petite-Patrie', en: "Rosemont and La Petite-Patrie" },
   villeray: { fr: 'Villeray, Saint-Michel et Parc-Extension', en: 'Villeray, Saint-Michel and Parc-Extension' },
+  ahuntsic: { fr: 'Ahuntsic-Cartierville', en: 'Ahuntsic-Cartierville' },
   'cdn-ndg': { fr: 'Côte-des-Neiges et NDG', en: 'Côte-des-Neiges and NDG' },
   'saint-laurent': { fr: 'Saint-Laurent', en: 'Saint-Laurent' },
   'montreal-nord': { fr: 'Montréal-Nord', en: 'Montréal-Nord' },

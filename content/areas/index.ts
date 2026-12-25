@@ -10,6 +10,7 @@ import plateau from './plateau';
 import outremont from './outremont';
 import rosemont from './rosemont';
 import villeray from './villeray';
+import ahuntsic from './ahuntsic';
 import cdnNdg from './cdn-ndg';
 import saintLaurent from './saint-laurent';
 import montrealNord from './montreal-nord';
@@ -28,6 +29,7 @@ export const AREAS: Record<AreaKey, Area> = {
   outremont,
   rosemont,
   villeray,
+  ahuntsic,
   'cdn-ndg': cdnNdg,
   'saint-laurent': saintLaurent,
   'montreal-nord': montrealNord,

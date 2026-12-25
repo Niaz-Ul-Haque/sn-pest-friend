@@ -637,4 +637,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, réaménagement de la rue de Louvain Est', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-de-louvain-est-93624' },
     en: { label: 'City of Montreal, redevelopment of rue de Louvain Est (in French)', url: 'https://montreal.ca/articles/reamenagement-de-la-rue-de-louvain-est-93624' },
   },
+  {
+    fr: { label: 'Ville de Montréal, fréquence de la collecte des ordures ménagères', url: 'https://montreal.ca/articles/evolution-de-la-frequence-des-collectes-dordures-menageres-en-arrondissement-115235' },
+    en: { label: 'City of Montreal, frequency of household waste collection', url: 'https://montreal.ca/en/articles/changes-to-frequency-household-waste-collection-coming-to-boroughs-115235' },
+  },
+  {
+    fr: { label: "Ville de Montréal, évaluation du patrimoine urbain d'Ahuntsic-Cartierville", url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/01_evaluation_patrimoine_ahu.pdf' },
+    en: { label: 'City of Montreal, heritage study of Ahuntsic-Cartierville (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/01_evaluation_patrimoine_ahu.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, crue des eaux à Ahuntsic-Cartierville', url: 'https://montreal.ca/articles/crue-des-eaux-ahuntsic-cartierville-la-reference-65614' },
+    en: { label: 'City of Montreal, high water in Ahuntsic-Cartierville (in French)', url: 'https://montreal.ca/articles/crue-des-eaux-ahuntsic-cartierville-la-reference-65614' },
+  },
+  {
+    fr: { label: "Ville de Montréal, ménages et logements d'Ahuntsic-Cartierville en 2021", url: 'https://donnees.montreal.ca/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/1f46fb15-6a73-45eb-add1-3b2fcad40bf5/download/ahuntsic-cartierville.html' },
+    en: { label: 'City of Montreal, households and housing in Ahuntsic-Cartierville in 2021 (in French)', url: 'https://donnees.montreal.ca/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/1f46fb15-6a73-45eb-add1-3b2fcad40bf5/download/ahuntsic-cartierville.html' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (Ahuntsic-Cartierville)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=AC' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, travaux du boulevard Henri-Bourassa', url: 'https://montreal.ca/articles/le-boulevard-henri-bourassa-un-corridor-de-mobilite-durable-69003' },
+    en: { label: 'City of Montreal, work on boulevard Henri-Bourassa (in French)', url: 'https://montreal.ca/articles/le-boulevard-henri-bourassa-un-corridor-de-mobilite-durable-69003' },
+  },
 ];
