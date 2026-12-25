@@ -161,6 +161,7 @@ export const GUIDE_SLUGS = {
   'noises-in-walls': { fr: 'bruits-dans-les-murs-et-le-plafond', en: 'noises-in-walls-and-ceiling' },
   'mice-in-attic': { fr: 'souris-dans-le-grenier', en: 'mice-in-attic' },
   'mice-in-basement': { fr: 'souris-au-sous-sol', en: 'mice-in-basement' },
+  'bed-bug-products': { fr: 'produits-contre-les-punaises-de-lit', en: 'bed-bug-sprays-and-products' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {

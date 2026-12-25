@@ -817,4 +817,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'CDC américain, nettoyer après des rongeurs (en anglais)', url: 'https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html' },
     en: { label: 'CDC (United States), cleaning up after rodents', url: 'https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html' },
   },
+  {
+    fr: { label: 'Santé Canada, recherche dans les étiquettes de pesticides', url: 'https://pr-rp.hc-sc.gc.ca/ls-re/index-fra.php' },
+    en: { label: 'Health Canada, pesticide label search', url: 'https://pr-rp.hc-sc.gc.ca/ls-re/index-eng.php' },
+  },
+  {
+    fr: { label: 'Santé Canada, mise en garde contre des insecticides non homologués (2024)', url: 'https://recalls-rappels.canada.ca/fr/avis-rappel/sante-canada-met-en-garde-contre-presence-sur-marche-insecticides-non-homologues' },
+    en: { label: 'Health Canada, warning about unregistered insecticides (2024)', url: 'https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-about-unregistered-insecticides-marketplace' },
+  },
+  {
+    fr: { label: 'Santé Canada, insecticides non homologués contre les punaises de lit (2015)', url: 'https://recalls-rappels.canada.ca/fr/avis-rappel/sante-canada-avertit-canadiens-ne-pas-utiliser-insecticides-non-homologues-pour-lutte' },
+    en: { label: 'Health Canada, unregistered bed bug control products (2015)', url: 'https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-canadians-not-use-unregistered-bedbug-control-products' },
+  },
+  {
+    fr: { label: 'Université Rutgers, ce qui fonctionne et ce qui gaspille votre argent (en anglais)', url: 'https://extension.rutgers.edu/fs1251' },
+    en: { label: 'Rutgers University, cost-effective and money-wasting bed bug control methods', url: 'https://extension.rutgers.edu/fs1251' },
+  },
+  {
+    fr: { label: 'Université du Kentucky, punaises de lit (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef636' },
+    en: { label: 'University of Kentucky, bed bugs', url: 'https://entomology.mgcafe.uky.edu/ef636' },
+  },
 ];
