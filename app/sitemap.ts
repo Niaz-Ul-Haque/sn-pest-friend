@@ -3,8 +3,9 @@ import { AREAS } from '@/content/areas';
 import { GUIDES } from '@/content/guides';
 import { ACCESSIBILITY, PRIVACY, TERMS } from '@/content/pages/legal';
 import { PESTS } from '@/content/pests';
-import type { AreaKey, GuideKey, PageRef, PestKey, PhotoKey, SectionKey } from '@/content/slugs';
+import type { AreaKey, GuideKey, PageRef, PestKey, SectionKey } from '@/content/slugs';
 import { languageAlternates } from '@/lib/metadata';
+import { photoOf } from '@/lib/photos';
 import { ALL_PAGES, LANGUAGES, SITE_URL, urlTo } from '@/lib/routes';
 
 export const dynamic = 'force-static';
@@ -27,20 +28,20 @@ const SECTION_UPDATES: Record<SectionKey, string> = {
   accessibility: ACCESSIBILITY.updated,
 };
 
-function pageDetails(page: PageRef): { updated: string; photo?: PhotoKey } {
+function updatedOn(page: PageRef): string {
   const [name, key] = page.split('/');
-  if (name === 'pest') return { updated: PESTS[key as PestKey].updated, photo: key as PestKey };
-  if (name === 'area') return AREAS[key as AreaKey];
-  if (name === 'guide') return GUIDES[key as GuideKey];
-  return { updated: SECTION_UPDATES[page as SectionKey] };
+  if (name === 'pest') return PESTS[key as PestKey].updated;
+  if (name === 'area') return AREAS[key as AreaKey].updated;
+  if (name === 'guide') return GUIDES[key as GuideKey].updated;
+  return SECTION_UPDATES[page as SectionKey];
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return ALL_PAGES.flatMap((page) => {
-    const { updated, photo } = pageDetails(page);
+    const photo = photoOf(page);
     return LANGUAGES.map((language) => ({
       url: urlTo(language, page),
-      lastModified: updated,
+      lastModified: updatedOn(page),
       alternates: { languages: languageAlternates(page) },
       images: photo && [`${SITE_URL}/images/pests/${photo}.webp`],
     }));
