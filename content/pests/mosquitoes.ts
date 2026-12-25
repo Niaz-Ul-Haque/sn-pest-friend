@@ -40,7 +40,7 @@ const mosquitoes: Pest = {
       treatment: [
         "On ne vend pas d'arrosage contre les moustiques. Au Québec, il est interdit d'appliquer un pesticide contre les moustiques adultes, sauf en complément d'un traitement des larves, et l'entreprise doit avoir un permis propre aux insectes piqueurs. La Ville de Montréal restreint aussi les pesticides à l'extérieur.",
         "Pour un étang ou un baril que vous ne pouvez pas vider, Santé Canada accepte les larvicides homologués, par exemple au Bti, une bactérie qui tue les larves. Vérifiez le numéro d'homologation et suivez l'étiquette. N'en mettez pas dans un étang qui se déverse dans un fossé ou un ruisseau, parce que Québec exige alors une autorisation. Ailleurs, videz l'eau.",
-        "Les petits insectes qui volent dans la maison en plein hiver sont peut-être des [mouches de drain](pest/drain-flies) ou des [mouches à fruits](pest/fruit-flies). Envoyez-nous une photo par WhatsApp ou appelez au 514 582-4400. S'il faut se déplacer, on vous donne le prix au téléphone.",
+        "Les petits insectes qui volent dans la maison en plein hiver sont peut-être des [mouches de drain](pest/drain-flies) ou des [mouches à fruits](pest/fruit-flies). Envoyez-nous une photo [par WhatsApp](whatsapp) ou appelez au 514 582-4400. S'il faut se déplacer, on vous donne le prix au téléphone.",
       ],
       identification: [
         "Le moustique a de longues pattes fines et une trompe droite, bien visible à l'avant de la tête. Sans trompe, vous regardez un autre insecte. Les renseignements du tableau sur les deux autres viennent de [L'Encyclopédie canadienne](https://thecanadianencyclopedia.ca/fr/article/moucheron).",
@@ -150,7 +150,7 @@ const mosquitoes: Pest = {
       treatment: [
         'We do not sell yard spraying for mosquitoes. Quebec bans applying a pesticide against adult mosquitoes unless it backs up a treatment of the larvae, and the company needs a permit specific to biting insects. The City of Montreal restricts outdoor pesticides as well.',
         'For a pond or barrel you cannot empty, Health Canada allows registered larvicides, such as Bti, a bacterium that kills the larvae. Check for the registration number and follow the label. Do not use it in a pond that drains into a ditch or stream, because Quebec requires an authorization for that. Everywhere else, empty the water.',
-        'Small insects flying around the house in the middle of winter could be [drain flies](pest/drain-flies) or [fruit flies](pest/fruit-flies). Send us a photo on WhatsApp or call 514 582-4400. If we need to come over, we give you the price on the phone.',
+        'Small insects flying around the house in the middle of winter could be [drain flies](pest/drain-flies) or [fruit flies](pest/fruit-flies). Send us a photo [on WhatsApp](whatsapp) or call 514 582-4400. If we need to come over, we give you the price on the phone.',
       ],
       identification: [
         'A mosquito has long thin legs and a straight snout that sticks out from its head. If there is no snout, you are looking at something else. The details on the other two insects come from [The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/midge).',

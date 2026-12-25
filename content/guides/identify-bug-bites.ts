@@ -79,7 +79,7 @@ const identifyBugBites: Guide = {
                 ],
               },
             },
-            "Si vous attrapez l'insecte, gardez-le dans un pot fermé et envoyez-nous la photo par WhatsApp. Le guide sur les [sosies de la punaise de lit](guide/bed-bug-look-alikes) aide à le comparer.",
+            "Si vous attrapez l'insecte, gardez-le dans un pot fermé et envoyez-nous la photo [par WhatsApp](whatsapp). Le guide sur les [sosies de la punaise de lit](guide/bed-bug-look-alikes) aide à le comparer.",
           ],
         },
         {
@@ -183,7 +183,7 @@ const identifyBugBites: Guide = {
                 ],
               },
             },
-            'If you catch the insect, keep it in a closed container and send us a photo on WhatsApp. Our guide to [bugs that look like bed bugs](guide/bed-bug-look-alikes) will help you compare it.',
+            'If you catch the insect, keep it in a closed container and send us a photo [on WhatsApp](whatsapp). Our guide to [bugs that look like bed bugs](guide/bed-bug-look-alikes) will help you compare it.',
           ],
         },
         {

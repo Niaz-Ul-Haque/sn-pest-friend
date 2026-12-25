@@ -39,7 +39,7 @@ const boxelderBugs: Pest = {
       treatment: [
         "La plupart du temps, vous n'avez pas besoin d'un exterminateur. Un aspirateur et un tube de scellant règlent mieux le problème qu'un produit. L'Université du New Hampshire ne recommande généralement pas d'insecticide contre cet insecte.",
         "Méfiez-vous des conseils américains trouvés en ligne. Certains proposent le carbaryl, un insecticide dont la vente et l'usage sont interdits à Montréal.",
-        "Appelez-nous si vous n'êtes pas certain de l'espèce ou si elles entrent chaque automne et que vous ne trouvez pas l'accès. Une photo envoyée par WhatsApp suffit souvent pour les identifier. Au besoin, on vient voir la façade. L'inspection est gratuite et le prix des travaux se donne par téléphone, au 514 582-4400.",
+        "Appelez-nous si vous n'êtes pas certain de l'espèce ou si elles entrent chaque automne et que vous ne trouvez pas l'accès. Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour les identifier. Au besoin, on vient voir la façade. L'inspection est gratuite et le prix des travaux se donne par téléphone, au 514 582-4400.",
       ],
       identification: [
         "La punaise de l'érable négondo, ou punaise d'érable, tire son nom de l'arbre qui la nourrit, aussi appelé érable à Giguère. Elle est allongée et plate, avec trois lignes rouges derrière la tête et un liseré rouge sur les ailes. Les jeunes sont presque entièrement rouges et n'ont pas d'ailes.",
@@ -147,7 +147,7 @@ const boxelderBugs: Pest = {
       treatment: [
         'Most of the time you do not need an exterminator. A vacuum and a tube of caulking do more for this problem than a pesticide does. The University of New Hampshire generally does not recommend insecticide for this insect.',
         'Be careful with American advice online. Some of it suggests carbaryl, an insecticide that cannot be sold or used in Montreal.',
-        'Call us if you are not sure what you have, or if they get in every fall and you cannot find where. A photo on WhatsApp is often enough to identify them. If needed, we come and look at the wall. The inspection is free, and we give you a price for any work by phone at 514 582-4400.',
+        'Call us if you are not sure what you have, or if they get in every fall and you cannot find where. A photo [on WhatsApp](whatsapp) is often enough to identify them. If needed, we come and look at the wall. The inspection is free, and we give you a price for any work by phone at 514 582-4400.',
       ],
       identification: [
         'A boxelder bug is long and flat, with three red lines behind the head and a red edge along the wings. The young are almost all red and have no wings. The name comes from the boxelder, better known in Canada as the Manitoba maple. Some people call them maple bugs.',

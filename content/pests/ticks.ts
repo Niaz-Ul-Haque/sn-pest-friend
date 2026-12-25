@@ -40,7 +40,7 @@ const ticks: Pest = {
       treatmentHeading: "Ce qu'on peut faire pour vous",
       treatment: [
         "On ne vend pas d'arrosage contre les tiques. La Ville de Montréal restreint l'usage des pesticides à l'extérieur, et aucun des gestes que Québec recommande autour de la maison n'en demande. Ils sont plus bas, dans la section sur la cour.",
-        "On peut par contre regarder une photo. Envoyez-la par WhatsApp et on vous dira si la bestiole ressemble à une tique, à une [punaise de lit](pest/bed-bugs) ou à autre chose. Pour savoir de quelle espèce de tique il s'agit, utilisez [eTick](https://www.etick.ca/), un service public de l'Université Bishop's qui répond à partir de photos. N'attendez pas la réponse pour appeler le 811.",
+        "On peut par contre regarder une photo. Envoyez-la [par WhatsApp](whatsapp) et on vous dira si la bestiole ressemble à une tique, à une [punaise de lit](pest/bed-bugs) ou à autre chose. Pour savoir de quelle espèce de tique il s'agit, utilisez [eTick](https://www.etick.ca/), un service public de l'Université Bishop's qui répond à partir de photos. N'attendez pas la réponse pour appeler le 811.",
         "Si vous trouvez souvent de petites bestioles dans la maison sans savoir ce que c'est, appelez-nous au 514 582-4400. S'il faut se déplacer, on vous donne le prix au téléphone.",
       ],
       identification: [
@@ -162,7 +162,7 @@ const ticks: Pest = {
       treatmentHeading: 'What we can do for you',
       treatment: [
         'We do not sell yard spraying for ticks. The City of Montreal restricts outdoor pesticide use, and none of the steps Quebec recommends around the home call for a pesticide. You will find them further down, in the section about your yard.',
-        "We can look at a photo, though. Send it on WhatsApp and we will tell you if it looks like a tick, a [bed bug](pest/bed-bugs) or something else. To find out which species of tick you have, use [eTick](https://www.etick.ca/), a public service run by Bishop's University that works from photos. Do not wait for the answer to call 811.",
+        "We can look at a photo, though. Send it [on WhatsApp](whatsapp) and we will tell you if it looks like a tick, a [bed bug](pest/bed-bugs) or something else. To find out which species of tick you have, use [eTick](https://www.etick.ca/), a public service run by Bishop's University that works from photos. Do not wait for the answer to call 811.",
         'If you keep finding small bugs at home and cannot tell what they are, call us at 514 582-4400. If we need to come over, we give you the price on the phone.',
       ],
       identification: [

@@ -53,7 +53,7 @@ const millipedes: Pest = {
         "Un vrai mille-pattes ne justifie presque jamais un exterminateur. [Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html) ne recommande pas de pesticide contre ceux qui sont entrés, puisqu'ils meurent vite de déshydratation. Le balai fait le même travail, et la fente bouchée empêche les suivants de passer.",
         "La situation change s'il y en a encore après plusieurs semaines. Selon Santé Canada, leur présence soutenue peut révéler un grave problème d'humidité ou du bois pourri quelque part. Il faut trouver l'eau, car le bois mouillé attire aussi les [fourmis charpentières](pest/carpenter-ants).",
         "Appelez-nous si vous n'arrivez pas à savoir lequel vous avez, si ce sont des scutigères qui reviennent chaque semaine, ou si vous ne trouvez pas l'entrée. On identifie l'animal, on inspecte le sous-sol et la fondation, puis on vous dit si un traitement servirait à quelque chose. S'il en faut un, le produit est homologué par Santé Canada et tout le monde sort pendant l'application.",
-        "Le prix pour les mille-pattes se donne par téléphone, et une photo par WhatsApp suffit souvent pour l'identification. Avant une visite, laissez-en quelques-uns dans un pot et ne balayez pas le coin où ils arrivent.",
+        "Le prix pour les mille-pattes se donne par téléphone, et une photo [par WhatsApp](whatsapp) suffit souvent pour l'identification. Avant une visite, laissez-en quelques-uns dans un pot et ne balayez pas le coin où ils arrivent.",
       ],
       identification: [
         "Au Québec, « mille-pattes » peut vouloir dire trois animaux différents, et aucun n'est un insecte. Celui qui court sur les murs du sous-sol est la scutigère. Le vrai mille-pattes arrive du jardin.",
@@ -175,7 +175,7 @@ const millipedes: Pest = {
         'Millipedes almost never justify an exterminator. [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html) does not recommend pesticide on the ones that got in, since they soon die of dehydration. A broom does the same job, and a sealed gap stops the next ones.',
         'It is a different story if you still have them after several weeks. Health Canada says millipedes that persist indoors may point to a serious moisture problem or to rotting wood somewhere. Find the water, because wet wood also attracts [carpenter ants](pest/carpenter-ants).',
         'Call us if you cannot tell which one you have, if they turn out to be house centipedes that come back every week, or if you cannot find the way in. We identify the animal, inspect the basement and foundation, and tell you if a treatment would help at all. If one is needed, the product is registered by Health Canada and everyone leaves while we apply it.',
-        'We give the price for millipedes by phone, and a photo on WhatsApp is often enough to identify them. Before a visit, keep a few in a jar and leave the corner where they show up unswept.',
+        'We give the price for millipedes by phone, and a photo [on WhatsApp](whatsapp) is often enough to identify them. Before a visit, keep a few in a jar and leave the corner where they show up unswept.',
       ],
       identification: [
         'Three different animals get called millipedes or centipedes, and none of them is an insect. The one that runs along basement walls is the house centipede. The true millipede comes in from the yard.',

@@ -61,7 +61,7 @@ const fungusGnats: Pest = {
           ],
         },
         "Continuez pendant trois ou quatre semaines, même si vous voyez moins de moucherons après quelques jours. Les œufs, les larves et les adultes sont présents en même temps, alors les cartons seuls ne suffisent pas.",
-        "S'il en reste après un mois de terre sèche, l'insecte est peut-être une autre [petite mouche](guide/small-flies). Envoyez-nous une photo par WhatsApp et on vous dira laquelle.",
+        "S'il en reste après un mois de terre sèche, l'insecte est peut-être une autre [petite mouche](guide/small-flies). Envoyez-nous une photo [par WhatsApp](whatsapp) et on vous dira laquelle.",
       ],
       identification: [
         "On dirait un tout petit moustique : corps mince, longues pattes, longues antennes. Sur une photo rapprochée, on voit une nervure en Y sur l'aile. Vous lirez aussi les noms mouche de terreau et sciaride, qui désignent le même insecte.",
@@ -203,7 +203,7 @@ const fungusGnats: Pest = {
           ],
         },
         'Keep going for three or four weeks, even if you see fewer flies after a few days. Eggs, larvae and adults are all present at once, so cards alone will not finish the job.',
-        'If you still have them after a month of dry soil, you may have a different [small fly](guide/small-flies). Send us a photo on WhatsApp and we will tell you which one.',
+        'If you still have them after a month of dry soil, you may have a different [small fly](guide/small-flies). Send us a photo [on WhatsApp](whatsapp) and we will tell you which one.',
       ],
       identification: [
         'It looks like a tiny mosquito, with a thin body, long legs and long antennae. In a close-up photo you can see a Y-shaped vein on the wing. It is also called a dark-winged fungus gnat.',

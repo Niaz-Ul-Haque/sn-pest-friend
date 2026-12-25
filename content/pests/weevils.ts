@@ -60,7 +60,7 @@ const weevils: Pest = {
             "vous gérez une épicerie, un restaurant ou un entrepôt. Voyez la page des [commerces](commercial).",
           ],
         },
-        "On cherche alors la réserve de grains qui les nourrit. Gardez deux ou trois insectes dans un petit pot, ou envoyez-nous une photo par WhatsApp. L'inspection est gratuite et le prix se donne par téléphone.",
+        "On cherche alors la réserve de grains qui les nourrit. Gardez deux ou trois insectes dans un petit pot, ou envoyez-nous une photo [par WhatsApp](whatsapp). L'inspection est gratuite et le prix se donne par téléphone.",
       ],
       identification: [
         "Regardez la tête avec le zoom du téléphone. Un museau mince, presque comme une trompe, confirme le charançon. Le charançon du riz porte sur le dos quatre taches orangées, parfois pâles, et celui des grains est brun foncé partout.",
@@ -184,7 +184,7 @@ const weevils: Pest = {
             'you run a grocery store, restaurant or warehouse. See our [commercial](commercial) page.',
           ],
         },
-        'In those cases we look for the stash of grain that feeds them. Keep two or three insects in a small jar, or send us a photo on WhatsApp. The inspection is free and we give the price by phone.',
+        'In those cases we look for the stash of grain that feeds them. Keep two or three insects in a small jar, or send us a photo [on WhatsApp](whatsapp). The inspection is free and we give the price by phone.',
       ],
       identification: [
         'Zoom in on the head with your phone. A thin snout, almost like a trunk, means a weevil. Rice weevils have four orange spots on their back, sometimes faint. Granary weevils are dark brown all over.',

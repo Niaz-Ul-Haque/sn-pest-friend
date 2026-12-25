@@ -52,7 +52,7 @@ const booklice: Pest = {
       treatment: [
         "Des psoques demandent rarement un exterminateur. [Penn State](https://extension.psu.edu/booklice) écrit que régler le problème d'eau fonctionne mieux qu'un pesticide. Un produit tue ceux qu'il touche, la moisissure reste, et d'autres reviennent.",
         "Appelez-nous si vous n'êtes pas certain que ce sont des psoques, surtout si vous en trouvez près du lit, ou s'ils reviennent après un mois d'air sec. On identifie l'insecte, on cherche la source d'humidité et on vous dit si un traitement changerait quelque chose. S'il en faut un, le produit est homologué par Santé Canada, appliqué selon son étiquette, et tout le monde sort pendant ce temps.",
-        "Ce service n'a pas de prix affiché : on vous le donne par téléphone. Envoyez d'abord une photo nette par WhatsApp, parce qu'elle peut vous éviter une visite. Si on se déplace, gardez quelques insectes sur du ruban adhésif et ne nettoyez pas la zone la veille.",
+        "Ce service n'a pas de prix affiché : on vous le donne par téléphone. Envoyez d'abord une photo nette [par WhatsApp](whatsapp), parce qu'elle peut vous éviter une visite. Si on se déplace, gardez quelques insectes sur du ruban adhésif et ne nettoyez pas la zone la veille.",
       ],
       identification: [
         "Le psoque est mou, plat et sans ailes quand il vit dans une maison. Sa tête est presque aussi large que son corps, avec de longues antennes fines. On le confond parfois avec une punaise de lit qui vient de naître, puisque les deux ont à peu près la même taille.",
@@ -174,7 +174,7 @@ const booklice: Pest = {
       treatment: [
         'Booklice rarely call for an exterminator. [Penn State](https://extension.psu.edu/booklice) says fixing the water problem works better than pesticide. A spray kills the ones it touches, the mould stays, and more of them come back.',
         'Call us if you are not sure they are booklice, especially if you find them near the bed, or if they are still around after a month of dry air. We identify the insect, look for the source of the damp and tell you if a treatment would change anything. If one is needed, the product is registered by Health Canada and applied according to its label, and everyone leaves while we do it.',
-        'We have no posted price for this, so we quote it by phone. Send a clear photo on WhatsApp first, because it may save you a visit. If we do come, keep a few insects on tape and do not clean the area the day before.',
+        'We have no posted price for this, so we quote it by phone. Send a clear photo [on WhatsApp](whatsapp) first, because it may save you a visit. If we do come, keep a few insects on tape and do not clean the area the day before.',
       ],
       identification: [
         'Indoor booklice are soft, flat and wingless. The head is almost as wide as the body, with long thin antennae. People sometimes mistake them for newly hatched bed bugs, which are about the same size.',

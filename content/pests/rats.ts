@@ -53,7 +53,7 @@ const rats: Pest = {
       ],
       actNow: [
         "Fermez la porte de la pièce et bloquez le bas avec une serviette. Gardez les enfants et les animaux ailleurs. N'essayez pas d'attraper le rat.",
-        'Photographiez le rat, ou une crotte à côté d\'une pièce de monnaie, et envoyez-nous la photo par WhatsApp.',
+        'Photographiez le rat, ou une crotte à côté d\'une pièce de monnaie, et envoyez-nous la photo [par WhatsApp](whatsapp).',
         'Cherchez les trous de 12 mm ou plus : sous les éviers, autour du drain de plancher, le long de la fondation et sous les portes. Montrez-les au technicien.',
         "Enlevez ce qui les nourrit. Fermez la poubelle, mettez la nourriture pour animaux dans un contenant de métal ou de verre et ne jetez aucun reste de repas dans la toilette ou le broyeur.",
         "Si vous louez, avisez le propriétaire par écrit dès aujourd'hui et gardez une copie du message.",
@@ -242,7 +242,7 @@ const rats: Pest = {
       ],
       actNow: [
         'Close the door to the room and block the gap at the bottom with a towel. Keep children and pets out. Do not try to catch the rat.',
-        'Take a photo of the rat, or of a dropping next to a coin, and send it to us on WhatsApp.',
+        'Take a photo of the rat, or of a dropping next to a coin, and send it to us [on WhatsApp](whatsapp).',
         'Look for holes of 12 mm or more: under sinks, around the floor drain, along the foundation and under doors. Show them to the technician.',
         'Take away the food. Close the garbage, put pet food in a metal or glass container and keep food scraps out of the toilet and garburator.',
         'If you rent, tell your landlord in writing today and keep a copy of the message.',

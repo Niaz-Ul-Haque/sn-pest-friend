@@ -66,7 +66,7 @@ const earwigs: Pest = {
             ],
           },
         },
-        "La coquerelle est la confusion à éviter. Un perce-oreille vit dehors, une coquerelle se multiplie dans la cuisine. En cas de doute, envoyez-nous une photo par WhatsApp.",
+        "La coquerelle est la confusion à éviter. Un perce-oreille vit dehors, une coquerelle se multiplie dans la cuisine. En cas de doute, envoyez-nous une photo [par WhatsApp](whatsapp).",
       ],
       lifecycle: [
         { title: 'Œufs', text: "La femelle pond de 30 à 55 œufs dans un trou du sol et monte la garde. Pondus dans la terre froide, ils mettent environ 70 jours à éclore." },
@@ -198,7 +198,7 @@ const earwigs: Pest = {
             ],
           },
         },
-        'Do not mistake a cockroach for an earwig. An earwig lives outside, while a cockroach breeds in your kitchen. If you are not sure, send us a photo on WhatsApp.',
+        'Do not mistake a cockroach for an earwig. An earwig lives outside, while a cockroach breeds in your kitchen. If you are not sure, send us a photo [on WhatsApp](whatsapp).',
       ],
       lifecycle: [
         { title: 'Eggs', text: 'The female lays 30 to 55 eggs in a hole in the ground and guards them. In cold soil they take about 70 days to hatch.' },

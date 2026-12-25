@@ -168,7 +168,7 @@ const termites: Pest = {
         },
         {
           question: 'Qui peut identifier un insecte trouvé chez moi?',
-          answer: "Envoyez-nous une photo nette par WhatsApp. Si l'insecte a abîmé votre propriété, la [Ville de Montréal](https://montreal.ca/sujets/insectes-nuisibles-ou-ravageurs) dirige aussi les gens vers « Demandez à nos experts », le service d'Espace pour la vie.",
+          answer: "Envoyez-nous une photo nette [par WhatsApp](whatsapp). Si l'insecte a abîmé votre propriété, la [Ville de Montréal](https://montreal.ca/sujets/insectes-nuisibles-ou-ravageurs) dirige aussi les gens vers « Demandez à nos experts », le service d'Espace pour la vie.",
         },
       ],
     },
@@ -329,7 +329,7 @@ const termites: Pest = {
         },
         {
           question: 'Who can identify an insect I found at home?',
-          answer: 'Send us a clear photo on WhatsApp. If the insect damaged your property, the [City of Montreal](https://montreal.ca/en/topics/insect-pests) also points people to "Ask our experts", a service run by Space for Life.',
+          answer: 'Send us a clear photo [on WhatsApp](whatsapp). If the insect damaged your property, the [City of Montreal](https://montreal.ca/en/topics/insect-pests) also points people to "Ask our experts", a service run by Space for Life.',
         },
       ],
     },

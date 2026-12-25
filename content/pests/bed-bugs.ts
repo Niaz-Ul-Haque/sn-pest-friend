@@ -43,7 +43,7 @@ const bedBugs: Pest = {
       ],
       actNow: [
         'Prenez une lampe de poche. Regardez les coutures et le dessous du matelas, le sommier, la tête de lit, puis les plinthes.',
-        'Si vous trouvez un insecte, glissez-le dans un sac de type Ziploc et photographiez-le. Envoyez-nous la photo par WhatsApp.',
+        'Si vous trouvez un insecte, glissez-le dans un sac de type Ziploc et photographiez-le. Envoyez-nous la photo [par WhatsApp](whatsapp).',
         "Si vous louez, avisez le propriétaire par écrit aujourd'hui. La Ville de Montréal demande aux locataires de ne pas traiter eux-mêmes.",
         "Mettez draps et vêtements dans des sacs fermés avant de sortir de la chambre. Passez-les à la sécheuse au cycle le plus chaud pendant au moins 30 minutes.",
         "Laissez le matelas et le divan où ils sont. Les déplacer, ou aller dormir au salon, peut étendre le problème à une autre pièce. Si le divan est touché, lisez [quoi faire avec le divan](guide/bed-bugs-in-couch).",
@@ -204,7 +204,7 @@ const bedBugs: Pest = {
       ],
       actNow: [
         'Take a flashlight. Check the seams and underside of the mattress, the box spring, the headboard and then the baseboards.',
-        'If you find an insect, slip it into a resealable bag and take a photo. Send it to us on WhatsApp.',
+        'If you find an insect, slip it into a resealable bag and take a photo. Send it to us [on WhatsApp](whatsapp).',
         'If you rent, tell your landlord in writing today. The City of Montreal asks tenants not to treat the problem themselves.',
         'Put sheets and clothes in closed bags before they leave the bedroom. Run them in the dryer on the hottest cycle for at least 30 minutes.',
         'Leave the mattress and sofa where they are. Moving them, or going to sleep in the living room, can spread the problem to another room. If the sofa has them too, read [what to do with the couch](guide/bed-bugs-in-couch).',

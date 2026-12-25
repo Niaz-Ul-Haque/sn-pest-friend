@@ -129,7 +129,7 @@ const flourBeetles: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les triboliums?',
-          answer: "On n'affiche pas de prix pour ces insectes, parce que le ménage suffit souvent. Envoyez une photo par WhatsApp. Si une visite est utile, l'inspection est gratuite et on vous dit le prix par téléphone.",
+          answer: "On n'affiche pas de prix pour ces insectes, parce que le ménage suffit souvent. Envoyez une photo [par WhatsApp](whatsapp). Si une visite est utile, l'inspection est gratuite et on vous dit le prix par téléphone.",
         },
       ],
     },
@@ -250,7 +250,7 @@ const flourBeetles: Pest = {
         },
         {
           question: 'How much does treatment for flour beetles cost?',
-          answer: 'We do not post a price for these insects, because cleaning is often enough. Send us a photo on WhatsApp. If a visit would help, the inspection is free and we tell you the price by phone.',
+          answer: 'We do not post a price for these insects, because cleaning is often enough. Send us a photo [on WhatsApp](whatsapp). If a visit would help, the inspection is free and we tell you the price by phone.',
         },
       ],
     },

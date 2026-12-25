@@ -88,7 +88,7 @@ const smallFlies: Guide = {
           heading: 'Quand un exterminateur est utile',
           blocks: [
             "Ces mouches demandent rarement un exterminateur, et celles des plantes presque jamais. Une visite se justifie si vous avez fait les tests sans trouver la source, ou si vous tenez un commerce où l'on sert à manger. Le service pour les mouches à fruits commence à 100 $, taxes incluses, et le prix pour les autres se donne par téléphone.",
-            "Une photo envoyée par WhatsApp suffit souvent pour savoir laquelle vous avez.",
+            "Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour savoir laquelle vous avez.",
           ],
         },
       ],
@@ -186,7 +186,7 @@ const smallFlies: Guide = {
           heading: 'When an exterminator is useful',
           blocks: [
             'These flies rarely need an exterminator, and the ones in plants almost never do. A visit makes sense if you did the tests and found no source, or if you run a business that serves food. Fruit fly service starts at $100, taxes included, and the price for the others is given by phone.',
-            'A photo sent on WhatsApp is often enough to find out which one you have.',
+            'A photo sent [on WhatsApp](whatsapp) is often enough to find out which one you have.',
           ],
         },
       ],
