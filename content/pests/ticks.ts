@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const ticks: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/fleas', 'pest/mosquitoes', 'pest/bed-bugs', 'guide/pest-calendar'],
   sources: [
     { label: 'Direction régionale de santé publique de Montréal, maladie de Lyme en 2025', url: 'https://santepubliquemontreal.ca/publications/maladie-de-lyme-chez-les-montrealais-portrait-de-lannee-2025' },
@@ -10,6 +10,7 @@ const ticks: Pest = {
     { label: 'Gouvernement du Québec, mosquito and tick bites', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/protecting-yourself-from-mosquito-and-tick-bites' },
     { label: 'Health Canada, blacklegged ticks', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/blacklegged-deer-ticks.html' },
     { label: 'Public Health Agency of Canada, permethrin-treated clothing', url: 'https://www.canada.ca/en/public-health/services/publications/diseases-conditions/permethrin-treated-clothing.html' },
+    { label: 'Agence de la santé publique du Canada, les tiques', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/tiques-maladies-transmises/tiques.html' },
   ],
   text: {
     fr: {
@@ -45,6 +46,7 @@ const ticks: Pest = {
       ],
       identification: [
         "Une tique adulte a huit pattes, comme une araignée. Il en existe une douzaine d'espèces au Québec. Une seule y transmet la maladie de Lyme : Ixodes scapularis, qu'on appelle tique à pattes noires ou tique du chevreuil.",
+        "La tique étoilée d'Amérique, dont la femelle adulte porte un point blanc sur le dos, [a été trouvée dans le sud du Québec](https://www.canada.ca/fr/sante-publique/services/maladies/tiques-maladies-transmises/tiques.html), mais [aucune population établie](https://www.inspq.qc.ca/guide-d-identification-des-tiques-du-quebec/amblyomma-americanum-ou-tique-etoilee-d-amerique) n'y est connue. Selon l'Agence de la santé publique du Canada, sa piqûre peut causer chez certaines personnes une allergie à la viande rouge.",
         {
           table: {
             caption: 'Tique à pattes noires, tique du chien et punaise de lit',
@@ -167,6 +169,7 @@ const ticks: Pest = {
       ],
       identification: [
         'An adult tick has eight legs, like a spider. Quebec has about a dozen species, and only one of them spreads Lyme disease here: Ixodes scapularis, known as the blacklegged tick or deer tick.',
+        'The lone star tick, whose adult female has a white dot on her back, [has been found in southern Quebec](https://www.canada.ca/en/public-health/services/diseases/ticks-tick-borne-diseases/ticks.html), but there is [no evidence of established populations](https://www.inspq.qc.ca/en/amblyomma-americanum-or-lone-star-tick) here. The Public Health Agency of Canada says its bite can leave some people with an allergy to red meat.',
         {
           table: {
             caption: 'Blacklegged tick, American dog tick and bed bug',

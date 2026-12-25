@@ -1337,4 +1337,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Direction de santé publique de Montréal, maladies transmises par les tiques (PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf' },
     en: { label: 'Montreal public health department, tick-borne diseases (PDF, in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/InfoRLS_2025_06_AAVMaladiesTransmisesParLesTiques.pdf' },
   },
+  {
+    fr: { label: 'Direction régionale de santé publique de Montréal, maladie de Lyme en 2025', url: 'https://santepubliquemontreal.ca/publications/maladie-de-lyme-chez-les-montrealais-portrait-de-lannee-2025' },
+    en: { label: 'Montreal public health department, Lyme disease in 2025 (in French)', url: 'https://santepubliquemontreal.ca/publications/maladie-de-lyme-chez-les-montrealais-portrait-de-lannee-2025' },
+  },
+  {
+    fr: { label: 'Agence de la santé publique du Canada, les tiques', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/tiques-maladies-transmises/tiques.html' },
+    en: { label: 'Public Health Agency of Canada, ticks', url: 'https://www.canada.ca/en/public-health/services/diseases/ticks-tick-borne-diseases/ticks.html' },
+  },
 ];
