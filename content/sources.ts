@@ -813,4 +813,8 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Santé Canada, risques pour la santé associés à l'amiante", url: 'https://www.canada.ca/fr/sante-canada/services/qualite-air/contaminants-air-interieur/risques-pour-sante-associes-amiante.html' },
     en: { label: 'Health Canada, health risks of asbestos', url: 'https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html' },
   },
+  {
+    fr: { label: 'CDC américain, nettoyer après des rongeurs (en anglais)', url: 'https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html' },
+    en: { label: 'CDC (United States), cleaning up after rodents', url: 'https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html' },
+  },
 ];
