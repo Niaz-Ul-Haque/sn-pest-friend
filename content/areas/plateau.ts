@@ -1,7 +1,7 @@
 import type { Area } from '../types';
 
 const plateau: Area = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   pests: ['mice', 'carpenter-ants', 'cockroaches', 'bed-bugs', 'wasps'],
   nearby: ['downtown', 'rosemont', 'outremont'],
   sources: [
@@ -37,6 +37,13 @@ const plateau: Area = {
           blocks: [
             "Plus de la moitié des logements du Plateau (57 % en 2016) ont été bâtis avant 1961, et le triplex collé à ses voisins est le modèle dominant dans plusieurs secteurs. Il n'y a donc que deux murs extérieurs, la façade et l'arrière. Les [souris](pest/mice) entrent par là ou arrivent de l'immeuble d'à côté.",
             "Demandez aux voisins de gauche et de droite s'ils ont trouvé des crottes. Leur réponse nous dit par quel mur commencer. Il vaut mieux boucher les trous à tous les étages en même temps. Si on ferme seulement votre cuisine, elles vont dans la suivante.",
+          ],
+        },
+        {
+          heading: 'Exterminateur dans le Mile End',
+          blocks: [
+            "On se déplace dans le Mile End, qui fait partie du Plateau. Entre Jeanne-Mance et Clark, de Fairmount à Van Horne, l'évaluation du patrimoine de la Ville (2005) décrit surtout des duplex de brique de trois étages bâtis au début du 20e siècle. À l'est du boulevard Saint-Laurent, autour de l'ancien village, des immeubles d'appartements des années 1960 et 1970 côtoient les plex.",
+            "Dans un plex, demandez aux voisins des deux côtés s'ils ont vu la même chose que vous. Dans un immeuble d'appartements, demandez aussi à ceux d'en haut et d'en bas. Dites-nous leur réponse et votre étage au téléphone, ou envoyez une photo [par WhatsApp](whatsapp).",
           ],
         },
         {
@@ -101,6 +108,13 @@ const plateau: Area = {
           blocks: [
             'More than half the homes on the Plateau (57% in 2016) were built before 1961, and the triplex attached to its neighbours is the main type in several areas. That leaves only two outside walls, front and back. [Mice](pest/mice) come in there, or they come from the building next door.',
             'Ask the neighbours on both sides if they have found droppings. Their answer tells us which wall to start with. It works better to seal the gaps on every floor at the same time. If we close up only your kitchen, the mice move to the next one.',
+          ],
+        },
+        {
+          heading: 'Exterminator in Mile End',
+          blocks: [
+            'We come out to Mile End, which is part of the Plateau. Between Jeanne-Mance and Clark, from Fairmount to Van Horne, the city\'s 2005 heritage study describes mostly three-storey brick duplexes built in the early 1900s. East of Saint-Laurent Boulevard, around the old village, apartment buildings from the 1960s and 1970s stand among the plexes.',
+            'In a plex, ask the neighbours on both sides if they have seen the same thing you have. In an apartment building, ask the people above and below you too. Tell us what they said and which floor you are on when you call, or send a photo [on WhatsApp](whatsapp).',
           ],
         },
         {

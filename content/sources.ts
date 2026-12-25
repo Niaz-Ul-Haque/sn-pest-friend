@@ -1281,4 +1281,20 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Ville de Montréal, collecte des arbres de Noël', url: 'https://montreal.ca/demarches/connaitre-les-modalites-de-la-collecte-des-arbres-de-noel' },
     en: { label: 'City of Montreal, Christmas tree collection', url: 'https://montreal.ca/en/how-to/get-details-about-christmas-trees-collections' },
   },
+  {
+    fr: { label: 'Arrondissement du Plateau-Mont-Royal, fiche patrimoine : balcons et escaliers', url: 'https://portail-m4s.s3.montreal.ca/pdf/pmr_fiche_patrimoine_balcons_escaliers.pdf' },
+    en: { label: 'Plateau-Mont-Royal borough, heritage sheet on balconies and stairs (in French)', url: 'https://portail-m4s.s3.montreal.ca/pdf/pmr_fiche_patrimoine_balcons_escaliers.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, évaluation du patrimoine urbain du Plateau-Mont-Royal', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/11_evaluation_patrimoine_plateau.pdf' },
+    en: { label: 'City of Montreal, heritage study of the Plateau-Mont-Royal (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/11_evaluation_patrimoine_plateau.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, profil sociodémographique 2016 du Plateau-Mont-Royal', url: 'https://ville.montreal.qc.ca/pls/portal/url/ITEM/53839834697770EEE0530A93013270EE' },
+    en: { label: 'City of Montreal, 2016 census profile of the Plateau-Mont-Royal (in French)', url: 'https://ville.montreal.qc.ca/pls/portal/url/ITEM/53839834697770EEE0530A93013270EE' },
+  },
+  {
+    fr: { label: "Ville de Montréal, réaménagement de l'avenue Laurier Est", url: 'https://montreal.ca/articles/reconstruction-et-reamenagement-de-lavenue-laurier-est-118140' },
+    en: { label: 'City of Montreal, redevelopment of avenue Laurier Est (in French)', url: 'https://montreal.ca/articles/reconstruction-et-reamenagement-de-lavenue-laurier-est-118140' },
+  },
 ];
