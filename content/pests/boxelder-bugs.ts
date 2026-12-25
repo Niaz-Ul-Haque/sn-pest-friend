@@ -125,7 +125,7 @@ const boxelderBugs: Pest = {
       description: 'Black and red bugs on a sunny wall are most likely boxelder bugs. They do not bite and are not bed bugs. How to keep them out of a Montreal home in fall.',
       heading: 'Boxelder bugs: what are these black and red bugs?',
       summary: 'Black bugs with red lines, gathered on a sunny wall, are most likely boxelder bugs. They do not bite, they do not damage the house, and they have nothing to do with bed bugs. Vacuum up the ones that got in and seal the gaps before September.',
-      imageCaption: 'Red eyes and red lines on the back make it easy to recognize.',
+      imageCaption: 'A boxelder bug has red eyes and red lines on its back.',
       facts: [
         { label: 'Size', value: 'About 13 mm' },
         { label: 'Colour', value: 'Black with red lines' },
