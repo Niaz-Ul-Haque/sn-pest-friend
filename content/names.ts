@@ -103,7 +103,7 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     title: { fr: 'Punaises de lit et piqûres', en: 'Bed bugs and bites' },
     guides: [
       'get-rid-of-bed-bugs', 'bed-bug-products', 'bed-bug-covers', 'bed-bug-look-alikes', 'bed-bug-bites',
-      'identify-bug-bites', 'bed-bug-eggs', 'bed-bugs-in-couch', 'hotel-bed-bugs',
+      'identify-bug-bites', 'bed-bug-eggs', 'bed-bugs-in-couch', 'hotel-bed-bugs', 'bed-bugs-airbnb',
       'prepare-bed-bug-treatment', 'bed-bug-heat-treatment', 'bed-bugs-after-treatment', 'moving-day',
       'get-rid-of-fleas', 'remove-tick',
     ],

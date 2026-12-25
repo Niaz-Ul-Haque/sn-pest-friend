@@ -849,4 +849,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Santé publique de Montréal, guide sur les punaises de lit (2025)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf' },
     en: { label: 'Montreal public health, bed bug guide (2025, in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf' },
   },
+  {
+    fr: { label: 'Airbnb, politique de remplacement et de remboursement', url: 'https://fr.airbnb.ca/help/article/2868' },
+    en: { label: 'Airbnb, rebooking and refund policy', url: 'https://www.airbnb.ca/help/article/2868' },
+  },
+  {
+    fr: { label: 'Airbnb, règles de base pour les hôtes', url: 'https://fr.airbnb.ca/help/article/2895' },
+    en: { label: 'Airbnb, ground rules for hosts', url: 'https://www.airbnb.ca/help/article/2895' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, petites créances', url: 'https://www.quebec.ca/justice-et-etat-civil/petites-creances' },
+    en: { label: 'Gouvernement du Québec, small claims', url: 'https://www.quebec.ca/en/justice-and-civil-status/small-claims' },
+  },
 ];
