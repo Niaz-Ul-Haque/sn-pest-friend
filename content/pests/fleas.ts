@@ -51,7 +51,7 @@ const fleas: Pest = {
         },
       ],
       identification: [
-        "Une puce n'a pas d'ailes et son corps est aplati sur les côtés, comme si on l'avait pincé. Si vous voyez de minuscules insectes gris sauter au sous-sol ou dans la terre d'une plante, et que personne ne se fait piquer, pensez aux collemboles. Ils vivent dans les endroits humides.",
+        "Une puce n'a pas d'ailes et son corps est aplati sur les côtés, comme si on l'avait pincé. Si vous voyez de minuscules insectes gris sauter au sous-sol ou dans la terre d'une plante, et que personne ne se fait piquer, pensez aux [collemboles](pest/springtails). Ils vivent dans les endroits humides.",
         "La marque sur la peau ne suffit pas pour nommer l'insecte. Elle vous dit où chercher.",
         {
           table: {
@@ -98,7 +98,7 @@ const fleas: Pest = {
           heading: 'Des puces sans animal à la maison',
           blocks: [
             "Ça arrive souvent après un déménagement. Les anciens occupants avaient un chat ou un chien, et les puces adultes sont parties avec lui. Les cocons, eux, sont restés dans les tapis. Une puce peut attendre des mois dans un logement vide, puis sortir quand elle sent vos pas et votre chaleur.",
-            "L'autre cause fréquente est un animal sauvage. Un raton laveur ou un écureuil qui a niché dans le grenier, la cheminée ou sous la maison y laisse des puces. Il faut faire sortir l'animal et fermer son accès avant de traiter, sinon le problème recommence.",
+            "L'autre cause fréquente est un animal sauvage. Un [raton laveur](guide/raccoons) ou un [écureuil](guide/squirrels-in-attic) qui a niché dans le grenier, la cheminée ou sous la maison y laisse des puces. Il faut faire sortir l'animal et fermer son accès avant de traiter, sinon le problème recommence.",
             "La puce du chat vous pique, mais elle a besoin d'un chat, d'un chien ou d'un animal sauvage pour se reproduire. Sans lui, l'infestation finit par s'éteindre. Les cocons peuvent quand même s'ouvrir pendant des mois, et peu de gens ont envie d'attendre aussi longtemps.",
           ],
         },
@@ -135,7 +135,7 @@ const fleas: Pest = {
         },
         {
           question: "Est-ce que l'aspirateur suffit?",
-          answer: "Pour quelques puces repérées tôt sur un animal déjà traité, parfois. L'aspirateur enlève des œufs, des larves et des adultes, et ses vibrations font ouvrir les cocons. Si vous vous faites encore piquer après deux semaines d'aspirateur quotidien, il faut traiter.",
+          answer: "Pour quelques puces repérées tôt sur un animal déjà traité, parfois. L'aspirateur enlève des œufs, des larves et des adultes, et ses vibrations font ouvrir les cocons. Si vous vous faites encore piquer après deux semaines d'aspirateur quotidien, il faut traiter. Le guide pour [se débarrasser des puces](guide/get-rid-of-fleas) donne l'ordre des étapes.",
         },
         {
           question: 'Qui paie, le propriétaire ou le locataire?',
@@ -183,7 +183,7 @@ const fleas: Pest = {
         },
       ],
       identification: [
-        'A flea has no wings, and its body is flat from side to side, as if someone had pinched it. If you see tiny grey things jumping in the basement or in the soil of a houseplant and nobody is getting bitten, they are more likely springtails, which live in damp places.',
+        'A flea has no wings, and its body is flat from side to side, as if someone had pinched it. If you see tiny grey things jumping in the basement or in the soil of a houseplant and nobody is getting bitten, they are more likely [springtails](pest/springtails), which live in damp places.',
         'The mark on your skin is not enough to name the insect. It does tell you where to look.',
         {
           table: {
@@ -230,7 +230,7 @@ const fleas: Pest = {
           heading: 'Fleas in a home without pets',
           blocks: [
             'This often happens after a move. The people before you had a cat or a dog, and the adult fleas left with it. The cocoons stayed behind in the carpet. A flea can wait for months in an empty apartment, then come out when it feels your footsteps and your warmth.',
-            'The other common cause is a wild animal. A raccoon or squirrel that nested in the attic, in the chimney or under the house leaves fleas there. The animal has to be out and its entry closed before anyone treats, or the problem starts again.',
+            'The other common cause is a wild animal. A [raccoon](guide/raccoons) or [squirrel](guide/squirrels-in-attic) that nested in the attic, in the chimney or under the house leaves fleas there. The animal has to be out and its entry closed before anyone treats, or the problem starts again.',
             'Cat fleas will bite you, but they need a cat, a dog or a wild animal to reproduce. Without one, the infestation eventually dies out. Cocoons can still open for months, and few people want to wait that long.',
           ],
         },
@@ -267,7 +267,7 @@ const fleas: Pest = {
         },
         {
           question: 'Is vacuuming enough?',
-          answer: 'Sometimes, if you caught a few fleas early on a pet that has already been treated. Vacuuming removes eggs, larvae and adults, and the vibration makes cocoons open. If you are still getting bitten after two weeks of daily vacuuming, the home needs treatment.',
+          answer: 'Sometimes, if you caught a few fleas early on a pet that has already been treated. Vacuuming removes eggs, larvae and adults, and the vibration makes cocoons open. If you are still getting bitten after two weeks of daily vacuuming, the home needs treatment. Our guide on [getting rid of fleas](guide/get-rid-of-fleas) puts the steps in order.',
         },
         {
           question: 'Who pays, the landlord or the tenant?',
