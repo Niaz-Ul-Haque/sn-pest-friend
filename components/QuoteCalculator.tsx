@@ -85,13 +85,15 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     setPromoStatus(promoCode && (PROMO_DISCOUNTS.has(promoCode) ? text.promoValid : text.promoInvalid));
   }
 
+  const property = text.properties[request.property];
+  const details = DETAILS.filter((detail) => request[detail]).map((detail) => `${text[detail]}${language === 'fr' ? ' :' : ':'} ${request[detail]}`);
   const message = quote && [
     text.messageIntro,
-    text.properties[request.property],
+    property,
     ...quote.lines.map((line) => `- ${lineLabel(line)} ${price(line.amount)}`),
     `${totalLabel} ${price(quote.total)}`,
     text.messageNote,
-    ...DETAILS.filter((detail) => request[detail]).map((detail) => `${text[detail]}${language === 'fr' ? ' :' : ':'} ${request[detail]}`),
+    ...details,
   ].join('\n');
 
   return (
@@ -156,6 +158,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
       </div>
       <section className="estimate" aria-labelledby="estimate-title">
         <h2 id="estimate-title">{text.estimateTitle}</h2>
+        {[property, ...details].map((line) => <p key={line} className="print-only">{line}</p>)}
         <ul className="estimate-lines">
           {quote?.lines.map((line) => <li key={lineLabel(line)}><span>{lineLabel(line)}</span><span>{price(line.amount)}</span></li>)}
         </ul>

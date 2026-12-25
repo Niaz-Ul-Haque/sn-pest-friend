@@ -1553,6 +1553,12 @@ fieldset > .hint {
   display: none !important;
 }
 
+@media not print {
+  .print-only {
+    display: none;
+  }
+}
+
 @media print {
   .topbar,
   .header,
