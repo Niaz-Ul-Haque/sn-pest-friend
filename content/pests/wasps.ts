@@ -154,7 +154,7 @@ const wasps: Pest = {
           heading: 'Si ce sont des abeilles',
           blocks: [
             "Un nuage ou une grappe d'abeilles sur une branche est un essaim qui cherche un logis. Ne l'arrosez pas et ne vaporisez rien.",
-            "De mai à août, la coopérative Polliflora récupère les essaims en collaboration avec la Ville. La page [signaler un essaim d'abeilles](https://montreal.ca/signaler-un-essaim-dabeilles) explique comment la joindre et envoyer une photo. Polliflora ne s'occupe pas des nids de guêpes. Le reste de l'année, cherchez un apiculteur.",
+            "De mai à août, la coopérative Polliflora récupère les essaims en collaboration avec la Ville. La page [signaler un essaim d'abeilles](https://montreal.ca/signaler-un-essaim-dabeilles) explique comment la joindre et envoyer une photo. Polliflora ne s'occupe ni des nids de guêpes ni des abeilles installées dans un mur. Le reste de l'année, cherchez un apiculteur.",
           ],
         },
       ],
@@ -327,7 +327,7 @@ const wasps: Pest = {
           heading: 'If they are bees',
           blocks: [
             'A cloud or a cluster of bees on a branch is a swarm looking for a home. Do not hose it down and do not spray it.',
-            'From May to August, the Polliflora co-op collects swarms in partnership with the City. The page to [report a swarm of bees](https://montreal.ca/en/report-swarm-bees) explains how to reach them and send a photo. Polliflora does not deal with wasp nests. The rest of the year, look for a beekeeper.',
+            'From May to August, the Polliflora co-op collects swarms in partnership with the City. The page to [report a swarm of bees](https://montreal.ca/en/report-swarm-bees) explains how to reach them and send a photo. Polliflora does not deal with wasp nests or with bees living inside a wall. The rest of the year, look for a beekeeper.',
           ],
         },
       ],
