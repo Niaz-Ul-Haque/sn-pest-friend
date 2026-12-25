@@ -64,7 +64,7 @@ const montrealNord: Area = {
       faqs: [
         {
           question: 'Combien de temps une garderie doit-elle fermer après un traitement?',
-          answer: "Au moins 24 heures après l'application d'un pesticide, et 12 heures pour une école, selon les [règles du Québec](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf). Le traitement se fait en dehors des heures d'activité, et seuls certains produits y sont permis. Dites-nous dès l'appel qu'il s'agit d'une garderie.",
+          answer: "Au moins 24 heures après l'application d'un pesticide à l'intérieur d'une garderie. Pour une école, c'est 12 heures, ou 24 heures avec une bonne aération pour certains insecticides, selon le [Code de gestion des pesticides](https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-9.3,%20r.%201) (article 33). Ces délais ne visent pas l'appât à rongeurs placé en station par un exterminateur. Le traitement se fait en dehors des heures d'activité, et seuls certains produits y sont permis. Dites-nous dès l'appel qu'il s'agit d'une garderie.",
         },
         {
           question: "Est-ce qu'un texto au propriétaire vaut un avis écrit?",
@@ -128,7 +128,7 @@ const montrealNord: Area = {
       faqs: [
         {
           question: 'How long does a daycare have to close after a treatment?',
-          answer: 'At least 24 hours after a pesticide is applied, and 12 hours for a school, under [Quebec rules](https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf) (in French). The work is done outside activity hours, and only certain products are allowed. Tell us it is a daycare as soon as you call.',
+          answer: 'At least 24 hours after a pesticide is applied inside a daycare. For a school it is 12 hours, or 24 hours with good airing for certain insecticides, under the [Pesticides Management Code](https://www.legisquebec.gouv.qc.ca/en/document/cr/P-9.3,%20r.%201) (section 33). These waits do not cover rodent bait placed in stations by an exterminator. The work is done outside activity hours, and only certain products are allowed. Tell us it is a daycare as soon as you call.',
         },
         {
           question: 'Does a text to my landlord count as written notice?',
