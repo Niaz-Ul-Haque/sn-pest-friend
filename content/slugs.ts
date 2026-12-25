@@ -132,6 +132,7 @@ export const GUIDE_SLUGS = {
   'hotel-bed-bugs': { fr: 'punaises-de-lit-a-l-hotel', en: 'how-to-check-a-hotel-for-bed-bugs' },
   'bed-bugs-after-treatment': { fr: 'punaises-de-lit-apres-un-traitement', en: 'bed-bugs-after-treatment' },
   'after-treatment': { fr: 'apres-le-passage-de-l-exterminateur', en: 'after-exterminator-visit' },
+  'pests-from-neighbours': { fr: 'coquerelles-et-punaises-chez-le-voisin', en: 'pests-from-neighbours' },
   'ground-wasp-nest': { fr: 'nid-de-guepes-dans-le-sol', en: 'ground-wasp-nest' },
   'red-ants': { fr: 'fourmis-rouges-au-quebec', en: 'red-ants-in-quebec' },
 } as const satisfies Record<string, Localized>;

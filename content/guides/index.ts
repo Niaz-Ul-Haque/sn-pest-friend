@@ -54,6 +54,7 @@ import bedBugsInCouch from './bed-bugs-in-couch';
 import hotelBedBugs from './hotel-bed-bugs';
 import bedBugsAfterTreatment from './bed-bugs-after-treatment';
 import afterTreatment from './after-treatment';
+import pestsFromNeighbours from './pests-from-neighbours';
 import groundWaspNest from './ground-wasp-nest';
 import redAnts from './red-ants';
 
@@ -112,6 +113,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'hotel-bed-bugs': hotelBedBugs,
   'bed-bugs-after-treatment': bedBugsAfterTreatment,
   'after-treatment': afterTreatment,
+  'pests-from-neighbours': pestsFromNeighbours,
   'ground-wasp-nest': groundWaspNest,
   'red-ants': redAnts,
 };
