@@ -7,7 +7,7 @@ import type { QuoteText } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, isQuoteRequest, keysOf, toggleService } from '@/lib/quote';
+import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, isQuoteRequest, keysOf, serviceFor, toggleService } from '@/lib/quote';
 import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import CopyButton from './CopyButton';
 import { ChevronDownIcon } from './icons';
@@ -66,10 +66,15 @@ function saveRequest(request: QuoteRequest) {
   }
 }
 
+function withServiceFromAddress(request: QuoteRequest): QuoteRequest {
+  const service = serviceFor(window.location.hash.slice(1));
+  return service && !request.services[service] ? { ...request, services: toggleService(request.services, service) } : request;
+}
+
 export default function QuoteCalculator({ language, text, serviceNames }: QuoteCalculatorProps) {
   const [request, setRequest] = useState(EMPTY_REQUEST);
   const [promoStatus, setPromoStatus] = useState('');
-  useEffect(() => setRequest((initial) => savedRequest() ?? initial), []);
+  useEffect(() => setRequest((initial) => withServiceFromAddress(savedRequest() ?? initial)), []);
   const quote = calculateQuote(request);
   const regularTotalLabel = request.protection === 'none' ? text.totalPerVisit : text.totalFirstVisit;
   const totalLabel = request.frequency === 'one-time' ? text.total : regularTotalLabel;

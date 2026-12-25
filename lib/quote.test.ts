@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PACKAGES, PRICES, calculateQuote, isQuoteRequest, keysOf, startingPrice, toggleService } from './quote.ts';
+import { PACKAGES, PRICES, calculateQuote, isQuoteRequest, keysOf, serviceFor, startingPrice, toggleService } from './quote.ts';
 import type { QuoteRequest, ServiceId, Severity } from './quote.ts';
 
 const request: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
@@ -85,4 +85,6 @@ test('a pest without its own price uses the service it is billed as', () => {
   assert.equal(startingPrice('field-mice'), PRICES.apartment.mice);
   assert.equal(startingPrice('pharaoh-ants'), PRICES.apartment.ants);
   assert.equal(startingPrice('termites'), undefined);
+  assert.equal(serviceFor('field-mice'), 'mice');
+  assert.equal(serviceFor('toString'), undefined);
 });
