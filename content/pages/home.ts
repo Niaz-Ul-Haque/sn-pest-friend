@@ -1,6 +1,5 @@
 import { GOOGLE_PROFILE } from '@/constants/contact';
-import { formatPrice, formatRating } from '@/lib/format';
-import { PRICES } from '@/lib/quote';
+import { formatRating } from '@/lib/format';
 import type { GuideKey, PestKey } from '../slugs';
 import type { Card, Faq, Localized, PageMeta } from '../types';
 
@@ -30,17 +29,15 @@ interface HomeText extends PageMeta {
   faqs: Faq[];
 }
 
-const { spiders, mice, wasps } = PRICES.apartment;
-
 export const HOME: Localized<HomeText> = {
   fr: {
     title: 'Exterminateur à Montréal et LaSalle | SN Pest Control',
-    description: 'Gestion parasitaire à Montréal : punaises de lit, souris, rats, coquerelles et fourmis. Prix affichés, taxes incluses. Soumission gratuite : 514 582-4400.',
+    description: 'Gestion parasitaire à Montréal : punaises de lit, souris, rats, coquerelles et fourmis. Inspection et soumission gratuites : 514 582-4400.',
     heading: ['Votre', 'exterminateur', 'à Montréal'],
     lead: "Dites-nous ce que vous avez vu. On identifie le parasite, on vous donne le prix, puis on traite.",
     badges: ['Permis et assurances', 'Urgences 24 h sur 24', 'Depuis 2020'],
     pickerTitle: "Qu'avez-vous vu?",
-    pickerNote: 'Prix de départ pour un logement, taxes incluses.',
+    pickerNote: "Le prix dépend du travail à faire. L'inspection est gratuite.",
     services: {
       eyebrow: 'Services',
       title: 'Ce que nous traitons',
@@ -117,7 +114,7 @@ export const HOME: Localized<HomeText> = {
     faqs: [
       {
         question: 'Combien coûte un exterminateur à Montréal?',
-        answer: `Chez nous, un traitement en logement commence à ${formatPrice('fr', spiders)} pour les araignées ou les poissons d'argent, à ${formatPrice('fr', mice)} pour les souris, les rats, les coquerelles ou les fourmis, et à ${formatPrice('fr', wasps)} pour les punaises de lit ou un nid de guêpes. Les taxes sont incluses. Une infestation plus grave coûte plus cher. Le détail est sur la page des [prix](prices).`,
+        answer: "Le prix est à déterminer selon le travail à faire. Le parasite, le nombre, la taille du logement et l'accès le font changer. On inspecte gratuitement et on vous donne le prix avant de commencer. Pour une idée tout de suite, faites une [estimation en ligne](quote) ou lisez [comment on fixe le prix](prices).",
       },
       {
         question: 'En combien de temps pouvez-vous venir?',
@@ -139,12 +136,12 @@ export const HOME: Localized<HomeText> = {
   },
   en: {
     title: 'Pest control and exterminator in Montreal | SN Pest Control',
-    description: 'Exterminator based in LaSalle. Bed bugs, mice, rats, cockroaches and ants. Prices posted, taxes included. Free quote anywhere in Montreal: 514 582-4400.',
+    description: 'Exterminator based in LaSalle. Bed bugs, mice, rats, cockroaches and ants. Free inspection and quote anywhere in Montreal: 514 582-4400.',
     heading: ['Pest control in', 'Montreal', ''],
     lead: 'Tell our exterminators what you saw. They identify the pest, give you the price, then treat it.',
     badges: ['Licensed and insured', '24-hour emergency line', 'Since 2020'],
     pickerTitle: 'What did you see?',
-    pickerNote: 'Starting price for an apartment, taxes included.',
+    pickerNote: 'The price depends on the work needed. The inspection is free.',
     services: {
       eyebrow: 'Services',
       title: 'What we treat',
@@ -221,7 +218,7 @@ export const HOME: Localized<HomeText> = {
     faqs: [
       {
         question: 'How much does an exterminator cost in Montreal?',
-        answer: `Our apartment treatments start at ${formatPrice('en', spiders)} for spiders or silverfish, ${formatPrice('en', mice)} for mice, rats, cockroaches or ants, and ${formatPrice('en', wasps)} for bed bugs or a wasp nest. Taxes are included. A heavier infestation costs more. The full list is on our [prices](prices) page.`,
+        answer: 'The price is to be determined by the work needed. The pest, how many there are, the size of the home and access all change it. We inspect for free and give you the price before we start. For an idea right away, get an [online estimate](quote) or read [how we set the price](prices).',
       },
       {
         question: 'How fast can you come?',
