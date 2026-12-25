@@ -99,7 +99,7 @@ const bedBugHeatTreatment: Guide = {
               },
             },
             "Les deux peuvent se compléter. Virginia Tech conseille d'appliquer un produit après la chaleur, aux endroits difficiles à chauffer. Les délais de retour de l'insecticide s'appliquent alors aussi.",
-            "On recommande la chaleur, un insecticide ou les deux après avoir inspecté le logement. Le nombre de pièces touchées, vos objets et l'accès aux logements voisins pèsent dans le choix. La page sur les [punaises de lit](pest/bed-bugs) explique la suite.",
+            "Le nombre de pièces touchées, vos objets et l'accès aux logements voisins pèsent dans le choix. Les entreprises n'offrent pas toutes la chaleur, alors demandez-le au téléphone. La page sur les [punaises de lit](pest/bed-bugs) explique comment se passe notre visite.",
           ],
         },
         {
@@ -232,13 +232,13 @@ const bedBugHeatTreatment: Guide = {
               },
             },
             'The two can work together. Virginia Tech suggests applying a product after the heat, in the places that were hard to warm up. The insecticide waiting times then apply as well.',
-            'We recommend heat, an insecticide or both once we have inspected your home. The number of rooms, what you own and access to the neighbouring units all affect the choice. The [bed bug page](pest/bed-bugs) explains what happens next.',
+            'The number of rooms, what you own and access to the neighbouring units all affect the choice. Not every company offers heat, so ask on the phone. The [bed bug page](pest/bed-bugs) explains how our visit goes.',
           ],
         },
         {
           heading: 'What affects the cost',
           blocks: [
-            'Virginia Tech says the price of a heat treatment depends on the size of the home and on how many technicians it takes to set up and watch the equipment. The University of Kentucky adds that it may cost more than a treatment that relies mostly on insecticide. We give you a price after the free inspection, before any work starts. If you rent, read [who pays the exterminator](guide/who-pays-exterminator) first.',
+            'Virginia Tech says the price of a heat treatment depends on the size of the home and on how many technicians it takes to set up and watch the equipment. The University of Kentucky adds that it may cost more than a treatment that relies mostly on insecticide. Ask for a written price before any work starts. If you rent, read [who pays the exterminator](guide/who-pays-exterminator) first.',
             'Whichever company you call, ask these questions before you say yes:',
             {
               list: [

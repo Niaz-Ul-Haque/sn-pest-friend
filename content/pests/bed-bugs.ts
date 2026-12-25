@@ -49,7 +49,7 @@ const bedBugs: Pest = {
         "Laissez le matelas et le divan où ils sont. Les déplacer, ou aller dormir au salon, peut étendre le problème à une autre pièce. Si le divan est touché, lisez [quoi faire avec le divan](guide/bed-bugs-in-couch).",
       ],
       treatment: [
-        "On inspecte le lit, les divans, les plinthes et les prises de courant pour savoir jusqu'où les punaises se sont rendues. Dans un immeuble, on recommande aussi de vérifier les logements de chaque côté, au-dessus et en dessous. On vous propose ensuite la chaleur, un traitement chimique ou les deux, avec le prix.",
+        "On inspecte le lit, les divans, les plinthes et les prises de courant pour savoir jusqu'où les punaises se sont rendues. Dans un immeuble, on recommande aussi de vérifier les logements de chaque côté, au-dessus et en dessous. On vous explique ensuite le traitement qu'on propose et son prix.",
         "Les produits qu'on applique sont homologués par Santé Canada et utilisés selon leur étiquette. Personnes et animaux doivent être sortis pendant l'application. La santé publique de Montréal conseille d'attendre au moins 6 heures avant de rentrer, jusqu'à 12 heures pour les enfants et les personnes qui ont des allergies ou des problèmes respiratoires, et jusqu'à 24 heures pour les bébés et les femmes enceintes. Le technicien vous donne l'heure exacte pour le produit utilisé.",
         'Voici le minimum à faire avant notre visite. La liste complète est dans [comment préparer le logement](guide/prepare-bed-bug-treatment).',
         {
@@ -210,7 +210,7 @@ const bedBugs: Pest = {
         'Leave the mattress and sofa where they are. Moving them, or going to sleep in the living room, can spread the problem to another room. If the sofa has them too, read [what to do with the couch](guide/bed-bugs-in-couch).',
       ],
       treatment: [
-        'We check the bed, sofas, baseboards and electrical outlets to see how far they have spread. In an apartment building, we also recommend checking the units on each side, above and below. Then we suggest heat, a chemical treatment or both, with the price.',
+        'We check the bed, sofas, baseboards and electrical outlets to see how far they have spread. In an apartment building, we also recommend checking the units on each side, above and below. Then we explain the treatment we propose and what it costs.',
         'The products we apply are registered by Health Canada and used according to the label. People and pets must be out during the application. Montreal public health advises waiting at least 6 hours before going back in, up to 12 hours for children and people with allergies or breathing problems, and up to 24 hours for babies and pregnant women. The technician tells you exactly when you can go back in, based on the product used.',
         'Your home has to be ready before we start. This is the minimum, and the full list is in [how to prepare your home](guide/prepare-bed-bug-treatment).',
         {
