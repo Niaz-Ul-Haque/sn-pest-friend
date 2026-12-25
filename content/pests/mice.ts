@@ -17,7 +17,6 @@ const mice: Pest = {
       description: 'Des crottes dans la cuisine, des bruits dans le mur? Voyez par où les souris entrent dans un plex et quoi faire ce soir. À partir de 120 $. 514 582-4400.',
       heading: 'Extermination de souris à Montréal',
       summary: "Si vous avez vu une souris, cherchez des crottes de 3 à 6 mm sous l'évier et derrière la cuisinière. S'il y en a, posez des trappes ce soir le long des murs. Il faut ensuite boucher les trous de plus de 6 mm, sinon d'autres entreront.",
-      imageAlt: 'Souris commune au pelage brun, avec de grandes oreilles et une longue queue presque nue',
       imageCaption: 'La souris commune a de grandes oreilles et une queue à peu près aussi longue que son corps.',
       facts: [
         { label: 'Taille', value: '6 à 9,5 cm sans la queue' },
@@ -135,7 +134,7 @@ const mice: Pest = {
               steps: [
                 'Ouvrez les fenêtres et sortez de la pièce pendant 30 minutes.',
                 'Mettez des gants de caoutchouc ou de plastique, et un masque si la pièce est fermée.',
-                "Mouillez les crottes avec un désinfectant ou un mélange frais d'une part d'eau de Javel pour neuf parts d'eau. Attendez 5 minutes. Ne mélangez jamais l'eau de Javel avec un autre nettoyant.",
+                "Mouillez les crottes avec un désinfectant ou un mélange frais d'une part d'eau de Javel pour neuf parts d'eau. Attendez 10 minutes. Ne mélangez jamais l'eau de Javel avec un autre nettoyant.",
                 'Ramassez avec du papier absorbant et jetez-le dans une poubelle fermée.',
                 'Désinfectez le plancher, les tablettes et les comptoirs autour.',
                 'Lavez vos gants avant de les enlever, puis vos mains.',
@@ -177,7 +176,6 @@ const mice: Pest = {
       description: 'Droppings in the kitchen or scratching in the wall? See how mice get into a Montreal plex and what to do tonight. From $120, taxes included. 514 582-4400.',
       heading: 'Mouse extermination in Montreal',
       summary: 'If you saw a mouse, look for droppings 3 to 6 mm long under the sink and behind the stove. If you find some, set traps along the walls tonight. Then every gap over 6 mm has to be sealed, or more mice will come in.',
-      imageAlt: 'House mouse with brown fur, large ears and a long, nearly hairless tail',
       imageCaption: 'The house mouse has large ears and a tail about as long as its body.',
       facts: [
         { label: 'Size', value: '6 to 9.5 cm without the tail' },
@@ -295,7 +293,7 @@ const mice: Pest = {
               steps: [
                 'Open the windows and leave the room for 30 minutes.',
                 'Put on rubber or plastic gloves, and a mask if the room is closed in.',
-                'Soak the droppings with disinfectant or a fresh mix of one part bleach to nine parts water. Wait 5 minutes. Never mix bleach with another cleaner.',
+                'Soak the droppings with disinfectant or a fresh mix of one part bleach to nine parts water. Wait 10 minutes. Never mix bleach with another cleaner.',
                 'Pick everything up with paper towels and put them in a covered garbage bin.',
                 'Disinfect the floor, shelves and counters around the area.',
                 'Wash your gloves before you take them off, then your hands.',

@@ -16,7 +16,6 @@ const fruitFlies: Pest = {
       description: "Des mouches à fruits dans la cuisine? Trouvez ce qui fermente, posez un piège au vinaigre et elles meurent en deux semaines environ. Traitement dès 100 $.",
       heading: 'Mouches à fruits : trouver ce qui fermente et les éliminer',
       summary: "Les mouches à fruits pondent dans tout ce qui est humide et qui fermente : un fruit, un oignon, une canette vide, une vadrouille, un drain. Jetez ou nettoyez cette source et posez un piège au vinaigre de cidre. Les dernières meurent en deux semaines environ.",
-      imageAlt: 'Mouches à fruits aux yeux rouges posées sur un fruit',
       imageCaption: 'Environ 3 mm, le corps brun clair et souvent les yeux rouges.',
       facts: [
         { label: 'Taille', value: '3 mm environ' },
@@ -147,7 +146,6 @@ const fruitFlies: Pest = {
       description: 'Fruit flies in the kitchen? Find what is fermenting, set a cider vinegar trap and the rest die off in about two weeks. Treatment from $100, taxes included.',
       heading: 'Fruit flies: find what is fermenting and get rid of them',
       summary: 'Fruit flies lay eggs in anything damp and fermenting: fruit, an onion, an empty can, a mop, a drain. Throw out or clean that source and set a cider vinegar trap. The last ones die off within about two weeks.',
-      imageAlt: 'Fruit flies with red eyes sitting on a piece of fruit',
       imageCaption: 'About 3 mm long, with a light brown body and usually red eyes.',
       facts: [
         { label: 'Size', value: 'About 3 mm' },

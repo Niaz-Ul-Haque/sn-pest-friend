@@ -17,7 +17,6 @@ const hornets: Pest = {
       description: "Le gros nid gris dans l'arbre appartient d'habitude à la guêpe à taches blanches, pas à un frelon. Quand le laisser et quand appeler : 514 582-4400.",
       heading: 'Frelon ou guêpe à taches blanches?',
       summary: "Le gros nid de papier gris dans un arbre ou sous un toit est le plus souvent celui de la guêpe à taches blanches. Le seul vrai frelon du Québec vit dans l'ouest de la province. Laissez le nid s'il est loin des gens et appelez-nous s'il est à moins de 3 m d'une porte.",
-      imageAlt: 'Guêpe à taches blanches, noire et blanche, vue de près',
       imageCaption: "La guêpe à taches blanches est noire avec des marques blanches sur la face et le bout de l'abdomen. En anglais on l'appelle « bald-faced hornet ».",
       facts: [
         { label: 'Taille', value: 'De 13 à 20 mm' },
@@ -183,7 +182,6 @@ const hornets: Pest = {
       description: 'The big grey nest in the tree usually belongs to bald-faced hornets, which are wasps. When you can leave it and when to call us: 514 582-4400.',
       heading: 'Hornets in Montreal: that big grey nest',
       summary: 'A big grey paper nest in a tree or under a roof usually belongs to the bald-faced hornet, which is a wasp despite its name. The only true hornet in Quebec lives in the west of the province. Leave the nest if it is far from people, and call us if it is within 3 m of a door.',
-      imageAlt: 'Close-up of a black and white bald-faced hornet',
       imageCaption: 'The bald-faced hornet is black with white marks on its face and the tip of its abdomen. In French it is called "guêpe à taches blanches".',
       facts: [
         { label: 'Size', value: '13 to 20 mm' },

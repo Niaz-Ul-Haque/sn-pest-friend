@@ -17,7 +17,6 @@ const spiders: Pest = {
       description: "Grosse araignée brune au sous-sol ou toiles dans les coins : comment savoir laquelle c'est, ce qu'elle peut vous faire et quand un traitement vaut la peine.",
       heading: 'Araignées dans la maison à Montréal',
       summary: "Les araignées des maisons de Montréal mordent rarement et ne transmettent pas de maladie. Passez l'aspirateur sur les toiles et les sacs d'œufs, asséchez le sous-sol et bouchez le bas des portes. Payez un traitement seulement si elles reviennent dans plusieurs pièces.",
-      imageAlt: 'Araignée commune des maisons du Québec, vue de près',
       imageCaption: 'Une araignée reste là où elle trouve des insectes à manger.',
       facts: [
         { label: 'Taille', value: 'De 5 à 30 mm, sans les pattes' },
@@ -154,7 +153,6 @@ const spiders: Pest = {
       description: 'A big brown spider in the basement, or webs that keep coming back: how to tell which one it is, whether it can hurt you and when treatment is worth it.',
       heading: 'Spiders in your Montreal home',
       summary: 'Spiders in Montreal homes rarely bite and do not spread disease. Vacuum the webs and egg sacs, dry out the basement and close the gaps under your doors. Only pay for a treatment if they keep coming back in several rooms.',
-      imageAlt: 'Close-up of a spider commonly found in Quebec homes',
       imageCaption: 'A spider stays where it finds insects to eat.',
       facts: [
         { label: 'Size', value: '5 to 30 mm, not counting legs' },

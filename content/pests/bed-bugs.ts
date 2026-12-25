@@ -17,7 +17,6 @@ const bedBugs: Pest = {
       description: 'Taches noires sur le matelas, piqûres au réveil? Les signes à vérifier, quoi faire ce soir et le choix entre chaleur et chimique. Dès 150 $. 514 582-4400.',
       heading: 'Extermination de punaises de lit à Montréal',
       summary: "Une punaise vivante, une peau vide ou des points noirs dans les coutures du matelas veulent dire que vous en avez. Continuez de dormir dans la même chambre, ne vaporisez rien et mettez une punaise dans un sac transparent. Appelez-nous ensuite, l'inspection est gratuite.",
-      imageAlt: 'Punaise de lit brune et ovale, vue de près sur la peau',
       imageCaption: "Avant son repas, la punaise est plate et brune. Après, elle s'allonge et devient rouge foncé.",
       facts: [
         { label: 'Taille', value: '4 à 7 mm, comme un pépin de pomme' },
@@ -179,7 +178,6 @@ const bedBugs: Pest = {
       description: 'Black spots on the mattress or bites when you wake up? The signs to check, what to do tonight, and heat or chemical treatment. From $150. 514 582-4400.',
       heading: 'Bed bug extermination in Montreal',
       summary: 'A live bug, an empty skin or black dots along the mattress seams mean you have bed bugs. Keep sleeping in the same bedroom, do not spray anything and put one bug in a clear bag. Then call us for a free inspection.',
-      imageAlt: 'Brown, oval bed bug seen up close on skin',
       imageCaption: 'Before a meal a bed bug is flat and brown. Afterward it is longer and dark red.',
       facts: [
         { label: 'Size', value: '4 to 7 mm, like an apple seed' },

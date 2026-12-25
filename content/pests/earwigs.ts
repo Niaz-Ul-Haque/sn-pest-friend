@@ -16,7 +16,6 @@ const earwigs: Pest = {
       description: "Le perce-oreille n'entre pas dans les oreilles et mange surtout des débris au jardin. Comment le piéger, quand il entre dans la maison et quoi boucher.",
       heading: 'Perce-oreilles dans la maison et au jardin',
       summary: "Le perce-oreille (forficule) peut pincer si vous le prenez dans la main, mais il ne cherche pas vos oreilles. Il vit dehors et entre par accident, surtout en juin et en juillet. Posez des pièges près de la fondation, retirez les débris humides et bouchez le bas des portes.",
-      imageAlt: "Perce-oreille commun avec ses deux pinces au bout de l'abdomen",
       imageCaption: 'Les pinces du mâle sont courbées, celles de la femelle sont presque droites.',
       facts: [
         { label: 'Taille', value: '15 à 20 mm' },
@@ -149,7 +148,6 @@ const earwigs: Pest = {
       description: 'Earwigs do not crawl into ears and mostly eat garden debris. How to trap them, when they come inside Montreal homes and which gaps to close first.',
       heading: 'Earwigs in the house and garden',
       summary: 'An earwig can pinch if you pick it up, but it is not after your ears. It lives outdoors and gets inside by accident, mostly in June and July. Set traps near the foundation, clear away damp debris and close the gap under your doors.',
-      imageAlt: 'European earwig with two pincers at the end of its abdomen',
       imageCaption: 'Male pincers are curved. Female pincers are almost straight.',
       facts: [
         { label: 'Size', value: '15 to 20 mm' },

@@ -17,7 +17,6 @@ const rats: Pest = {
       description: "Un rat dans le mur, au sous-sol ou dans la cour? Par où il entre, qui doit s'en occuper et comment on ferme l'accès. À partir de 120 $. 514 582-4400.",
       heading: 'Extermination de rats à Montréal',
       summary: "Un rat vu à l'intérieur a trouvé un passage : un drain brisé, un tuyau ou une fissure de plus de 15 mm. Fermez la porte de la pièce, prenez une photo et appelez-nous. On cherche l'accès, on pose des pièges, puis on bouche le trou.",
-      imageAlt: "Deux rats surmulots au pelage brun sur le bord d'une planche de bois",
       imageCaption: 'Le rat surmulot a le corps trapu et une queue épaisse, un peu plus courte que le corps.',
       facts: [
         { label: 'Taille', value: "Jusqu'à 28 cm sans la queue" },
@@ -107,7 +106,7 @@ const rats: Pest = {
       ],
       health: [
         'Les rongeurs peuvent transmettre la leptospirose, la salmonellose et la fièvre par morsure de rat, selon les [CDC américains](https://www.cdc.gov/healthy-pets/rodent-control/index.html). On les attrape par une morsure, par des aliments souillés ou au contact des crottes et de l\'urine. Leur poil et leur salive contiennent aussi des allergènes qui peuvent [aggraver l\'asthme](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).',
-        "Ne balayez pas les crottes sèches et ne passez pas l'aspirateur, parce que la poussière se respire. Mettez des gants, mouillez avec un désinfectant, attendez 5 minutes et ramassez avec du papier. Les étapes complètes sont dans [crottes de souris ou de rat](guide/mouse-or-rat-droppings). Après une morsure, appelez Info-Santé au 811.",
+        "Ne balayez pas les crottes sèches et ne passez pas l'aspirateur, parce que la poussière se respire. Mettez des gants, mouillez avec un désinfectant, attendez 10 minutes et ramassez avec du papier. Les étapes complètes sont dans [crottes de souris ou de rat](guide/mouse-or-rat-droppings). Après une morsure, appelez Info-Santé au 811.",
       ],
       prevention: [
         {
@@ -207,7 +206,6 @@ const rats: Pest = {
       description: 'Rat in the wall, the basement or the yard? See how it got in, who has to deal with it and how we close the gap. From $120, taxes included. 514 582-4400.',
       heading: 'Rat extermination in Montreal',
       summary: 'A rat inside your home came through an opening: a broken drain, a pipe gap or a crack wider than 15 mm. Shut the door to that room, take a photo and call us. We find the way in, set traps and then close the hole.',
-      imageAlt: 'Two brown Norway rats on the edge of a wooden board',
       imageCaption: 'The Norway rat has a stocky body and a thick tail slightly shorter than the body.',
       facts: [
         { label: 'Size', value: 'Up to 28 cm without the tail' },
@@ -297,7 +295,7 @@ const rats: Pest = {
       ],
       health: [
         'Rodents can spread leptospirosis, salmonellosis and rat-bite fever, according to the [CDC](https://www.cdc.gov/healthy-pets/rodent-control/index.html). People catch them from a bite, from contaminated food or from contact with droppings and urine. Rat hair and saliva also carry allergens that can [make asthma worse](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf).',
-        'Do not sweep or vacuum dry droppings, because the dust gets into the air you breathe. Put on gloves, soak them with disinfectant, wait 5 minutes and pick them up with paper towels. The full steps are in [mouse or rat droppings](guide/mouse-or-rat-droppings). After a bite, call Info-Santé at 811.',
+        'Do not sweep or vacuum dry droppings, because the dust gets into the air you breathe. Put on gloves, soak them with disinfectant, wait 10 minutes and pick them up with paper towels. The full steps are in [mouse or rat droppings](guide/mouse-or-rat-droppings). After a bite, call Info-Santé at 811.',
       ],
       prevention: [
         {

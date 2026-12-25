@@ -16,7 +16,6 @@ const clothesMoths: Pest = {
       description: 'Des trous dans vos lainages? Ce sont les larves de la mite de vêtements. Quoi laver, à quelle température, combien de temps congeler et quand nous appeler.',
       heading: 'Mites de vêtements : arrêter les trous dans vos lainages',
       summary: "Les larves de la mite de vêtements mangent la laine, la soie, la fourrure et les plumes. Videz la garde-robe, lavez à l'eau chaude, nettoyez à sec ou congelez chaque lainage, puis passez l'aspirateur dans les fentes. Un papillon qui vole dans la cuisine est plutôt une [mite alimentaire](pest/pantry-moths).",
-      imageAlt: 'Mite de vêtements, petit papillon doré pâle aux ailes frangées',
       imageCaption: 'La mite de vêtements est dorée et unie. Elle fuit la lumière et reste près des lainages.',
       facts: [
         { label: 'Taille', value: '6 à 8 mm, ailes repliées' },
@@ -148,7 +147,6 @@ const clothesMoths: Pest = {
       description: 'Holes in your wool sweaters? Clothes moth larvae made them. What to wash and how hot, how long to freeze it, and when a visit from us is worth paying for.',
       heading: 'Clothes moths: stop the holes in your wool',
       summary: 'Clothes moth larvae eat wool, silk, fur and feathers. Empty the closet, wash each woollen in hot water, dry-clean it or freeze it, then vacuum the cracks. A moth flying around the kitchen is more likely a [pantry moth](pest/pantry-moths).',
-      imageAlt: 'Clothes moth, a small pale gold moth with fringed wings',
       imageCaption: 'Clothes moths are plain gold. They avoid light and stay close to the wool.',
       facts: [
         { label: 'Size', value: '6 to 8 mm, wings folded' },

@@ -17,7 +17,6 @@ const boxelderBugs: Pest = {
       description: "Les insectes noir et rouge sur un mur au soleil sont sans doute des punaises de l'érable. Elles ne piquent pas. Comment les garder dehors à l'automne.",
       heading: "Punaise de l'érable : reconnaître ces insectes noir et rouge",
       summary: "Des insectes noirs à lignes rouges, en groupe sur un mur ensoleillé, sont probablement des punaises de l'érable. Elles ne piquent pas, n'abîment pas la maison et n'ont aucun lien avec les punaises de lit. Aspirez celles qui sont entrées et bouchez les fentes avant septembre.",
-      imageAlt: "Punaise de l'érable noire aux lignes rouge orangé et aux yeux rouges, posée sur du bois",
       imageCaption: "Les yeux rouges et les lignes rouges sur le dos la rendent facile à reconnaître.",
       facts: [
         { label: 'Taille', value: 'Environ 13 mm' },
@@ -126,7 +125,6 @@ const boxelderBugs: Pest = {
       description: 'Black and red bugs on a sunny wall are most likely boxelder bugs. They do not bite and are not bed bugs. How to keep them out of a Montreal home in fall.',
       heading: 'Boxelder bugs: what are these black and red bugs?',
       summary: 'Black bugs with red lines, gathered on a sunny wall, are most likely boxelder bugs. They do not bite, they do not damage the house, and they have nothing to do with bed bugs. Vacuum up the ones that got in and seal the gaps before September.',
-      imageAlt: 'Black boxelder bug with orange-red lines and red eyes on a piece of wood',
       imageCaption: 'Red eyes and red lines on the back make it easy to recognize.',
       facts: [
         { label: 'Size', value: 'About 13 mm' },

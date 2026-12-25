@@ -16,7 +16,6 @@ const carpenterAnts: Pest = {
       description: "Grosses fourmis noires, sciure ou fourmis ailées en hiver? Comment trouver le nid, quoi réparer ensuite et le prix de départ : 120 $, taxes incluses.",
       heading: 'Fourmis charpentières dans la maison',
       summary: "De grosses fourmis noires dans la maison en hiver, ou des fourmis ailées à l'intérieur, indiquent probablement un nid dans la structure. Elles creusent le bois humide sans le manger. Il faut trouver le nid, le traiter, puis réparer ce qui mouille le bois.",
-      imageAlt: 'Fourmi charpentière noire vue de près',
       imageCaption: "La fourmi charpentière noire est l'une des plus grosses fourmis du Québec. Elle a la taille très mince et les antennes coudées.",
       facts: [
         { label: 'Taille', value: 'De 6 à 25 mm' },
@@ -211,7 +210,6 @@ const carpenterAnts: Pest = {
       description: 'Big black ants, sawdust or winged ants indoors in winter? How the nest is found, what to repair afterwards, and our starting price of $120, taxes included.',
       heading: 'Carpenter ants in the house',
       summary: 'Big black ants indoors in winter, or winged ants inside at any time, probably mean there is a nest in the structure. They hollow out damp wood without eating it. You need to find the nest, treat it, then fix whatever is wetting the wood.',
-      imageAlt: 'Close-up of a black carpenter ant',
       imageCaption: 'The black carpenter ant is one of the largest ants in Quebec. It has a very narrow waist and bent antennae.',
       facts: [
         { label: 'Size', value: '6 to 25 mm' },

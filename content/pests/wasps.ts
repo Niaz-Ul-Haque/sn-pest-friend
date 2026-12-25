@@ -17,7 +17,6 @@ const wasps: Pest = {
       description: "Nid de guêpes près d'une porte, dans le sol ou dans un mur? Ne bouchez pas le trou. À partir de 150 $, taxes incluses. Appelez au 514 582-4400.",
       heading: 'Nid de guêpes à la maison',
       summary: "Si personne ne passe près du nid, vous pouvez le laisser : la colonie meurt à la fin de l'automne. Appelez s'il est près d'une porte, dans le sol ou dans un mur, ou si quelqu'un chez vous est allergique aux piqûres. Quand les guêpes entrent par un trou du mur, laissez ce trou ouvert.",
-      imageAlt: 'Guêpe germanique jaune et noire vue de près',
       imageCaption: 'La guêpe germanique est jaune et noire. Santé Canada la considère comme la plus agressive des guêpes communes.',
       facts: [
         { label: 'Taille', value: 'De 10 à 25 mm' },
@@ -191,7 +190,6 @@ const wasps: Pest = {
       description: 'Wasp nest near a door, in the ground or inside a wall? Do not plug the hole. Treatment starts at $150, taxes included. Call us at 514 582-4400.',
       heading: 'Wasp nests at home',
       summary: 'If nobody walks near the nest, you can leave it, because the colony dies in late fall. Call us if it is near a door, in the ground or in a wall, or if someone at home is allergic to stings. When wasps are using a hole in the wall, leave that hole open.',
-      imageAlt: 'Close-up of a yellow and black German yellowjacket',
       imageCaption: 'The German yellowjacket is yellow and black. Health Canada considers it the most aggressive of the common wasps.',
       facts: [
         { label: 'Size', value: '10 to 25 mm' },

@@ -17,7 +17,6 @@ const mosquitoes: Pest = {
       description: "Videz l'eau stagnante deux fois par semaine, réparez les moustiquaires et choisissez le bon chasse-moustiques. Le virus du Nil à Montréal, en chiffres.",
       heading: "Moustiques et maringouins : commencez par l'eau de votre cour",
       summary: "Les moustiques grandissent dans l'eau stagnante, parfois en moins de 10 jours. Leurs piqûres démangent et, rarement, transmettent le virus du Nil occidental. Videz ce qui retient l'eau au moins deux fois par semaine, réparez les moustiquaires et portez un chasse-moustiques au DEET ou à l'icaridine.",
-      imageAlt: "Moustique aux pattes rayées de blanc, l'abdomen rouge de sang, en train de piquer la peau",
       imageCaption: 'Seule la femelle pique. Il lui faut du sang pour produire ses œufs.',
       facts: [
         { label: 'Saison', value: 'Mai à septembre' },
@@ -128,7 +127,6 @@ const mosquitoes: Pest = {
       description: 'Empty standing water twice a week, fix your screens and pick the right repellent. West Nile virus in Montreal, in numbers, from official sources.',
       heading: 'Mosquitoes in Montreal: start with the water in your yard',
       summary: 'Mosquitoes grow up in standing water, sometimes in under 10 days. Their bites itch and, rarely, spread West Nile virus. Empty anything that holds water at least twice a week, repair your screens and use a repellent with DEET or icaridin.',
-      imageAlt: 'Mosquito with white-banded legs and a red, blood-filled abdomen biting skin',
       imageCaption: 'Only the female bites. She needs blood to make her eggs.',
       facts: [
         { label: 'Season', value: 'May to September' },

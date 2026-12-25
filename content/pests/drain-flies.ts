@@ -15,7 +15,6 @@ const drainFlies: Pest = {
       description: "Petites mouches poilues sur le mur de la salle de bain? Elles pondent dans le dépôt du drain. Test du ruban, brossage et quand appeler un plombier.",
       heading: 'Mouches de drain : trouver le bon drain et le nettoyer',
       summary: "Les mouches de drain (psychodes) naissent dans le dépôt visqueux qui tapisse un tuyau. Trouvez le drain en cause avec un bout de ruban transparent, brossez-en l'intérieur, puis passez un nettoyant à enzymes. L'eau de Javel et l'eau bouillante ne règlent rien.",
-      imageAlt: 'Mouche de drain grise et poilue, avec de larges ailes ovales',
       imageCaption: "De 3 à 5 mm, grise et couverte de poils. Elle a l'air d'un minuscule papillon de nuit.",
       facts: [
         { label: 'Taille', value: '3 à 5 mm' },
@@ -144,7 +143,6 @@ const drainFlies: Pest = {
       description: 'Small fuzzy flies on the bathroom wall? They breed in the slime inside a drain. The tape test, how to scrub the pipe and when to call a plumber instead.',
       heading: 'Drain flies: find the right drain and clean it',
       summary: 'Drain flies hatch in the slime that coats the inside of a pipe. Find which drain it is with a piece of clear tape, scrub the inside, then use an enzyme cleaner. Bleach and boiling water will not fix it.',
-      imageAlt: 'Drain fly, grey and fuzzy with wide oval wings',
       imageCaption: 'Grey, covered in hair and 3 to 5 mm long. It looks like a miniature moth.',
       facts: [
         { label: 'Size', value: '3 to 5 mm' },

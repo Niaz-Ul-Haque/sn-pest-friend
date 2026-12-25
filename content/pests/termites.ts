@@ -17,7 +17,6 @@ const termites: Pest = {
       description: "Aucune source officielle ne confirme de termites établis à Montréal. Comparez l'insecte, les ailes et la sciure avant de payer un traitement.",
       heading: 'Termites à Montréal : ce que vous avez probablement vu',
       summary: "On n'a trouvé aucune source officielle qui confirme une population de termites établie à Montréal. De la sciure, du bois creusé ou des insectes ailés près d'une fenêtre viennent le plus souvent de [fourmis charpentières](pest/carpenter-ants). Gardez un insecte et faites-le identifier avant de payer quoi que ce soit.",
-      imageAlt: 'Termites souterrains de l\'Est, au corps pâle, vus de près',
       imageCaption: "Le termite souterrain de l'Est est pâle et n'a pas la taille étroite d'une fourmi. Au Canada, on le trouve surtout dans le sud de l'Ontario.",
       facts: [
         { label: 'Établis à Montréal', value: 'Non confirmé' },
@@ -179,7 +178,6 @@ const termites: Pest = {
       description: 'No official source confirms that termites are established in Montreal. Compare the insect, the wings and the sawdust before you pay for a treatment.',
       heading: 'Termites in Montreal: what you probably saw',
       summary: 'We found no official source confirming an established termite population in Montreal. Sawdust, hollow wood or winged insects at a window usually come from [carpenter ants](pest/carpenter-ants). Keep one of the insects and have it identified before you pay for anything.',
-      imageAlt: 'Close-up of pale eastern subterranean termites',
       imageCaption: 'The eastern subterranean termite is pale and has no ant-like waist. In Canada it lives mostly in southern Ontario.',
       facts: [
         { label: 'Established in Montreal', value: 'Not confirmed' },

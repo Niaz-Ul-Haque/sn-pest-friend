@@ -17,7 +17,6 @@ const ticks: Pest = {
       description: "Toute l'île de Montréal est à risque pour la maladie de Lyme depuis 2024. Comment retirer une tique, quand appeler le 811 et quoi faire dans votre cour.",
       heading: 'Tiques à Montréal : les reconnaître et les retirer',
       summary: "La tique à pattes noires peut transmettre la maladie de Lyme, et toute l'île de Montréal est une zone à risque depuis 2024. Retirez-la tout de suite avec une pince fine, gardez-la, puis appelez Info-Santé 811. Le risque est très faible si elle est restée accrochée moins de 24 heures.",
-      imageAlt: "Deux tiques à pattes noires de tailles différentes sur le bout d'un doigt",
       imageCaption: "Avant de se nourrir, une tique mesure de 1 à 3 mm. On la prend facilement pour un grain de beauté.",
       facts: [
         { label: 'Taille avant un repas', value: '1 à 3 mm' },
@@ -140,7 +139,6 @@ const ticks: Pest = {
       description: 'The whole island of Montreal has been a Lyme disease risk zone since 2024. How to remove a tick, when to call 811 and what you can do in your yard.',
       heading: 'Ticks in Montreal: how to spot and remove them',
       summary: 'The blacklegged tick can carry Lyme disease, and the whole island of Montreal has been a risk zone since 2024. Remove it right away with fine tweezers, keep it, then call Info-Santé 811. The risk is very low if it was attached for less than 24 hours.',
-      imageAlt: 'Two blacklegged ticks of different sizes on a fingertip',
       imageCaption: 'Before feeding, a tick is 1 to 3 mm long. It is easy to mistake for a mole.',
       facts: [
         { label: 'Size before feeding', value: '1 to 3 mm' },

@@ -17,7 +17,6 @@ const woodlice: Pest = {
       description: "Les cloportes ne mordent pas et ne mangent pas la charpente. S'ils survivent dans votre sous-sol, il est trop humide. Où chercher l'eau et quoi boucher.",
       heading: 'Cloportes dans le sous-sol',
       summary: "Le cloporte est un petit crustacé gris qui ne mord pas et n'abîme pas la maison. Il meurt en quelques jours dans une pièce sèche. Si vous en voyez des vivants chaque semaine, cherchez une fuite, une fissure ou du bois pourri. Un balai suffit pour ceux qui sont entrés.",
-      imageAlt: 'Cloporte gris avec son dos en plaques et ses sept paires de pattes',
       imageCaption: "Le cloporte respire par des branchies et sèche vite à l'intérieur.",
       facts: [
         { label: 'Taille', value: 'Moins de 2 cm' },
@@ -149,7 +148,6 @@ const woodlice: Pest = {
       description: 'Woodlice (sowbugs and pillbugs) do not bite or eat your house. If they stay alive in your Montreal basement, it is too damp. Where to look for the water.',
       heading: 'Woodlice, sowbugs and pillbugs in the basement',
       summary: 'Woodlice are small grey crustaceans that do not bite or damage a house. In a dry room they die within days. If you see live ones every week, look for a leak, a crack or rotting wood. A broom is enough for the ones already inside.',
-      imageAlt: 'Grey woodlouse with overlapping plates and seven pairs of legs',
       imageCaption: 'Woodlice breathe through gills and dry out fast indoors.',
       facts: [
         { label: 'Size', value: 'Under 2 cm' },

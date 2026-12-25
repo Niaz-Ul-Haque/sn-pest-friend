@@ -17,7 +17,6 @@ const silverfish: Pest = {
       description: "Un poisson d'argent dans le bain n'est pas dangereux, mais il signale une pièce trop humide. Quoi faire ce soir, et à partir de quand traiter à Montréal.",
       heading: "Poissons d'argent dans la maison",
       summary: "Le poisson d'argent (lépisme argenté) ne pique pas et ne rend pas malade. Il vit dans les pièces humides et mange de l'amidon, du papier et des miettes. Asséchez la salle de bain, passez l'aspirateur et posez des pièges. Traitez si vous en voyez encore toutes les semaines.",
-      imageAlt: "Poisson d'argent (lépisme argenté) avec ses longues antennes et ses trois filaments",
       imageCaption: "Un adulte mesure de 10 à 15 mm et se termine par trois filaments.",
       facts: [
         { label: 'Taille', value: '10 à 15 mm' },
@@ -153,7 +152,6 @@ const silverfish: Pest = {
       description: 'A silverfish in the tub will not hurt you, but it does mean the room is too damp. What to do tonight, and when treatment in Montreal is worth paying for.',
       heading: 'Silverfish in your home',
       summary: 'Silverfish do not bite or make people sick. They live in damp rooms and eat starch, paper and crumbs. Dry out the bathroom, vacuum along the baseboards and set jar traps. Pay for treatment if you still see them every week after that.',
-      imageAlt: 'Silverfish with long antennae and three tail bristles',
       imageCaption: 'An adult is 10 to 15 mm long and ends in three thin bristles.',
       facts: [
         { label: 'Size', value: '10 to 15 mm' },

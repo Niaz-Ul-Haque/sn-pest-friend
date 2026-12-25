@@ -17,7 +17,6 @@ const cockroaches: Pest = {
       description: "Des coquerelles dans la cuisine? Reconnaissez l'espèce, posez des pièges collants ce soir et voyez comment agit le gel-appât. Dès 120 $. 514 582-4400.",
       heading: 'Extermination de coquerelles à Montréal',
       summary: "Une petite coquerelle brun pâle avec deux lignes foncées derrière la tête vit et se reproduit à l'intérieur. Prenez-la en photo, posez des pièges collants derrière le frigo et sous l'évier, et laissez l'aérosol de côté. On vient ensuite placer du gel-appât dans leurs cachettes.",
-      imageAlt: 'Coquerelle germanique brun pâle vue du dessus, avec deux lignes foncées derrière la tête',
       imageCaption: 'La coquerelle germanique se reconnaît aux deux lignes foncées derrière la tête.',
       facts: [
         { label: 'Taille', value: '13 à 16 mm pour la germanique' },
@@ -158,7 +157,6 @@ const cockroaches: Pest = {
       description: 'Cockroaches in the kitchen? Identify the species, set sticky traps tonight and see how gel bait works. From $120, taxes included. Call 514 582-4400.',
       heading: 'Cockroach extermination in Montreal',
       summary: 'A small, light brown cockroach with two dark lines behind its head lives and breeds indoors. Take a photo, put sticky traps behind the fridge and under the sink, and leave the spray can alone. We then place gel bait where they hide.',
-      imageAlt: 'Light brown German cockroach from above, with two dark lines behind its head',
       imageCaption: 'Two dark lines behind the head are the mark of a German cockroach.',
       facts: [
         { label: 'Size', value: '13 to 16 mm for the German cockroach' },

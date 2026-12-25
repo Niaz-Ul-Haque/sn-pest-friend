@@ -16,7 +16,6 @@ const carpetBeetles: Pest = {
       description: "Larves poilues dans un tapis ou un tiroir? L'anthrène mange la laine et les poils, mais ne pique pas. Comment trouver la source, laver, congeler et traiter.",
       heading: 'Anthrènes des tapis : reconnaître les larves et les éliminer',
       summary: "L'anthrène des tapis est un petit coléoptère dont la larve poilue mange la laine, la fourrure, les plumes et les poils d'animaux. Trouvez ce qu'elle mange, lavez-le à l'eau chaude ou congelez-le deux semaines, puis passez l'aspirateur à fond le long des plinthes.",
-      imageAlt: 'Anthrène des tapis, petit coléoptère rond moucheté de noir, de blanc et de jaune foncé',
       imageCaption: "L'adulte mesure environ 2,5 mm. Les trous dans les tissus viennent de sa larve, rayée et poilue.",
       facts: [
         { label: 'Taille', value: 'Adulte de 2,5 mm environ, larve de 3 à 8 mm' },
@@ -147,7 +146,6 @@ const carpetBeetles: Pest = {
       description: 'Hairy larvae in a rug or drawer? Carpet beetles eat wool and pet hair but do not bite. How to find the source, what to wash or freeze, and when to call.',
       heading: 'Carpet beetles: spot the larvae and get rid of them',
       summary: 'Carpet beetles are small beetles whose hairy larvae eat wool, fur, feathers and pet hair. Find what they are eating, wash it hot or freeze it for two weeks, then vacuum hard along the baseboards.',
-      imageAlt: 'Carpet beetle, a small round beetle speckled black, white and dark yellow',
       imageCaption: 'The adult is about 2.5 mm long. Its striped, hairy larva is what makes holes in fabric.',
       facts: [
         { label: 'Size', value: 'Adult about 2.5 mm, larva 3 to 8 mm' },

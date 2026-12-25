@@ -17,7 +17,6 @@ const booklice: Pest = {
       description: "Des points beiges de 1 à 2 mm sur un livre ou un mur sont souvent des psoques. Ils ne piquent pas, mangent de la moisissure et meurent dans l'air sec.",
       heading: 'Psoques (poux des livres) dans la maison',
       summary: "Le psoque, ou pou des livres, est un insecte beige de 1 à 2 mm qui mange de la moisissure. Il ne pique pas et n'est pas un vrai pou. Il ne survit pas plus de trois semaines dans l'air sec, donc un déshumidificateur règle souvent le problème sans insecticide.",
-      imageAlt: 'Psoque beige vu de très près, avec sa grosse tête et ses longues antennes',
       imageCaption: 'Un psoque adulte mesure de 1 à 2 mm.',
       facts: [
         { label: 'Taille', value: '1 à 2 mm' },
@@ -140,7 +139,6 @@ const booklice: Pest = {
       description: 'Tiny tan bugs, 1 to 2 mm, on a book, window or wall are often booklice. They do not bite. They eat mould, and dry air gets rid of them without a spray.',
       heading: 'Booklice (psocids) in your home',
       summary: 'Booklice are tan insects, 1 to 2 mm long, that eat mould. They do not bite and they are not true lice. They cannot survive more than three weeks in dry air, so a dehumidifier often solves it with no insecticide.',
-      imageAlt: 'Tan booklouse seen very close, with a large head and long antennae',
       imageCaption: 'An adult booklouse is 1 to 2 mm long.',
       facts: [
         { label: 'Size', value: '1 to 2 mm' },

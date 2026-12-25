@@ -16,7 +16,6 @@ const centipedes: Pest = {
       description: "Le mille-pattes rapide sur le mur du sous-sol est une scutigère. Ce qu'on risque, pourquoi elle est là et quoi faire avant de payer un traitement.",
       heading: 'Scutigères, les mille-pattes de la maison',
       summary: "Le mille-pattes à longues pattes qui file sur le mur est une scutigère. Elle ne cherche pas à mordre et perce rarement la peau. En voir souvent veut dire que la pièce est humide et que des insectes y vivent aussi. Commencez par assécher.",
-      imageAlt: 'Scutigère véloce, le mille-pattes de maison aux longues pattes rayées',
       imageCaption: 'La scutigère a 15 paires de longues pattes rayées.',
       facts: [
         { label: 'Taille', value: '2,5 à 5 cm, sans les pattes' },
@@ -149,7 +148,6 @@ const centipedes: Pest = {
       description: 'That fast, leggy thing on the basement wall is a house centipede. Whether it bites, why it is there and what to do before you pay anyone to treat it.',
       heading: 'House centipedes in Montreal homes',
       summary: 'The leggy creature that shoots across the basement wall is a house centipede. It does not go after people and rarely gets through skin. Seeing them often means the room is damp and has insects to eat. Start by drying it out.',
-      imageAlt: 'House centipede with long banded legs',
       imageCaption: 'A house centipede has 15 pairs of long, banded legs.',
       facts: [
         { label: 'Size', value: '2.5 to 5 cm, not counting legs' },

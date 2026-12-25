@@ -17,7 +17,6 @@ const fleas: Pest = {
       description: "Puces dans le logement, avec ou sans animal : les reconnaître, quoi faire aujourd'hui et comment on les traite. Dès 120 $, taxes incluses. 514 582-4400.",
       heading: 'Puces dans la maison : comment vous en débarrasser',
       summary: "Les puces sont de petits insectes sauteurs qui piquent surtout les chevilles et le bas des jambes. Les piqûres démangent et peuvent causer une réaction allergique. Passez l'aspirateur tous les jours, lavez les literies à l'eau chaude et faites traiter l'animal par un vétérinaire en même temps que le logement.",
-      imageAlt: "Puce brun foncé, aplatie sur les côtés, en train de piquer la peau d'une personne",
       imageCaption: "Une puce mesure de 1 à 4 mm. Son corps aplati se faufile entre les poils de l'animal.",
       facts: [
         { label: 'Taille', value: '1 à 4 mm' },
@@ -150,7 +149,6 @@ const fleas: Pest = {
       description: 'Fleas at home, with or without a pet: how to recognize them, what to do today and how we treat them. From $120, taxes included. Call 514 582-4400.',
       heading: 'Fleas in your home: how to get rid of them',
       summary: 'Fleas are small jumping insects that mostly bite ankles and lower legs. The bites itch and some people have an allergic reaction. Vacuum every day, wash bedding in hot water, and have a vet treat your pet at the same time as the home.',
-      imageAlt: "Dark brown flea with a narrow body biting a person's skin",
       imageCaption: 'A flea is 1 to 4 mm long. Its narrow body slips easily between hairs.',
       facts: [
         { label: 'Size', value: '1 to 4 mm' },

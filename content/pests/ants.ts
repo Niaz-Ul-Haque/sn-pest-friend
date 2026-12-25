@@ -16,7 +16,6 @@ const ants: Pest = {
       description: "Des fourmis dans la cuisine? Suivez la file jusqu'au nid et ne vaporisez rien. Traitement à partir de 120 $, taxes incluses. Appelez au 514 582-4400.",
       heading: 'Fourmis dans la maison à Montréal',
       summary: "Une file de fourmis relie leur nid à quelque chose à manger. Suivez-la jusqu'à la fissure d'où elles sortent, rangez la nourriture et ne vaporisez pas : l'insecticide peut diviser la colonie en plusieurs nids. Si elles sont grosses et noires, lisez plutôt la page sur les [fourmis charpentières](pest/carpenter-ants).",
-      imageAlt: 'Fourmis de pavé brunes vues de près',
       imageCaption: "La fourmi de pavé est petite, brune ou noire. Elle niche surtout dehors, sous les dalles et l'asphalte.",
       facts: [
         { label: 'Taille', value: 'De 1 mm à plus de 10 mm' },
@@ -189,7 +188,6 @@ const ants: Pest = {
       description: 'Ants in the kitchen? Follow the line back to the nest and put the spray away. Treatment starts at $120, taxes included. Call us at 514 582-4400.',
       heading: 'Ants in your home in Montreal',
       summary: 'A line of ants runs between the nest and something they are eating. Follow it to the crack they come out of, put the food away and do not spray, because insecticide can split one colony into several. If they are big and black, go to our page on [carpenter ants](pest/carpenter-ants).',
-      imageAlt: 'Close-up of small brown pavement ants',
       imageCaption: 'Pavement ants are small and brown or black. They mostly nest outdoors, under slabs and asphalt.',
       facts: [
         { label: 'Size', value: '1 mm to over 10 mm' },

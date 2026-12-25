@@ -17,7 +17,6 @@ const houseFlies: Pest = {
       description: "Des mouches dans la maison en été, ou de grosses mouches lentes aux fenêtres en hiver? Ce n'est pas la même espèce. Reconnaître la vôtre et s'en débarrasser.",
       heading: "Mouches dans la maison, l'été comme l'hiver",
       summary: "L'été, la mouche domestique vient des déchets : nettoyez les poubelles et réparez les moustiquaires. L'hiver, les grosses mouches lentes aux fenêtres sont des pollénies, entrées à l'automne pour hiberner dans les murs. Elles ne se reproduisent pas chez vous. Passez l'aspirateur et scellez la façade avant la fin de l'été.",
-      imageAlt: 'Mouche domestique grise aux yeux rouges, vue de près',
       imageCaption: "La mouche domestique a quatre rayures foncées sur le dos. La pollénie a plutôt des poils dorés.",
       facts: [
         { label: 'Mouche domestique', value: '4 à 7 mm, rapide, surtout l\'été' },
@@ -141,7 +140,6 @@ const houseFlies: Pest = {
       description: 'Flies in the house in summer, or big slow flies at the window in winter? They are different species. How to tell which one you have and get rid of it.',
       heading: 'Flies in the house, summer and winter',
       summary: 'In summer, house flies come from garbage: clean the bins and fix the screens. In winter, big slow flies at the window are cluster flies that moved into the walls in fall to hibernate. They do not breed in your home. Vacuum them up, then seal the outside before the end of next summer.',
-      imageAlt: 'Close view of a grey house fly with red eyes',
       imageCaption: 'House flies have four dark stripes on the back. Cluster flies have golden hairs there instead.',
       facts: [
         { label: 'House fly', value: '4 to 7 mm, fast, mostly in summer' },
