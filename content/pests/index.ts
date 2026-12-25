@@ -31,6 +31,7 @@ import pavementAnts from './pavement-ants';
 import weevils from './weevils';
 import flourBeetles from './flour-beetles';
 import larderBeetles from './larder-beetles';
+import powderpostBeetles from './powderpost-beetles';
 import millipedes from './millipedes';
 import springtails from './springtails';
 import crickets from './crickets';
@@ -71,6 +72,7 @@ export const PESTS: Record<PestKey, Pest> = {
   weevils,
   'flour-beetles': flourBeetles,
   'larder-beetles': larderBeetles,
+  'powderpost-beetles': powderpostBeetles,
   millipedes,
   springtails,
   crickets,

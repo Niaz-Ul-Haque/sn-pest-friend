@@ -114,6 +114,10 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Dermeste du lard noir avec une large bande beige à points noirs, sur du bois', en: 'Black larder beetle with a wide tan band and black spots, on wood' },
     credit: { author: 'AfroBrazilian', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Dermestes_lardarius_01.JPG' },
   },
+  'powderpost-beetles': {
+    alt: { fr: "Lycte brun et allongé à côté d'un petit trou dans le bois", en: 'Long, narrow brown powderpost beetle next to a small hole in wood' },
+    credit: { author: 'Clemson University, USDA Cooperative Extension Slide Series', license: 'CC BY 3.0 US', url: 'https://commons.wikimedia.org/wiki/File:Lyctus_linearis.jpg' },
+  },
   'cluster-flies': {
     alt: { fr: 'Mouche de grenier grise aux poils dorés sur le thorax, posée sur du bois', en: 'Grey cluster fly with golden hairs on its thorax, resting on wood' },
     credit: { author: 'Alvesgaspar', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Pollenia_June_2011-1.jpg' },

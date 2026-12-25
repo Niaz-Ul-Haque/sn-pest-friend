@@ -48,6 +48,7 @@ export const PEST_SLUGS = {
   weevils: { fr: 'charancons', en: 'weevils' },
   'flour-beetles': { fr: 'triboliums', en: 'flour-beetles' },
   'larder-beetles': { fr: 'dermestes', en: 'larder-beetles' },
+  'powderpost-beetles': { fr: 'lyctes', en: 'powderpost-beetles' },
   millipedes: { fr: 'mille-pattes', en: 'millipedes' },
   springtails: { fr: 'collemboles', en: 'springtails' },
   crickets: { fr: 'grillons', en: 'crickets' },
