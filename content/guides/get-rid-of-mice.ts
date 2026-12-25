@@ -95,7 +95,7 @@ const getRidOfMice: Guide = {
           blocks: [
             {
               list: [
-                "Le poison acheté en ligne. Montréal [interdit aux citoyens](https://montreal.ca/sujets/utilisation-des-pesticides) les produits qui contiennent du brodifacoum, de la bromadiolone ou un autre des poisons sur sa liste. Une souris empoisonnée peut aussi mourir dans un mur et sentir pendant des jours.",
+                "Le poison acheté en ligne. Montréal [interdit aux citoyens](https://montreal.ca/sujets/utilisation-des-pesticides) les produits qui contiennent du brodifacoum, de la bromadiolone ou un autre des poisons sur sa liste. Une souris empoisonnée peut aussi mourir dans un mur et sentir pendant quelques semaines.",
                 "Un appât permis, mais posé sans station. Il doit être solide, homologué par Santé Canada et enfermé dans sa station.",
                 "Les pièges collants. Une souris prise vivante urine de peur, et le CDC américain les déconseille pour cette raison.",
                 "La nourriture du chat laissée au sol la nuit.",
@@ -220,7 +220,7 @@ const getRidOfMice: Guide = {
           blocks: [
             {
               list: [
-                'Poison bought online. Montreal [bans residents from using](https://montreal.ca/en/topics/using-pesticides) products with brodifacoum, bromadiolone or any other poison on its list. A poisoned mouse can also die inside a wall and smell for days.',
+                'Poison bought online. Montreal [bans residents from using](https://montreal.ca/en/topics/using-pesticides) products with brodifacoum, bromadiolone or any other poison on its list. A poisoned mouse can also die inside a wall and smell for a few weeks.',
                 'A legal bait used without a station. It has to be solid, registered by Health Canada and closed inside its station.',
                 'Glue traps. A mouse caught alive urinates out of fear, which is why the US CDC advises against them.',
                 'Cat food left on the floor overnight.',
