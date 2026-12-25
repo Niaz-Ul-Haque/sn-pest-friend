@@ -50,6 +50,7 @@ export const PEST_NAMES: Record<PestKey, Localized> = {
   'pantry-beetles': { fr: 'Coléoptères du garde-manger', en: 'Pantry beetles' },
   mealworms: { fr: 'Ténébrions meuniers', en: 'Mealworm beetles' },
   'longhorn-beetles': { fr: 'Longicornes', en: 'Longhorn beetles' },
+  'conifer-seed-bugs': { fr: 'Punaises des cônes', en: 'Western conifer seed bugs' },
 };
 
 export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
@@ -89,7 +90,7 @@ export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
   {
     title: { fr: 'Nids et façades', en: 'Nests and outside walls' },
     pests: [
-      'wasps', 'hornets', 'boxelder-bugs', 'ladybugs', 'stink-bugs', 'clover-mites',
+      'wasps', 'hornets', 'boxelder-bugs', 'ladybugs', 'stink-bugs', 'conifer-seed-bugs', 'clover-mites',
     ],
   },
 ];

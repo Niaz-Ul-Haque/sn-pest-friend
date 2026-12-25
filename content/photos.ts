@@ -222,4 +222,8 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Longicorne noir à longues antennes, avec une tache blanche derrière le cou, sur du bois à la peinture écaillée', en: 'Whitespotted sawyer beetle with long antennae and a white spot behind its neck, on wood with peeling paint' },
     credit: { author: 'D. Gordon E. Robertson', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:White-spotted_Sawyer_or_Spruce_Sawyer_(Monochamus_scutellatus),_Lac_Rapide.jpg' },
   },
+  'conifer-seed-bugs': {
+    alt: { fr: 'Punaise des cônes brune aux pattes arrière aplaties sur une planche rouge', en: 'Brown western conifer seed bug with flattened back legs on a red board' },
+    credit: { author: 'ImagePerson', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Western_conifer_seed_bug_Leptoglossus_occidentalis_4862.jpg' },
+  },
 };

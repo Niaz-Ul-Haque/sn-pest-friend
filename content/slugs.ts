@@ -65,6 +65,7 @@ export const PEST_SLUGS = {
   'pantry-beetles': { fr: 'coleopteres-du-garde-manger', en: 'pantry-beetles' },
   mealworms: { fr: 'tenebrions', en: 'mealworm-beetles' },
   'longhorn-beetles': { fr: 'longicornes', en: 'longhorn-beetles' },
+  'conifer-seed-bugs': { fr: 'punaises-des-cones', en: 'western-conifer-seed-bugs' },
 } as const satisfies Record<string, Localized>;
 
 export const AREA_SLUGS = {

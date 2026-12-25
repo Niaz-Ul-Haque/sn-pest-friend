@@ -1161,4 +1161,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université de Californie, coléoptères du bois dans la maison (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/' },
     en: { label: 'University of California, wood-boring beetles in homes', url: 'https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/' },
   },
+  {
+    fr: { label: 'Penn State, punaise occidentale des cônes (en anglais)', url: 'https://extension.psu.edu/western-conifer-seed-bug' },
+    en: { label: 'Penn State Extension, western conifer seed bug', url: 'https://extension.psu.edu/western-conifer-seed-bug' },
+  },
+  {
+    fr: { label: "Université d'État de l'Utah, punaise occidentale des cônes (en anglais)", url: 'https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/western-conifer-seed-bug' },
+    en: { label: 'Utah State University, western conifer seed bug', url: 'https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/western-conifer-seed-bug' },
+  },
 ];
