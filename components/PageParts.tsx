@@ -42,11 +42,11 @@ export function PestPhoto({ pest, alt, size }: { pest: PestKey; alt: string; siz
   const source = (suffix = '') => `/images/pests/${pest}${suffix}.webp`;
   return (
     <img
-      src={source(size === 'thumbnail' ? '-160' : '')}
-      srcSet={size === 'thumbnail' ? undefined : `${source('-480')} 480w, ${source()} 1200w`}
+      src={source(size === 'thumbnail' ? '-112' : '')}
+      srcSet={size === 'thumbnail' ? undefined : `${source('-480')} 480w, ${source('-800')} 800w, ${source()} 1200w`}
       sizes={PHOTO_SIZES[size]}
-      width={size === 'thumbnail' ? 160 : 1200}
-      height={size === 'thumbnail' ? 160 : 800}
+      width={size === 'thumbnail' ? 112 : 1200}
+      height={size === 'thumbnail' ? 112 : 800}
       alt={alt}
       loading={size === 'card' ? 'lazy' : 'eager'}
       decoding="async"
