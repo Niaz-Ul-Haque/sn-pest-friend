@@ -104,7 +104,7 @@ const waspOrBee: Guide = {
         },
         {
           question: 'De petites abeilles sortent de trous dans ma pelouse au printemps, est-ce dangereux?',
-          answer: "Non. Ce sont des abeilles solitaires, qui creusent chacune leur tunnel et piquent très rarement. Elles volent pendant 2 à 4 semaines, selon l'[Université du Maryland](https://extension.umd.edu/resource/mining-bees-lawns), alors laissez-les finir. Si des insectes jaunes et lisses passent tous par le même trou, c'est plutôt un nid de guêpes. Ne tondez pas près de l'entrée.",
+          answer: "Non. Ce sont des abeilles solitaires, qui creusent chacune leur tunnel et piquent très rarement. Elles volent pendant 2 à 4 semaines, selon l'[Université du Maryland](https://extension.umd.edu/resource/mining-bees-lawns), alors laissez-les finir. Si des insectes jaunes et lisses passent tous par le même trou, c'est plutôt un [nid de guêpes](guide/ground-wasp-nest). Ne tondez pas près de l'entrée.",
         },
       ],
     },
@@ -198,7 +198,7 @@ const waspOrBee: Guide = {
         },
         {
           question: 'Small bees are coming out of holes in my lawn in spring. Are they dangerous?',
-          answer: 'No. These are solitary bees. Each one digs its own tunnel, and they very rarely sting. They fly for 2 to 4 weeks, according to the [University of Maryland](https://extension.umd.edu/resource/mining-bees-lawns), so let them finish. If smooth yellow insects all use the same hole, it is more likely a wasp nest. Do not mow near the entrance.',
+          answer: 'No. These are solitary bees. Each one digs its own tunnel, and they very rarely sting. They fly for 2 to 4 weeks, according to the [University of Maryland](https://extension.umd.edu/resource/mining-bees-lawns), so let them finish. If smooth yellow insects all use the same hole, it is more likely a [wasp nest](guide/ground-wasp-nest). Do not mow near the entrance.',
         },
       ],
     },

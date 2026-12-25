@@ -86,7 +86,7 @@ const waspNest: Guide = {
         {
           heading: 'Un nid dans le sol',
           blocks: [
-            "On le découvre souvent en tondant. L'entrée est un simple trou, et le nid peut se trouver à plus d'un mètre de là, ce qui rend les produits versés dans le trou peu fiables. CAA-Québec déconseille de le détruire soi-même.",
+            "On le découvre souvent en tondant. L'entrée est un simple trou, et le nid peut se trouver à plus d'un mètre de là, ce qui rend les produits versés dans le trou peu fiables. CAA-Québec déconseille de le détruire soi-même. On a un guide sur le [nid dans le sol](guide/ground-wasp-nest).",
             "Délimitez la zone et n'y marchez plus. S'il ne dérange personne, la colonie disparaîtra à l'automne.",
             "Plusieurs petits trous dans du sable, chacun avec une seule guêpe, c'est autre chose. Il s'agit probablement de guêpes fouisseuses. La Ville de Montréal les considère comme utiles et juge très faible le risque de se faire piquer.",
           ],
@@ -200,7 +200,7 @@ const waspNest: Guide = {
         {
           heading: 'A nest in the ground',
           blocks: [
-            'People often find these while mowing. The entrance is a plain hole, and the nest can be more than a metre away from it, so anything poured down the hole may miss. CAA-Québec advises against destroying one yourself.',
+            'People often find these while mowing. The entrance is a plain hole, and the nest can be more than a metre away from it, so anything poured down the hole may miss. CAA-Québec advises against destroying one yourself. We have a guide to [ground nests](guide/ground-wasp-nest).',
             'Mark off the area and stop walking there. If it bothers nobody, the colony will die off in the fall.',
             'Several small holes in sand, each with a single wasp, are something else. Those are probably digger wasps. The City of Montreal considers them beneficial and says the risk of being stung is very low.',
           ],
