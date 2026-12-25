@@ -4,6 +4,7 @@ import { PEST_NAMES } from '@/content/names';
 import { QUOTE } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
+import { typeset } from '@/lib/format';
 import { buildMetadata } from '@/lib/metadata';
 import { SERVICE_IDS } from '@/lib/quote';
 import type { ServiceId } from '@/lib/quote';
@@ -18,6 +19,7 @@ export function quotePage(language: Language) {
         <div className="container quote-page">
           <h1>{text.heading}</h1>
           <p className="lead">{text.summary}</p>
+          <p className="estimate-notice"><strong>{typeset(language, text.notice)}</strong></p>
           <QuoteCalculator language={language} text={text} serviceNames={serviceNames} />
         </div>
       </PageShell>

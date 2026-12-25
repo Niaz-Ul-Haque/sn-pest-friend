@@ -87,6 +87,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     text.properties[request.property],
     ...quote.lines.map((line) => `- ${lineLabel(line)} ${price(line.amount)}`),
     `${totalLabel} ${price(quote.total)}`,
+    text.messageNote,
     ...DETAILS.filter((detail) => request[detail]).map((detail) => `${text[detail]}${language === 'fr' ? ' :' : ':'} ${request[detail]}`),
   ].join('\n');
 
@@ -158,6 +159,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
         <p className="estimate-total" role="status">
           {quote ? <><span>{totalLabel}</span> <strong>{price(quote.total)}</strong></> : text.emptyEstimate}
         </p>
+        <p className="estimate-notice">{typeset(language, text.disclaimer)}</p>
         {message && (
           <div className="estimate-actions">
             <a className="btn btn-primary" href={whatsappLink(message)}>{text.sendWhatsapp}</a>
@@ -167,7 +169,6 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
             <a className="btn btn-secondary" href={PHONE_LINK}>{PHONE_NUMBER}</a>
           </div>
         )}
-        <p className="hint">{text.disclaimer}</p>
       </section>
     </div>
   );

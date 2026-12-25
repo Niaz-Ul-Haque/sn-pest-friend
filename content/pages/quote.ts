@@ -37,7 +37,9 @@ export interface QuoteText extends PageMeta {
   total: string;
   totalPerVisit: string;
   totalFirstVisit: string;
+  notice: string;
   disclaimer: string;
+  messageNote: string;
   sendWhatsapp: string;
   sendEmail: string;
   copy: string;
@@ -49,10 +51,10 @@ export interface QuoteText extends PageMeta {
 
 export const QUOTE: Localized<QuoteText> = {
   fr: {
-    title: 'Soumission exterminateur Montréal : prix en ligne',
-    description: "Choisissez votre logement et le parasite pour voir tout de suite une estimation, taxes incluses, sans donner votre adresse. Envoyez-la ensuite par WhatsApp.",
-    heading: 'Estimez votre prix en ligne',
-    summary: "Choisissez votre logement et ce que vous avez vu. Le prix s'affiche tout de suite, taxes incluses. On le confirme après l'inspection.",
+    title: 'Soumission exterminateur Montréal : estimation en ligne',
+    description: "Choisissez votre logement et le parasite pour voir une estimation sans donner votre adresse. Le prix final dépend du travail à faire. Envoyez-la par WhatsApp.",
+    heading: 'Obtenez une estimation en ligne',
+    summary: "Choisissez votre logement et ce que vous avez vu. L'estimation s'affiche tout de suite, taxes incluses.",
     propertyTitle: 'Votre logement ou commerce',
     properties: {
       apartment: 'Appartement ou condo',
@@ -62,7 +64,7 @@ export const QUOTE: Localized<QuoteText> = {
       commercial: 'Commerce',
     },
     pestsTitle: "Ce que vous avez vu",
-    pestsHint: "Vous pouvez choisir plus d'un parasite. Si vos choix forment un forfait, son prix reste le même, peu importe combien vous en voyez.",
+    pestsHint: "Vous pouvez choisir plus d'un parasite. Si vos choix forment un forfait, l'estimation reste la même, peu importe combien vous en voyez.",
     severityLabel: 'Combien en voyez-vous?',
     severities: { low: 'Un ou deux', medium: 'Plusieurs', high: 'Tous les jours, partout', 'no-idea': 'Je ne sais pas' },
     tips: {
@@ -71,7 +73,7 @@ export const QUOTE: Localized<QuoteText> = {
       ants: "Ne touchez pas à la piste avant notre visite. On la suit jusqu'au nid.",
       cockroaches: "N'utilisez pas d'aérosol. Il les disperse et nuit au gel-appât.",
       wasps: "Laissez le trou d'entrée ouvert et tenez les enfants loin du nid.",
-      'bed-bugs': `Ne déplacez pas le matelas dans une autre pièce. Si un deuxième traitement est nécessaire, il coûte ${formatPrice('fr', SECOND_BED_BUG_TREATMENT)}.`,
+      'bed-bugs': `Ne déplacez pas le matelas dans une autre pièce. Si un deuxième traitement est nécessaire, prévoyez environ ${formatPrice('fr', SECOND_BED_BUG_TREATMENT)}.`,
       fleas: "Faites traiter votre animal par le vétérinaire le même jour que le logement.",
       silverfish: "Ils aiment l'humidité. Un déshumidificateur au sous-sol aide beaucoup.",
       'carpenter-ants': 'Cherchez de la fine sciure près des fenêtres et des poutres.',
@@ -98,13 +100,15 @@ export const QUOTE: Localized<QuoteText> = {
     place: 'Quartier ou ville',
     availability: 'Vos disponibilités',
     estimateTitle: 'Votre estimation',
-    emptyEstimate: 'Choisissez au moins un parasite pour voir un prix.',
+    emptyEstimate: 'Choisissez au moins un parasite pour voir une estimation.',
     severeDiscount: 'Rabais pour plusieurs infestations graves',
     promoDiscount: 'Code promo',
-    total: 'Total, taxes incluses',
-    totalPerVisit: 'Total par visite, taxes incluses',
-    totalFirstVisit: 'Total de la première visite, taxes incluses',
-    disclaimer: "Estimation en dollars canadiens. La TPS et la TVQ sont comprises. Le prix final est confirmé après l'inspection.",
+    total: 'Total estimé, taxes incluses',
+    totalPerVisit: 'Total estimé par visite, taxes incluses',
+    totalFirstVisit: 'Total estimé de la première visite, taxes incluses',
+    notice: "Les montants de cette page sont seulement des estimations. Le prix dépend entièrement du travail à faire : le nombre de parasites, la taille du logement, l'accès et les visites. Il peut être plus bas ou plus haut. On vous le confirme après l'inspection gratuite, avant de commencer.",
+    disclaimer: "Ceci est une estimation. Le vrai prix se décide selon le travail à faire, après l'inspection. Montants en dollars canadiens, TPS et TVQ comprises.",
+    messageNote: "C'est une estimation du site. Le prix final dépend du travail à faire.",
     sendWhatsapp: 'Envoyer par WhatsApp',
     sendEmail: 'Envoyer par courriel',
     copy: "Copier l'estimation",
@@ -114,10 +118,10 @@ export const QUOTE: Localized<QuoteText> = {
     messageIntro: "Bonjour, j'aimerais confirmer cette estimation :",
   },
   en: {
-    title: 'Pest control quote in Montreal: see your price online',
-    description: 'Pick your type of home and the pest to see an estimate right away, taxes included. No address needed. Then send it to us on WhatsApp or by email.',
-    heading: 'Estimate your price online',
-    summary: 'Pick your type of home and what you saw. The price shows up right away, taxes included. We confirm it after the inspection.',
+    title: 'Pest control quote in Montreal: online estimate',
+    description: 'Pick your type of home and the pest to see an estimate, no address needed. The final price depends on the work. Send it to us on WhatsApp or by email.',
+    heading: 'Get an online estimate',
+    summary: 'Pick your type of home and what you saw. The estimate shows up right away, taxes included.',
     propertyTitle: 'Your home',
     properties: {
       apartment: 'Apartment or condo',
@@ -127,7 +131,7 @@ export const QUOTE: Localized<QuoteText> = {
       commercial: 'Business',
     },
     pestsTitle: 'What you saw',
-    pestsHint: 'You can pick more than one pest. If your picks make up a package, its price stays the same however many you see.',
+    pestsHint: 'You can pick more than one pest. If your picks make up a package, the estimate stays the same however many you see.',
     severityLabel: 'How many do you see?',
     severities: { low: 'One or two', medium: 'Several', high: 'Every day, everywhere', 'no-idea': 'Not sure' },
     tips: {
@@ -136,7 +140,7 @@ export const QUOTE: Localized<QuoteText> = {
       ants: 'Leave the trail alone until we visit. We follow it back to the nest.',
       cockroaches: 'Do not use a spray. It scatters them and works against the gel bait.',
       wasps: 'Leave the entry hole open and keep children away from the nest.',
-      'bed-bugs': `Do not move the mattress to another room. If a second treatment is needed, it costs ${formatPrice('en', SECOND_BED_BUG_TREATMENT)}.`,
+      'bed-bugs': `Do not move the mattress to another room. If a second treatment is needed, plan for about ${formatPrice('en', SECOND_BED_BUG_TREATMENT)}.`,
       fleas: 'Have your vet treat your pet on the same day we treat the home.',
       silverfish: 'They like damp rooms. A dehumidifier in the basement helps a lot.',
       'carpenter-ants': 'Look for fine sawdust near windows and beams.',
@@ -163,13 +167,15 @@ export const QUOTE: Localized<QuoteText> = {
     place: 'Neighbourhood or city',
     availability: 'When you are available',
     estimateTitle: 'Your estimate',
-    emptyEstimate: 'Pick at least one pest to see a price.',
+    emptyEstimate: 'Pick at least one pest to see an estimate.',
     severeDiscount: 'Discount for several heavy infestations',
     promoDiscount: 'Promo code',
-    total: 'Total, taxes included',
-    totalPerVisit: 'Total per visit, taxes included',
-    totalFirstVisit: 'Total for the first visit, taxes included',
-    disclaimer: 'Estimate in Canadian dollars. GST and QST are included. The final price is confirmed after the inspection.',
+    total: 'Estimated total, taxes included',
+    totalPerVisit: 'Estimated total per visit, taxes included',
+    totalFirstVisit: 'Estimated total for the first visit, taxes included',
+    notice: 'The amounts on this page are only estimates. The price depends entirely on the work needed: how many pests there are, the size of the home, access and the number of visits. It can be lower or higher. We confirm it after the free inspection, before we start.',
+    disclaimer: 'This is an estimate. The real price is set by the work needed, after the inspection. Amounts in Canadian dollars, GST and QST included.',
+    messageNote: 'This is an estimate from the website. The final price depends on the work needed.',
     sendWhatsapp: 'Send on WhatsApp',
     sendEmail: 'Send by email',
     copy: 'Copy the estimate',
