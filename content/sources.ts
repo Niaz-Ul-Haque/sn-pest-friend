@@ -1189,4 +1189,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université de Californie, les coquerelles (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/cockroaches/' },
     en: { label: 'University of California, cockroaches', url: 'https://ipm.ucanr.edu/home-and-landscape/cockroaches/' },
   },
+  {
+    fr: { label: 'Université Penn State, la coccinelle asiatique (en anglais)', url: 'https://extension.psu.edu/multicolored-asian-lady-beetle' },
+    en: { label: 'Penn State Extension, multicoloured Asian lady beetle', url: 'https://extension.psu.edu/multicolored-asian-lady-beetle' },
+  },
+  {
+    fr: { label: 'Université du Maryland, les mouches dans la maison (en anglais)', url: 'https://extension.umd.edu/resource/flies-indoors' },
+    en: { label: 'University of Maryland Extension, flies indoors', url: 'https://extension.umd.edu/resource/flies-indoors' },
+  },
 ];

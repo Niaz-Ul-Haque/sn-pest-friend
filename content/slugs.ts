@@ -186,6 +186,7 @@ export const GUIDE_SLUGS = {
   'bugs-in-basement': { fr: 'bibittes-au-sous-sol', en: 'bugs-in-basement' },
   'bugs-in-bathroom': { fr: 'bibittes-dans-la-salle-de-bain', en: 'bugs-in-bathroom' },
   'bugs-in-kitchen': { fr: 'bibittes-dans-la-cuisine', en: 'bugs-in-kitchen' },
+  'bugs-by-colour': { fr: 'bibittes-noires-brunes-ou-rouges', en: 'black-brown-and-red-bugs' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
