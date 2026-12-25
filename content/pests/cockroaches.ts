@@ -113,7 +113,7 @@ const cockroaches: Pest = {
               steps: [
                 'Avisez le propriétaire par écrit, même si vous n\'en avez vu qu\'une. Mentionnez que le voisin en a.',
                 "Si rien ne bouge, renvoyez l'avis par courrier recommandé et gardez le reçu.",
-                "Après un délai raisonnable, jusqu'à 10 jours, appelez le 311 pour porter plainte.",
+                "Si rien n'a changé après 10 jours ouvrables, appelez le 311 pour porter plainte.",
                 "En attendant, calfeutrez autour de vos tuyaux et posez des pièges collants contre le mur mitoyen.",
               ],
             },
@@ -253,7 +253,7 @@ const cockroaches: Pest = {
               steps: [
                 'Notify your landlord in writing, even if you have only seen one. Mention that the neighbour has them.',
                 'If nothing happens, send the notice again by registered mail and keep the receipt.',
-                'If nothing has changed after a reasonable time, up to 10 days, call 311 to file a complaint.',
+                'If nothing has changed after 10 working days, call 311 to file a complaint.',
                 'In the meantime, caulk around your pipes and put sticky traps along the shared wall.',
               ],
             },

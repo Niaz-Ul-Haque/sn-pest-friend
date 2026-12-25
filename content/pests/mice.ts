@@ -43,7 +43,7 @@ const mice: Pest = {
       ],
       actNow: [
         "Tirez la cuisinière et le frigo, ouvrez l'armoire sous l'évier et repérez les crottes. C'est là qu'iront les trappes.",
-        'Posez les trappes à ressort deux par deux, à 3 cm l\'une de l\'autre. Laissez au plus 3 m entre les paires. Le bout avec l\'appât touche le mur.',
+        'Posez une trappe à ressort par mètre le long des murs où vous voyez des crottes. Le bout avec l\'appât touche le mur.',
         "Mettez un tout petit peu de beurre d'arachide sur chaque trappe. Une boule de coton marche aussi, parce que les femelles en font leur nid.",
         'Rangez les céréales, le riz et la nourriture pour animaux dans des contenants de métal ou de verre.',
         "Si vous louez, écrivez au propriétaire aujourd'hui. L'extermination est [sa responsabilité par défaut](guide/who-pays-exterminator).",
@@ -77,7 +77,7 @@ const mice: Pest = {
             ],
           },
         },
-        "La souris sylvestre est la principale porteuse de l'hantavirus au Canada, alors mettez un masque pour nettoyer ses crottes. Si vous croyez avoir [un rat](pest/rats), mesurez les crottes.",
+        "La souris sylvestre est la principale porteuse de l'hantavirus au Canada, alors mettez un masque N95 pour nettoyer ses crottes. Si vous croyez avoir [un rat](pest/rats), mesurez les crottes.",
       ],
       lifecycle: [
         { title: 'Naissance', text: 'De 18 à 21 jours après l\'accouplement. Une portée compte 5 ou 6 petits.' },
@@ -133,7 +133,7 @@ const mice: Pest = {
             {
               steps: [
                 'Ouvrez les fenêtres et sortez de la pièce pendant 30 minutes.',
-                'Mettez des gants de caoutchouc ou de plastique, et un masque si la pièce est fermée.',
+                'Mettez des gants de caoutchouc ou de plastique, et un masque N95 si la pièce est fermée.',
                 "Mouillez les crottes avec un désinfectant ou un mélange frais d'une part d'eau de Javel pour neuf parts d'eau. Attendez 10 minutes. Ne mélangez jamais l'eau de Javel avec un autre nettoyant.",
                 'Ramassez avec du papier absorbant et jetez-le dans une poubelle fermée.',
                 'Désinfectez le plancher, les tablettes et les comptoirs autour.',
@@ -202,7 +202,7 @@ const mice: Pest = {
       ],
       actNow: [
         'Pull out the stove and fridge, open the cabinet under the sink and find the droppings. That is where the traps go.',
-        'Set snap traps in pairs, about 3 cm apart, with no more than 3 m between pairs. The baited end touches the wall.',
+        'Set one snap trap per metre along the walls where you see droppings. The baited end touches the wall.',
         'Put a tiny bit of peanut butter on each trap. A cotton ball also works, because females use it for nests.',
         'Move cereal, rice and pet food into metal or glass containers.',
         'If you rent, write to your landlord today. Extermination is [their responsibility by default](guide/who-pays-exterminator).',
@@ -236,7 +236,7 @@ const mice: Pest = {
             ],
           },
         },
-        'The deer mouse is the main carrier of hantavirus in Canada, so wear a mask when you clean up after one. If you think you have [a rat](pest/rats), measure the droppings.',
+        'The deer mouse is the main carrier of hantavirus in Canada, so wear an N95 mask when you clean up after one. If you think you have [a rat](pest/rats), measure the droppings.',
       ],
       lifecycle: [
         { title: 'Birth', text: 'Pups are born 18 to 21 days after mating. A litter has 5 or 6.' },
@@ -292,7 +292,7 @@ const mice: Pest = {
             {
               steps: [
                 'Open the windows and leave the room for 30 minutes.',
-                'Put on rubber or plastic gloves, and a mask if you are in an enclosed space.',
+                'Put on rubber or plastic gloves, and an N95 mask if you are in an enclosed space.',
                 'Soak the droppings with disinfectant or a fresh mix of one part bleach to nine parts water. Wait 10 minutes. Never mix bleach with another cleaner.',
                 'Pick everything up with paper towels and put them in a covered garbage bin.',
                 'Disinfect the floor, shelves and counters around the area.',

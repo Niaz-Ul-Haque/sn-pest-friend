@@ -83,7 +83,7 @@ const whoPaysExterminator: Guide = {
                 caption: 'Qui fait quoi, selon la ville',
                 head: ['Ville', 'Le locataire', 'Le propriétaire', 'Plainte'],
                 rows: [
-                  ['Montréal', "Avis écrit avec un délai de 10 jours ouvrables dans la plupart des arrondissements. À Rosemont-La Petite-Patrie, on demande plutôt d'agir dans les meilleurs délais.", "Pour des punaises de lit, il appelle un exterminateur immédiatement et le laisse visiter tout l'immeuble.", '311'],
+                  ['Montréal', "Avis écrit avec un délai de 10 jours ouvrables dans la plupart des arrondissements. Dans Rosemont-La Petite-Patrie et Ahuntsic-Cartierville, on demande plutôt d'agir dans les meilleurs délais.", "Pour des punaises de lit, il appelle un exterminateur immédiatement et le laisse visiter tout l'immeuble.", '311'],
                   ['Laval', "Pour des punaises de lit, il avise le propriétaire sans délai.", "Il avise la Ville par écrit et engage une entreprise certifiée en 7 jours au plus. Le traitement a lieu de 7 à 10 jours après la signature.", '311 ou 450 978-8000'],
                   ['Longueuil', 'Avis écrit si le propriétaire ne répond pas. Il faut prévoir 10 jours.', "Il fait corriger le problème.", '311'],
                 ],
@@ -189,7 +189,7 @@ const whoPaysExterminator: Guide = {
                 caption: 'Who does what, by city',
                 head: ['City', 'Tenant', 'Landlord', 'Complaint'],
                 rows: [
-                  ['Montreal', 'Written notice with a deadline of 10 working days in most boroughs. In Rosemont-La Petite-Patrie, you ask for action as soon as possible instead.', 'For bed bugs, calls an exterminator immediately and lets them check the whole building.', '311'],
+                  ['Montreal', 'Written notice with a deadline of 10 working days in most boroughs. In Rosemont-La Petite-Patrie and Ahuntsic-Cartierville, you ask for action as soon as possible instead.', 'For bed bugs, calls an exterminator immediately and lets them check the whole building.', '311'],
                   ['Laval', 'For bed bugs, tells the landlord without delay.', 'Tells the city in writing and hires a certified company within 7 days. Treatment takes place 7 to 10 days after the contract is signed.', '311 or 450 978-8000'],
                   ['Longueuil', 'Written notice if the landlord does not respond. Allow 10 days.', 'Has the problem fixed.', '311'],
                 ],

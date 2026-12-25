@@ -84,7 +84,7 @@ const bedBugs: Pest = {
       lifecycle: [
         { title: 'Œuf', text: "Il éclot de 6 à 17 jours après la ponte. Plus il fait chaud dans la chambre, plus c'est rapide." },
         { title: 'Jeune', text: 'Elle mesure 1,5 mm à la sortie de l\'œuf et prend un repas de sang avant chacune de ses cinq mues.' },
-        { title: 'Adulte', text: 'Elle est prête à pondre après 5 à 8 semaines. Une femelle pond de 1 à 7 œufs par jour, environ 150 à 200 dans sa vie.' },
+        { title: 'Adulte', text: 'Elle est prête à pondre après 5 à 8 semaines. Une femelle pond de 1 à 7 œufs par jour et au moins 200 dans sa vie, selon Santé Canada.' },
         { title: 'Sans se nourrir', text: 'Elle tient plusieurs mois, parfois plus d\'un an au froid. Quitter le logement quelques semaines ne règle rien.' },
       ],
       hidingPlaces: [
@@ -245,7 +245,7 @@ const bedBugs: Pest = {
       lifecycle: [
         { title: 'Egg', text: 'It hatches 6 to 17 days after it is laid. The warmer the bedroom, the faster it goes.' },
         { title: 'Young bed bug', text: 'It is 1.5 mm long when it hatches and needs a blood meal before each of its five moults.' },
-        { title: 'Adult', text: 'It is ready to breed after 5 to 8 weeks. A female lays 1 to 7 eggs a day, about 150 to 200 in her life.' },
+        { title: 'Adult', text: 'It is ready to breed after 5 to 8 weeks. A female lays 1 to 7 eggs a day and at least 200 in her life, according to Health Canada.' },
         { title: 'Without feeding', text: 'It survives several months, sometimes more than a year in the cold. Leaving home for a few weeks will not fix anything.' },
       ],
       hidingPlaces: [
