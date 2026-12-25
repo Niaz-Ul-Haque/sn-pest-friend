@@ -16,7 +16,7 @@ const mosquitoes: Pest = {
       title: 'Moustiques à Montréal : quoi faire dans votre cour',
       description: "Videz l'eau stagnante deux fois par semaine, réparez les moustiquaires et choisissez le bon chasse-moustiques. Le virus du Nil à Montréal, en chiffres.",
       heading: "Moustiques et maringouins : commencez par l'eau de votre cour",
-      summary: "Les moustiques grandissent dans l'eau stagnante, parfois en moins de 10 jours. Leurs piqûres démangent et, rarement, transmettent le virus du Nil occidental. Videz ce qui retient l'eau au moins deux fois par semaine, réparez les moustiquaires et portez un chasse-moustiques au DEET ou à l'icaridine.",
+      summary: "Videz ce qui retient l'eau au moins deux fois par semaine, réparez les moustiquaires et portez un chasse-moustiques au DEET ou à l'icaridine. Les moustiques se développent dans l'eau stagnante, parfois en moins de 10 jours. Leurs piqûres démangent et, rarement, transmettent le virus du Nil occidental.",
       imageCaption: 'Seule la femelle pique. Il lui faut du sang pour produire ses œufs.',
       facts: [
         { label: 'Saison', value: 'Mai à septembre' },
@@ -26,7 +26,7 @@ const mosquitoes: Pest = {
       ],
       signs: [
         { title: "Des larves qui se tortillent dans l'eau", text: "Regardez dans les soucoupes, les seaux et le baril d'eau de pluie. Les larves ressemblent à de petits vers." },
-        { title: 'Des bosses isolées sur la peau découverte', text: "Bras, jambes, cou. Des piqûres en ligne sur une peau couverte la nuit orientent plutôt vers les [punaises de lit](guide/bed-bug-bites)." },
+        { title: 'Des bosses isolées sur la peau découverte', text: "Bras, jambes, cou. Des piqûres en ligne sur une peau couverte la nuit font plutôt penser aux [punaises de lit](guide/bed-bug-bites)." },
         { title: 'Plus de piqûres chez vous que chez le voisin', text: "Il y a sans doute de l'eau qui dort tout près. Commencez par les gouttières et l'arrière du cabanon." },
         { title: 'Un moustique dans la maison en novembre', text: "Le maringouin domestique, une petite espèce, se trouve souvent à l'intérieur à la fin de l'automne et au début du printemps." },
       ],
@@ -40,7 +40,7 @@ const mosquitoes: Pest = {
       treatmentHeading: "Ce qu'on peut faire pour vous",
       treatment: [
         "On ne vend pas d'arrosage contre les moustiques. Au Québec, il est interdit d'appliquer un pesticide contre les moustiques adultes, sauf en complément d'un traitement des larves, et l'entreprise doit avoir un permis propre aux insectes piqueurs. La Ville de Montréal restreint aussi les pesticides à l'extérieur.",
-        "Pour un étang ou un baril que vous ne pouvez pas vider, Santé Canada accepte les larvicides homologués, par exemple au Bti, une bactérie qui tue les larves. Vérifiez le numéro d'homologation et suivez l'étiquette. Ailleurs, videz l'eau.",
+        "Pour un étang ou un baril que vous ne pouvez pas vider, Santé Canada accepte les larvicides homologués, par exemple au Bti, une bactérie qui tue les larves. Vérifiez le numéro d'homologation et suivez l'étiquette. N'en mettez pas dans un étang qui se déverse dans un fossé ou un ruisseau, parce que Québec exige alors une autorisation. Ailleurs, videz l'eau.",
         "Les petits insectes qui volent dans la maison en plein hiver sont peut-être des [mouches de drain](pest/drain-flies) ou des [mouches à fruits](pest/fruit-flies). Envoyez-nous une photo par WhatsApp ou appelez au 514 582-4400. S'il faut se déplacer, on vous donne le prix au téléphone.",
       ],
       identification: [
@@ -124,9 +124,9 @@ const mosquitoes: Pest = {
     },
     en: {
       title: 'Mosquitoes in Montreal: what to do in your yard',
-      description: 'Empty standing water twice a week, fix your screens and pick the right repellent. West Nile virus in Montreal, in numbers, from official sources.',
+      description: 'Empty standing water twice a week, fix your screens and pick the right repellent. Includes official figures on West Nile virus in Montreal.',
       heading: 'Mosquitoes in Montreal: start with the water in your yard',
-      summary: 'Mosquitoes grow up in standing water, sometimes in under 10 days. Their bites itch and, rarely, spread West Nile virus. Empty anything that holds water at least twice a week, repair your screens and use a repellent with DEET or icaridin.',
+      summary: 'Empty anything that holds water at least twice a week, repair your screens and use a repellent with DEET or icaridin. Mosquitoes grow up in standing water, sometimes in under 10 days. Their bites itch and, rarely, spread West Nile virus.',
       imageCaption: 'Only the female bites. She needs blood to make her eggs.',
       facts: [
         { label: 'Season', value: 'May to September' },
@@ -150,7 +150,7 @@ const mosquitoes: Pest = {
       treatmentHeading: 'What we can do for you',
       treatment: [
         'We do not sell yard spraying for mosquitoes. Quebec bans applying a pesticide against adult mosquitoes unless it backs up a treatment of the larvae, and the company needs a permit specific to biting insects. The City of Montreal restricts outdoor pesticides as well.',
-        'For a pond or barrel you cannot empty, Health Canada allows registered larvicides, such as Bti, a bacterium that kills the larvae. Check for the registration number and follow the label. Everywhere else, empty the water.',
+        'For a pond or barrel you cannot empty, Health Canada allows registered larvicides, such as Bti, a bacterium that kills the larvae. Check for the registration number and follow the label. Do not use it in a pond that drains into a ditch or stream, because Quebec requires an authorization for that. Everywhere else, empty the water.',
         'Small insects flying around the house in the middle of winter could be [drain flies](pest/drain-flies) or [fruit flies](pest/fruit-flies). Send us a photo on WhatsApp or call 514 582-4400. If we need to come over, we give you the price on the phone.',
       ],
       identification: [
@@ -160,7 +160,7 @@ const mosquitoes: Pest = {
             caption: 'Mosquito, non-biting midge and no-see-um',
             head: ['Clue', 'Mosquito', 'Non-biting midge', 'No-see-um'],
             rows: [
-              ['Look', 'Slim, long legs, visible snout', 'Slim like a mosquito, no snout', 'Tiny and stout'],
+              ['Appearance', 'Slim, long legs, visible snout', 'Slim like a mosquito, no snout', 'Tiny and stout'],
               ['Bites?', 'Yes, the female', 'No', 'Yes, the female'],
               ['Where you see it', 'Anywhere near still water', 'In big clouds in the evening', 'Along rivers and lakes'],
               ['Larvae', 'In standing water', 'In the mud under water', 'In mud and wet soil'],
@@ -171,8 +171,8 @@ const mosquitoes: Pest = {
       lifecycle: [
         { title: 'Egg', text: 'The female lays 100 to 400 eggs at a time, often on the surface of the water. They hatch in a day or two.' },
         { title: 'Larva', text: 'It lives in the water and comes up to breathe. Tip out the container and it dies.' },
-        { title: 'Pupa', text: 'Still swimming, no longer eating. The adult climbs straight out of the water.' },
-        { title: 'Adult', text: 'Males and females both drink nectar. Between 22 and 27°C, going from egg to adult can take less than 10 days.' },
+        { title: 'Pupa', text: 'It still swims but no longer eats. The adult climbs straight out of the water.' },
+        { title: 'Adult', text: 'Males and females both drink nectar. Between 22 and 27 °C, going from egg to adult can take less than 10 days.' },
       ],
       hidingPlaces: [
         'Saucers under flower pots',
@@ -184,15 +184,15 @@ const mosquitoes: Pest = {
       ],
       health: [
         'West Nile virus circulates in southern Quebec, and the risk is as high in the city as in the country. For any one person it stays low. About 80% of infected people have no symptoms, and fewer than 1% get a severe form. People aged 50 and over, those with a chronic illness and those with a weakened immune system face more risk.',
-        'Get medical help quickly for an intense headache, a high fever, a stiff neck, confusion or muscle weakness. For any other question after a bite, call Info-Santé 811.',
+        'Get medical help quickly for an intense headache, a high fever, a stiff neck, confusion or muscle weakness. For any other question after a bite, call Info-Santé at 811.',
         'A much rarer virus, eastern equine encephalitis, made three people sick in Quebec in 2024. They were probably infected in Montérégie and Laval. One of them died.',
       ],
       prevention: [
         { title: 'DEET or icaridin', text: 'From age 12, a product with 30% DEET protects for up to 6 hours, and one with 20% icaridin for 8 to 10 hours. Read the label before you reapply.' },
-        { title: 'Long, light clothing', text: 'Wear it around sunrise and sunset, when mosquitoes are busiest.' },
-        { title: 'Net over the stroller', text: 'No repellent is recommended before 6 months of age. Cover the stroller and playpen with netting.' },
-        { title: 'Pool filter on', text: 'While the filter runs, the water moves and mosquitoes cannot breed in it.' },
-        { title: 'Fish in the pond', text: 'Some fish eat the larvae. Quebec suggests adding them to ornamental ponds.' },
+        { title: 'Long, light-coloured clothing', text: 'Wear it around sunrise and sunset, when mosquitoes are busiest.' },
+        { title: 'Cover the stroller', text: 'No repellent is recommended before 6 months of age. Cover the stroller and playpen with netting.' },
+        { title: 'Keep the pool filter running', text: 'While the filter runs, the water moves and mosquitoes cannot breed in it.' },
+        { title: 'Put fish in the pond', text: 'Some fish eat the larvae. Quebec suggests adding them to ornamental ponds.' },
       ],
       extraSections: [
         {
@@ -203,7 +203,7 @@ const mosquitoes: Pest = {
           ],
         },
         {
-          heading: 'Gadgets that change nothing',
+          heading: 'Gadgets that do not work',
           blocks: [
             'Bug zappers, lanterns, coils and ultrasonic devices do not reduce the number of mosquitoes, according to Health Canada. Put the money toward a good screen.',
           ],

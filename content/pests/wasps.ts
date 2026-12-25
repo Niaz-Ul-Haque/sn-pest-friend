@@ -111,7 +111,7 @@ const wasps: Pest = {
       ],
       health: [
         "Une piqûre fait mal et passe d'elle-même chez la plupart des gens. De la glace ou une pâte de bicarbonate de soude soulage. Plusieurs piqûres peuvent être dangereuses même sans allergie connue.",
-        "Consultez tout de suite en cas d'enflure inhabituelle, de démangeaisons, d'étourdissements ou de difficulté à respirer. Si la personne respire mal, composez le 911. Pour une question moins urgente, Info-Santé répond au 811.",
+        "Composez le 911 si la personne a de la difficulté à respirer. Consultez tout de suite en cas d'enflure inhabituelle, de démangeaisons ou d'étourdissements. Pour une question moins urgente, Info-Santé répond au 811.",
       ],
       prevention: [
         {
@@ -165,7 +165,7 @@ const wasps: Pest = {
         },
         {
           question: 'Quand faut-il enlever un nid de guêpes?',
-          answer: "Tout de suite s'il est près d'une porte, d'une terrasse ou d'une aire de jeux. Sinon, attendez novembre ou décembre, quand il est vide. Un petit nid trouvé au printemps est plus simple à enlever qu'un gros nid en août.",
+          answer: "Tout de suite s'il est près d'une porte, d'un patio ou d'une aire de jeux. Sinon, attendez novembre ou décembre, quand il est vide. Un petit nid trouvé au printemps est plus simple à enlever qu'un gros nid en août.",
         },
         {
           question: 'Les guêpes reviennent-elles dans le même nid?',
@@ -186,7 +186,7 @@ const wasps: Pest = {
       ],
     },
     en: {
-      title: 'Wasp Nest Removal Montreal | SN Pest Control',
+      title: 'Wasp nest removal in Montreal | SN Pest Control',
       description: 'Wasp nest near a door, in the ground or inside a wall? Do not plug the hole. Treatment starts at $150, taxes included. Call us at 514 582-4400.',
       heading: 'Wasp nests at home',
       summary: 'If nobody walks near the nest, you can leave it, because the colony dies in late fall. Call us if it is near a door, in the ground or in a wall, or if someone at home is allergic to stings. When wasps are using a hole in the wall, leave that hole open.',
@@ -212,7 +212,7 @@ const wasps: Pest = {
         },
         {
           title: 'Wasps indoors every day',
-          text: 'A single one came in through the door. Several a day at the same window may be coming from a nest in the wall or ceiling. Go outside and look for traffic.',
+          text: 'One wasp probably came in through a door. Several a day at the same window may be coming from a nest in the wall or ceiling. Go outside and look for wasps going in and out.',
         },
         {
           title: 'Wasps around the garbage',
@@ -233,7 +233,7 @@ const wasps: Pest = {
         {
           list: [
             'Close the windows and doors on the side where the nest is.',
-            'Plan somewhere to wait. People and pets must be elsewhere during the application, and we tell you when to come back.',
+            'Plan somewhere to wait. People and pets must be out during the application, and we tell you when to come back.',
             'Tell us how high the nest is and if anyone is allergic.',
             'Move patio furniture only if you can do it well away from the nest.',
           ],
@@ -284,7 +284,7 @@ const wasps: Pest = {
       ],
       health: [
         'A sting hurts and goes away by itself for most people. Ice or a baking soda paste helps. Several stings can be dangerous even without a known allergy.',
-        'Get medical help right away for unusual swelling, itching, dizziness or trouble breathing. If the person is struggling to breathe, call 911. For a less urgent question, Info-Santé answers at 811.',
+        'Call 911 if the person has trouble breathing. Get medical help right away for unusual swelling, itching or dizziness. For a less urgent question, call Info-Santé at 811.',
       ],
       prevention: [
         {
@@ -293,7 +293,7 @@ const wasps: Pest = {
         },
         {
           title: 'Close whatever smells good',
-          text: 'Lids on garbage and compost, rinsed recycling, fallen fruit picked up.',
+          text: 'Keep lids on the garbage and compost, rinse the recycling and pick up fallen fruit.',
         },
         {
           title: 'Cover drinks outside',
@@ -301,7 +301,7 @@ const wasps: Pest = {
         },
         {
           title: 'Put traps far from people',
-          text: 'A trap draws wasps into the yard and catches few of them. If you set one, bait it with protein such as dog food so that bees are left out.',
+          text: 'A trap draws wasps into the yard and catches few of them. If you set one, bait it with protein such as dog food so that it does not attract bees.',
         },
         {
           title: 'Seal gaps in winter',
@@ -334,11 +334,11 @@ const wasps: Pest = {
       faqs: [
         {
           question: 'How much does wasp nest removal cost?',
-          answer: 'From $150, taxes included, for an apartment or a house. The height of the nest and the access can raise the amount. See our [prices](prices) or call with a photo.',
+          answer: 'From $150, taxes included, for an apartment or a house. The price goes up if the nest is high or hard to reach. See our [prices](prices) or call with a photo.',
         },
         {
           question: 'When should I remove a wasp nest?',
-          answer: 'Right away if it is near a door, a terrace or a play area. If it is not, wait for November or December, when it is empty. A small nest found in spring is simpler to remove than a big one in August.',
+          answer: 'Right away if it is near a door, a patio or a play area. If it is not, wait for November or December, when it is empty. A small nest found in spring is simpler to remove than a big one in August.',
         },
         {
           question: 'Do wasps come back to the same nest?',

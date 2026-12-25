@@ -17,7 +17,7 @@ const hornets: Pest = {
       description: "Le gros nid gris dans l'arbre appartient d'habitude à la guêpe à taches blanches, pas à un frelon. Quand le laisser et quand appeler : 514 582-4400.",
       heading: 'Frelon ou guêpe à taches blanches?',
       summary: "Le gros nid de papier gris dans un arbre ou sous un toit est le plus souvent celui de la guêpe à taches blanches. Le seul vrai frelon du Québec vit dans l'ouest de la province. Laissez le nid s'il est loin des gens et appelez-nous s'il est à moins de 3 m d'une porte.",
-      imageCaption: "La guêpe à taches blanches est noire avec des marques blanches sur la face et le bout de l'abdomen. En anglais on l'appelle « bald-faced hornet ».",
+      imageCaption: "La guêpe à taches blanches est noire avec des marques blanches sur la face et le bout de l'abdomen. En anglais, on l'appelle « bald-faced hornet ».",
       facts: [
         { label: 'Taille', value: 'De 13 à 20 mm' },
         { label: 'Couleur', value: 'Noire et blanche' },
@@ -61,7 +61,7 @@ const hornets: Pest = {
           list: [
             'Fermez les fenêtres qui donnent sur le nid.',
             "Avertissez les voisins si le nid est près de la clôture.",
-            "Personne ne reste sur place pendant l'application, ni les animaux. On vous donne l'heure du retour.",
+            "Prévoyez de sortir avec vos animaux pendant l'application. On vous donne l'heure du retour.",
             "Dites-nous si vous avez déjà vaporisé ou frappé le nid.",
           ],
         },
@@ -110,7 +110,7 @@ const hornets: Pest = {
       ],
       health: [
         "Une piqûre fait mal, comme celle d'une autre guêpe. Celle du frelon européen se compare à celle d'une abeille, selon l'université Penn State. Ces insectes défendent leur nid quand on le dérange et s'occupent peu de vous le reste du temps.",
-        "Le danger vient des allergies et des piqûres multiples. Consultez tout de suite en cas d'enflure inhabituelle, d'étourdissements ou de difficulté à respirer, et composez le 911 si la personne respire mal.",
+        "Le danger vient des allergies et des piqûres multiples. Composez le 911 si la personne a de la difficulté à respirer. Consultez tout de suite en cas d'enflure inhabituelle ou d'étourdissements.",
       ],
       prevention: [
         {
@@ -127,7 +127,7 @@ const hornets: Pest = {
         },
         {
           title: 'Ne comptez pas sur un faux nid',
-          text: "CAA-Québec dit que leur effet est incertain. Au mieux, ils pourraient décourager une reine au début du printemps.",
+          text: "Selon CAA-Québec, l'effet des faux nids est incertain. Au mieux, ils pourraient décourager une reine au début du printemps.",
         },
       ],
       extraSections: [
@@ -143,7 +143,7 @@ const hornets: Pest = {
                 "une personne allergique vit ou travaille à côté.",
               ],
             },
-            "S'il ne répond à aucun de ces cas, attendez les fortes gelées. Notre guide [nid de guêpes, que faire](guide/wasp-nest) vous aide à décider.",
+            "Si aucun de ces cas ne s'applique, attendez les fortes gelées. Notre guide [nid de guêpes, que faire](guide/wasp-nest) vous aide à décider.",
           ],
         },
         {
@@ -161,11 +161,11 @@ const hornets: Pest = {
         },
         {
           question: 'Quelle est la différence entre une guêpe et un frelon?',
-          answer: "Un frelon est une grosse guêpe du genre Vespa. Une seule espèce vit au Québec, le frelon européen, roux et jaune, qui mesure jusqu'à 35 mm pour la reine. Le nom ne change rien à la prudence à garder près du nid.",
+          answer: "Un frelon est une grosse guêpe du genre Vespa. Une seule espèce vit au Québec, le frelon européen, roux et jaune, dont la reine mesure jusqu'à 35 mm. Dans les deux cas, gardez vos distances avec le nid.",
         },
         {
           question: 'Les frelons sont-ils plus dangereux que les guêpes?',
-          answer: "Rien dans nos sources ne le montre pour les espèces d'ici. La piqûre du frelon européen fait à peu près aussi mal que celle d'une abeille. Le risque vient surtout d'une allergie ou d'un grand nombre de piqûres.",
+          answer: "Pas à notre connaissance, pour les espèces d'ici. La piqûre du frelon européen fait à peu près aussi mal que celle d'une abeille. Le risque vient surtout d'une allergie ou d'un grand nombre de piqûres.",
         },
         {
           question: "Puis-je enlever moi-même le nid gris en hiver?",
@@ -178,7 +178,7 @@ const hornets: Pest = {
       ],
     },
     en: {
-      title: 'Bald-Faced Hornet Nest in Montreal: What to Do',
+      title: 'Bald-faced hornet nest in Montreal: what to do',
       description: 'The big grey nest in the tree usually belongs to bald-faced hornets, which are wasps. When you can leave it and when to call us: 514 582-4400.',
       heading: 'Hornets in Montreal: that big grey nest',
       summary: 'A big grey paper nest in a tree or under a roof usually belongs to the bald-faced hornet, which is a wasp despite its name. The only true hornet in Quebec lives in the west of the province. Leave the nest if it is far from people, and call us if it is within 3 m of a door.',
@@ -219,21 +219,21 @@ const hornets: Pest = {
         '[Send us the photo](contact) if the nest is close to an entrance or low under a roof, or if someone is allergic.',
       ],
       treatment: [
-        'A photo already tells us if the nest is active, how high it is and how to get to it. If it is high in a tree and far from everything, we may tell you to leave it until winter.',
-        'If it has to go, we treat it through the opening. Product on the outer shell alone leaves the colony alive and angry. We use a product registered by Health Canada, following the label, and then take the nest down if it can be reached.',
+        'A photo tells us if the nest is active, how high it is and how to get to it. If it is high in a tree and far from everything, we may tell you to leave it until winter.',
+        'If it has to go, we treat it through the opening. Spraying only the outer shell leaves the colony alive and angry. We use a product registered by Health Canada, following the label, and then take the nest down if it can be reached.',
         'To get ready for the visit:',
         {
           list: [
             'Close the windows that face the nest.',
             'Warn the neighbours if the nest is near the fence.',
-            'Nobody stays on site during the application, and neither do pets. We give you a time to return.',
+            'People and pets must leave during the application. We tell you when you can come back.',
             'Tell us if you have already sprayed or hit the nest.',
           ],
         },
         'We give the price by phone, because it depends on the height and the access. The inspection and the quote are free. After treatment, wait until you see no more insects before you mow or trim again.',
       ],
       identification: [
-        'People call almost any big wasp a hornet, and the name "bald-faced hornet" does not help. It belongs to the same group as yellowjackets. The French name, "guêpe à taches blanches", means white-spotted wasp.',
+        'People call almost any big wasp a hornet, and the name "bald-faced hornet" does not help. This wasp belongs to the same group as yellowjackets. The French name, "guêpe à taches blanches", means white-spotted wasp.',
         {
           table: {
             caption: 'Bald-faced hornet, European hornet or yellowjacket',
@@ -275,7 +275,7 @@ const hornets: Pest = {
       ],
       health: [
         'The sting hurts, like that of any wasp. Penn State University compares a European hornet sting to one from a honey bee. These insects defend the nest when it is disturbed and mostly ignore you the rest of the time.',
-        'The danger comes from allergies and multiple stings. Get medical help right away for unusual swelling, dizziness or trouble breathing, and call 911 if the person is struggling to breathe.',
+        'The danger comes from allergies and multiple stings. Call 911 if the person has trouble breathing. Get medical help right away for unusual swelling or dizziness.',
       ],
       prevention: [
         {
@@ -292,7 +292,7 @@ const hornets: Pest = {
         },
         {
           title: 'Do not count on a decoy nest',
-          text: 'CAA-Québec says it is uncertain that they work. At most, they might put off a queen in early spring.',
+          text: 'CAA-Québec says it is not certain that they work. At most, they might put off a queen in early spring.',
         },
       ],
       extraSections: [
@@ -326,7 +326,7 @@ const hornets: Pest = {
         },
         {
           question: 'What is the difference between a wasp and a hornet?',
-          answer: 'A hornet is a large wasp of the genus Vespa. Quebec has one species, the European hornet, which is reddish and yellow with queens up to 35 mm long. The name changes nothing about how careful to be near the nest.',
+          answer: 'A hornet is a large wasp of the genus Vespa. Quebec has one species, the European hornet, which is reddish and yellow with queens up to 35 mm long. Be just as careful near either nest.',
         },
         {
           question: 'Are hornets more dangerous than wasps?',
