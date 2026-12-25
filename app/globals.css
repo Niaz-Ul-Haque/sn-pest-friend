@@ -985,10 +985,9 @@ tbody tr:last-child > * {
 
 .bar {
   display: block;
-  height: 0.75rem;
   margin-bottom: var(--space-1);
+  border-top: 0.75rem solid var(--forest);
   border-radius: 0 4px 4px 0;
-  background: var(--forest);
   print-color-adjust: exact;
 }
 
