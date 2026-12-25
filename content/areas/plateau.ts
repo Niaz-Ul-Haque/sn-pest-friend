@@ -77,9 +77,9 @@ const plateau: Area = {
       ],
     },
     en: {
-      title: 'Exterminator in Plateau-Mont-Royal: Triplexes, Balconies',
+      title: 'Exterminator in Plateau-Mont-Royal: triplexes, balconies',
       description: 'Mice in a row of triplexes, carpenter ants in a wooden balcony, wasps near a terrace: what to do on the Plateau and who to call. 514 582-4400.',
-      heading: 'Exterminator on the Plateau-Mont-Royal',
+      heading: 'Exterminator in Plateau-Mont-Royal',
       summary: 'The mouse you hear may have come in two doors down. In a row of triplexes, we inspect the basement, kitchens and shared walls before setting any traps. The inspection is free, and we come from LaSalle, about 14 km from Mont-Royal metro.',
       facts: [
         { label: 'Distance', value: 'About 14 km from LaSalle to Mont-Royal metro' },
@@ -132,7 +132,7 @@ const plateau: Area = {
         },
         {
           question: 'There is a wasp nest near my terrace. Who do I call?',
-          answer: 'For a nest in a street tree, park or lane, call 311. If it is on your building or in your yard, hiring a company is up to you, or to your landlord if you rent. Until then, move the tables away and keep garbage closed. The [wasp nest](guide/wasp-nest) guide says when you can simply wait for the frost.',
+          answer: 'For a nest in a street tree, park or lane, call 311. If it is on your building or in your yard, hiring a company is up to you, or to your landlord if you rent. Until then, move the tables away and keep garbage bins closed. The [wasp nest](guide/wasp-nest) guide says when you can simply wait for the frost.',
         },
         {
           question: 'Can I pick up furniture from the sidewalk on July 1?',

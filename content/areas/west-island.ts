@@ -129,7 +129,7 @@ const westIsland: Area = {
           heading: 'Garage doors on houses from 1950 to 1990',
           blocks: [
             'In Beaconsfield, 57% of homes date from 1950 to 1969. In Kirkland, 69% were built in the 1970s and 1980s, according to the Communauté métropolitaine de Montréal (2021). If your garage opens into the house, start there: the rubber along the bottom of the door hardens, then splits at the corners.',
-            'Close the door in daylight, switch off the light and look along the floor. Where daylight shows through more than 6 mm, a mouse fits. Replace the seal, pack the other holes with steel wool and finish with caulking. Foam on its own gets chewed. Our guide to [getting rid of mice](guide/get-rid-of-mice) gives the steps in order.',
+            'Close the door in daylight, switch off the light and look along the floor. Where the gap is more than 6 mm, a mouse can get through. Replace the seal, pack the other holes with steel wool and finish with caulking. Foam on its own gets chewed. Our guide to [getting rid of mice](guide/get-rid-of-mice) gives the steps in order.',
           ],
         },
         {
@@ -150,7 +150,7 @@ const westIsland: Area = {
         },
         {
           question: 'I walk at Cap-Saint-Jacques. Should I think about ticks?',
-          answer: "The whole island of Montreal has been considered an at-risk area since 2024, nature parks included. Check your own skin and your children's when you get home, because a [tick](pest/ticks) removed within 24 hours very rarely passes on Lyme disease. For a health question, call 811.",
+          answer: "Yes. The whole island of Montreal has been considered an at-risk area since 2024, nature parks included. Check your own skin and your children's when you get home, because a [tick](pest/ticks) removed within 24 hours very rarely passes on Lyme disease. For a health question, call 811.",
         },
         {
           question: 'I rent in Pierrefonds. Do I go through Montreal?',

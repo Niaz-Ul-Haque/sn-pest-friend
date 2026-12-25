@@ -79,7 +79,7 @@ const southShore: Area = {
       title: 'Exterminator on the South Shore: Longueuil and Brossard',
       description: 'Rats near the Grande Allée roadwork, mice in Saint-Lambert, bed bugs in Longueuil: what to do in each city, and when an outdoor treatment needs a permit.',
       heading: "Exterminator on Montreal's South Shore",
-      summary: 'We cross the river from LaSalle: allow 19 km to the Panama terminus and 23 km to Longueuil metro. Longueuil and Brossard do not ask for a permit when the treatment is indoors. Outdoors you often need one, and the property owner has to apply.',
+      summary: 'We cross the river from LaSalle. It is 19 km to the Panama terminus and 23 km to Longueuil metro. Longueuil and Brossard do not ask for a permit when the treatment is indoors. Outdoors you often need one, and the property owner has to apply.',
       facts: [
         { label: 'Distance', value: '19 km (Panama terminus) to 23 km (Longueuil metro)' },
         { label: 'Buildings', value: 'Low-rises in Longueuil, newer houses in Brossard' },
@@ -90,7 +90,7 @@ const southShore: Area = {
         {
           heading: 'Longueuil: put it in writing on day one',
           blocks: [
-            'In the 2016 census, 48% of homes in Longueuil were in buildings under five storeys. In LeMoyne and Greenfield Park, one resident in two lives in a building from before 1971, against one in five in Saint-Hubert (2021). In the first case we look for [mice](pest/mice) around pipes and in shared walls. At a house in Saint-Hubert we start outside, at the bottom of the siding.',
+            'In the 2016 census, 48% of homes in Longueuil were in buildings under five storeys. In LeMoyne and Greenfield Park, one resident in two lives in a building from before 1971, compared with one in five in Saint-Hubert (2021). In those older buildings we look for [mice](pest/mice) around pipes and in shared walls. At a house in Saint-Hubert we start outside, at the bottom of the siding.',
             'Tenants should speak to the landlord first. If nothing changes, send a formal notice with proof of delivery. Allow 10 days. If you hear nothing, dial 311 (450 463-7311 from outside the city) and ask for an inspector. The local tenant leaflet warns that several weeks can pass between steps, so do not wait to write. The Comité logement Rive-Sud, at 450 699-3060, can help.',
           ],
         },
@@ -104,13 +104,13 @@ const southShore: Area = {
         {
           heading: 'Saint-Lambert: a flood checklist that also stops mice',
           blocks: [
-            'By the same source, 43% of homes in Saint-Lambert were built before 1970, and an old foundation has had time to crack. The city publishes a list for keeping water out, and rodents use the same openings. Go through these points in September:',
+            'According to the Communauté métropolitaine de Montréal, 43% of homes in Saint-Lambert were built before 1970, and an old foundation has had time to crack. The city publishes a list for keeping water out, and rodents use the same openings. Go through these points in September:',
             {
               list: [
                 'cracks in the foundation, because 6 mm is enough for a mouse;',
                 'the distance between the soil and the basement windows, at least 20 cm;',
                 'window wells, free of dead leaves and with no hole at the bottom;',
-                'the check valve on the floor drain, which has to close properly.',
+                'the backwater valve on the floor drain, which has to close properly.',
               ],
             },
           ],

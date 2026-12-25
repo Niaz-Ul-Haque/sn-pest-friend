@@ -89,7 +89,7 @@ const downtown: Area = {
       ],
     },
     en: {
-      title: 'Exterminator in Downtown Montreal: Towers and Condos',
+      title: 'Exterminator in downtown Montreal: towers and condos',
       description: 'Bed bugs in a tower, mice in an Old Montreal condo, cockroaches near a restaurant: who to notify first in downtown Montreal. Call 514 582-4400.',
       heading: 'Exterminator in downtown Montreal',
       summary: 'When you call 514 582-4400, give us the floor, the unit number and the name of the building manager. In a tower we often need to get into the neighbours\' units as well, and the manager has the keys. We come from LaSalle, about 11 km from Place Ville Marie.',
@@ -144,8 +144,8 @@ const downtown: Area = {
         {
           heading: 'Old Montreal, Chinatown and the rue Guy worksite',
           blocks: [
-            'Some of the store-warehouses in Old Montreal are now condos, hotels and restaurants. There we look for old pipe openings that were never closed between a kitchen and the floors above, because [cockroaches](pest/cockroaches) and mice use them. If you run a restaurant in or near Chinatown, regular visits are explained on the [commercial](commercial) page.',
-            'On Guy, between William and René-Lévesque, the city is rebuilding pipes from June 2026 to December 2027. If your building faces the worksite, ask the manager to check the garage door and the garbage room. Both are easy ways in for a [rat](pest/rats) that has been dug out.',
+            'Some of the former warehouses in Old Montreal are now condos, hotels and restaurants. There we look for old pipe openings that were never closed between a kitchen and the floors above, because [cockroaches](pest/cockroaches) and mice use them. If you run a restaurant in or near Chinatown, regular visits are explained on the [commercial](commercial) page.',
+            'On Guy, between William and René-Lévesque, the city is rebuilding pipes from June 2026 to December 2027. If your building faces the worksite, ask the manager to check the garage door and the garbage room. Both are easy ways in for a [rat](pest/rats) driven out by the digging.',
           ],
         },
       ],

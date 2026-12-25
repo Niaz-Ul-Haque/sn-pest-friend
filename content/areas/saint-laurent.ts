@@ -88,7 +88,7 @@ const saintLaurent: Area = {
       facts: [
         { label: 'Distance', value: 'About 14 km from Côte-Vertu metro' },
         { label: 'Homes', value: '37% in low-rises, 30% in buildings of 5 storeys or more (2016)' },
-        { label: 'Businesses', value: '4,500 of them, on 70% of the territory' },
+        { label: 'Businesses', value: '4,500 of them, covering 70% of the borough' },
         { label: 'Public places', value: '311 for a rat in a park or alley' },
       ],
       sections: [
@@ -114,8 +114,8 @@ const saintLaurent: Area = {
         {
           heading: 'Bed bugs in a tower',
           blocks: [
-            'In 2017, 6.3% of Montreal households in buildings of 12 or more units reported [bed bugs](pest/bed-bugs) during the year, against 1.9% in buildings of 5 units or fewer, according to public health. In Saint-Laurent, nearly 30% of homes were in buildings of five storeys or more in the 2016 census. Treat a single unit and you can miss where the bugs started, so we ask to see the units beside, above and below.',
-            'If you own your condo, write to the condo syndicate the same day so that it opens the common areas. Wait for the inspection before you throw out the mattress as well. If it does have to go, the Saint-Laurent écocentre is the only one in Montreal that recycles mattresses, as a pilot project. Ask 311 first whether it takes an infested one.',
+            'In 2017, 6.3% of Montreal households in buildings of 12 or more units reported [bed bugs](pest/bed-bugs) during the year, compared with 1.9% in buildings of 5 units or fewer, according to public health. In Saint-Laurent, nearly 30% of homes were in buildings of five storeys or more in the 2016 census. Treat a single unit and you can miss where the bugs started, so we ask to see the units beside, above and below.',
+            'If you own your condo, write to the condo syndicate the same day so that it opens the common areas. Also wait for the inspection before you throw out the mattress. If it does have to go, the Saint-Laurent écocentre is the only one in Montreal that recycles mattresses, as a pilot project. Ask 311 first whether it takes an infested one.',
           ],
         },
         {
@@ -128,8 +128,8 @@ const saintLaurent: Area = {
         {
           heading: 'Sewer work in the winter of 2026-2027',
           blocks: [
-            'The borough lists sewer lining on Cartier and Lecavalier streets from December to February (page updated 4 December 2026). On Crevier, the pipe rebuild starts again in spring 2027, and the one on Alexis-Nihon is stopped for the winter.',
-            'A damaged sewer or an excavation can bring rats to the surface, the city says. If you live near one of these sites, put the cover back on your floor drain and have unused plumbing openings capped. Scratching in the basement that began after the work did is worth a phone call.',
+            'The borough lists sewer lining on Cartier and Lecavalier streets from December to February (page updated December 4, 2026). On Crevier, the pipe rebuild starts again in spring 2027, and the one on Alexis-Nihon is stopped for the winter.',
+            'A damaged sewer or an excavation can bring rats to the surface, the city says. If you live near one of these sites, put the cover back on your floor drain and have unused plumbing openings capped. If you start hearing scratching in the basement after the work begins, call us.',
           ],
         },
       ],

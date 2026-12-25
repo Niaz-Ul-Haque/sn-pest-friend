@@ -93,7 +93,7 @@ const lasalle: Area = {
       ],
     },
     en: {
-      title: 'Exterminator in LaSalle, on Rue Lise | SN Pest Control',
+      title: 'Exterminator in LaSalle, on rue Lise | SN Pest Control',
       description: 'We are the exterminator at 2311 rue Lise in LaSalle. Mice, rats, bed bugs and cockroaches in duplexes, towers and houses. Emergencies: 514 582-4400.',
       heading: 'An exterminator based in LaSalle',
       summary: 'We are at 2311 rue Lise in LaSalle. Call 514 582-4400 or send a photo of what you found, and we will tell you which pest it is and what treatment starts at. For an emergency, expect us in 2 to 4 hours.',

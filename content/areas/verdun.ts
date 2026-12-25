@@ -90,10 +90,10 @@ const verdun: Area = {
           ],
         },
         {
-          heading: 'Lanes, carriageways and mice',
+          heading: 'Lanes, carriage entrances and mice',
           blocks: [
             'In the 2016 census, 46% of Verdun homes dated from before 1961. On streets built between 1900 and 1920, the back of the building often faces a lane. Check that side for [mice](pest/mice): the yard door, the dryer vent, the basement steps.',
-            "On rue de l'Église, between Hickson and Galt, the lots were laid out before the city had lanes. You reach the yard through a carriageway, a passage cut through the ground floor. Garbage bins stored in there feed rodents out of the rain, directly under someone's floor. Keep the lids shut, and show us any pipes that go through the ceiling of the passage.",
+            "On rue de l'Église, between Hickson and Galt, the lots were laid out before the city had lanes. You reach the yard through a carriage entrance, a passage cut through the ground floor. Garbage bins stored in there feed rodents out of the rain, directly under someone's floor. Keep the lids shut, and show us any pipes that go through the ceiling of the passage.",
           ],
         },
         {

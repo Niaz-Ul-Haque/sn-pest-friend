@@ -76,7 +76,7 @@ const rosemont: Area = {
       ],
     },
     en: {
-      title: 'Exterminator in Rosemont and La Petite-Patrie: Rats, Mice',
+      title: 'Exterminator in Rosemont and La Petite-Patrie: rats, mice',
       description: 'A rat in a green alley, fruit flies after the Jean-Talon market, mice in a Rosemont duplex: who deals with each one, and how. Call 514 582-4400.',
       heading: 'Exterminator in Rosemont and La Petite-Patrie',
       summary: 'Report a rat in the lane to 311. If it is in your yard or basement, the owner has to deal with it, and you can reach us at 514 582-4400. We come from LaSalle, about 15 km from Rosemont metro.',
@@ -90,7 +90,7 @@ const rosemont: Area = {
         {
           heading: 'A rat in the lane or in the yard',
           blocks: [
-            'The borough has more than 150 green alleys (city figure, July 2026), and the people who live on them look after the planting beds. A thick planter against a fence makes a good hiding spot. Trim the bottom of the plants so you can see the soil, and pick up fallen tomatoes and crabapples.',
+            'The borough has more than 150 green alleys (city figure, July 2026), and the people who live on them look after the planting beds. A planter full of foliage against a fence makes a good hiding spot. Trim the bottom of the plants so you can see the soil, and pick up fallen tomatoes and crabapples.',
             'On your side of the fence, start with these:',
             {
               list: [
@@ -106,13 +106,13 @@ const rosemont: Area = {
           heading: 'Home from the Jean-Talon market',
           blocks: [
             'A case of peaches bought in August can fill the kitchen with [fruit flies](pest/fruit-flies). Wash the fruit when you get in, put the ripest pieces in the fridge and take the cardboard box out that evening.',
-            'Nuts, rice and flour bought in bulk should go into glass jars with tight lids. A small moth flying around the kitchen in the evening, or threads stuck together in the flour, points to [pantry moths](pest/pantry-moths). Throw out the container they are in and check everything else on the shelf.',
+            'Nuts, rice and flour bought in bulk should go into glass jars with tight lids. A small moth flying around the kitchen in the evening, or flour clumped together with threads, points to [pantry moths](pest/pantry-moths). Throw out the container they are in and check everything else on the shelf.',
           ],
         },
         {
           heading: 'Vieux-Rosemont: your neighbours have the same kitchen',
           blocks: [
-            'Whole streets of duplexes and triplexes here were built in series in the early 1900s, when the Angus shops were drawing thousands of workers. If your neighbour found where the [mice](pest/mice) were getting in, look in the same place at yours. Behind the stove and around the water line are good bets.',
+            'Whole streets of duplexes and triplexes here were built to the same plan in the early 1900s, when the Angus shops were drawing thousands of workers. If your neighbour found where the [mice](pest/mice) were getting in, look in the same place at yours. Behind the stove and around the water line are good bets.',
             'In 2016, 9% of homes in the borough needed major repairs. If you are opening up a kitchen wall, call us before you close it again. With the wall open, we can see where mice travel and close the gap around each pipe with metal.',
           ],
         },
@@ -126,11 +126,11 @@ const rosemont: Area = {
       faqs: [
         {
           question: 'How long does my landlord have to act in Rosemont?',
-          answer: 'The city does not give a number of days for this borough. It asks for written notice and for the landlord to act as soon as possible. A text counts, so take a screenshot. Add a registered letter if you think you will end up at the rental board. If nothing moves, our guide on [who pays the exterminator](guide/who-pays-exterminator) explains what you can do.',
+          answer: 'The city does not give a number of days for this borough. It asks for written notice and for the landlord to act as soon as possible. A text counts, so take a screenshot. Add a registered letter if you think you will end up at the rental board. If nothing happens, our guide on [who pays the exterminator](guide/who-pays-exterminator) explains what you can do.',
         },
         {
           question: 'Could the Papineau and des Carrières worksite bring rats?',
-          answer: 'It could. The city is replacing pipes there as well, and it links rats to excavation itself. People on rue Masson have a little time, since the rebuild between 1re and 17e Avenue was pushed back to 2027. Use it to get foundation cracks closed.',
+          answer: 'It could. The city is replacing pipes there as well, and it says excavation can bring rats out. People on rue Masson have a little time, since the rebuild between 1re and 17e Avenue was pushed back to 2027. Use it to get foundation cracks closed.',
         },
         {
           question: 'Can I compost without attracting rats?',

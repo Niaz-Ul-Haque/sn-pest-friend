@@ -83,10 +83,10 @@ const lachine: Area = {
       ],
     },
     en: {
-      title: 'Exterminator in Lachine: Bed Bugs, Rats, Mice, Ants',
+      title: 'Exterminator in Lachine: bed bugs, rats, mice, ants',
       description: 'In Lachine, the Accès Montréal office has bags for infested mattresses. Bed bugs, rats, mice, ants: what to do and who to call. 514 582-4400.',
       heading: 'Exterminator in Lachine and Saint-Pierre',
-      summary: 'Do not drag the mattress to the curb yet. The inspection is free and we will tell you if it can be treated. We come from LaSalle, about 7 km from the Lachine market, for bed bugs and also for rats, mice and ants.',
+      summary: 'If you have bed bugs, do not drag the mattress to the curb yet. The inspection is free and we will tell you if it can be treated. We come from LaSalle, about 7 km from the Lachine market, for bed bugs and also for rats, mice and ants.',
       facts: [
         { label: 'Distance', value: 'About 7 km from LaSalle to the Lachine market' },
         { label: 'Bags for infested mattresses', value: 'Accès Montréal office in Lachine' },
@@ -100,7 +100,7 @@ const lachine: Area = {
             {
               steps: [
                 'Wait for the inspection. A mattress in good shape can be treated and then sealed in a cover.',
-                'If it is done for, ask for a bag at the Accès Montréal office in Lachine. They keep them for infested mattresses and box springs. Call 311 before you make the trip.',
+                'If it cannot be saved, ask for a bag at the Accès Montréal office in Lachine. They keep them for infested mattresses and box springs. Call 311 before you make the trip.',
                 'Bag it in the bedroom and tape the opening shut. Write "bed bugs" on it.',
                 'Put it out with the garbage. In Lachine, sofas and padded chairs go in that same pickup.',
               ],
@@ -131,7 +131,7 @@ const lachine: Area = {
           ],
         },
         {
-          heading: 'Warehouses and shops in the industrial park',
+          heading: 'Warehouses and workshops in the industrial park',
           blocks: [
             'Leave a clear path between the pallets and the wall. Without one, we can neither spot droppings nor put a station where it belongs. Then check the loading dock seals at night with the inside lights on. From outside, every gap will show. The [commercial](commercial) page explains regular visits.',
           ],

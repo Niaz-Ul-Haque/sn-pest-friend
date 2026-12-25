@@ -77,7 +77,7 @@ const montrealNord: Area = {
       ],
     },
     en: {
-      title: 'Exterminator in Montréal-Nord for small buildings, houses',
+      title: 'Exterminator in Montréal-Nord: small buildings and houses',
       description: 'Cockroaches in a sixplex, ants in a house on boulevard Gouin, a wasp nest in the yard: what to do first and who to call when you live in Montréal-Nord.',
       heading: 'An exterminator for Montréal-Nord',
       summary: 'Send us a photo first, because we leave from LaSalle and the drive is about 26 km. In a small building from the 1960s or 1970s, we follow the plumbing to find where the cockroaches or mice come from. Tenants should notify the landlord first, and a text message counts.',
@@ -111,10 +111,10 @@ const montrealNord: Area = {
           ],
         },
         {
-          heading: 'Landlords and tenants: two rulings to know',
+          heading: 'Landlords and tenants: two useful rulings',
           blocks: [
-            'In 2018 the Tribunal administratif du logement told a landlord that calling an exterminator is not enough when the problem keeps coming back (Mabrouki c. Assad). If you own a plex, have every unit inspected at the first report. The city also lets landlords contact it when a tenant refuses to prepare.',
-            'Tenants have a reason to speak up early as well. In 2023, tenants who had waited too long to report cockroaches had to repay a $605 extermination bill (Grant c. 9462-0101 Québec inc.). Write at the first [mouse](pest/mice) or the first cockroach. We go through [who has to pay](guide/who-pays-exterminator) in a separate guide.',
+            'In 2018 the Tribunal administratif du logement told a landlord that calling an exterminator is not enough when the problem keeps coming back (Sugisaka c. Freundlich). If you own a plex, have every unit inspected at the first report. The city also lets landlords contact it when a tenant refuses to prepare.',
+            'Tenants have a reason to speak up early as well. In 2023, tenants who had waited too long to report cockroaches had to repay a $605 extermination bill (Savard c. Clerveau). Write at the first [mouse](pest/mice) or the first cockroach. We go through [who has to pay](guide/who-pays-exterminator) in a separate guide.',
           ],
         },
         {

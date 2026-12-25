@@ -26,7 +26,7 @@ const laval: Area = {
           heading: 'Octobre dans un bungalow de Vimont ou de Fabreville',
           blocks: [
             "Environ 61 % des logements de Laval ont été construits de 1950 à 1989, selon la Communauté métropolitaine de Montréal (2021). Dans une maison de cet âge, on a souvent ajouté une thermopompe, une hotte ou un câble au fil des ans, et chaque ajout a laissé un trou dans le mur.",
-            "Aux premiers froids, les [souris](pest/mice) cherchent la chaleur. Elles laissent des crottes de 3 à 6 mm derrière la cuisinière, dans le tiroir à chaudrons ou le long de la fournaise. Posez deux ou trois pièges le long du mur, le déclencheur vers la plinthe, avec un peu de beurre d'arachide. Ensuite, sortez et comptez les tuyaux qui entrent dans la fondation. Si vous attrapez encore des souris après avoir tout bouché, il en restait probablement dans les murs. On peut alors venir inspecter, sans frais.",
+            "Aux premiers froids, les [souris](pest/mice) cherchent la chaleur. Elles laissent des crottes de 3 à 6 mm derrière la cuisinière, dans le tiroir à chaudrons ou le long de la fournaise. Là où il y a des crottes, posez un piège par mètre de mur, le déclencheur vers la plinthe, avec un peu de beurre d'arachide. Ensuite, sortez et comptez les tuyaux qui entrent dans la fondation. Si vous attrapez encore des souris après avoir tout bouché, il en restait probablement dans les murs. On peut alors venir inspecter, sans frais.",
           ],
         },
         {
@@ -99,7 +99,7 @@ const laval: Area = {
           heading: 'October in a Vimont or Fabreville bungalow',
           blocks: [
             'About 61% of homes in Laval were built between 1950 and 1989, according to the Communauté métropolitaine de Montréal (2021). A house of that age has often gained a heat pump, a range hood or a cable along the way, and each one left a hole in the wall.',
-            'When the first cold days arrive, [mice](pest/mice) go looking for heat. They leave droppings 3 to 6 mm long behind the stove, in the pot drawer or beside the furnace. Set two or three traps along the wall with the trigger facing the baseboard and a dab of peanut butter. Then go outside and count the pipes that enter the foundation. If you still catch mice after you have sealed everything, some were probably left in the walls. We can come and inspect at that point, free of charge.',
+            'When the first cold days arrive, [mice](pest/mice) go looking for heat. They leave droppings 3 to 6 mm long behind the stove, in the pot drawer or beside the furnace. Where there are droppings, set one trap per metre of wall with the trigger facing the baseboard and a dab of peanut butter. Then go outside and count the pipes that enter the foundation. If you still catch mice after you have sealed everything, some were probably left in the walls. We can come and inspect at that point, free of charge.',
           ],
         },
         {
@@ -126,14 +126,14 @@ const laval: Area = {
         {
           heading: 'What the city can demand from a landlord',
           blocks: [
-            'The same by-law forbids letting [cockroaches](pest/cockroaches), bed bugs, rats, mice or voles spread in a dwelling. The roof, walls, foundation, doors and windows have to keep out rodents and insects. That makes a gap under the front door a repair you can ask for.',
-            'Write to the landlord, set a date and ask for confirmation that the message was received. If nothing is done, call the city. It can require a written report from an exterminator within 15 days, and send in a company at the expense of the landlord if the report never comes.',
+            'The same by-law forbids letting [cockroaches](pest/cockroaches), bed bugs, rats, mice or field mice spread in a dwelling. The roof, walls, foundation, doors and windows have to keep out rodents and insects. That makes a gap under the front door a repair you can ask for.',
+            'Write to the landlord, set a date and ask for confirmation that the message was received. If nothing is done, call the city. It can require a written report from an exterminator within 15 days, and send in a company at the landlord\'s expense if the report never comes.',
           ],
         },
         {
           heading: 'Between two rivers, watch for wet wood',
           blocks: [
-            'Sainte-Rose and Fabreville face the Rivière des Mille Îles, Pont-Viau and Laval-des-Rapides the Rivière des Prairies. If you have a dock, a shed or a deck near the water, push a screwdriver into the beams in spring. Wherever the tip sinks in easily, the wood is soft enough for [carpenter ants](pest/carpenter-ants). Replace that piece before you nail anything new to it, and see whether ants are walking between the shed and the house.',
+            'Sainte-Rose and Fabreville face the Rivière des Mille Îles, and Pont-Viau and Laval-des-Rapides face the Rivière des Prairies. If you have a dock, a shed or a deck near the water, push a screwdriver into the beams in spring. Wherever the tip sinks in easily, the wood is soft enough for [carpenter ants](pest/carpenter-ants). Replace that piece before you nail anything new to it, and see whether ants are walking between the shed and the house.',
           ],
         },
       ],
@@ -152,7 +152,7 @@ const laval: Area = {
         },
         {
           question: 'How soon can you be in Laval?',
-          answer: 'In 2 to 4 hours for an emergency. Otherwise we book a time with you, 7 days a week. Starting amounts are on the [prices](prices) page.',
+          answer: 'In 2 to 4 hours for an emergency. Otherwise we book a time with you, 7 days a week. Starting prices are on the [prices](prices) page.',
         },
       ],
     },

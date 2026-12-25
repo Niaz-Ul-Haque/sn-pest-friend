@@ -97,14 +97,14 @@ const cdnNdg: Area = {
         {
           heading: 'How pests change floors in a pre-1961 building',
           blocks: [
-            'In the 2016 census, 51% of homes in the borough dated from before 1961 and 54% were apartments in buildings under five storeys. At that age, kitchens and bathrooms are often stacked, and the holes cut through the floors are wider than the pipes. A mouse gets through 6 mm. [Cockroaches](pest/cockroaches) use the same route.',
+            'In the 2016 census, 51% of homes in the borough dated from before 1961 and 54% were apartments in buildings under five storeys. In buildings that old, kitchens and bathrooms are often stacked, and the holes cut through the floors are wider than the pipes. A mouse gets through 6 mm. [Cockroaches](pest/cockroaches) use the same route.',
             'We start under the sink, behind the stove and around the toilet pipe. If the signs continue into a shared wall we tell you, because the apartment on the other side needs an inspection as well.',
           ],
         },
         {
           heading: 'First lease near campus',
           blocks: [
-            'If you are moving in near Université de Montréal, HEC, Polytechnique or Loyola, check the second-hand bed and couch on the sidewalk before you carry them up. Look along the seams, under the box spring and in the screw holes. If you see black dots or brown shed skins, leave the furniture outside. Our guide to [moving without bed bugs](guide/moving-day) covers the boxes.',
+            'If you are moving in near Université de Montréal, HEC, Polytechnique or Loyola, check any second-hand bed or couch while it is still on the sidewalk. Look along the seams, under the box spring and in the screw holes. If you see black dots or brown shed skins, leave the furniture outside. Our guide to [moving without bed bugs](guide/moving-day) covers the boxes.',
             'Read the lease too. In May 2022 the Tribunal administratif du logement set aside a clause that made the tenant pay if [bed bugs](pest/bed-bugs) turned up within six months of moving in (Royer c. Groupe immobilier Eddy Savoie inc.).',
           ],
         },
@@ -123,14 +123,14 @@ const cdnNdg: Area = {
           ],
         },
         {
-          heading: 'Renting, like 73% of households here: the written notice',
+          heading: 'If you rent, like 73% of households here, give written notice',
           blocks: [
             'Close to three households in four rented in 2016. For this borough, the city suggests the following order:',
             {
               steps: [
                 'Notify the landlord by text, by email, in person with a signature, by registered mail or by bailiff.',
                 'Ask for action within 10 working days, and keep a copy with your photos.',
-                'If nothing happens, call 311 and hand over your notice. For help writing it, dial 211.',
+                'If nothing happens, call 311 and provide your notice. For help writing it, dial 211.',
               ],
             },
             'Treatment starts at $120 for cockroaches or mice and $150 for bed bugs, taxes included. Everything else is on the [prices](prices) page.',
