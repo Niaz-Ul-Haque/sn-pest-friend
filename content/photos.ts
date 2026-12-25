@@ -170,6 +170,10 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Acarien du trèfle brun-rouge grossi au microscope, avec ses deux longues pattes avant', en: 'Reddish-brown clover mite under a microscope, with its two long front legs' },
     credit: { author: 'PerAsperaAdInferos', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Clover_mite_(Bryobia_praetiosa)_viewed_with_digital_microscope.jpg' },
   },
+  'bird-mites': {
+    alt: { fr: "Acarien d'oiseau très grossi, au corps pâle et brun et aux huit pattes courtes", en: 'Highly magnified bird mite with a pale and brown body and eight short legs' },
+    credit: { author: 'Gilles San Martin', license: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Dermanyssus_cfr_gallinae_(5021757436).jpg' },
+  },
   'red-ants': {
     alt: { fr: 'Fourmi rouge européenne sur une feuille verte', en: 'European fire ant on a green leaf' },
     credit: { author: 'Kjetil Fjellheim', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Hage-eitermaur_(Myrmica_rubra)_(4728934718).jpg' },
