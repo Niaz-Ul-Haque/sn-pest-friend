@@ -103,7 +103,7 @@ const prepareBedBugTreatment: Guide = {
                 ],
               },
             },
-            'En rentrant, ouvrez les fenêtres. Ne marchez pas pieds nus dans les pièces traitées pendant au moins 48 heures.',
+            '[En rentrant](guide/after-treatment), ouvrez les fenêtres. Ne marchez pas pieds nus dans les pièces traitées pendant au moins 48 heures.',
           ],
         },
         {
@@ -231,7 +231,7 @@ const prepareBedBugTreatment: Guide = {
                 ],
               },
             },
-            'Open the windows when you get back. Do not walk barefoot in the treated rooms for at least 48 hours.',
+            'Open the windows [when you get back](guide/after-treatment). Do not walk barefoot in the treated rooms for at least 48 hours.',
           ],
         },
         {

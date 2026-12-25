@@ -47,7 +47,7 @@ const getRidOfBedBugs: Guide = {
                 rows: [
                   ['Sécheuse', 'Cycle le plus chaud, au moins 30 minutes (50 °C ou plus)', 'Vêtements, literie, rideaux, toutous, souliers'],
                   ['Laveuse', "Eau à 60 °C qui recouvre tout, cycle complet. Une laveuse frontale n'en met souvent pas assez", "Linge sale, ou si vous n'avez pas de sécheuse"],
-                  ['Vapeur', "Vapeur à 100 °C, embout déplacé d'environ 2 cm par seconde", 'Matelas, sommier, divan, fauteuil'],
+                  ['Vapeur', "Vapeur à 100 °C, embout déplacé d'environ 2 cm par seconde", 'Matelas, sommier, [divan](guide/bed-bugs-in-couch), fauteuil'],
                   ['Congélateur', '-18 °C ou moins, au moins 3,5 jours, objets étalés', 'Livres, jouets, petits objets'],
                   ['Sac scellé', "Jusqu'à un an", 'Ce qui ne supporte ni la chaleur ni le froid'],
                 ],
@@ -98,7 +98,7 @@ const getRidOfBedBugs: Guide = {
           heading: "Comment savoir si c'est fini",
           blocks: [
             "La [santé publique de Montréal](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) parle de réussite après trois visites de contrôle, espacées de 14 jours, sans voir une seule punaise. Le guide vise les résidences de personnes âgées, mais le même suivi peut servir chez vous. Comptez plus d'un mois.",
-            "Entre-temps, regardez chaque semaine dans les intercepteurs et les coutures du matelas. Une petite punaise pâle peut sortir d'un [œuf](guide/bed-bug-eggs) après le traitement. Si vous en voyez une, notez la date et l'endroit, puis appelez-nous.",
+            "Entre-temps, regardez chaque semaine dans les intercepteurs et les coutures du matelas. Une petite punaise pâle peut sortir d'un [œuf](guide/bed-bug-eggs) après le traitement. Si vous en voyez une, notez la date et l'endroit, puis appelez-nous. On explique ce qui est [normal après un traitement](guide/bed-bugs-after-treatment).",
             "Ne vous fiez pas aux bosses, puisqu'une marque peut prendre jusqu'à 14 jours à paraître. L'EPA, l'agence américaine de l'environnement, conseille de vérifier de temps en temps pendant un an.",
           ],
         },
@@ -159,7 +159,7 @@ const getRidOfBedBugs: Guide = {
                 rows: [
                   ['Dryer', 'Hottest cycle, at least 30 minutes (50 °C or more)', 'Clothes, bedding, curtains, stuffed toys, shoes'],
                   ['Washer', 'Water at 60 °C that covers everything, full cycle. Front-loaders often use too little', 'Dirty laundry, or if you have no dryer'],
-                  ['Steam', 'Steam at 100 °C, nozzle moved about 2 cm per second', 'Mattress, box spring, couch, armchair'],
+                  ['Steam', 'Steam at 100 °C, nozzle moved about 2 cm per second', 'Mattress, box spring, [couch](guide/bed-bugs-in-couch), armchair'],
                   ['Freezer', '-18 °C or colder, at least 3.5 days, items spread out', 'Books, toys, small items'],
                   ['Sealed bag', 'Up to a year', 'Things that cannot take heat or cold'],
                 ],
@@ -210,7 +210,7 @@ const getRidOfBedBugs: Guide = {
           heading: 'How to know it worked',
           blocks: [
             "[Montreal public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) (in French) counts a treatment as successful after three follow-up checks, 14 days apart, with no bed bugs seen. The guide is meant for seniors' residences, but you can follow the same schedule at home. Plan on more than a month.",
-            'Until then, look in the interceptors and along the mattress seams every week. A small pale bug may have come out of an [egg](guide/bed-bug-eggs) after the treatment. If you see one, note the date and place, then call us.',
+            'Until then, look in the interceptors and along the mattress seams every week. A small pale bug may have come out of an [egg](guide/bed-bug-eggs) after the treatment. If you see one, note the date and place, then call us. We explain what is [normal after a treatment](guide/bed-bugs-after-treatment).',
             'Do not go by the bumps on your skin, since a bite can take up to 14 days to show. The US Environmental Protection Agency (EPA) suggests checking now and then for a full year.',
           ],
         },

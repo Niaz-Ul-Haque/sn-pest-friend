@@ -89,7 +89,7 @@ const identifyBugBites: Guide = {
             'Appelez Info-Santé au 811 :',
             {
               list: [
-                'après toute piqûre de tique, une fois la tique retirée et gardée dans un contenant fermé',
+                'après toute piqûre de tique, une fois la tique [retirée](guide/remove-tick) et gardée dans un contenant fermé',
                 "si une rougeur atteint 5 cm, s'étend ou dure plus de 48 heures après du temps passé dehors, jardinage compris, même si vous n'avez vu aucune tique",
                 'si de la fièvre, de la fatigue ou des courbatures apparaissent dans les semaines ou les mois qui suivent, car ce sont des signes possibles de la [maladie de Lyme](https://www.quebec.ca/sante/problemes-de-sante/a-z/maladie-de-lyme/a-propos)',
                 'si la peau devient chaude, enflée et douloureuse, ou si du pus en sort',
@@ -114,7 +114,7 @@ const identifyBugBites: Guide = {
         },
         {
           question: "J'ai des bosses, mais je ne trouve aucun insecte. Quoi faire?",
-          answer: "Posez un intercepteur sous chaque patte du lit et regardez dedans chaque semaine. Notez aussi la date et l'endroit de chaque nouvelle bosse. Si rien n'apparaît dans les pièges et que les marques continuent, consultez, car la cause n'est peut-être pas un insecte.",
+          answer: "Posez un intercepteur sous chaque patte du lit et regardez dedans chaque semaine. Notez aussi la date et l'endroit de chaque nouvelle bosse. Si rien n'apparaît dans les pièges et que les marques continuent, cherchez un nid d'oiseau près des fenêtres. Ses [acariens](pest/bird-mites) piquent les gens quand les oiseaux sont partis. Sinon, consultez, car la cause n'est peut-être pas un insecte.",
         },
       ],
     },
@@ -193,7 +193,7 @@ const identifyBugBites: Guide = {
             'Call Info-Santé at 811:',
             {
               list: [
-                'after any tick bite, once the tick is off and saved in a closed container',
+                'after any tick bite, once the tick is [off](guide/remove-tick) and saved in a closed container',
                 'if a red patch reaches 5 cm, spreads or lasts more than 48 hours after time outdoors, gardening included, even if you never saw a tick',
                 'if fever, fatigue or muscle aches show up in the following weeks or months, because they can be signs of [Lyme disease](https://www.quebec.ca/en/health/health-issues/a-z/lyme-disease/about)',
                 'if the skin turns hot, swollen and painful, or leaks pus',
@@ -218,7 +218,7 @@ const identifyBugBites: Guide = {
         },
         {
           question: 'I have bites but cannot find any bugs. What now?',
-          answer: 'Put an interceptor under each leg of the bed and check it every week. Write down the date and place of each new bump as well. If the traps stay empty and the marks keep coming, see a doctor, because the cause may not be an insect.',
+          answer: 'Put an interceptor under each leg of the bed and check it every week. Write down the date and place of each new bump as well. If the traps stay empty and the marks keep coming, look for a bird nest near your windows. Its [mites](pest/bird-mites) bite people once the birds are gone. Otherwise, see a doctor, because the cause may not be an insect.',
         },
       ],
     },

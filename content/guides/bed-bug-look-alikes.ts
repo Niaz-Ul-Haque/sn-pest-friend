@@ -114,7 +114,7 @@ const bedBugLookAlikes: Guide = {
         },
         {
           question: 'Que faire si ce sont des punaises de chauve-souris?',
-          answer: "Traiter la chambre ne suffira pas tant que les chauves-souris sont là. Elles sont protégées au Québec. Une entreprise spécialisée en faune peut les faire sortir sans les blesser, [de préférence entre octobre et mai](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/quoi-faire-en-presence-de-chauves-souris-dans-un-batiment), puis boucher leurs accès. Ne touchez jamais une chauve-souris à mains nues, à cause de la rage. Les insectes peuvent survivre des mois après leur départ, selon l'Université d'État de l'Iowa, et il faut souvent traiter le grenier.",
+          answer: "Traiter la chambre ne suffira pas tant que les [chauves-souris](guide/bat-in-house) sont là. Elles sont protégées au Québec. Une entreprise spécialisée en faune peut les faire sortir sans les blesser, [de préférence entre octobre et mai](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/quoi-faire-en-presence-de-chauves-souris-dans-un-batiment), puis boucher leurs accès. Ne touchez jamais une chauve-souris à mains nues, à cause de la rage. Les insectes peuvent survivre des mois après leur départ, selon l'Université d'État de l'Iowa, et il faut souvent traiter le grenier.",
         },
         {
           question: 'Une tache rouge quand on écrase un insecte prouve-t-elle que c\'est une punaise de lit?',
@@ -222,7 +222,7 @@ const bedBugLookAlikes: Guide = {
         },
         {
           question: 'What do I do about bat bugs?',
-          answer: 'Treating the bedroom will not be enough while the bats are still there. Bats are protected in Quebec. A wildlife company can get them out unharmed, [ideally between October and May](https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/what-to-do-when-bats-are-found-in-a-building), then seal the way in. Do not touch a bat with bare hands, because of rabies. Iowa State University says the bugs can survive for months after the bats leave, and the attic often needs treatment too.',
+          answer: 'Treating the bedroom will not be enough while the [bats](guide/bat-in-house) are still there. Bats are protected in Quebec. A wildlife company can get them out unharmed, [ideally between October and May](https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/what-to-do-when-bats-are-found-in-a-building), then seal the way in. Do not touch a bat with bare hands, because of rabies. Iowa State University says the bugs can survive for months after the bats leave, and the attic often needs treatment too.',
         },
         {
           question: 'If I crush a bug and it leaves blood, is it a bed bug?',

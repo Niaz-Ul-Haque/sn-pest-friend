@@ -46,7 +46,7 @@ const bedBugs: Pest = {
         'Si vous trouvez un insecte, glissez-le dans un sac de type Ziploc et photographiez-le. Envoyez-nous la photo par WhatsApp.',
         "Si vous louez, avisez le propriétaire par écrit aujourd'hui. La Ville de Montréal demande aux locataires de ne pas traiter eux-mêmes.",
         "Mettez draps et vêtements dans des sacs fermés avant de sortir de la chambre. Passez-les à la sécheuse au cycle le plus chaud pendant au moins 30 minutes.",
-        "Laissez le matelas et le divan où ils sont. Les déplacer, ou aller dormir au salon, peut étendre le problème à une autre pièce.",
+        "Laissez le matelas et le divan où ils sont. Les déplacer, ou aller dormir au salon, peut étendre le problème à une autre pièce. Si le divan est touché, lisez [quoi faire avec le divan](guide/bed-bugs-in-couch).",
       ],
       treatment: [
         "On inspecte le lit, les divans, les plinthes et les prises de courant pour savoir jusqu'où les punaises se sont rendues. Dans un immeuble, on recommande aussi de vérifier les logements de chaque côté, au-dessus et en dessous. On vous propose ensuite la chaleur, un traitement chimique ou les deux, avec le prix.",
@@ -104,7 +104,7 @@ const bedBugs: Pest = {
       prevention: [
         { title: 'Méfiez-vous des meubles usagés', text: "Ne ramassez ni matelas, ni sommier, ni divan au bord du trottoir. Si vous prenez un meuble usagé, inspectez chaque fente à la lampe de poche et passez-le à la vapeur s'il la supporte." },
         { title: 'Emballez avant de déménager', text: "Fermez vêtements et literie dans des sacs et inspectez le camion avant de charger. Notre guide [déménager sans punaises](guide/moving-day) détaille les étapes." },
-        { title: 'Gardez la valise en hauteur', text: "À l'hôtel, laissez-la sur le support ou dans le bain, jamais sur le lit. Au retour, videz-la sur un plancher dur et passez le linge à la sécheuse." },
+        { title: 'Gardez la valise en hauteur', text: "[À l'hôtel](guide/hotel-bed-bugs), laissez-la sur le support ou dans le bain, jamais sur le lit. Au retour, videz-la sur un plancher dur et passez le linge à la sécheuse." },
         { title: 'Fermez les sacs à la buanderie', text: 'Transportez le linge dans un sac fermé, à l\'aller comme au retour. Ne posez rien sur les chaises ou les divans.' },
         { title: 'Isolez le lit', text: "Placez-le à 15 cm du mur et mettez des intercepteurs sous les pattes. Une housse antipunaises sur le matelas et le sommier facilite l'inspection." },
         { title: 'Réduisez les cachettes', text: 'Dégagez le dessous du lit et calfeutrez les fissures autour des plinthes.' },
@@ -133,7 +133,7 @@ const bedBugs: Pest = {
         {
           heading: 'Vous en voyez encore après le traitement',
           blocks: [
-            "C'est possible dans les jours qui suivent. Des œufs ont pu éclore, et certains produits prennent du temps à agir. Notez la date et l'endroit, gardez l'insecte dans un sac et prévenez-nous.",
+            "C'est possible dans les [jours qui suivent](guide/bed-bugs-after-treatment). Des œufs ont pu éclore, et certains produits prennent du temps à agir. Notez la date et l'endroit, gardez l'insecte dans un sac et prévenez-nous.",
             "Entre-temps, continuez de dormir dans votre lit, laissez les intercepteurs en place et ne lavez pas les surfaces traitées sans nous en parler. N'ajoutez pas d'insecticide du magasin.",
             "Pour la santé publique de Montréal, un traitement a réussi quand trois visites de contrôle, à 14 jours d'intervalle, ne montrent aucune punaise. Quand il échoue, les causes habituelles sont une préparation incomplète, des logements voisins traités à un autre moment ou des punaises ramenées de l'extérieur.",
           ],
@@ -207,7 +207,7 @@ const bedBugs: Pest = {
         'If you find an insect, slip it into a resealable bag and take a photo. Send it to us on WhatsApp.',
         'If you rent, tell your landlord in writing today. The City of Montreal asks tenants not to treat the problem themselves.',
         'Put sheets and clothes in closed bags before they leave the bedroom. Run them in the dryer on the hottest cycle for at least 30 minutes.',
-        'Leave the mattress and sofa where they are. Moving them, or going to sleep in the living room, can spread the problem to another room.',
+        'Leave the mattress and sofa where they are. Moving them, or going to sleep in the living room, can spread the problem to another room. If the sofa has them too, read [what to do with the couch](guide/bed-bugs-in-couch).',
       ],
       treatment: [
         'We check the bed, sofas, baseboards and electrical outlets to see how far they have spread. In an apartment building, we also recommend checking the units on each side, above and below. Then we suggest heat, a chemical treatment or both, with the price.',
@@ -265,7 +265,7 @@ const bedBugs: Pest = {
       prevention: [
         { title: 'Be careful with used furniture', text: 'Leave mattresses, box springs and sofas on the curb. If you do take a used piece, check every crack with a flashlight and steam it if the finish allows.' },
         { title: 'Bag everything before a move', text: 'Close clothes and bedding in bags and look over the truck before you load it. Our guide to [moving without bed bugs](guide/moving-day) goes through the steps.' },
-        { title: 'Keep your suitcase off the bed', text: 'At a hotel, leave it on the rack or in the bathtub, never on the bed. Back home, unpack on a hard floor and put the clothes through the dryer.' },
+        { title: 'Keep your suitcase off the bed', text: '[At a hotel](guide/hotel-bed-bugs), leave it on the rack or in the bathtub, never on the bed. Back home, unpack on a hard floor and put the clothes through the dryer.' },
         { title: 'Close bags at the laundromat', text: 'Carry laundry in a closed bag both ways. Do not put anything down on the chairs or sofas.' },
         { title: 'Isolate the bed', text: 'Keep it 15 cm from the wall and put interceptors under the legs. A bed bug cover on the mattress and box spring makes checking easier.' },
         { title: 'Leave fewer hiding spots', text: 'Clear out the space under the bed and caulk the cracks around the baseboards.' },
@@ -294,7 +294,7 @@ const bedBugs: Pest = {
         {
           heading: 'If you still see bed bugs after treatment',
           blocks: [
-            'It can happen in the days that follow. Eggs may have hatched, and some products take time to act. Write down the date and place, keep the bug in a bag and let us know.',
+            'It can happen in the [days that follow](guide/bed-bugs-after-treatment). Eggs may have hatched, and some products take time to act. Write down the date and place, keep the bug in a bag and let us know.',
             'Until then, keep sleeping in your bed, leave the interceptors in place and do not wash treated surfaces without checking with us. Do not add store-bought insecticide.',
             'Montreal public health considers a treatment successful when three follow-up inspections, 14 days apart, find no bed bugs. When a treatment fails, the usual causes are incomplete preparation, neighbouring units treated at a different time or bugs brought back in from outside.',
           ],
