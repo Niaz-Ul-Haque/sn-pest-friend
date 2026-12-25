@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const verdun: Area = {
   updated: '2026-12-24',
   pests: ['cockroaches', 'mice', 'bed-bugs', 'rats', 'carpenter-ants', 'ticks'],
-  nearby: ['lasalle', 'south-shore'],
+  nearby: ['lasalle', 'sud-ouest', 'south-shore'],
   sources: [
     { label: 'Ville de Montréal, profil sociodémographique 2016 de Verdun', url: 'https://ville.montreal.qc.ca/pls/portal/url/ITEM/5383CB73F85C6062E0530A9301326062' },
     { label: 'Ville de Montréal, évaluation du patrimoine urbain de Verdun', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/24_evaluation_patrimoine_ver.pdf' },

@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const anjou: Area = {
   updated: '2026-12-25',
   pests: ['cockroaches', 'bed-bugs', 'spiders', 'mice', 'carpenter-ants'],
-  nearby: ['saint-leonard', 'mercier-hochelaga'],
+  nearby: ['saint-leonard', 'east-end', 'mercier-hochelaga'],
   sources: [
     { label: 'Ville de Montréal, Anjou', url: 'https://montreal.ca/apropos/anjou' },
     { label: "Ville de Montréal, profil sociodémographique 2016 d'Anjou", url: 'https://ville.montreal.qc.ca/pls/portal/url/item/5383BC14CE396000E0530A9301326000' },

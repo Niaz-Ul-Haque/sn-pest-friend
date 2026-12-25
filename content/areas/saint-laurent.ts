@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const saintLaurent: Area = {
   updated: '2026-12-24',
   pests: ['mice', 'bed-bugs', 'cockroaches', 'rats', 'ants', 'fruit-flies'],
-  nearby: ['cdn-ndg', 'lachine', 'west-island'],
+  nearby: ['ahuntsic', 'cdn-ndg', 'lachine', 'west-island'],
   sources: [
     { label: 'Ville de Montréal, Saint-Laurent', url: 'https://montreal.ca/apropos/saint-laurent' },
     { label: 'Ville de Montréal, travaux dans Saint-Laurent', url: 'https://montreal.ca/articles/travaux-dans-saint-laurent-cette-annee-110517' },

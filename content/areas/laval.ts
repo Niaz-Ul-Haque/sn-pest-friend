@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const laval: Area = {
   updated: '2026-12-24',
   pests: ['mice', 'bed-bugs', 'carpenter-ants', 'cockroaches', 'wasps'],
-  nearby: ['montreal-nord', 'west-island'],
+  nearby: ['ahuntsic', 'montreal-nord', 'west-island'],
   sources: [
     { label: 'Ville de Laval, règlement L-12519, Code du logement', url: 'https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf' },
     { label: 'Ville de Laval, Code du logement, sommaire', url: 'https://www.laval.ca/wp-content/uploads/2025/02/code-logement.pdf' },

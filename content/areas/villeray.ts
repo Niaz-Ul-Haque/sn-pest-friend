@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const villeray: Area = {
   updated: '2026-12-25',
   pests: ['mice', 'rats', 'bed-bugs', 'cockroaches', 'carpenter-ants', 'wasps'],
-  nearby: ['rosemont'],
+  nearby: ['rosemont', 'ahuntsic', 'saint-leonard'],
   sources: [
     { label: 'Ville de Montréal, Villeray, Saint-Michel et Parc-Extension', url: 'https://montreal.ca/apropos/villeray-saint-michel-parc-extension' },
     { label: 'Ville de Montréal, évaluation du patrimoine urbain de Villeray, Saint-Michel et Parc-Extension', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/26_evaluation_patrimoine_villeray.pdf' },

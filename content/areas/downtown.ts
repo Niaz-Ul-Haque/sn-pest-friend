@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const downtown: Area = {
   updated: '2026-12-24',
   pests: ['bed-bugs', 'cockroaches', 'mice', 'rats'],
-  nearby: ['plateau', 'cdn-ndg'],
+  nearby: ['plateau', 'sud-ouest', 'westmount', 'mercier-hochelaga'],
   sources: [
     { label: 'Ville de Montréal, profil sociodémographique 2016 de Ville-Marie', url: 'https://ville.montreal.qc.ca/pls/portal/url/ITEM/5383D44B4D1AA06AE0530A930132A06A' },
     { label: 'Santé publique de Montréal, état de la situation des punaises de lit (2019)', url: 'https://ciusss-centresudmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_PunaisesLit_2019_EtatSituationMTL.pdf' },

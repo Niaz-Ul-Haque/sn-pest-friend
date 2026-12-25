@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const lasalle: Area = {
   updated: '2026-12-24',
   pests: ['mice', 'rats', 'bed-bugs', 'cockroaches', 'carpenter-ants', 'wasps'],
-  nearby: ['verdun', 'lachine'],
+  nearby: ['verdun', 'lachine', 'sud-ouest'],
   sources: [
     { label: 'Ville de Montréal, découvrez LaSalle', url: 'https://montreal.ca/apropos/lasalle' },
     { label: 'Ville de Montréal, profil sociodémographique 2016 de LaSalle', url: 'https://ville.montreal.qc.ca/pls/portal/url/ITEM/5383B49CA185E044E0530A930132E044' },

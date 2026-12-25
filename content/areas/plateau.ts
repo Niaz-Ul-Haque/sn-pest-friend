@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const plateau: Area = {
   updated: '2026-12-24',
   pests: ['mice', 'carpenter-ants', 'cockroaches', 'bed-bugs', 'wasps'],
-  nearby: ['downtown', 'rosemont'],
+  nearby: ['downtown', 'rosemont', 'outremont'],
   sources: [
     { label: 'Arrondissement du Plateau-Mont-Royal, fiche patrimoine : balcons et escaliers', url: 'https://portail-m4s.s3.montreal.ca/pdf/pmr_fiche_patrimoine_balcons_escaliers.pdf' },
     { label: 'Ville de Montréal, évaluation du patrimoine urbain du Plateau-Mont-Royal', url: 'https://ville.montreal.qc.ca/pls/portal/docs/page/patrimoine_urbain_fr/media/documents/11_evaluation_patrimoine_plateau.pdf' },

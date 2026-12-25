@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const mercierHochelaga: Area = {
   updated: '2026-12-25',
   pests: ['bed-bugs', 'cockroaches', 'mice', 'rats', 'pavement-ants', 'carpenter-ants'],
-  nearby: ['rosemont', 'downtown'],
+  nearby: ['rosemont', 'anjou', 'downtown'],
   sources: [
     { label: "Ville de Montréal, profil du district d'Hochelaga, recensement de 2021 (PDF)", url: 'https://ville.montreal.qc.ca/pls/portal/url/item/3905C0D298BDD040E0630A930132D040' },
     { label: 'Ville de Montréal, demander une inspection dans un logement (Mercier et Hochelaga-Maisonneuve)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=MHM' },

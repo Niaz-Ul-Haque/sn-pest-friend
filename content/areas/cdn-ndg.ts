@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const cdnNdg: Area = {
   updated: '2026-12-24',
   pests: ['cockroaches', 'mice', 'bed-bugs', 'rats', 'carpenter-ants'],
-  nearby: ['downtown', 'saint-laurent'],
+  nearby: ['westmount', 'outremont', 'sud-ouest', 'saint-laurent'],
   sources: [
     { label: 'Ville de Montréal, Côte-des-Neiges-Notre-Dame-de-Grâce', url: 'https://montreal.ca/apropos/cote-des-neiges-notre-dame-de-grace' },
     { label: 'Ville de Montréal, demander une inspection dans un logement', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement' },

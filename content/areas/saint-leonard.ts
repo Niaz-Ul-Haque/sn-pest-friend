@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const saintLeonard: Area = {
   updated: '2026-12-25',
   pests: ['cockroaches', 'bed-bugs', 'mice', 'carpenter-ants', 'rats'],
-  nearby: ['rosemont', 'montreal-nord'],
+  nearby: ['anjou', 'rosemont', 'montreal-nord'],
   sources: [
     { label: 'Ville de Montréal, Saint-Léonard', url: 'https://montreal.ca/apropos/saint-leonard' },
     { label: 'Ville de Montréal, profil sociodémographique 2016 de Saint-Léonard', url: 'https://ville.montreal.qc.ca/pls/portal/url/item/53840C8BBD130062E0530A9301320062' },

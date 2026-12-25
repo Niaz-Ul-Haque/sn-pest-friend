@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const montrealNord: Area = {
   updated: '2026-12-24',
   pests: ['cockroaches', 'mice', 'bed-bugs', 'carpenter-ants', 'wasps'],
-  nearby: ['laval', 'rosemont'],
+  nearby: ['ahuntsic', 'saint-leonard', 'east-end', 'laval'],
   sources: [
     { label: 'Ville de Montréal, Montréal-Nord', url: 'https://montreal.ca/apropos/montreal-nord' },
     { label: 'Ville de Montréal, demander une inspection dans un logement', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement' },

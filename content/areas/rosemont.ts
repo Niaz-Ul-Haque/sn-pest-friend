@@ -3,7 +3,7 @@ import type { Area } from '../types';
 const rosemont: Area = {
   updated: '2026-12-24',
   pests: ['rats', 'mice', 'fruit-flies', 'pantry-moths', 'carpenter-ants', 'bed-bugs'],
-  nearby: ['plateau', 'downtown'],
+  nearby: ['plateau', 'villeray', 'mercier-hochelaga', 'saint-leonard'],
   sources: [
     { label: 'Ville de Montréal, ruelles vertes dans Rosemont-La Petite-Patrie', url: 'https://montreal.ca/articles/ruelles-vertes-dans-rosemont-la-petite-patrie-65800' },
     { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },
