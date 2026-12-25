@@ -1182,6 +1182,10 @@ fieldset > .hint {
   gap: var(--space-2);
 }
 
+.quote-form :is(a:not(.estimate-jump), button, input, summary) {
+  scroll-margin-bottom: 4.5rem;
+}
+
 .estimate-jump {
   position: sticky;
   bottom: 4.5rem;
@@ -1397,6 +1401,7 @@ fieldset > .hint {
   .footer-cta,
   .footer-grid > :not(:first-child),
   .footer-bottom ul,
+  .estimate-jump,
   .actions {
     display: none;
   }
@@ -1412,7 +1417,8 @@ fieldset > .hint {
     position: relative;
   }
 
-  .call-bar {
+  .call-bar,
+  .estimate-jump {
     position: static;
   }
 
