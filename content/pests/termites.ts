@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const termites: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/carpenter-ants', 'pest/ants', 'guide/choose-exterminator', 'contact'],
   sources: [
     { label: 'Institut canadien de conservation, principaux insectes nuisibles', url: 'https://www.canada.ca/fr/institut-conservation/services/agents-deterioration/ravageurs/insectes-signes-presence.html' },
@@ -54,7 +54,7 @@ const termites: Pest = {
       ],
       treatment: [
         "On commence par nommer l'insecte. Une bonne photo suffit parfois. Sinon, on vient voir le bois, et l'inspection est gratuite.",
-        "Si ce sont des fourmis charpentières, on cherche le nid et l'eau qui a ramolli le bois. Ce traitement commence à 120 $, taxes incluses.",
+        "Si ce sont des fourmis charpentières, on cherche le nid et l'eau qui a ramolli le bois. Le prix de ce travail dépend surtout de l'endroit où se trouve le nid.",
         'Gardez ceci pour nous :',
         {
           list: [
@@ -64,7 +64,7 @@ const termites: Pest = {
             "La provenance du bois ou des meubles arrivés récemment, surtout s'ils viennent de l'Ontario",
           ],
         },
-        "Si l'insecte ressemble vraiment à un termite, faites confirmer l'espèce par un entomologiste avant tout traitement. Un cas à Montréal serait assez inhabituel pour mériter un deuxième avis. On n'affiche pas de prix pour les termites, alors appelez-nous si vous en êtes là.",
+        "Si l'insecte ressemble vraiment à un termite, faites confirmer l'espèce par un entomologiste avant tout traitement. Un cas à Montréal serait assez inhabituel pour mériter un deuxième avis. Si vous en êtes là, appelez-nous.",
       ],
       identification: [
         "Une loupe ou le zoom du téléphone suffit. Regardez le milieu du corps, les antennes et la longueur des ailes.",
@@ -215,7 +215,7 @@ const termites: Pest = {
       ],
       treatment: [
         'We start by identifying the insect. A good photo is sometimes enough. If it is not, we come and look at the wood, and the inspection is free.',
-        'If they are carpenter ants, we look for the nest and for the water that softened the wood. That treatment starts at $120, taxes included.',
+        'If they are carpenter ants, we look for the nest and for the water that softened the wood. The price of that work depends mostly on where the nest is.',
         'Keep these for us:',
         {
           list: [
@@ -225,7 +225,7 @@ const termites: Pest = {
             'Where recently delivered wood or furniture came from, especially if it was Ontario',
           ],
         },
-        'If the insect really does look like a termite, have an entomologist confirm the species before any treatment. A case in Montreal would be unusual enough to deserve a second opinion. We do not post a price for termites, so call us if it comes to that.',
+        'If the insect really does look like a termite, have an entomologist confirm the species before any treatment. A case in Montreal would be unusual enough to deserve a second opinion. Call us if it comes to that.',
       ],
       identification: [
         'A magnifying glass or the zoom on your phone will do. Check three places: the middle of the body, the antennae and the length of the wings.',

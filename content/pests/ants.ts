@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const ants: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/carpenter-ants', 'guide/get-rid-of-ants', 'pest/termites', 'guide/pest-calendar', 'prices'],
   sources: [
     { label: 'Santé Canada, fourmis', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/fourmis.html' },
@@ -12,7 +12,7 @@ const ants: Pest = {
   text: {
     fr: {
       title: 'Exterminateur de fourmis à Montréal | SN Pest Control',
-      description: "Des fourmis dans la cuisine? Suivez la file jusqu'au nid et ne vaporisez rien. Traitement à partir de 120 $, taxes incluses. Appelez au 514 582-4400.",
+      description: "Des fourmis dans la cuisine? Suivez la file jusqu'au nid et ne vaporisez rien. L'inspection est gratuite. Appelez au 514 582-4400.",
       heading: 'Fourmis dans la maison à Montréal',
       summary: "Une file de fourmis relie leur nid à quelque chose à manger. Suivez-la jusqu'à la fissure d'où elles sortent, rangez la nourriture et ne vaporisez pas : l'insecticide peut diviser la colonie en plusieurs nids. Si elles sont grosses et noires, lisez plutôt la page sur les [fourmis charpentières](pest/carpenter-ants).",
       imageCaption: "La fourmi de pavé est petite, brune ou noire. Elle niche surtout dehors, sous les dalles et l'asphalte.",
@@ -178,13 +178,13 @@ const ants: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour les fourmis?',
-          answer: "Chez nous, le traitement d'un logement commence à 120 $, taxes incluses. Le montant dépend du nombre de fourmis et de l'endroit où se trouve le nid. Les autres prix sont sur la page des [prix](prices).",
+          answer: "Le montant dépend du nombre de fourmis et de l'endroit où se trouve le nid. Le [calculateur](quote) donne une estimation.",
         },
       ],
     },
     en: {
       title: 'Ant exterminator in Montreal | SN Pest Control',
-      description: 'Ants in the kitchen? Follow the line back to the nest and put the spray away. Treatment starts at $120, taxes included. Call us at 514 582-4400.',
+      description: 'Ants in the kitchen? Follow the line back to the nest and put the spray away. The inspection is free. Call us at 514 582-4400.',
       heading: 'Ants in your home in Montreal',
       summary: 'A line of ants runs between the nest and something they are eating. Follow it to the crack they come out of, put the food away and do not spray, because insecticide can split one colony into several. If they are big and black, go to our page on [carpenter ants](pest/carpenter-ants).',
       imageCaption: 'Pavement ants are small and brown or black. They mostly nest outdoors, under slabs and asphalt.',
@@ -350,7 +350,7 @@ const ants: Pest = {
         },
         {
           question: 'How much does an ant exterminator cost?',
-          answer: 'Treatment for an apartment starts at $120, taxes included. The price depends on how many ants there are and where the nest is. The rest of our prices are on the [prices](prices) page.',
+          answer: 'The price depends on how many ants there are and where the nest is. The [calculator](quote) gives an estimate.',
         },
       ],
     },

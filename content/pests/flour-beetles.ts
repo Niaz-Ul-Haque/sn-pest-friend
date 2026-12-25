@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const flourBeetles: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/bugs-in-food', 'pest/weevils', 'pest/pantry-moths', 'pest/booklice', 'guide/restaurant-pests'],
   sources: [
     { label: 'Commission canadienne des grains, tribolium rouge de la farine', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/tribolium-rouge-farine.html' },
@@ -129,7 +129,7 @@ const flourBeetles: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les triboliums?',
-          answer: "On n'affiche pas de prix pour ces insectes, parce que le ménage suffit souvent. Envoyez une photo [par WhatsApp](whatsapp). Si une visite est utile, l'inspection est gratuite et on vous dit le prix par téléphone.",
+          answer: "Souvent rien, parce que le ménage suffit. Envoyez une photo [par WhatsApp](whatsapp). Si une visite est utile, l'inspection est gratuite et on vous dit le prix par téléphone.",
         },
       ],
     },
@@ -250,7 +250,7 @@ const flourBeetles: Pest = {
         },
         {
           question: 'How much does treatment for flour beetles cost?',
-          answer: 'We do not post a price for these insects, because cleaning is often enough. Send us a photo [on WhatsApp](whatsapp). If a visit would help, the inspection is free and we tell you the price by phone.',
+          answer: 'Often nothing, because cleaning is enough. Send us a photo [on WhatsApp](whatsapp). If a visit would help, the inspection is free and we tell you the price by phone.',
         },
       ],
     },

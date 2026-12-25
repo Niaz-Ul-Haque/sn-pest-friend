@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const fleas: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/bed-bug-bites', 'pest/bed-bugs', 'pest/ticks', 'guide/who-pays-exterminator', 'prices', 'guide/get-rid-of-fleas'],
   sources: [
     { label: 'Santé Canada, puces', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/puces.html' },
@@ -12,8 +12,8 @@ const fleas: Pest = {
   ],
   text: {
     fr: {
-      title: 'Puces à Montréal : traitement à partir de 120 $',
-      description: "Puces dans le logement, avec ou sans animal : les reconnaître, quoi faire aujourd'hui et comment on les traite. Dès 120 $, taxes incluses. 514 582-4400.",
+      title: 'Puces à Montréal : les reconnaître et les traiter',
+      description: "Puces dans le logement, avec ou sans animal : les reconnaître, quoi faire aujourd'hui et comment on les traite. Inspection gratuite, 514 582-4400.",
       heading: 'Puces dans la maison : comment vous en débarrasser',
       summary: "Passez l'aspirateur tous les jours, lavez la literie à l'eau chaude et faites traiter l'animal par un vétérinaire en même temps que le logement. Les puces piquent surtout les chevilles et le bas des jambes. Les piqûres démangent et peuvent causer une réaction allergique.",
       imageCaption: "Une puce mesure de 1 à 4 mm. Son corps aplati se faufile entre les poils de l'animal.",
@@ -38,7 +38,7 @@ const fleas: Pest = {
         "Si vous êtes locataire, écrivez à votre propriétaire avant de payer. Notre guide explique [qui paie l'exterminateur](guide/who-pays-exterminator).",
       ],
       treatment: [
-        "Le traitement d'un logement commence à 120 $, taxes incluses. L'inspection et la soumission sont gratuites. On regarde d'abord où l'animal dort, puis les tapis, les meubles rembourrés et les plinthes, parce que c'est là que tombent les œufs.",
+        "L'inspection et la soumission sont gratuites. On regarde d'abord où l'animal dort, puis les tapis, les meubles rembourrés et les plinthes, parce que c'est là que tombent les œufs.",
         "On applique ensuite un insecticide homologué par Santé Canada, selon son étiquette. Les personnes et les animaux doivent être sortis pendant l'application, et le technicien vous dit à quelle heure rentrer. Aucun produit ne traverse le cocon. Vous verrez donc de nouvelles puces pendant environ deux semaines, le temps que les derniers cocons s'ouvrent. L'aspirateur accélère leur sortie, alors continuez à le passer.",
         "On ne traite pas les animaux. Prenez rendez-vous chez le vétérinaire pour la même journée, ou presque. Un chien qui rentre à la maison avec ses puces remet des œufs dans le tapis le soir même.",
         {
@@ -127,7 +127,7 @@ const fleas: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les puces à Montréal?',
-          answer: "Chez nous, à partir de 120 $ pour un logement, taxes incluses. Une infestation plus grave coûte plus cher. Le détail est sur la page des [prix](prices), et la soumission est gratuite.",
+          answer: "Le prix dépend de la grandeur du logement et de la gravité de l'infestation. Le [calculateur](quote) donne une estimation, et la soumission est gratuite.",
         },
         {
           question: 'Faut-il sortir de la maison pendant le traitement?',
@@ -144,8 +144,8 @@ const fleas: Pest = {
       ],
     },
     en: {
-      title: 'Flea exterminator in Montreal, from $120',
-      description: 'Fleas at home, with or without a pet: how to recognize them, what to do today and how we treat them. From $120, taxes included. Call 514 582-4400.',
+      title: 'Flea exterminator in Montreal',
+      description: 'Fleas at home, with or without a pet: how to recognize them, what to do today and how we treat them. Free inspection. Call 514 582-4400.',
       heading: 'Fleas in your home: how to get rid of them',
       summary: 'Vacuum every day, wash bedding in hot water, and have a vet treat your pet at the same time as the home. Fleas mostly bite ankles and lower legs. The bites itch and some people have an allergic reaction.',
       imageCaption: 'A flea is 1 to 4 mm long. Its narrow body slips easily between hairs.',
@@ -170,7 +170,7 @@ const fleas: Pest = {
         'If you rent, write to your landlord before you pay for anything. Our guide explains [who pays the exterminator](guide/who-pays-exterminator).',
       ],
       treatment: [
-        'Treating an apartment starts at $120, taxes included. The inspection and the quote are free. We start where your pet sleeps, then check carpets, upholstered furniture and baseboards, because that is where the eggs fall.',
+        'The inspection and the quote are free. We start where your pet sleeps, then check carpets, upholstered furniture and baseboards, because that is where the eggs fall.',
         'We then apply an insecticide registered by Health Canada, following its label. People and pets have to be out during the application, and the technician tells you what time to come back. No product gets through the cocoon, so expect to see new fleas for about two weeks while the last ones hatch. Keep vacuuming. It makes them come out sooner.',
         'We do not treat animals. Book the vet for the same day, or close to it. A dog that comes home with its fleas will drop eggs in the carpet that same evening.',
         {
@@ -259,7 +259,7 @@ const fleas: Pest = {
         },
         {
           question: 'How much does flea treatment cost in Montreal?',
-          answer: 'It starts at $120 for an apartment, taxes included. A heavier infestation costs more. The details are on our [prices](prices) page, and the quote is free.',
+          answer: 'The price depends on the size of your home and how bad the infestation is. The [calculator](quote) gives an estimate, and the quote is free.',
         },
         {
           question: 'Do I have to leave during the treatment?',

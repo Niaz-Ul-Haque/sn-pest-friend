@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const wasps: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/wasp-nest', 'pest/hornets', 'guide/pest-calendar', 'prices'],
   sources: [
     { label: 'Santé Canada, guêpes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/guepes.html' },
@@ -13,7 +13,7 @@ const wasps: Pest = {
   text: {
     fr: {
       title: 'Nid de guêpes à Montréal : traitement et enlèvement',
-      description: "Nid de guêpes près d'une porte, dans le sol ou dans un mur? Ne bouchez pas le trou. À partir de 150 $, taxes incluses. Appelez au 514 582-4400.",
+      description: "Nid de guêpes près d'une porte, dans le sol ou dans un mur? Ne bouchez pas le trou. Soumission gratuite au 514 582-4400.",
       heading: 'Nid de guêpes à la maison',
       summary: "Si personne ne passe près du nid, vous pouvez le laisser : la colonie meurt à la fin de l'automne. Appelez s'il est près d'une porte, dans le sol ou dans un mur, ou si quelqu'un chez vous est allergique aux piqûres. Quand les guêpes entrent par un trou du mur, laissez ce trou ouvert.",
       imageCaption: 'La guêpe germanique est jaune et noire. Santé Canada la considère comme la plus agressive des guêpes communes.',
@@ -160,7 +160,7 @@ const wasps: Pest = {
       faqs: [
         {
           question: 'Quel est le prix pour enlever un nid de guêpes?',
-          answer: "À partir de 150 $, taxes incluses, pour un logement ou une maison. La hauteur du nid et l'accès peuvent faire monter le montant. Voyez les [prix](prices) ou appelez avec une photo.",
+          answer: "Ça dépend surtout de la hauteur du nid et de l'accès. Le [calculateur](quote) donne une estimation. Vous pouvez aussi appeler et envoyer une photo.",
         },
         {
           question: 'Quand faut-il enlever un nid de guêpes?',
@@ -186,7 +186,7 @@ const wasps: Pest = {
     },
     en: {
       title: 'Wasp nest removal in Montreal | SN Pest Control',
-      description: 'Wasp nest near a door, in the ground or inside a wall? Do not plug the hole. Treatment starts at $150, taxes included. Call us at 514 582-4400.',
+      description: 'Wasp nest near a door, in the ground or inside a wall? Do not plug the hole. The quote is free. Call us at 514 582-4400.',
       heading: 'Wasp nests at home',
       summary: 'If nobody walks near the nest, you can leave it, because the colony dies in late fall. Call us if it is near a door, in the ground or in a wall, or if someone at home is allergic to stings. When wasps are using a hole in the wall, leave that hole open.',
       imageCaption: 'The German yellowjacket is yellow and black. Health Canada considers it the most aggressive of the common wasps.',
@@ -333,7 +333,7 @@ const wasps: Pest = {
       faqs: [
         {
           question: 'How much does wasp nest removal cost?',
-          answer: 'From $150, taxes included, for an apartment or a house. The price goes up if the nest is high or hard to reach. See our [prices](prices) or call with a photo.',
+          answer: 'It mostly depends on how high the nest is and how easy it is to reach. The [calculator](quote) gives an estimate, or you can call and send a photo.',
         },
         {
           question: 'When should I remove a wasp nest?',

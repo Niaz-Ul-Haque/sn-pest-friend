@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const earwigs: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/woodlice', 'pest/spiders', 'pest/centipedes', 'guide/pest-calendar', 'pest/crickets'],
   sources: [
     { label: 'Espace pour la vie, perce-oreilles', url: 'https://espacepourlavie.ca/insectes-arthropodes/perce-oreilles' },
@@ -138,7 +138,7 @@ const earwigs: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les perce-oreilles?',
-          answer: "À partir de 100 $ pour un logement, taxes incluses. L'inspection et la soumission sont gratuites. Les prix par type de bâtiment sont sur la page des [prix](prices).",
+          answer: "Ça dépend du type de bâtiment et de ce qu'il y a à faire dehors comme dedans. L'inspection et la soumission sont gratuites, et le [calculateur](quote) donne une première estimation.",
         },
       ],
     },
@@ -270,7 +270,7 @@ const earwigs: Pest = {
         },
         {
           question: 'How much does earwig treatment cost?',
-          answer: 'It starts at $100 for an apartment, taxes included. The inspection and quote are free. Prices by type of building are on the [prices](prices) page.',
+          answer: 'It depends on the type of building and how much there is to do inside and out. The inspection and quote are free, and the [calculator](quote) gives a first estimate.',
         },
       ],
     },

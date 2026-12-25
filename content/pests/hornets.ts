@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const hornets: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/wasps', 'guide/wasp-nest', 'guide/pest-calendar', 'contact'],
   sources: [
     { label: 'Gouvernement du Québec, frelons, guêpes et abeilles', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/prevention-biosecurite/sante-abeilles/frelons-guepes-abeilles' },
@@ -173,7 +173,7 @@ const hornets: Pest = {
         },
         {
           question: "Combien coûte l'enlèvement d'un gros nid gris?",
-          answer: "On donne le prix au téléphone ou sur photo, selon la hauteur et l'accès. La soumission est gratuite. Pour les autres guêpes, le prix de départ est sur la page des [prix](prices).",
+          answer: "On donne le prix au téléphone ou sur photo, selon la hauteur et l'accès. La soumission est gratuite. Pour les autres [guêpes](pest/wasps), le [calculateur](quote) donne une estimation.",
         },
       ],
     },
@@ -338,7 +338,7 @@ const hornets: Pest = {
         },
         {
           question: 'How much does it cost to remove a big grey nest?',
-          answer: 'We price it by phone or from a photo, based on height and access. The quote is free. For other wasps, the starting price is on our [prices](prices) page.',
+          answer: 'We price it by phone or from a photo, based on height and access. The quote is free. For other [wasps](pest/wasps), the [calculator](quote) gives an estimate.',
         },
       ],
     },

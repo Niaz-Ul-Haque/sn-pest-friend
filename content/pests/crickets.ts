@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const crickets: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/centipedes', 'pest/woodlice', 'pest/clothes-moths', 'guide/pest-calendar'],
   sources: [
     { label: 'Agriculture Canada, The Insects and Arachnids of Canada, partie 14, Vickery et Kevan (1985, PDF de 53 Mo)', url: 'https://orthsoc.org/sina/literature/vickerykevan1985.pdf' },
@@ -126,7 +126,7 @@ const crickets: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des grillons?',
-          answer: "On n'affiche pas de prix pour les grillons. Appelez au 514 582-4400 ou envoyez une photo, et on vous dira si des pièges suffisent. L'inspection est gratuite.",
+          answer: "Ça dépend de ce qu'il y a à faire. Appelez au 514 582-4400 ou envoyez une photo, et on vous dira si des pièges suffisent. L'inspection est gratuite.",
         },
       ],
     },
@@ -244,7 +244,7 @@ const crickets: Pest = {
         },
         {
           question: 'How much does an exterminator charge for crickets?',
-          answer: 'We do not post a price for crickets. Call 514 582-4400 or send a photo, and we will tell you if traps are enough. The inspection is free.',
+          answer: 'It depends on what needs doing. Call 514 582-4400 or send a photo, and we will tell you if traps are enough. The inspection is free.',
         },
       ],
     },

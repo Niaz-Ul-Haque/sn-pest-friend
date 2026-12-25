@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const silverfish: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/booklice', 'pest/centipedes', 'pest/carpet-beetles', 'pest/cockroaches'],
   sources: [
     { label: "Santé Canada, lépisme argenté (poisson d'argent) et thermobie", url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/lepisme-argente-et-thermobie.html' },
@@ -12,8 +12,8 @@ const silverfish: Pest = {
   ],
   text: {
     fr: {
-      title: "Poissons d'argent à Montréal : traitement dès 100 $",
-      description: "Un poisson d'argent dans le bain n'est pas dangereux, mais il signale une pièce trop humide. Quoi faire ce soir, et à partir de quand traiter à Montréal.",
+      title: "Poissons d'argent à Montréal : causes et traitement",
+      description: "Un poisson d'argent dans le bain n'est pas dangereux, mais il signale une pièce trop humide. Quoi faire ce soir, et quand faire traiter à Montréal.",
       heading: "Poissons d'argent dans la maison",
       summary: "Le poisson d'argent (lépisme argenté) ne pique pas et ne rend pas malade. Il vit dans les pièces humides et mange de l'amidon, du papier et des miettes. Asséchez la salle de bain, passez l'aspirateur et posez des pièges. Traitez si vous en voyez encore toutes les semaines.",
       imageCaption: "Un adulte mesure de 10 à 15 mm et se termine par trois filaments.",
@@ -142,12 +142,12 @@ const silverfish: Pest = {
         },
         {
           question: "Combien coûte un traitement contre les poissons d'argent?",
-          answer: "À partir de 100 $ pour un logement, taxes incluses. L'inspection est gratuite. En location, lisez d'abord [qui paie l'exterminateur](guide/who-pays-exterminator), puis voyez la page des [prix](prices).",
+          answer: "Le prix dépend du travail à faire dans le logement. L'inspection est gratuite. En location, lisez d'abord [qui paie l'exterminateur](guide/who-pays-exterminator).",
         },
       ],
     },
     en: {
-      title: 'Silverfish exterminator in Montreal, from $100',
+      title: 'Silverfish exterminator in Montreal',
       description: 'A silverfish in the tub will not hurt you, but it does mean the room is too damp. What to do tonight, and when treatment in Montreal is worth paying for.',
       heading: 'Silverfish in your home',
       summary: 'Silverfish do not bite or make people sick. They live in damp rooms and eat starch, paper and crumbs. Dry out the bathroom, vacuum along the baseboards and set jar traps. Pay for treatment if you still see them every week after that.',
@@ -277,7 +277,7 @@ const silverfish: Pest = {
         },
         {
           question: 'How much does silverfish treatment cost?',
-          answer: 'It starts at $100 for an apartment, taxes included, and the inspection is free. If you rent, read [who pays the exterminator](guide/who-pays-exterminator) first, then check the [prices](prices) page.',
+          answer: 'The price depends on how much work your home needs, and the inspection is free. If you rent, read [who pays the exterminator](guide/who-pays-exterminator) first.',
         },
       ],
     },

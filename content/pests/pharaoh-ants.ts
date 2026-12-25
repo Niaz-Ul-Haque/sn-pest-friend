@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const pharaohAnts: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/tiny-ants', 'pest/pavement-ants', 'pest/ants', 'guide/who-pays-exterminator', 'commercial'],
   sources: [
     { label: 'Alberta Health Services, pharaoh ants', url: 'https://myhealth.alberta.ca/alberta/pages/pests-pharaoh-ants.aspx' },
@@ -137,7 +137,7 @@ const pharaohAnts: Pest = {
         },
         {
           question: 'Combien coûte le traitement?',
-          answer: "À partir de 120 $, taxes incluses, pour un logement. Pour un immeuble, le prix dépend du nombre de logements, et l'inspection et la soumission sont gratuites.",
+          answer: "Le prix dépend surtout du nombre de logements touchés. L'inspection et la soumission sont gratuites.",
         },
       ],
     },
@@ -266,7 +266,7 @@ const pharaohAnts: Pest = {
         },
         {
           question: 'How much does treatment cost?',
-          answer: 'From $120, taxes included, for one apartment. For a building, the price depends on the number of units, and the inspection and quote are free.',
+          answer: 'It depends mainly on how many units are affected. The inspection and quote are free.',
         },
       ],
     },

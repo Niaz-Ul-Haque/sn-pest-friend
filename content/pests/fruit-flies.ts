@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const fruitFlies: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/get-rid-of-fruit-flies', 'pest/drain-flies', 'pest/house-flies', 'pest/pantry-moths', 'commercial'],
   sources: [
     { label: 'University of Kentucky, fruit flies', url: 'https://entomology.mgcafe.uky.edu/ef621' },
@@ -12,8 +12,8 @@ const fruitFlies: Pest = {
   ],
   text: {
     fr: {
-      title: 'Mouches à fruits à Montréal : causes, solutions et prix',
-      description: "Des mouches à fruits dans la cuisine? Trouvez ce qui fermente, posez un piège au vinaigre et elles meurent en deux semaines environ. Traitement dès 100 $.",
+      title: 'Mouches à fruits à Montréal : causes et solutions',
+      description: 'Des mouches à fruits dans la cuisine? Trouvez ce qui fermente, posez un piège au vinaigre et elles meurent en deux semaines environ.',
       heading: 'Mouches à fruits : trouver ce qui fermente et les éliminer',
       summary: "Les mouches à fruits pondent dans tout ce qui est humide et qui fermente : un fruit, un oignon, une canette vide, une vadrouille, un drain. Jetez ou nettoyez cette source et posez un piège au vinaigre de cidre. Les dernières meurent en deux semaines environ.",
       imageCaption: 'Environ 3 mm, le corps brun clair et souvent les yeux rouges.',
@@ -21,7 +21,6 @@ const fruitFlies: Pest = {
         { label: 'Taille', value: '3 mm environ' },
         { label: 'Reproduction', value: "Jusqu'à 500 œufs, adultes en une semaine" },
         { label: 'Saison', value: "Fin de l'été et automne, mais possible à l'année" },
-        { label: 'Prix', value: 'À partir de 100 $, taxes incluses' },
       ],
       signs: [
         {
@@ -51,7 +50,7 @@ const fruitFlies: Pest = {
       treatment: [
         "Vous pouvez régler la plupart des cas vous-même, pour le prix d'un pot de vinaigre. Notre [guide étape par étape](guide/get-rid-of-fruit-flies) détaille le grand ménage. Une visite vaut son prix quand les mouches reviennent après, quand la source est introuvable ou quand vous tenez un café, un bar ou un [restaurant](guide/restaurant-pests).",
         "Le technicien cherche l'endroit où elles pondent, y compris derrière les comptoirs, dans les drains de plancher et sous les électros. Il vous montre quoi nettoyer ou réparer. Un insecticide tue les mouches qui volent, mais d'autres naissent tant que la source est là. C'est pourquoi on règle la source en premier. Si on applique un produit, il est homologué par Santé Canada, et tout le monde sort pendant ce temps, animaux compris.",
-        "Le traitement commence à 100 $ pour un logement, taxes incluses. Les autres montants sont sur la page des [prix](prices).",
+        "Le prix d'une visite dépend de l'endroit où se cache la source et de la grandeur du local. Le [calculateur](quote) donne une estimation, et l'inspection est gratuite.",
       ],
       identification: [
         "Quatre petites mouches vivent dans nos logements, et chacune a sa source. Le tableau en compare trois. La quatrième, le [phoride](pest/phorid-flies), a le dos bossu et court au lieu de s'envoler. Regardez l'insecte de près avant de nettoyer quoi que ce soit.",
@@ -137,13 +136,13 @@ const fruitFlies: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour les mouches à fruits?',
-          answer: "Chez nous, à partir de 100 $ pour un logement, taxes incluses. Essayez d'abord le ménage et le piège pendant deux semaines. Si ça continue, [demandez une soumission](quote), c'est gratuit.",
+          answer: "Ça dépend du travail à faire, surtout de l'endroit où elles pondent. Essayez d'abord le ménage et le piège pendant deux semaines. Si ça continue, [demandez une soumission](quote), c'est gratuit.",
         },
       ],
     },
     en: {
-      title: 'Fruit flies in Montreal: causes, fixes and price',
-      description: 'Fruit flies in the kitchen? Find what is fermenting, set a cider vinegar trap and the rest die off in about two weeks. Treatment from $100, taxes included.',
+      title: 'Fruit flies in Montreal: causes and fixes',
+      description: 'Fruit flies in the kitchen? Find what is fermenting, set a cider vinegar trap and the rest die off in about two weeks.',
       heading: 'Fruit flies: find what is fermenting and get rid of them',
       summary: 'Fruit flies lay eggs in anything damp and fermenting: fruit, an onion, an empty can, a mop, a drain. Throw out or clean that source and set a cider vinegar trap. The last ones die off within about two weeks.',
       imageCaption: 'About 3 mm long, with a light brown body and usually red eyes.',
@@ -151,7 +150,6 @@ const fruitFlies: Pest = {
         { label: 'Size', value: 'About 3 mm' },
         { label: 'Breeding', value: 'Up to 500 eggs, adults within a week' },
         { label: 'Season', value: 'Late summer and fall, possible all year' },
-        { label: 'Price', value: 'From $100, taxes included' },
       ],
       signs: [
         {
@@ -181,7 +179,7 @@ const fruitFlies: Pest = {
       treatment: [
         'You can fix most cases yourself for the price of a bottle of vinegar. Our [step-by-step guide](guide/get-rid-of-fruit-flies) covers the full cleanup. A visit is worth paying for when the flies return afterward, when you cannot find the source, or when you run a café, bar or [restaurant](guide/restaurant-pests).',
         'The technician looks for where they are breeding, including behind counters, in floor drains and under appliances, and shows you what to clean or repair. Insecticide kills the flies in the air, but more hatch as long as the source is there. That is why we deal with the source first. If we apply a product, it is registered by Health Canada, and everyone leaves during the application, pets included.',
-        'Treatment starts at $100 for an apartment, taxes included. Other amounts are on the [prices](prices) page.',
+        'What a visit costs depends on where the source is and how big the place is. The [calculator](quote) gives an estimate, and the inspection is free.',
       ],
       identification: [
         'Four kinds of small fly are common indoors, and each has its own source. The table compares three of them. The fourth, the [phorid fly](pest/phorid-flies), has a humped back and runs instead of flying off. Look at one up close before you clean anything.',
@@ -267,7 +265,7 @@ const fruitFlies: Pest = {
         },
         {
           question: 'How much does a fruit fly exterminator cost?',
-          answer: 'It starts at $100 for an apartment, taxes included. Try the cleanup and the trap for two weeks first. If they are still there, [ask for a quote](quote). It is free.',
+          answer: 'It depends on the work needed, mostly on where they are breeding. Try the cleanup and the trap for two weeks first. If they are still there, [ask for a quote](quote). It is free.',
         },
       ],
     },

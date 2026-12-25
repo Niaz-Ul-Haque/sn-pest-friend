@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const phoridFlies: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/small-flies', 'pest/drain-flies', 'guide/restaurant-pests', 'guide/dead-mouse-smell', 'commercial'],
   sources: [
     { label: 'North Carolina State University Extension, phorid flies', url: 'https://content.ces.ncsu.edu/phorid-flies' },
@@ -141,7 +141,7 @@ const phoridFlies: Pest = {
         },
         {
           question: 'Combien coûte une visite pour des phorides?',
-          answer: "Il n'y a pas de prix affiché, parce que tout dépend de l'endroit où se cache la source. Appelez au 514 582-4400 et on vous donne un prix par téléphone. L'inspection est gratuite.",
+          answer: "Tout dépend de l'endroit où se cache la source. Appelez au 514 582-4400 et on vous donne un prix par téléphone. L'inspection est gratuite.",
         },
       ],
     },
@@ -274,7 +274,7 @@ const phoridFlies: Pest = {
         },
         {
           question: 'How much does a visit for phorid flies cost?',
-          answer: 'There is no posted price, because it depends on where the source is hiding. Call 514 582-4400 and we will give you a price by phone. The inspection is free.',
+          answer: 'It depends on where the source is hiding. Call 514 582-4400 and we will give you a price by phone. The inspection is free.',
         },
       ],
     },

@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const bedBugs: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/bed-bug-bites', 'guide/prepare-bed-bug-treatment', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'guide/moving-day'],
   sources: [
     { label: 'Ville de Montréal, punaises de lit', url: 'https://montreal.ca/sujets/punaises-de-lit' },
@@ -14,7 +14,7 @@ const bedBugs: Pest = {
   text: {
     fr: {
       title: 'Exterminateur de punaises de lit à Montréal',
-      description: 'Taches noires sur le matelas, piqûres au réveil? Les signes à vérifier, quoi faire ce soir et comment se passe un traitement. Dès 150 $. 514 582-4400.',
+      description: 'Taches noires sur le matelas, piqûres au réveil? Les signes à vérifier, quoi faire ce soir et comment on traite. Inspection gratuite. 514 582-4400.',
       heading: 'Extermination de punaises de lit à Montréal',
       summary: "Une punaise vivante, une peau vide ou des points noirs dans les coutures du matelas veulent dire que vous en avez. Continuez de dormir dans la même chambre, ne vaporisez rien et mettez une punaise dans un sac transparent. Appelez-nous ensuite, l'inspection est gratuite.",
       imageCaption: "Avant son repas, la punaise est plate et brune. Après, elle s'allonge et devient rouge foncé.",
@@ -61,7 +61,7 @@ const bedBugs: Pest = {
             "Dites-nous s'il y a chez vous des animaux, un aquarium ou une personne qui se déplace difficilement.",
           ],
         },
-        "Au retour, aérez et ne marchez pas pieds nus pendant 48 heures. Un œuf peut éclore jusqu'à 17 jours après la ponte, alors un deuxième traitement peut être nécessaire. Il coûte 75 $. La garantie dure en général de 30 à 90 jours.",
+        "Au retour, aérez et ne marchez pas pieds nus pendant 48 heures. Un œuf peut éclore jusqu'à 17 jours après la ponte, alors un deuxième traitement peut être nécessaire. Demandez-nous si votre prix le comprend et dans quels cas la garantie s'applique. La garantie dure en général de 30 à 90 jours.",
       ],
       identification: [
         "Le premier insecte qu'on trouve dans une chambre n'est pas toujours une punaise de lit. Les puces et les anthrènes sont souvent en cause, et le traitement change.",
@@ -169,13 +169,13 @@ const bedBugs: Pest = {
         },
         {
           question: "Combien coûte l'extermination de punaises de lit?",
-          answer: "À partir de 150 $ pour un logement, taxes incluses, et 75 $ pour un deuxième traitement. Le nombre de pièces et l'ampleur de l'infestation changent le montant. On vous donne le prix après l'inspection, avant de commencer.",
+          answer: "Le prix dépend surtout du nombre de pièces à traiter, en particulier celles où on dort, et de l'ampleur de l'infestation. Un deuxième traitement peut être nécessaire, alors demandez s'il est compris. On vous donne le prix après l'inspection, avant de commencer.",
         },
       ],
     },
     en: {
       title: 'Bed bug exterminator in Montreal | SN Pest Control',
-      description: 'Black spots on the mattress or bites in the morning? Signs to check, what to do tonight and how a treatment works. From $150. 514 582-4400.',
+      description: 'Black spots on the mattress or bites in the morning? Signs to check, what to do tonight and how a treatment works. Free inspection. 514 582-4400.',
       heading: 'Bed bug extermination in Montreal',
       summary: 'A live bug, an empty skin or black dots along the mattress seams mean you have bed bugs. Keep sleeping in the same bedroom, do not spray anything and put one bug in a clear bag. Then call us for a free inspection.',
       imageCaption: 'Before a meal a bed bug is flat and brown. Afterward it is longer and dark red.',
@@ -222,7 +222,7 @@ const bedBugs: Pest = {
             'Tell us if you have pets, an aquarium or someone who has trouble getting around.',
           ],
         },
-        'When you return, air the place out and do not go barefoot for 48 hours. An egg can hatch up to 17 days after it is laid, so a second treatment may be needed. It costs $75. The warranty usually runs 30 to 90 days.',
+        'When you return, air the place out and do not go barefoot for 48 hours. An egg can hatch up to 17 days after it is laid, so a second treatment may be needed. Ask us whether your price includes it and when the warranty applies. The warranty usually runs 30 to 90 days.',
       ],
       identification: [
         'The first insect you find in a bedroom is not always a bed bug. Fleas and carpet beetles are common suspects, and each needs a different treatment.',
@@ -330,7 +330,7 @@ const bedBugs: Pest = {
         },
         {
           question: 'How much does bed bug treatment cost?',
-          answer: 'From $150 for an apartment, taxes included, and $75 for a second treatment. The price depends on the number of rooms and the size of the infestation. You get the price after the inspection, before we start.',
+          answer: 'It depends mostly on how many rooms need treatment, bedrooms above all, and on how far the infestation has spread. A second treatment may be needed, so ask whether it is included. You get the price after the inspection, before we start.',
         },
       ],
     },

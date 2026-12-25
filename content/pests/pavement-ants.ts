@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const pavementAnts: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/get-rid-of-ants', 'pest/carpenter-ants', 'pest/pharaoh-ants', 'guide/flying-ants', 'guide/red-ants'],
   sources: [
     { label: 'Penn State Extension, pavement ant', url: 'https://extension.psu.edu/pavement-ant' },
@@ -141,7 +141,7 @@ const pavementAnts: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des fourmis de pavé?',
-          answer: "À partir de 120 $, taxes incluses, pour un logement. L'inspection et la soumission sont gratuites, et on vous dira si un appât acheté en magasin suffit.",
+          answer: "Ça dépend du travail à faire, et il n'y en a parfois aucun. L'inspection et la soumission sont gratuites, et on vous dira si un appât acheté en magasin suffit.",
         },
       ],
     },
@@ -273,7 +273,7 @@ const pavementAnts: Pest = {
         },
         {
           question: 'How much does an exterminator cost for pavement ants?',
-          answer: 'From $120, taxes included, for one apartment. The inspection and quote are free, and we will tell you if a store-bought bait is enough.',
+          answer: 'It depends on the work needed, and sometimes there is none. The inspection and quote are free, and we will tell you if a store-bought bait is enough.',
         },
       ],
     },

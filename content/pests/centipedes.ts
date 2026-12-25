@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const centipedes: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/silverfish', 'pest/woodlice', 'pest/spiders', 'pest/cockroaches', 'pest/crickets'],
   sources: [
     { label: 'Santé Canada, scolopendres, mille-pattes et cloportes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html' },
@@ -138,7 +138,7 @@ const centipedes: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les scutigères?',
-          answer: "À partir de 100 $ pour un logement, taxes incluses. Si les pièges montrent des coquerelles, c'est [leur traitement](pest/cockroaches) qu'il vous faut, à partir de 120 $. Voyez la page des [prix](prices).",
+          answer: "Le prix dépend de la grandeur du logement et du nombre que vous voyez. Si les pièges montrent des coquerelles, c'est [leur traitement](pest/cockroaches) qu'il vous faut. Le [calculateur](quote) donne une estimation pour les deux.",
         },
       ],
     },
@@ -270,7 +270,7 @@ const centipedes: Pest = {
         },
         {
           question: 'How much does house centipede treatment cost?',
-          answer: 'It starts at $100 for an apartment, taxes included. If the traps show cockroaches, you need [cockroach treatment](pest/cockroaches) instead, which starts at $120. See the [prices](prices) page.',
+          answer: 'It depends on the size of your home and how many you are seeing. If the traps show cockroaches, you need [cockroach treatment](pest/cockroaches) instead. The [calculator](quote) gives an estimate for either one.',
         },
       ],
     },

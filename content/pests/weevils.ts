@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const weevils: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/bugs-in-food', 'pest/flour-beetles', 'pest/pantry-moths', 'guide/small-bugs', 'commercial'],
   sources: [
     { label: 'Commission canadienne des grains, huit insectes ravageurs', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/huit-insectes.html' },
@@ -132,7 +132,7 @@ const weevils: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des charançons?',
-          answer: "On n'affiche pas de prix, parce que la plupart des gens règlent le problème en jetant un sac. Si une visite est utile, on vous donne le prix par téléphone. L'inspection est gratuite.",
+          answer: "Souvent rien, parce que la plupart des gens règlent le problème en jetant un sac. Si une visite est utile, on vous donne le prix par téléphone. L'inspection est gratuite.",
         },
       ],
     },
@@ -256,7 +256,7 @@ const weevils: Pest = {
         },
         {
           question: 'How much does an exterminator cost for weevils?',
-          answer: 'We do not post a price, because most people solve this by throwing out one bag. If a visit would help, we give you the price by phone. The inspection is free.',
+          answer: 'Often nothing, since most people solve this by throwing out one bag. If a visit would help, we give you the price by phone. The inspection is free.',
         },
       ],
     },

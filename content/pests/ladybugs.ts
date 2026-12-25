@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const ladybugs: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/winter-insects', 'pest/stink-bugs', 'pest/boxelder-bugs', 'pest/cluster-flies', 'pest/carpet-beetles'],
   sources: [
     { label: 'Santé Canada, coccinelles', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/coccinelles.html' },
@@ -52,7 +52,7 @@ const ladybugs: Pest = {
       treatment: [
         "Quelques coccinelles dans une fenêtre ne demandent pas d'exterminateur. Santé Canada écrit que le seul moyen de lutter contre elles est de les empêcher d'entrer. À l'intérieur, l'[Université du Kentucky](https://entomology.mgcafe.uky.edu/ef416) déconseille en général les insecticides, qui donnent peu de résultats et peuvent tacher. Notre guide sur les [insectes d'hiver](guide/winter-insects) explique ce qui arrive quand on vaporise un mur plein d'insectes endormis.",
         "Appelez-nous si elles sortent par dizaines semaine après semaine et que vous ne trouvez pas d'où, ou si l'insecte ne correspond pas au tableau plus bas. On l'identifie et on cherche par où il passe. L'inspection est gratuite.",
-        "On n'affiche pas de prix pour les coccinelles : il se donne par téléphone, au 514 582-4400. Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour nommer l'insecte. Si un produit s'avère utile, il doit être homologué par Santé Canada et appliqué selon son étiquette, et tout le monde sort pendant l'application, animaux compris.",
+        "Pour les coccinelles, le prix se donne par téléphone, au 514 582-4400. Une photo envoyée [par WhatsApp](whatsapp) suffit souvent pour nommer l'insecte. Si un produit s'avère utile, il doit être homologué par Santé Canada et appliqué selon son étiquette, et tout le monde sort pendant l'application, animaux compris.",
       ],
       identification: [
         "Le nombre de points ne vous aidera pas beaucoup. Une coccinelle asiatique peut en avoir 18 ou aucun, et ils pâlissent avec l'âge. Regardez plutôt la plaque blanche juste derrière la tête. Des marques noires y dessinent un M, ou un W selon le côté d'où vous la regardez. Chez certaines, le M est rempli et ressemble à une grosse tache.",
@@ -169,7 +169,7 @@ const ladybugs: Pest = {
       treatment: [
         'A few ladybugs on a window do not call for an exterminator. Health Canada says the only way to control them is to keep them from getting in. Indoors, the [University of Kentucky](https://entomology.mgcafe.uky.edu/ef416) generally advises against insecticide, which does little and may stain. Our guide to [winter insects](guide/winter-insects) covers what happens when you spray a wall full of sleeping bugs.',
         'Call us if dozens keep coming out week after week and you cannot find where from, or if your insect does not match the table below. We identify it and look for the way in. The inspection is free.',
-        'We do not post a price for ladybugs. We give it by phone at 514 582-4400. A photo [on WhatsApp](whatsapp) is often enough to put a name on the insect. If a product turns out to be useful, it has to be registered by Health Canada and applied according to its label, and people and pets leave while that is done.',
+        'For ladybugs, we give the price by phone at 514 582-4400. A photo [on WhatsApp](whatsapp) is often enough to put a name on the insect. If a product turns out to be useful, it has to be registered by Health Canada and applied according to its label, and people and pets leave while that is done.',
       ],
       identification: [
         'Counting spots will not get you far. An Asian lady beetle can have 18 of them or none, and they fade with age. Check the white plate just behind the head. Black marks there form an M, or a W if you look from the other side. On some beetles the M is filled in and looks like one large blotch.',

@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const millipedes: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/centipedes', 'pest/woodlice', 'pest/earwigs', 'guide/pest-calendar'],
   sources: [
     { label: 'Santé Canada, scolopendres, mille-pattes et cloportes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html' },
@@ -130,7 +130,7 @@ const millipedes: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des mille-pattes?',
-          answer: "Pour des scutigères, le prix commence à 100 $. Pour de vrais mille-pattes, on n'affiche pas de prix, parce qu'une visite est rarement utile. Envoyez d'abord une photo. Si c'est bien un vrai mille-pattes, le balai devrait suffire.",
+          answer: "Le prix pour des [scutigères](pest/centipedes) dépend du travail à faire. Pour de vrais mille-pattes, une visite est rarement utile. Envoyez d'abord une photo. Si c'est bien un vrai mille-pattes, le balai devrait suffire.",
         },
       ],
     },
@@ -252,7 +252,7 @@ const millipedes: Pest = {
         },
         {
           question: 'How much does an exterminator charge for millipedes?',
-          answer: 'For house centipedes, the price starts at $100. We do not post one for millipedes, because a visit is rarely useful. Send a photo first. If it really is a millipede, a broom should do.',
+          answer: 'For [house centipedes](pest/centipedes), the price depends on the work needed. A visit for true millipedes is rarely useful. Send a photo first. If it really is a millipede, a broom should do.',
         },
       ],
     },

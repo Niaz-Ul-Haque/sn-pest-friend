@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const cockroaches: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/get-rid-of-cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'pest/silverfish', 'commercial', 'guide/cockroach-eggs'],
   sources: [
     { label: 'Santé publique de Montréal, coquerelles', url: 'https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes' },
@@ -14,7 +14,7 @@ const cockroaches: Pest = {
   text: {
     fr: {
       title: 'Exterminateur de coquerelles à Montréal | SN Pest Control',
-      description: "Des coquerelles dans la cuisine? Reconnaissez l'espèce, posez des pièges collants ce soir et voyez comment agit le gel-appât. Dès 120 $. 514 582-4400.",
+      description: "Des coquerelles dans la cuisine? Reconnaissez l'espèce, posez des pièges collants ce soir et voyez comment agit le gel-appât. 514 582-4400.",
       heading: 'Extermination de coquerelles à Montréal',
       summary: "Une petite coquerelle brun pâle avec deux lignes foncées derrière la tête vit et se reproduit à l'intérieur. Prenez-la en photo, posez des pièges collants derrière le frigo et sous l'évier, et laissez l'aérosol de côté. On vient ensuite placer du gel-appât dans leurs cachettes.",
       imageCaption: 'La coquerelle germanique se reconnaît aux deux lignes foncées derrière la tête.',
@@ -148,13 +148,13 @@ const cockroaches: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur de coquerelles à Montréal?',
-          answer: "À partir de 120 $ pour un logement, taxes incluses. Une infestation avancée ou plusieurs logements à traiter font monter le montant. Voyez les [prix](prices) ou, pour un restaurant ou un immeuble, la page [commercial](commercial).",
+          answer: 'Le prix dépend du travail à faire. Une infestation avancée ou plusieurs logements en demandent plus. Le [calculateur](quote) donne une estimation. Pour un restaurant ou un immeuble, voyez la page [commercial](commercial).',
         },
       ],
     },
     en: {
       title: 'Cockroach exterminator in Montreal | SN Pest Control',
-      description: 'Cockroaches in the kitchen? Identify the species, set sticky traps tonight and see how gel bait works. From $120, taxes included. Call 514 582-4400.',
+      description: 'Cockroaches in the kitchen? Identify the species, set sticky traps tonight and see how gel bait works. Free inspection. Call 514 582-4400.',
       heading: 'Cockroach extermination in Montreal',
       summary: 'A small, light brown cockroach with two dark lines behind its head lives and breeds indoors. Take a photo, put sticky traps behind the fridge and under the sink, and leave the spray can alone. We then place gel bait where they hide.',
       imageCaption: 'Two dark lines behind the head are the mark of a German cockroach.',
@@ -288,7 +288,7 @@ const cockroaches: Pest = {
         },
         {
           question: 'How much does a cockroach exterminator cost in Montreal?',
-          answer: 'From $120 for an apartment, taxes included. The price goes up for a heavy infestation or if several units need treatment. See our [prices](prices) or, for a restaurant or building, the [commercial](commercial) page.',
+          answer: 'It depends on the work needed. A heavy infestation or several units mean more of it. The [calculator](quote) gives an estimate. For a restaurant or building, see the [commercial](commercial) page.',
         },
       ],
     },

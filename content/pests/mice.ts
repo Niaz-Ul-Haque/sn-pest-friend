@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const mice: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/get-rid-of-mice', 'guide/mouse-or-rat-droppings', 'pest/rats', 'guide/who-pays-exterminator', 'guide/pest-calendar'],
   sources: [
     { label: 'Health Canada, rats and mice', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/rats-mice.html' },
@@ -14,7 +14,7 @@ const mice: Pest = {
   text: {
     fr: {
       title: 'Exterminateur de souris à Montréal | SN Pest Control',
-      description: 'Des crottes dans la cuisine, des bruits dans le mur? Voyez par où les souris entrent dans un plex et quoi faire ce soir. À partir de 120 $. 514 582-4400.',
+      description: 'Des crottes dans la cuisine, des bruits dans le mur? Voyez par où les souris entrent dans un plex et quoi faire ce soir. 514 582-4400.',
       heading: 'Extermination de souris à Montréal',
       summary: "Si vous avez vu une souris, cherchez des crottes de 3 à 6 mm sous l'évier et derrière la cuisinière. S'il y en a, posez des trappes ce soir le long des murs. Il faut ensuite boucher les trous de plus de 6 mm, sinon d'autres entreront.",
       imageCaption: 'La souris commune a de grandes oreilles et une queue à peu près aussi longue que son corps.',
@@ -168,13 +168,13 @@ const mice: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur de souris à Montréal?',
-          answer: "À partir de 120 $ pour un logement, taxes incluses. Le prix monte avec la grandeur du logement, le nombre de souris et les trous à boucher. Consultez les [prix](prices) ou demandez une [soumission](quote).",
+          answer: 'Le prix dépend de la grandeur du logement, du nombre de souris et des trous à boucher. Le [calculateur](quote) donne une estimation, et on confirme le montant après une inspection gratuite.',
         },
       ],
     },
     en: {
       title: 'Mouse exterminator in Montreal | SN Pest Control',
-      description: 'Droppings in the kitchen or scratching in the wall? See how mice get into a Montreal plex and what to do tonight. From $120, taxes included. 514 582-4400.',
+      description: 'Droppings in the kitchen or scratching in the wall? See how mice get into a Montreal plex and what to do tonight. 514 582-4400.',
       heading: 'Mouse extermination in Montreal',
       summary: 'If you saw a mouse, look for droppings 3 to 6 mm long under the sink and behind the stove. If you find some, set traps along the walls tonight. Then every gap over 6 mm has to be sealed, or more mice will come in.',
       imageCaption: 'The house mouse has large ears and a tail about as long as its body.',
@@ -328,7 +328,7 @@ const mice: Pest = {
         },
         {
           question: 'How much does a mouse exterminator cost in Montreal?',
-          answer: 'From $120 for an apartment, taxes included. The price depends on the size of the place, the number of mice and how many holes need sealing. See our [prices](prices) or ask for a [quote](quote).',
+          answer: 'It depends on the size of the place, the number of mice and how many holes need sealing. The [calculator](quote) gives an estimate, and we confirm the price after a free inspection.',
         },
       ],
     },

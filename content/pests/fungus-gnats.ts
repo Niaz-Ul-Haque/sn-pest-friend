@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const fungusGnats: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/small-flies', 'pest/fruit-flies', 'pest/springtails', 'pest/drain-flies', 'guide/small-bugs'],
   sources: [
     { label: 'University of Wisconsin Extension, fungus gnats on houseplants', url: 'https://hort.extension.wisc.edu/articles/fungus-gnats-on-houseplants/' },
@@ -150,7 +150,7 @@ const fungusGnats: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des mouches de terreau?',
-          answer: "On n'a pas de prix affiché, parce que vous n'avez pas besoin de nous pour ça. Au téléphone, on vous dirait d'acheter des cartons jaunes et de laisser sécher la terre.",
+          answer: "Rien, parce que vous n'avez pas besoin de nous pour ça. Au téléphone, on vous dirait d'acheter des cartons jaunes et de laisser sécher la terre.",
         },
       ],
     },
@@ -292,7 +292,7 @@ const fungusGnats: Pest = {
         },
         {
           question: 'How much does an exterminator cost for fungus gnats?',
-          answer: 'We have no posted price, because you do not need us for this. On the phone we would tell you to buy yellow cards and let the soil dry.',
+          answer: 'Nothing, because you do not need us for this. On the phone we would tell you to buy yellow cards and let the soil dry.',
         },
       ],
     },

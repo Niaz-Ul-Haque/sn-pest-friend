@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const rats: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/mice', 'guide/get-rid-of-rats', 'guide/keep-rats-away', 'guide/mouse-or-rat-droppings', 'guide/report-rats'],
   sources: [
     { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },
@@ -15,7 +15,7 @@ const rats: Pest = {
   text: {
     fr: {
       title: 'Exterminateur de rats à Montréal | SN Pest Control',
-      description: "Un rat dans le mur, au sous-sol ou dans la cour? Par où il entre, qui doit s'en occuper et comment on ferme l'accès. À partir de 120 $. 514 582-4400.",
+      description: "Un rat dans le mur, au sous-sol ou dans la cour? Par où il entre, qui doit s'en occuper et comment on ferme l'accès. 514 582-4400.",
       heading: 'Extermination de rats à Montréal',
       summary: "Un rat vu à l'intérieur a trouvé un passage : un drain brisé, un tuyau ou une fissure de 12 mm ou plus. Fermez la porte de la pièce, prenez une photo et appelez-nous. On cherche l'accès, on pose des pièges, puis on bouche le trou.",
       imageCaption: 'Le rat surmulot a le corps trapu et une queue épaisse, un peu plus courte que le corps.',
@@ -190,7 +190,7 @@ const rats: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur de rats à Montréal?',
-          answer: "À partir de 120 $ pour un logement, taxes incluses. Une maison, une infestation avancée ou des trous à boucher dans la fondation font monter le montant. Voyez la page des [prix](prices) ou appelez au 514 582-4400.",
+          answer: 'Le prix dépend du travail à faire. Une maison, une infestation avancée ou des trous à boucher dans la fondation en demandent plus. Le [calculateur](quote) donne une estimation, ou appelez au 514 582-4400.',
         },
         {
           question: 'Les ultrasons, la menthe ou un chat éloignent-ils les rats?',
@@ -204,7 +204,7 @@ const rats: Pest = {
     },
     en: {
       title: 'Rat exterminator in Montreal | SN Pest Control',
-      description: 'Rat in the wall, the basement or the yard? See how it got in, who has to deal with it and how we close the gap. From $120, taxes included. 514 582-4400.',
+      description: 'Rat in the wall, the basement or the yard? See how it got in, who has to deal with it and how we close the gap. 514 582-4400.',
       heading: 'Rat extermination in Montreal',
       summary: 'A rat inside your home came through an opening: a broken drain, a pipe gap or a crack of 12 mm or more. Shut the door to that room, take a photo and call us. We find the way in, set traps and then close the hole.',
       imageCaption: 'The Norway rat has a stocky body and a thick tail slightly shorter than the body.',
@@ -376,7 +376,7 @@ const rats: Pest = {
         },
         {
           question: 'How much does a rat exterminator cost in Montreal?',
-          answer: 'From $120 for an apartment, taxes included. The price goes up for a house, a heavier infestation or holes in the foundation. See our [prices](prices) or call 514 582-4400.',
+          answer: 'It depends on the work needed. A house, a heavier infestation or holes in the foundation add to it. Try the [calculator](quote) for an estimate, or call 514 582-4400.',
         },
         {
           question: 'Do ultrasonic devices, peppermint or a cat keep rats away?',

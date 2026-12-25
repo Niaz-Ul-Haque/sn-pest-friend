@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const woodlice: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/centipedes', 'pest/earwigs', 'pest/carpenter-ants', 'pest/spiders'],
   sources: [
     { label: 'Santé Canada, scolopendres, mille-pattes et cloportes', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html' },
@@ -51,7 +51,7 @@ const woodlice: Pest = {
       treatment: [
         "Traiter des cloportes, c'est de l'argent gaspillé dans la plupart des cas, et on aime mieux vous le dire avant que vous appeliez. [Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/scolopendres-mille-pattes-et-cloportes.html) ne recommande pas d'insecticide à l'intérieur, parce qu'ils se déshydratent tout seuls. L'[Université du Kentucky](https://entomology.mgcafe.uky.edu/ef439) ajoute que les produits appliqués dehors règlent rarement un problème qui revient, tant que l'eau reste là.",
         "Une visite devient utile quand ils sont nombreux malgré un sous-sol asséché, quand vous ne trouvez pas par où ils entrent, ou quand d'autres bestioles sont apparues en même temps. On inspecte la fondation, les fenêtres et le bois humide, et on vous dit ce qu'il faut boucher. Si un produit est justifié, il est homologué par Santé Canada et on l'applique aux points d'entrée. Tout le monde sort pendant l'application.",
-        "Les cloportes ne sont pas dans notre liste de prix. Décrivez la situation au téléphone ou envoyez une photo, et on vous donne un montant. Avant la visite, dégagez le bas des murs du sous-sol et notez où l'eau s'infiltre.",
+        "Pour les cloportes, décrivez la situation au téléphone ou envoyez une photo, et on vous donne un prix. Avant la visite, dégagez le bas des murs du sous-sol et notez où l'eau s'infiltre.",
       ],
       identification: [
         "Le cloporte est ovale, gris, bombé sur le dessus et couvert de plaques qui se chevauchent. Il a sept paires de pattes. C'est un crustacé, plus proche de la crevette que de l'insecte. Deux sortes vivent autour des maisons.",
@@ -182,7 +182,7 @@ const woodlice: Pest = {
       treatment: [
         'Most of the time, treating woodlice is a waste of money. [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/centipedes-millipedes-sowbugs-pillbugs.html) does not recommend indoor insecticide because they dry out on their own. The [University of Kentucky](https://entomology.mgcafe.uky.edu/ef439) adds that spraying outdoors is unlikely to fix a recurring problem while the moisture is still there.',
         'A visit helps when there are many of them in a basement you have already dried out, when you cannot find the way in, or when other bugs showed up at the same time. We check the foundation, the windows and any damp wood, and tell you what to seal. If a product is justified, it is registered by Health Canada and we apply it at the entry points. Everyone leaves during the application.',
-        'Woodlice are not on our price list. Describe what you see by phone or send a photo, and we will give you a price. Before the visit, clear the base of the basement walls and note where water gets in.',
+        'For woodlice, describe what you see by phone or send a photo, and we will give you a price. Before the visit, clear the base of the basement walls and note where water gets in.',
       ],
       identification: [
         'A woodlouse is oval and grey, with a rounded back made of overlapping plates and seven pairs of legs. It is a crustacean, closer to a shrimp than to an insect. Two kinds live around houses.',

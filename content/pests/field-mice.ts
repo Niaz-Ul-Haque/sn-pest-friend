@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const fieldMice: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/mice', 'guide/hantavirus', 'guide/seal-out-mice', 'guide/rat-or-mouse', 'pest/ticks'],
   sources: [
     { label: 'Santé Canada, rats et souris', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/rats-et-souris.html' },
@@ -133,7 +133,7 @@ const fieldMice: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des mulots?',
-          answer: "À partir de 120 $, taxes incluses, le même prix que pour les souris. L'inspection est gratuite. Si vous êtes locataire, écrivez d'abord à votre propriétaire. Le guide [qui paie l'exterminateur](guide/who-pays-exterminator) explique ses obligations et contient un modèle d'avis.",
+          answer: "Le travail ressemble à celui pour les souris. Le prix dépend surtout des trous à boucher et de la grandeur de la maison. L'inspection est gratuite. Si vous êtes locataire, écrivez d'abord à votre propriétaire. Le guide [qui paie l'exterminateur](guide/who-pays-exterminator) explique ses obligations et contient un modèle d'avis.",
         },
       ],
     },
@@ -258,7 +258,7 @@ const fieldMice: Pest = {
         },
         {
           question: 'How much does an exterminator cost for field mice?',
-          answer: 'From $120, taxes included, the same as for house mice. The inspection is free. If you rent, write to your landlord first. Our guide on [who pays the exterminator](guide/who-pays-exterminator) explains what they owe you and includes a sample notice.',
+          answer: 'The work is much like a house mouse job. The price depends mostly on the gaps to seal and the size of the house. The inspection is free. If you rent, write to your landlord first. Our guide on [who pays the exterminator](guide/who-pays-exterminator) explains what they owe you and includes a sample notice.',
         },
       ],
     },

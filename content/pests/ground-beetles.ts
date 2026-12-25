@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const groundBeetles: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/identify-cockroaches', 'pest/cockroaches', 'pest/larder-beetles', 'pest/earwigs'],
   sources: [
     { label: 'Ohio State University Extension, ground beetles', url: 'https://ohioline.osu.edu/factsheet/HYG-2102-10' },
@@ -132,7 +132,7 @@ const groundBeetles: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour un carabe?',
-          answer: "On n'affiche pas de prix pour les carabes, parce qu'il suffit presque toujours de les sortir. Si la photo montre une [coquerelle](pest/cockroaches), le traitement commence à 120 $.",
+          answer: "Il suffit presque toujours de les sortir. Si la photo montre une [coquerelle](pest/cockroaches), c'est un autre travail, et son prix dépend de l'infestation.",
         },
       ],
     },
@@ -256,7 +256,7 @@ const groundBeetles: Pest = {
         },
         {
           question: 'How much does an exterminator charge for a ground beetle?',
-          answer: 'We do not post a price for ground beetles, because putting them outside is almost always enough. If the photo shows a [cockroach](pest/cockroaches), treatment starts at $120.',
+          answer: 'Usually nothing, because putting them outside is almost always enough. If the photo shows a [cockroach](pest/cockroaches), that is a different job, priced by how bad the infestation is.',
         },
       ],
     },

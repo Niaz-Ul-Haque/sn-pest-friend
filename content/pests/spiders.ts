@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const spiders: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/centipedes', 'pest/earwigs', 'pest/woodlice', 'guide/bed-bug-bites', 'guide/spiders-in-quebec'],
   sources: [
     { label: 'Santé Canada, araignées', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/araignees.html' },
@@ -144,7 +144,7 @@ const spiders: Pest = {
         },
         {
           question: 'Combien coûte un traitement contre les araignées?',
-          answer: "Chez nous, à partir de 100 $ pour un logement, taxes incluses. L'inspection et la soumission sont gratuites. Tous les montants sont sur la page des [prix](prices).",
+          answer: "Le prix dépend de la grandeur du logement et du nombre d'araignées. L'inspection et la soumission sont gratuites. Le [calculateur](quote) donne une idée avant notre visite.",
         },
       ],
     },
@@ -280,7 +280,7 @@ const spiders: Pest = {
         },
         {
           question: 'How much does spider treatment cost?',
-          answer: 'It starts at $100 for an apartment, taxes included. The inspection and quote are free. Every starting price is on our [prices](prices) page.',
+          answer: 'It depends on the size of your home and how many spiders there are. The inspection and quote are free. The [calculator](quote) gives you an idea before we come.',
         },
       ],
     },

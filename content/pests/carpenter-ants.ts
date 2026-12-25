@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const carpenterAnts: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['pest/ants', 'pest/termites', 'guide/get-rid-of-ants', 'guide/choose-exterminator', 'prices'],
   sources: [
     { label: 'Santé Canada, fourmis charpentières', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/fourmis-charpentieres.html' },
@@ -12,7 +12,7 @@ const carpenterAnts: Pest = {
   text: {
     fr: {
       title: 'Fourmis charpentières à Montréal : signes et traitement',
-      description: "Grosses fourmis noires, sciure ou fourmis ailées en hiver? Comment trouver le nid, quoi réparer ensuite et le prix de départ : 120 $, taxes incluses.",
+      description: 'Grosses fourmis noires, sciure ou fourmis ailées en hiver? Comment trouver le nid, quoi réparer ensuite et quand appeler un exterminateur.',
       heading: 'Fourmis charpentières dans la maison',
       summary: "De grosses fourmis noires dans la maison en hiver, ou des fourmis ailées à l'intérieur, indiquent probablement un nid dans la structure. Elles creusent le bois humide sans le manger. Il faut trouver le nid, le traiter, puis réparer ce qui mouille le bois.",
       imageCaption: "La fourmi charpentière noire est l'une des plus grosses fourmis du Québec. Elle a la taille très mince et les antennes coudées.",
@@ -200,13 +200,13 @@ const carpenterAnts: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour les fourmis charpentières?',
-          answer: "Notre prix de départ est de 120 $, taxes incluses. Il monte s'il y a plusieurs nids ou si le nid est difficile à atteindre. Le remplacement du bois abîmé n'est pas compris. L'inspection et la [soumission](quote) sont gratuites, et la liste complète est sur la page des [prix](prices).",
+          answer: "Le prix dépend du nombre de nids et de la difficulté à les atteindre. Le remplacement du bois abîmé n'est pas compris. L'inspection et la [soumission](quote) sont gratuites.",
         },
       ],
     },
     en: {
       title: 'Carpenter ants in Montreal: signs and treatment',
-      description: 'Big black ants, sawdust or winged ants indoors in winter? How the nest is found, what to repair afterward, and our starting price of $120, taxes included.',
+      description: 'Big black ants, sawdust or winged ants indoors in winter? How the nest is found, what to repair afterward, and when to call an exterminator.',
       heading: 'Carpenter ants in the house',
       summary: 'Big black ants indoors in winter, or winged ants inside at any time, probably mean there is a nest in the structure. They hollow out damp wood without eating it. You need to find the nest, treat it, then fix whatever is wetting the wood.',
       imageCaption: 'The black carpenter ant is one of the largest ants in Quebec. It has a very narrow waist and bent antennae.',
@@ -394,7 +394,7 @@ const carpenterAnts: Pest = {
         },
         {
           question: 'How much does carpenter ant treatment cost?',
-          answer: 'Our starting price is $120, taxes included. It goes up if there are several nests or if the nest is hard to reach. Replacing damaged wood is not included. The inspection and [quote](quote) are free, and the full list is on our [prices](prices) page.',
+          answer: 'It depends on how many nests there are and how hard they are to reach. Replacing damaged wood is not included. The inspection and [quote](quote) are free.',
         },
       ],
     },

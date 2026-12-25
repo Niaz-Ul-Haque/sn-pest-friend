@@ -1,7 +1,7 @@
 import type { Pest } from '../types';
 
 const stinkBugs: Pest = {
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   related: ['guide/winter-insects', 'pest/boxelder-bugs', 'pest/ladybugs', 'pest/bed-bugs', 'guide/bed-bug-look-alikes'],
   sources: [
     { label: 'Ville de Montréal, insectes nuisibles ou ravageurs', url: 'https://montreal.ca/sujets/insectes-nuisibles-ou-ravageurs' },
@@ -133,7 +133,7 @@ const stinkBugs: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur pour des punaises marbrées?',
-          answer: "On n'a pas de prix affiché. Envoyez une photo, dites-nous combien vous en voyez, et on vous donne un prix au téléphone. Souvent, l'aspirateur et le scellant suffisent.",
+          answer: "Envoyez une photo, dites-nous combien vous en voyez, et on vous donne un prix au téléphone. Souvent, l'aspirateur et le scellant suffisent.",
         },
       ],
     },
@@ -258,7 +258,7 @@ const stinkBugs: Pest = {
         },
         {
           question: 'How much does an exterminator cost for stink bugs?',
-          answer: 'We have no posted price. Send a photo, tell us how many you see, and we will quote you by phone. Often a vacuum and a tube of caulk are enough.',
+          answer: 'Send a photo, tell us how many you see, and we will quote you by phone. Often a vacuum and a tube of caulk are enough.',
         },
       ],
     },
