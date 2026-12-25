@@ -135,7 +135,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
               </label>
             ))}
           </div>
-          <p className="hint">{text.notListed} <a href={PHONE_LINK}>{PHONE_NUMBER}</a></p>
+          <p className="hint">{typeset(language, text.notListed)} <a href={PHONE_LINK}>{PHONE_NUMBER}</a></p>
         </fieldset>
         {keysOf(request.services).map((service) => (
           <div key={service} className="severity">
