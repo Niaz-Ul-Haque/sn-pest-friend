@@ -1137,4 +1137,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université de Floride, ténébrion meunier (en anglais)', url: 'https://entnemdept.ufl.edu/projex/gallery/dl/Stored_Product_Pests/text/yellow_mealworm.htm' },
     en: { label: 'University of Florida, yellow mealworm', url: 'https://entnemdept.ufl.edu/projex/gallery/dl/Stored_Product_Pests/text/yellow_mealworm.htm' },
   },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, longicorne asiatique", url: 'https://inspection.canada.ca/fr/protection-vegetaux/phytoravageurs-plantes-envahissantes/insectes/longicorne-asiatique' },
+    en: { label: 'Canadian Food Inspection Agency, Asian longhorned beetle', url: 'https://inspection.canada.ca/en/plant-health/invasive-pests-and-plants/insects/asian-longhorned-beetle' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, longicorne asiatique et insectes analogues", url: 'https://inspection.canada.ca/fr/protection-vegetaux/phytoravageurs-plantes-envahissantes/insectes/longicorne-asiatique/fiches-dinformation' },
+    en: { label: 'Canadian Food Inspection Agency, Asian longhorned beetle and look-alikes', url: 'https://inspection.canada.ca/en/plant-health/invasive-pests-and-plants/insects/asian-longhorned-beetle/infosheets' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, surveillance phytosanitaire, rapport 2025-2026", url: 'https://inspection.canada.ca/fr/protection-vegetaux/phytoravageurs-plantes-envahissantes/surveillance-phytosanitaire/rapport-2025-2026' },
+    en: { label: 'Canadian Food Inspection Agency, plant pest surveillance, 2025-2026 report', url: 'https://inspection.canada.ca/en/plant-health/invasive-pests-and-plants/plant-pest-surveillance/2025-2026-report' },
+  },
+  {
+    fr: { label: "Association des producteurs d'arbres de Noël du Québec, longicorne noir (PDF)", url: 'https://www.agrireseau.net/horticulture-arbresdenoel/documents/LONGI.PDF' },
+    en: { label: 'Quebec Christmas tree growers association, whitespotted sawyer (PDF, in French)', url: 'https://www.agrireseau.net/horticulture-arbresdenoel/documents/LONGI.PDF' },
+  },
+  {
+    fr: { label: "Université d'État de l'Iowa, insectes du bois de chauffage (en anglais)", url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/firewood-insects' },
+    en: { label: 'Iowa State University, firewood insects', url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/firewood-insects' },
+  },
+  {
+    fr: { label: 'Université de Californie, coléoptères du bois dans la maison (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/' },
+    en: { label: 'University of California, wood-boring beetles in homes', url: 'https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/' },
+  },
 ];

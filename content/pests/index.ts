@@ -47,6 +47,7 @@ import odorousHouseAnts from './odorous-house-ants';
 import bitingMidges from './biting-midges';
 import pantryBeetles from './pantry-beetles';
 import mealworms from './mealworms';
+import longhornBeetles from './longhorn-beetles';
 
 export const PESTS: Record<PestKey, Pest> = {
   'bed-bugs': bedBugs,
@@ -96,4 +97,5 @@ export const PESTS: Record<PestKey, Pest> = {
   'biting-midges': bitingMidges,
   'pantry-beetles': pantryBeetles,
   mealworms,
+  'longhorn-beetles': longhornBeetles,
 };

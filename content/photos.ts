@@ -218,4 +218,8 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Ténébrion meunier adulte, noir et luisant, sur une pierre grise', en: 'Shiny black adult mealworm beetle on grey stone' },
     credit: { author: 'Donald Hobern', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Tenebrio_molitor_(28239146917).jpg' },
   },
+  'longhorn-beetles': {
+    alt: { fr: 'Longicorne noir à longues antennes, avec une tache blanche derrière le cou, sur du bois à la peinture écaillée', en: 'Whitespotted sawyer beetle with long antennae and a white spot behind its neck, on wood with peeling paint' },
+    credit: { author: 'D. Gordon E. Robertson', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:White-spotted_Sawyer_or_Spruce_Sawyer_(Monochamus_scutellatus),_Lac_Rapide.jpg' },
+  },
 };
