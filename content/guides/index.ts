@@ -40,6 +40,7 @@ import sealOutMice from './seal-out-mice';
 import miceInWalls from './mice-in-walls';
 import rodentRepellents from './rodent-repellents';
 import hantavirus from './hantavirus';
+import getRidOfFleas from './get-rid-of-fleas';
 import removeTick from './remove-tick';
 import smallFlies from './small-flies';
 import bigFlies from './big-flies';
@@ -86,6 +87,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'mice-in-walls': miceInWalls,
   'rodent-repellents': rodentRepellents,
   hantavirus,
+  'get-rid-of-fleas': getRidOfFleas,
   'remove-tick': removeTick,
   'small-flies': smallFlies,
   'big-flies': bigFlies,
