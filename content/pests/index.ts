@@ -39,6 +39,9 @@ import groundBeetles from './ground-beetles';
 import clusterFlies from './cluster-flies';
 import fungusGnats from './fungus-gnats';
 import phoridFlies from './phorid-flies';
+import ladybugs from './ladybugs';
+import stinkBugs from './stink-bugs';
+import cloverMites from './clover-mites';
 
 export const PESTS: Record<PestKey, Pest> = {
   'bed-bugs': bedBugs,
@@ -80,4 +83,7 @@ export const PESTS: Record<PestKey, Pest> = {
   'cluster-flies': clusterFlies,
   'fungus-gnats': fungusGnats,
   'phorid-flies': phoridFlies,
+  ladybugs,
+  'stink-bugs': stinkBugs,
+  'clover-mites': cloverMites,
 };

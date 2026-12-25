@@ -158,6 +158,18 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Attroupement de fourmis de pavé sur le joint entre deux pavés', en: 'Crowd of pavement ants on the joint between two paving stones' },
     credit: { author: 'ImagePerson', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Pavement_ant_swarm_Tetramorium_immigrans_2255.jpg' },
   },
+  ladybugs: {
+    alt: { fr: 'Coccinelle asiatique orange à points noirs, avec un motif noir en forme de M derrière la tête', en: 'Orange Asian lady beetle with black spots and a black M-shaped marking behind its head' },
+    credit: { author: 'Judy Gallagher', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Asian_Lady_Beetle_-_Harmonia_axyridis,_Hidden_Pond_Nature_Center,_Springfield,_Virginia,_April_27,_2023_(53587663775).jpg' },
+  },
+  'stink-bugs': {
+    alt: { fr: 'Punaise marbrée brune en forme de bouclier, avec des bandes pâles sur les antennes', en: 'Brown marmorated stink bug, shield-shaped, with pale bands on its antennae' },
+    credit: { author: 'Σ64', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Halyomorpha_halys_01.jpg' },
+  },
+  'clover-mites': {
+    alt: { fr: 'Acarien du trèfle brun-rouge grossi au microscope, avec ses deux longues pattes avant', en: 'Reddish-brown clover mite under a microscope, with its two long front legs' },
+    credit: { author: 'PerAsperaAdInferos', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Clover_mite_(Bryobia_praetiosa)_viewed_with_digital_microscope.jpg' },
+  },
   'red-ants': {
     alt: { fr: 'Fourmi rouge européenne sur une feuille verte', en: 'European fire ant on a green leaf' },
     credit: { author: 'Kjetil Fjellheim', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Hage-eitermaur_(Myrmica_rubra)_(4728934718).jpg' },
