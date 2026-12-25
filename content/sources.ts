@@ -313,4 +313,56 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: "Tribunal administratif du logement, résumés de décisions sur l'état du logement", url: 'https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement' },
     en: { label: 'Tribunal administratif du logement, decisions on the condition of a dwelling', url: 'https://www.tal.gouv.qc.ca/en/summary-decisions-condition-dwelling' },
   },
+  {
+    fr: { label: 'CAA-Québec, la souris et le rat', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat' },
+    en: { label: 'CAA-Quebec, mice and rats', url: 'https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-animal-pests/mice-and-rats' },
+  },
+  {
+    fr: { label: 'CAA-Québec, la mouche', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-insectes-nuisibles/la-mouche' },
+    en: { label: 'CAA-Quebec, flies', url: 'https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-insect-pests/flies' },
+  },
+  {
+    fr: { label: 'CAA-Québec, la fourmi', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-insectes-nuisibles/la-fourmi' },
+    en: { label: 'CAA-Quebec, ants', url: 'https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-insect-pests/ants' },
+  },
+  {
+    fr: { label: 'CAA-Québec, la guêpe', url: 'https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-insectes-nuisibles/la-guepe' },
+    en: { label: 'CAA-Quebec, wasps', url: 'https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-insect-pests/wasps' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, porter plainte contre un établissement alimentaire', url: 'https://montreal.ca/demarches/porter-plainte-contre-un-etablissement-alimentaire' },
+    en: { label: 'City of Montreal, file a complaint against a food facility', url: 'https://montreal.ca/en/file-complaint-against-food-facility' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (LaSalle)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=LSL' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (Rosemont)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=RPP' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: "Ville de Montréal, critères d'un logement en bon état", url: 'https://montreal.ca/articles/criteres-dun-logement-en-bon-etat-93081' },
+    en: { label: 'City of Montreal, a dwelling in good condition', url: 'https://montreal.ca/en/articles/tenant-youre-entitled-to-dwelling-good-condition-98493' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, punaises de lit', url: 'https://montreal.ca/sujets/punaises-de-lit' },
+    en: { label: 'City of Montreal, how to get rid of bed bugs', url: 'https://montreal.ca/en/articles/how-to-get-rid-bed-bugs-98709' },
+  },
+  {
+    fr: { label: 'Service de sécurité incendie de Montréal, sèche-linge', url: 'https://sim.montreal.ca/seche-linges' },
+    en: { label: 'Montreal fire department, household dryers', url: 'https://sim.montreal.ca/en/household-dryers' },
+  },
+  {
+    fr: { label: 'Ville de Pointe-Claire, pesticides', url: 'https://www.pointe-claire.ca/environnement/qualite-de-lair-et-des-sols/pesticides' },
+    en: { label: 'City of Pointe-Claire, pesticides', url: 'https://www.pointe-claire.ca/en/environment/air-and-soil-quality/pesticides' },
+  },
+  {
+    fr: { label: 'Cité de Dorval, animaux et insectes', url: 'https://www.ville.dorval.qc.ca/fr/environnement-et-voirie/environnement/animaux-et-insectes' },
+    en: { label: 'City of Dorval, animals and insects', url: 'https://www.ville.dorval.qc.ca/en/environment-and-road-maintenance/environment/animals-and-insects' },
+  },
+  {
+    fr: { label: 'Parcs Canada, les tiques au canal de Lachine', url: 'https://parcs.canada.ca/lhn-nhs/qc/canallachine/securite-safety/terrestre-land/tiques-lyme-ticks' },
+    en: { label: 'Parks Canada, ticks at the Lachine Canal', url: 'https://parks.canada.ca/lhn-nhs/qc/canallachine/securite-safety/terrestre-land/tiques-lyme-ticks' },
+  },
 ];

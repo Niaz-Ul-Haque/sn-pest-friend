@@ -8,7 +8,7 @@ const ratOrMouse: Guide = {
   sources: [
     { label: 'Santé Canada, rats et souris', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/rats-et-souris.html' },
     { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },
-    { label: "Gouvernement de l'Alberta, How to identify a rat", url: 'https://www.alberta.ca/identifying-rats' },
+    { label: 'Government of Alberta, How to identify a rat', url: 'https://www.alberta.ca/identifying-rats' },
     { label: 'Cornell University, Mouse and Rat Biology and Behavior', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior' },
     { label: 'University of California IPM, Rats', url: 'https://ipm.ucanr.edu/home-and-landscape/rats/' },
     { label: 'Pacific Invasives Initiative, What rat is that?', url: 'https://library.sprep.org/sites/default/files/2025-12/what_rat_is_that_0.pdf' },

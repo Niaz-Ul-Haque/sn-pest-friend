@@ -6,7 +6,7 @@ const mouseOrRatDroppings: Guide = {
   photo: 'mice',
   related: ['pest/mice', 'pest/rats', 'guide/get-rid-of-mice', 'guide/get-rid-of-rats', 'guide/identify-cockroaches'],
   sources: [
-    { label: "Gouvernement de l'Alberta, How to identify a rat", url: 'https://www.alberta.ca/identifying-rats' },
+    { label: 'Government of Alberta, How to identify a rat', url: 'https://www.alberta.ca/identifying-rats' },
     { label: 'Cornell University, Mouse and Rat Biology', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior' },
     { label: "Agence de la santé publique du Canada, prévention de l'hantavirus", url: 'https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/prevention-infection-hantavirus.html' },
     { label: 'Gouvernement du Québec, hantavirus', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/hantavirus' },
