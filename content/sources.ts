@@ -793,4 +793,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Protégez-Vous, entretenir son chauffage électrique', url: 'https://www.protegez-vous.ca/habitation/entretenir-et-ameliorer-son-chauffage-electrique' },
     en: { label: 'Protégez-Vous, looking after electric heating (in French)', url: 'https://www.protegez-vous.ca/habitation/entretenir-et-ameliorer-son-chauffage-electrique' },
   },
+  {
+    fr: { label: 'ICWDM, dommages causés par la souris commune (en anglais)', url: 'https://icwdm.org/species/rodents/house-mice/house-mouse-damage-identification/' },
+    en: { label: 'ICWDM, house mouse damage', url: 'https://icwdm.org/species/rodents/house-mice/house-mouse-damage-identification/' },
+  },
+  {
+    fr: { label: 'Université de Californie, souris commune (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/house-mouse/' },
+    en: { label: 'University of California, house mouse', url: 'https://ipm.ucanr.edu/home-and-landscape/house-mouse/' },
+  },
+  {
+    fr: { label: 'CDC américain, boucher les trous contre les rongeurs (en anglais)', url: 'https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html' },
+    en: { label: 'CDC (United States), sealing a home against rodents', url: 'https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html' },
+  },
+  {
+    fr: { label: 'ENERGY STAR, travailler dans un grenier (en anglais)', url: 'https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/sealing-air-leaks-attic/tips-working-attic' },
+    en: { label: 'ENERGY STAR, working in the attic', url: 'https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/sealing-air-leaks-attic/tips-working-attic' },
+  },
+  {
+    fr: { label: "Santé Canada, risques pour la santé associés à l'amiante", url: 'https://www.canada.ca/fr/sante-canada/services/qualite-air/contaminants-air-interieur/risques-pour-sante-associes-amiante.html' },
+    en: { label: 'Health Canada, health risks of asbestos', url: 'https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html' },
+  },
 ];
