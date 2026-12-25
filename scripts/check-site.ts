@@ -110,7 +110,7 @@ for (const [path, html] of pages) {
   const ids = new Set(all(html, /\sid="([^"]*)"/g));
   if (ids.size !== all(html, /\sid="([^"]*)"/g).length) report('duplicate id');
   for (const target of all(html, /\s(?:href|src)="([^"]*)"/g)) {
-    if (URLS_FOR_OTHER_LANGUAGE[coreLanguage(language)].has(target)) report(`official page in the other language ${target}`);
+    if (URLS_FOR_OTHER_LANGUAGE[coreLanguage(language)].has(target) && !target.startsWith('https://creativecommons.org/')) report(`official page in the other language ${target}`);
     if (target.startsWith('#') && !ids.has(target.slice(1))) report(`broken anchor ${target}`);
     if (!target.startsWith('/') || target.startsWith('//')) continue;
     const clean = decodeURIComponent(target.split(/[?#]/)[0]);
