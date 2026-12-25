@@ -162,6 +162,7 @@ export const GUIDE_SLUGS = {
   'mice-in-attic': { fr: 'souris-dans-le-grenier', en: 'mice-in-attic' },
   'mice-in-basement': { fr: 'souris-au-sous-sol', en: 'mice-in-basement' },
   'bed-bug-products': { fr: 'produits-contre-les-punaises-de-lit', en: 'bed-bug-sprays-and-products' },
+  'bed-bug-covers': { fr: 'housse-et-intercepteurs-punaises-de-lit', en: 'bed-bug-covers-and-interceptors' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {

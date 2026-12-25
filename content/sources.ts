@@ -837,4 +837,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université du Kentucky, punaises de lit (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef636' },
     en: { label: 'University of Kentucky, bed bugs', url: 'https://entomology.mgcafe.uky.edu/ef636' },
   },
+  {
+    fr: { label: 'Université Rutgers, prévenir et combattre les punaises sans insecticide (en anglais)', url: 'https://extension.rutgers.edu/fs1326' },
+    en: { label: 'Rutgers University, preventing and controlling bed bugs without insecticide', url: 'https://extension.rutgers.edu/fs1326' },
+  },
+  {
+    fr: { label: 'Université Cornell, questions fréquentes sur les punaises de lit (en anglais)', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/bed-bugs/bed-bug-faqs' },
+    en: { label: 'Cornell University, bed bug FAQs', url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/bed-bugs/bed-bug-faqs' },
+  },
+  {
+    fr: { label: 'Santé publique de Montréal, guide sur les punaises de lit (2025)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf' },
+    en: { label: 'Montreal public health, bed bug guide (2025, in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf' },
+  },
 ];

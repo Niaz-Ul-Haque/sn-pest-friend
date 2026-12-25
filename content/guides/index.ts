@@ -75,6 +75,7 @@ import noisesInWalls from './noises-in-walls';
 import miceInAttic from './mice-in-attic';
 import miceInBasement from './mice-in-basement';
 import bedBugProducts from './bed-bug-products';
+import bedBugCovers from './bed-bug-covers';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -152,6 +153,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'mice-in-attic': miceInAttic,
   'mice-in-basement': miceInBasement,
   'bed-bug-products': bedBugProducts,
+  'bed-bug-covers': bedBugCovers,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));
