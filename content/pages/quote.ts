@@ -33,6 +33,7 @@ export interface QuoteText extends PageMeta {
   promoDiscount: string;
   total: string;
   totalPerVisit: string;
+  totalFirstVisit: string;
   disclaimer: string;
   sendWhatsapp: string;
   sendEmail: string;
@@ -95,6 +96,7 @@ export const QUOTE: Localized<QuoteText> = {
     promoDiscount: 'Code promo',
     total: 'Total, taxes incluses',
     totalPerVisit: 'Total par visite, taxes incluses',
+    totalFirstVisit: 'Total de la première visite, taxes incluses',
     disclaimer: "Estimation en dollars canadiens. La TPS et la TVQ sont comprises. Le prix final est confirmé après l'inspection.",
     sendWhatsapp: 'Envoyer par WhatsApp',
     sendEmail: 'Envoyer par courriel',
@@ -155,6 +157,7 @@ export const QUOTE: Localized<QuoteText> = {
     promoDiscount: 'Promo code',
     total: 'Total, taxes included',
     totalPerVisit: 'Total per visit, taxes included',
+    totalFirstVisit: 'Total for the first visit, taxes included',
     disclaimer: 'Estimate in Canadian dollars. GST and QST are included. The final price is confirmed after the inspection.',
     sendWhatsapp: 'Send on WhatsApp',
     sendEmail: 'Send by email',

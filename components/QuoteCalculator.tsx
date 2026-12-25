@@ -71,7 +71,8 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
   const [copyStatus, setCopyStatus] = useState('');
   useEffect(() => setRequest((initial) => savedRequest() ?? initial), []);
   const quote = calculateQuote(request);
-  const totalLabel = request.frequency === 'one-time' ? text.total : text.totalPerVisit;
+  const regularTotalLabel = request.protection === 'none' ? text.totalPerVisit : text.totalFirstVisit;
+  const totalLabel = request.frequency === 'one-time' ? text.total : regularTotalLabel;
   const change = (changes: Partial<QuoteRequest>) => {
     const changed = { ...request, ...changes };
     setRequest(changed);
