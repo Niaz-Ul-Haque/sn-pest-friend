@@ -155,7 +155,7 @@ const mice: Pest = {
         },
         {
           question: 'Les appareils à ultrasons fonctionnent-ils contre les souris?',
-          answer: "Non. Le son ne traverse pas les meubles et les souris s'y habituent vite. Selon l'Université de Californie, rien ne prouve que ces appareils chassent des souris déjà installées. Bouchez plutôt les trous.",
+          answer: "Non. Le son ne traverse pas les meubles et les souris s'y habituent vite. Selon l'Université de Californie, il y a peu de preuves que ces appareils chassent des souris déjà installées. Bouchez plutôt les trous.",
         },
         {
           question: 'Combien de temps faut-il pour se débarrasser des souris?',
@@ -314,7 +314,7 @@ const mice: Pest = {
         },
         {
           question: 'Do ultrasonic devices work on mice?',
-          answer: 'No. The sound does not pass through furniture and mice get used to it quickly. The University of California says there is no evidence these devices drive out mice that have already moved in. Seal the holes instead.',
+          answer: 'No. The sound does not pass through furniture and mice get used to it quickly. The University of California says there is little evidence that these devices drive out mice that have already moved in. Seal the holes instead.',
         },
         {
           question: 'How long does it take to get rid of mice?',
