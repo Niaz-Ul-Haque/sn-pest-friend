@@ -32,10 +32,11 @@ Tests and checks need Node.js 24, because Node runs the TypeScript files directl
 - Phone number, hours or Google review count: `constants/contact.ts`, plus the matching text in `content/ui.ts` and `content/pages/home.ts`.
 - Prices: `lib/quote.ts`. The pest pages, the price page and the calculator all read from it. Some descriptions also quote a starting price; `npm test` lists the ones that no longer match.
 - Text of a pest, area or guide: the file with its name in `content/pests`, `content/areas` or `content/guides`. Change `updated` when the facts change.
-- New pest, area or guide: add its web address to `content/slugs.ts`, create the content file, and add it to the `index.ts` beside it. TypeScript lists anything that is missing.
+- New pest, area or guide: add its web address to `content/slugs.ts`, create the content file, and add it to the `index.ts` beside it. A pest or guide also needs a place in the groups in `content/names.ts`. TypeScript or the build lists anything that is missing.
+- English and French versions of an official page: `content/sources.ts`. The site then links the right one in each language.
 
 ## What the checks catch
 
 `npm test` fails if any text breaks the writing rules in `scripts/copyRules.ts`: long dashes, emojis, filler words, claims a pest control company cannot make in Quebec, French spacing, a price that is not in the price list, or a section that exists in only one language.
 
-`npm run build` fails if a page has a broken link, a missing image, a duplicate title or a wrong language link, or if two area pages share too much text.
+`npm run build` fails if a page has a broken link, a missing image, a duplicate title, a wrong language link or a page its index does not list, or if two area pages share too much text.
