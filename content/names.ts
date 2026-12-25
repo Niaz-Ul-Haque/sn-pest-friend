@@ -147,6 +147,7 @@ export const AREA_NAMES: Record<AreaKey, Localized> = {
   lasalle: { fr: 'LaSalle', en: 'LaSalle' },
   verdun: { fr: 'Verdun', en: 'Verdun' },
   lachine: { fr: 'Lachine', en: 'Lachine' },
+  'sud-ouest': { fr: 'Le Sud-Ouest', en: 'Le Sud-Ouest' },
   downtown: { fr: 'Ville-Marie et centre-ville', en: 'Downtown Montreal' },
   plateau: { fr: 'Plateau-Mont-Royal', en: 'Plateau-Mont-Royal' },
   rosemont: { fr: 'Rosemont et La Petite-Patrie', en: "Rosemont and La Petite-Patrie" },

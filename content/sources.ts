@@ -549,4 +549,24 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Commission canadienne des grains, charançon du riz', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/charancon-riz.html' },
     en: { label: 'Canadian Grain Commission, rice weevil', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/rice-weevil.html' },
   },
+  {
+    fr: { label: "Ville de Montréal, évaluation du patrimoine urbain du Sud-Ouest (copie déposée à l'OCPM)", url: 'https://site.ocpm.qc.ca/sites/default/files/pdf/41/5w.pdf' },
+    en: { label: 'City of Montreal, heritage study of the Sud-Ouest, copy filed with the OCPM (in French)', url: 'https://site.ocpm.qc.ca/sites/default/files/pdf/41/5w.pdf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, profil des ménages et des logements 2021 du Sud-Ouest', url: 'https://donnees.montreal.ca/fr/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/f717ea56-a6d3-4225-80a5-3f8317d2831d/download/sud-ouest.html' },
+    en: { label: 'City of Montreal, 2021 household and housing profile of the Sud-Ouest (in French)', url: 'https://donnees.montreal.ca/fr/dataset/8e35e633-cec1-44c2-9a88-8aca9f41e3fd/resource/f717ea56-a6d3-4225-80a5-3f8317d2831d/download/sud-ouest.html' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, campagne de propreté du Sud-Ouest', url: 'https://montreal.ca/articles/se-ramasse-pour-un-effet-monstre-67040' },
+    en: { label: 'City of Montreal, cleanliness campaign in the Sud-Ouest (in French)', url: 'https://montreal.ca/articles/se-ramasse-pour-un-effet-monstre-67040' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, demander une inspection dans un logement (Le Sud-Ouest)', url: 'https://montreal.ca/demander-une-inspection-dans-un-logement?arrondissement=SO' },
+    en: { label: 'City of Montreal, request a dwelling inspection', url: 'https://montreal.ca/en/request-dwelling-inspection' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, chantiers dans Le Sud-Ouest', url: 'https://montreal.ca/articles/chantiers-dans-le-sud-ouest-27322' },
+    en: { label: 'City of Montreal, worksites in the Sud-Ouest (in French)', url: 'https://montreal.ca/articles/chantiers-dans-le-sud-ouest-27322' },
+  },
 ];

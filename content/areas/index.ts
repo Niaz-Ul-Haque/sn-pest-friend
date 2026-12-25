@@ -3,6 +3,7 @@ import type { Area } from '../types';
 import lasalle from './lasalle';
 import verdun from './verdun';
 import lachine from './lachine';
+import sudOuest from './sud-ouest';
 import downtown from './downtown';
 import plateau from './plateau';
 import rosemont from './rosemont';
@@ -17,6 +18,7 @@ export const AREAS: Record<AreaKey, Area> = {
   lasalle,
   verdun,
   lachine,
+  'sud-ouest': sudOuest,
   downtown,
   plateau,
   rosemont,
