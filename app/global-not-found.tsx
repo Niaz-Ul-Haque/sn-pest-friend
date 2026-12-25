@@ -1,46 +1,54 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
+import { ChatIcon, PhoneIcon } from '@/components/icons';
 import LocalLink from '@/components/LocalLink';
+import NotFoundSections from '@/components/NotFoundSections';
 import RootDocument from '@/components/RootDocument';
-import { PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
+import { BUSINESS_NAME, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
+import { PEST_NAMES } from '@/content/names';
+import { PICKER_PESTS } from '@/content/pages/home';
 import type { Language } from '@/content/types';
-import { LOCALES } from '@/lib/locales';
-import { LANGUAGES } from '@/lib/routes';
+import { UI } from '@/content/ui';
+import { whatsappFrom } from '@/lib/whatsapp';
 
 export const metadata: Metadata = { title: 'Page introuvable / Page not found | SN Pest Control', robots: { index: false } };
 
-const TEXT: Record<Language, { heading: string; text: string; pests: string; home: string }> = {
-  fr: {
-    heading: 'Page introuvable',
-    text: "Cette page a changé d'adresse ou n'existe plus. Pour une urgence, appelez-nous au",
-    pests: 'Trouver mon parasite',
-    home: "Retour à l'accueil",
-  },
-  en: {
-    heading: 'Page not found',
-    text: 'This page has moved or no longer exists. For an emergency, call us at',
-    pests: 'Find my pest',
-    home: 'Back to the home page',
-  },
+const TEXT: Record<Language, { heading: string; text: string }> = {
+  fr: { heading: 'Page introuvable', text: "Cette page a changé d'adresse ou n'existe plus. Choisissez un parasite, ou écrivez-nous ce que vous cherchez." },
+  en: { heading: 'Page not found', text: 'This page has moved or no longer exists. Pick a pest, or tell us what you were looking for.' },
 };
+
+function NotFoundText({ language }: { language: Language }) {
+  const ui = UI[language];
+  const { heading, text } = TEXT[language];
+  return (
+    <>
+      <h1>{heading}</h1>
+      <p>{text}</p>
+      <ul className="pill-links">
+        {PICKER_PESTS.map((pest) => <li key={pest}><LocalLink language={language} to={`pest/${pest}`}>{PEST_NAMES[pest][language]}</LocalLink></li>)}
+        <li><LocalLink language={language} to="pests">{ui.allPests}</LocalLink></li>
+        <li><LocalLink language={language} to="guides">{ui.allGuides}</LocalLink></li>
+      </ul>
+      <div className="actions">
+        <a href={PHONE_LINK} className="btn btn-primary"><PhoneIcon size={18} />{PHONE_NUMBER}</a>
+        <a href={whatsappFrom(language, 'home')} className="btn btn-secondary"><ChatIcon size={18} />{ui.whatsapp}</a>
+        <LocalLink language={language} to="home" className="btn btn-secondary">{ui.home}</LocalLink>
+      </div>
+    </>
+  );
+}
 
 export default function NotFound() {
   return (
     <RootDocument language="fr">
+      <header className="header">
+        <div className="container nav">
+          <Image src="/images/logo.webp" alt={BUSINESS_NAME} width={150} height={48} className="logo" priority />
+        </div>
+      </header>
       <main className="container narrow not-found">
-        {LANGUAGES.map((language, index) => {
-          const { heading, text, pests, home } = TEXT[language];
-          const Heading = index ? 'h2' : 'h1';
-          return (
-            <section key={language} lang={LOCALES[language]}>
-              <Heading>{heading}</Heading>
-              <p>{text} <a href={PHONE_LINK}>{PHONE_NUMBER}</a>.</p>
-              <div className="actions">
-                <LocalLink language={language} to="pests" className="btn btn-primary">{pests}</LocalLink>
-                <LocalLink language={language} to="home" className="btn btn-secondary">{home}</LocalLink>
-              </div>
-            </section>
-          );
-        })}
+        <NotFoundSections sections={{ fr: <NotFoundText language="fr" />, en: <NotFoundText language="en" /> }} />
       </main>
     </RootDocument>
   );
