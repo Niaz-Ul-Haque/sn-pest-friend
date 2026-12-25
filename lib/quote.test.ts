@@ -50,8 +50,13 @@ test('stacks severe, promo and plan discounts in order', () => {
   );
 });
 
+test('takes 20% off with the larger promo code', () => {
+  assert.equal(total({ promoCode: 'SAVE20', services: { spiders: 'low' } }), 80);
+});
+
 test('ignores an unknown promo code', () => {
   assert.equal(total({ promoCode: 'NOPE', services: { spiders: 'low' } }), 100);
+  assert.equal(total({ promoCode: 'toString', services: { spiders: 'low' } }), 100);
 });
 
 test('ticking a pest twice removes it', () => {
@@ -63,7 +68,14 @@ test('ticking a pest twice removes it', () => {
 test('restores only choices the calculator still knows', () => {
   const saved = { property: 'apartment', frequency: 'one-time', protection: 'none', services: { mice: 'low' } } as const;
   assert.ok(isQuoteRequest(saved));
-  const changes = [{ property: 'castle' }, { frequency: 'hourly' }, { protection: undefined }, { services: { dragons: 'low' } }, { services: { mice: 'huge' } }];
+  assert.ok(isQuoteRequest({ ...saved, promoCode: 'NOPE' }));
+  const changes = [
+    { property: 'castle' }, { property: 'toString' },
+    { frequency: 'hourly' }, { frequency: ['one-time'] },
+    { protection: undefined }, { protection: 'constructor' },
+    { promoCode: 10 },
+    { services: undefined }, { services: { mice: 'low', dragons: 'low' } }, { services: { mice: 'toString', rats: 'low' } },
+  ];
   for (const change of changes) assert.ok(!isQuoteRequest({ ...saved, ...change } as never), JSON.stringify(change));
   assert.ok(!isQuoteRequest({}));
   assert.ok(!isQuoteRequest(null));

@@ -40,7 +40,7 @@ export const PACKAGES: Record<PackageId, ServiceId[]> = {
 export const SEVERITY_MULTIPLIERS: Record<Severity, number> = { low: 1, medium: 1.2, high: 1.5, 'no-idea': 1.25 };
 export const PROTECTION_PRICES: Record<ProtectionPlan, number> = { none: 0, '4-month': 40, '6-month': 50, '1-year': 60 };
 export const FREQUENCY_DISCOUNTS: Record<Frequency, number> = { 'one-time': 0, seasonal: 0.2, monthly: 0.3 };
-export const PROMO_DISCOUNTS: Record<string, number> = { SILVER10: 0.1, SAVE20: 0.2 };
+export const PROMO_DISCOUNTS = new Map([['SILVER10', 0.1], ['SAVE20', 0.2]]);
 export const MULTIPLE_SEVERE_DISCOUNT = 50;
 
 export interface QuoteRequest {
@@ -53,10 +53,11 @@ export interface QuoteRequest {
 
 export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is QuoteRequest {
   return !!saved?.services
-    && saved.property! in PRICES
-    && saved.frequency! in FREQUENCY_DISCOUNTS
-    && saved.protection! in PROTECTION_PRICES
-    && Object.entries(saved.services).every(([id, severity]) => SERVICE_IDS.includes(id as ServiceId) && severity in SEVERITY_MULTIPLIERS);
+    && keysOf(PRICES).includes(saved.property!)
+    && keysOf(FREQUENCY_DISCOUNTS).includes(saved.frequency!)
+    && keysOf(PROTECTION_PRICES).includes(saved.protection!)
+    && ['undefined', 'string'].includes(typeof saved.promoCode)
+    && Object.entries(saved.services).every(([id, severity]) => SERVICE_IDS.includes(id as ServiceId) && keysOf(SEVERITY_MULTIPLIERS).includes(severity));
 }
 
 export type QuoteLine =
@@ -103,7 +104,7 @@ export function calculateQuote(request: QuoteRequest): { lines: QuoteLine[]; tot
   if (request.frequency !== 'one-time' && request.protection !== 'none') {
     lines.push({ kind: 'protection', id: request.protection, amount: PROTECTION_PRICES[request.protection] });
   }
-  const promoDiscount = PROMO_DISCOUNTS[request.promoCode ?? ''];
+  const promoDiscount = PROMO_DISCOUNTS.get(request.promoCode ?? '');
   if (request.promoCode && promoDiscount) {
     lines.push({ kind: 'promo', code: request.promoCode, amount: -Math.round(sumOf(lines) * promoDiscount) });
   }

@@ -98,7 +98,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     event.preventDefault();
     const promoCode = String(new FormData(event.currentTarget).get('promo')).trim().toUpperCase();
     change({ promoCode });
-    setPromoStatus(promoCode && (PROMO_DISCOUNTS[promoCode] ? text.promoValid : text.promoInvalid));
+    setPromoStatus(promoCode && (PROMO_DISCOUNTS.has(promoCode) ? text.promoValid : text.promoInvalid));
   }
 
   const message = quote && [
