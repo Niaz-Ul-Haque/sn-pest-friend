@@ -50,6 +50,7 @@ import bigFlies from './big-flies';
 import ratInToilet from './rat-in-toilet';
 import deadMouseSmell from './dead-mouse-smell';
 import miceInCar from './mice-in-car';
+import groundWaspNest from './ground-wasp-nest';
 import redAnts from './red-ants';
 
 export const GUIDES: Record<GuideKey, Guide> = {
@@ -103,6 +104,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'rat-in-toilet': ratInToilet,
   'dead-mouse-smell': deadMouseSmell,
   'mice-in-car': miceInCar,
+  'ground-wasp-nest': groundWaspNest,
   'red-ants': redAnts,
 };
 
