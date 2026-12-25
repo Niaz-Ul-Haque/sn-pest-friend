@@ -136,7 +136,8 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     guides: [
       'small-bugs', 'bugs-in-basement', 'bugs-in-bathroom', 'bugs-in-kitchen', 'bugs-by-colour',
       'get-rid-of-silverfish', 'spiders-in-quebec', 'winter-insects', 'wasp-nest', 'ground-wasp-nest',
-      'wasp-or-bee', 'holes-in-wood', 'japanese-beetles', 'diatomaceous-earth', 'pest-calendar',
+      'buzzing-in-wall', 'wasp-or-bee', 'holes-in-wood', 'japanese-beetles', 'diatomaceous-earth',
+      'pest-calendar',
     ],
   },
   {

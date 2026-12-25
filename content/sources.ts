@@ -1197,4 +1197,32 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université du Maryland, les mouches dans la maison (en anglais)', url: 'https://extension.umd.edu/resource/flies-indoors' },
     en: { label: 'University of Maryland Extension, flies indoors', url: 'https://extension.umd.edu/resource/flies-indoors' },
   },
+  {
+    fr: { label: "Université d'État de l'Iowa, guêpes dans la maison (en anglais)", url: 'https://yardandgarden.extension.iastate.edu/article/1995/10-13-1995/moreyell.html' },
+    en: { label: 'Iowa State University, wasps in the house', url: 'https://yardandgarden.extension.iastate.edu/article/1995/10-13-1995/moreyell.html' },
+  },
+  {
+    fr: { label: 'Virginia Tech, les guêpes jaunes (en anglais)', url: 'https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ENTO-49/ENTO-49.html' },
+    en: { label: 'Virginia Tech, yellowjackets', url: 'https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ENTO-49/ENTO-49.html' },
+  },
+  {
+    fr: { label: 'Penn State, nids de guêpes et autres insectes piqueurs (en anglais)', url: 'https://extension.psu.edu/getting-rid-of-paper-wasps-yellowjackets-and-other-stinging-insects' },
+    en: { label: 'Penn State, nests of wasps and other stinging insects', url: 'https://extension.psu.edu/getting-rid-of-paper-wasps-yellowjackets-and-other-stinging-insects' },
+  },
+  {
+    fr: { label: "Université d'État de l'Iowa, nids et essaims d'abeilles domestiques (en anglais)", url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/honey-bee-nuisance-nests-and-swarms' },
+    en: { label: 'Iowa State University, honey bee nests and swarms', url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/honey-bee-nuisance-nests-and-swarms' },
+  },
+  {
+    fr: { label: "Université de Californie, colonies d'abeilles dans un bâtiment (en anglais)", url: 'https://ipm.ucanr.edu/home-and-landscape/removing-honey-bee-swarms-and-established-hives/' },
+    en: { label: 'University of California, honey bee colonies in a building', url: 'https://ipm.ucanr.edu/home-and-landscape/removing-honey-bee-swarms-and-established-hives/' },
+  },
+  {
+    fr: { label: "Université d'État de l'Iowa, les bourdons (en anglais)", url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/bumble-bee' },
+    en: { label: 'Iowa State University, bumble bees', url: 'https://yardandgarden.extension.iastate.edu/encyclopedia/bumble-bee' },
+  },
+  {
+    fr: { label: 'Hydro-Québec, les bons réflexes de sécurité à la maison', url: 'https://www.hydroquebec.com/securite/bons-reflexes-securite-maison.html' },
+    en: { label: 'Hydro-Québec, electrical safety habits at home', url: 'https://www.hydroquebec.com/safety/everyday-safety-simple-habits.html' },
+  },
 ];
