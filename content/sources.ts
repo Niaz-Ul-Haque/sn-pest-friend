@@ -861,4 +861,16 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Gouvernement du Québec, petites créances', url: 'https://www.quebec.ca/justice-et-etat-civil/petites-creances' },
     en: { label: 'Gouvernement du Québec, small claims', url: 'https://www.quebec.ca/en/justice-and-civil-status/small-claims' },
   },
+  {
+    fr: { label: 'Ville de New York, service de santé, punaises de lit (en anglais)', url: 'https://www.nyc.gov/site/doh/health/health-topics/bedbugs.page' },
+    en: { label: 'New York City health department, bed bugs', url: 'https://www.nyc.gov/site/doh/health/health-topics/bedbugs.page' },
+  },
+  {
+    fr: { label: "Santé publique de Montréal, guide d'intervention en milieu scolaire (2015)", url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_SalubriteMV_GuidePunaisesLitMilieuScolaire.pdf' },
+    en: { label: 'Montreal public health, bed bug guide for schools (2015, in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_SalubriteMV_GuidePunaisesLitMilieuScolaire.pdf' },
+  },
+  {
+    fr: { label: 'Université de Californie, punaises de lit (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/bed-bugs/' },
+    en: { label: 'University of California, bed bugs', url: 'https://ipm.ucanr.edu/home-and-landscape/bed-bugs/' },
+  },
 ];
