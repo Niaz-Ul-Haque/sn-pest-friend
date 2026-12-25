@@ -961,4 +961,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Journal of Economic Entomology, gel-appât dans des logements sociaux, 2020 (en anglais)', url: 'https://doi.org/10.1093/jee/toz302' },
     en: { label: 'Journal of Economic Entomology, gel bait in public housing (2020)', url: 'https://doi.org/10.1093/jee/toz302' },
   },
+  {
+    fr: { label: 'Université du Nebraska, manuel sur les coquerelles, 2022 (PDF, en anglais)', url: 'https://hles.unl.edu/sites/unl.edu.ianr.extension.community-environment/files/media/file/CockroachManual_2022.pdf' },
+    en: { label: 'University of Nebraska, cockroach management manual (PDF, 2022)', url: 'https://hles.unl.edu/sites/unl.edu.ianr.extension.community-environment/files/media/file/CockroachManual_2022.pdf' },
+  },
+  {
+    fr: { label: "Université d'État de la Caroline du Nord, surveiller et traiter la coquerelle germanique (en anglais)", url: 'https://content.ces.ncsu.edu/german-cockroach-surveillance-management' },
+    en: { label: 'NC State University, German cockroach surveillance and management', url: 'https://content.ces.ncsu.edu/german-cockroach-surveillance-management' },
+  },
 ];

@@ -171,6 +171,7 @@ export const GUIDE_SLUGS = {
   'help-to-pay': { fr: 'aide-pour-payer-un-exterminateur', en: 'help-paying-for-an-exterminator' },
   'bug-bombs': { fr: 'bombes-insecticides-au-quebec', en: 'bug-bombs-in-quebec' },
   'prepare-cockroach-treatment': { fr: 'preparation-traitement-coquerelles', en: 'prepare-for-cockroach-treatment' },
+  'cockroaches-after-treatment': { fr: 'coquerelles-apres-un-traitement', en: 'cockroaches-after-treatment' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
