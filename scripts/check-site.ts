@@ -19,7 +19,7 @@ const EXPECTED_REDIRECTS = {
   ...Object.fromEntries(OLD_PESTS.split(' ').map((pest) => [`/pests/${pest}/`, `${pestDirectory}${PEST_SLUGS[RENAMED_PESTS[pest] ?? pest as keyof typeof PEST_SLUGS].fr}/`])),
 };
 
-const officialUrls = (language: 'fr' | 'en') => new Set(TRANSLATED_SOURCES.map((page) => page[language].url));
+const officialUrls = (language: 'fr' | 'en') => new Set(TRANSLATED_SOURCES.filter(({ fr, en }) => fr.url !== en.url).map((page) => page[language].url));
 const URLS_FOR_OTHER_LANGUAGE = { fr: officialUrls('en'), en: officialUrls('fr') };
 
 const problems: string[] = [];
@@ -65,6 +65,8 @@ for (const [path, html] of pages) {
   for (const [, locale, url] of html.matchAll(/<link rel="alternate" hrefLang="([^"]*)" href="([^"]*)"/g)) alternates.set(`${path} ${locale}`, url);
   for (const locale of ['fr-CA', 'en-CA', 'x-default']) if (!alternates.has(`${path} ${locale}`)) report(`no hreflang ${locale}`);
   if (alternates.get(`${path} ${language}-CA`) !== SITE_URL + path) report('hreflang does not list itself');
+  if (SITE_URL + one('language switch', /<a href="([^"]*)" class="nav-link"[^>]*hrefLang/g) !== alternates.get(`${path} ${language === 'fr' ? 'en' : 'fr'}-CA`)) report('language switch opens another page');
+  for (const link of all(mainOf(html), /href="(\/[^"]*\/)"/g)) if (link.startsWith('/en/') !== (language === 'en')) report(`link to a page in the other language ${link}`);
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) report('noindex');
   const shareImage = one('og:image', /<meta property="og:image" content="([^"]*)"/g);
   if (!existsSync(`out${shareImage.replace(SITE_URL, '')}`)) report(`missing share image ${shareImage}`);
