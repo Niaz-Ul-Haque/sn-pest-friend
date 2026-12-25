@@ -56,7 +56,7 @@ export default function SiteHeader({ language, page }: { language: Language; pag
               <LocalLink language={language} to="pests" className="dropdown-all">{ui.allPests}</LocalLink>
             </Disclosure>
             {NAV_PAGES.map((navPage) => (
-              <LocalLink key={navPage} language={language} to={navPage} className="nav-link">{ui[navPage]}</LocalLink>
+              <LocalLink key={navPage} language={language} to={navPage} className="nav-link">{navPage === 'commercial' ? ui.commercialShort : ui[navPage]}</LocalLink>
             ))}
             {PHONE_NAV_PAGES.map((navPage) => (
               <LocalLink key={navPage} language={language} to={navPage} className="nav-link phone-only">{ui[navPage]}</LocalLink>
