@@ -3,7 +3,7 @@ import type { AreaKey, PageRef, PestKey, PhotoKey } from './slugs';
 export type Language = 'fr' | 'en';
 export type Localized<T = string> = Record<Language, T>;
 
-/** Strings may contain links: [label](pest/rats), [label](guide/bed-bug-bites), [label](prices) or [label](https://...). */
+/** Strings may contain links: [label](pest/rats), [label](guide/bed-bug-bites), [label](prices), [label](whatsapp) or [label](https://...). */
 export type RichString = string;
 
 export type Block =

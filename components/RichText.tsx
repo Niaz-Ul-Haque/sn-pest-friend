@@ -1,6 +1,8 @@
 import type { PageRef } from '@/content/slugs';
 import type { Block, RichString, WithLanguage } from '@/content/types';
+import { UI } from '@/content/ui';
 import { LINK_PATTERN, typeset } from '@/lib/format';
+import { whatsappLink } from '@/lib/links';
 import LocalLink from './LocalLink';
 
 export function RichText({ language, text }: WithLanguage & { text: RichString }) {
@@ -10,6 +12,7 @@ export function RichText({ language, text }: WithLanguage & { text: RichString }
       const [, label, target] = LINK_PATTERN.exec(part) ?? [];
       if (!label) return part;
       if (/^(https?|tel|mailto):/.test(target)) return <a key={index} href={target}>{label}</a>;
+      if (target === 'whatsapp') return <a key={index} href={whatsappLink(UI[language].whatsappMessage)}>{label}</a>;
       return <LocalLink key={index} language={language} to={target as PageRef}>{label}</LocalLink>;
     });
 }
