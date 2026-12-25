@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { GOOGLE_PROFILE } from '@/constants/contact';
+import { BUSINESS_NAME, GOOGLE_PROFILE } from '@/constants/contact';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import { PEST_PHOTOS } from '@/content/photos';
 import type { AreaKey, PageRef, PestKey, PhotoKey } from '@/content/slugs';
@@ -191,7 +191,16 @@ function sourceIn(language: Language, source: Source): Source {
   return TRANSLATED_SOURCES.find(({ fr, en }) => source.url === fr.url || source.url === en.url)?.[language] ?? source;
 }
 
-export function PageEnd({ language, sources, updated, children }: WithLanguage & { sources: Source[]; updated: string; children?: ReactNode }) {
+export function UpdatedLine({ language, updated, signed }: WithLanguage & { updated: string; signed?: boolean }) {
+  const ui = UI[language];
+  return (
+    <p className="updated">
+      {signed ? <>{ui.by} <LocalLink language={language} to="about">{BUSINESS_NAME}</LocalLink>, {ui.updated.toLowerCase()}</> : ui.updated} <time dateTime={updated}>{formatDate(language, updated)}</time>
+    </p>
+  );
+}
+
+export function PageEnd({ language, sources, updated, children }: WithLanguage & { sources: Source[]; updated?: string; children?: ReactNode }) {
   const ui = UI[language];
   return (
     <div className="page-end">
@@ -202,7 +211,7 @@ export function PageEnd({ language, sources, updated, children }: WithLanguage &
           <ul className="bullets sources-list">{sources.map((source) => sourceIn(language, source)).map(({ label, url }) => <li key={url}><a href={url}>{label}</a></li>)}</ul>
         </section>
       )}
-      <p className="updated">{ui.updated} <time dateTime={updated}>{formatDate(language, updated)}</time></p>
+      {updated && <UpdatedLine language={language} updated={updated} />}
     </div>
   );
 }

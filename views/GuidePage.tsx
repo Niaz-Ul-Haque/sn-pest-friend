@@ -1,4 +1,4 @@
-import { DataDownload, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, TextSection } from '@/components/PageParts';
+import { DataDownload, FaqList, JumpLinks, PageEnd, PageHero, PestFigure, TextSection, UpdatedLine } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import RelatedLinks from '@/components/RelatedLinks';
 import { GUIDES } from '@/content/guides';
@@ -37,7 +37,9 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
           summary={text.summary}
           figure={<PestFigure language={language} photo={photo} />}
           sells={!WILDLIFE_GUIDES.includes(guide)}
-        />
+        >
+          <UpdatedLine language={language} updated={updated} signed />
+        </PageHero>
         <div className="container narrow">
           <JumpLinks label={ui.onThisPage} headings={text.sections.map(({ heading }) => heading)} />
           {text.sections.map((section) => (
@@ -46,7 +48,7 @@ function GuidePage({ language, guide }: { language: Language; guide: GuideKey })
             </TextSection>
           ))}
           <FaqList language={language} faqs={text.faqs} />
-          <PageEnd language={language} sources={sources} updated={updated}>
+          <PageEnd language={language} sources={sources}>
             <RelatedLinks language={language} pages={related} />
           </PageEnd>
         </div>
