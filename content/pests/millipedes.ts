@@ -106,7 +106,7 @@ const millipedes: Pest = {
         {
           heading: 'Insecticide, fumigène ou terre de diatomées',
           blocks: [
-            "Vaporiser le plancher du sous-sol tue des animaux qui seraient morts tout seuls en quelques jours. Les fumigènes en vente libre sont interdits dans un logement au Québec, et ils ne bouchent aucune fissure.",
+            "Vaporiser le plancher du sous-sol tue des animaux qui seraient morts tout seuls en quelques jours. Un fumigène ne bouche aucune fissure non plus.",
             "La terre de diatomées peut aider dans une fissure sèche, à condition d'acheter un produit homologué. Notre guide explique [où en mettre et où l'éviter](guide/diatomaceous-earth). Dehors, laissez vivre les mille-pattes : ils décomposent les feuilles mortes et Santé Canada conseille de les tolérer autant que possible.",
           ],
         },
@@ -228,7 +228,7 @@ const millipedes: Pest = {
         {
           heading: 'Sprays, foggers and diatomaceous earth',
           blocks: [
-            'Spraying the basement floor kills animals that would have died on their own within days. Store-bought foggers are banned inside dwellings in Quebec, and they do not close a single crack.',
+            'Spraying the basement floor kills animals that would have died on their own within days. A fogger does not close any cracks either.',
             'Diatomaceous earth can help in a dry crack, as long as the product is registered. Our guide covers [where to put it and where not to](guide/diatomaceous-earth). Leave the millipedes outside alone: they break down dead leaves, and Health Canada advises tolerating them as much as possible.',
           ],
         },
