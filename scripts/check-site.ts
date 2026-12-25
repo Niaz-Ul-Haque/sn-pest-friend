@@ -1,11 +1,22 @@
 import { existsSync, globSync, readFileSync } from 'node:fs';
+import { PHONE_LINK } from '../constants/contact.ts';
+import { PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
 import { overlapBetween, proseProblems } from './copyRules.ts';
 
 const SITE_URL = 'https://www.silvernestpestcontrol.com';
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#x27': "'", nbsp: '\u00a0' };
 const MAX_AREA_OVERLAP = 0.12;
+const MIN_WORDS = 80;
 const OLD_PESTS = 'ants bed-bugs boxelder-bugs carpet-beetles centipedes cockroaches drain-flies earwigs fleas fruit-flies hornets house-flies mice mosquitoes moths rats silverfish spiders termites ticks wasps';
-const OLD_PATHS = ['/pests/', '/quote-calculator/', '/privacy-policy/', '/terms-of-service/', ...OLD_PESTS.split(' ').map((pest) => `/pests/${pest}/`)];
+const RENAMED_PESTS: Record<string, keyof typeof PEST_SLUGS> = { moths: 'clothes-moths' };
+const pestDirectory = `/${SECTION_SLUGS.pests.fr}/`;
+const EXPECTED_REDIRECTS = {
+  '/pests/': pestDirectory,
+  '/quote-calculator/': `/${SECTION_SLUGS.quote.fr}/`,
+  '/privacy-policy/': `/${SECTION_SLUGS.privacy.fr}/`,
+  '/terms-of-service/': `/${SECTION_SLUGS.terms.fr}/`,
+  ...Object.fromEntries(OLD_PESTS.split(' ').map((pest) => [`/pests/${pest}/`, `${pestDirectory}${PEST_SLUGS[RENAMED_PESTS[pest] ?? pest as keyof typeof PEST_SLUGS].fr}/`])),
+};
 
 const problems: string[] = [];
 const decode = (text: string) => text.replace(/&(#x27|\w+);/g, (entity, name) => ENTITIES[name] ?? entity);
@@ -48,6 +59,10 @@ for (const [path, html] of pages) {
   if (alternates.get(`${path} x-default`) !== alternates.get(`${path} fr-CA`)) report('x-default is not the French page');
 
   if (/<th[^>]*><\/th>/.test(html)) report('empty table heading');
+  if (!html.includes(`href="${PHONE_LINK}"`)) report('no phone link');
+  for (const link of all(html, /href="(tel:[^"]*)"/g)) if (link !== PHONE_LINK && !html.includes('sources-list')) report(`other phone link ${link}`);
+  for (const [image] of html.matchAll(/<img [^>]*>/g)) if (!/\salt="/.test(image)) report(`image without alt ${image.slice(0, 80)}`);
+  if (/<figure[^>]*><img [^>]*\salt=""/.test(html)) report('photo without a description');
   const ids = new Set(all(html, /\sid="([^"]*)"/g));
   if (ids.size !== all(html, /\sid="([^"]*)"/g).length) report('duplicate id');
   for (const target of all(html, /\s(?:href|src)="([^"]*)"/g)) {
@@ -70,7 +85,9 @@ for (const [path, html] of pages) {
   const texts = [title, description, ...all(body, /\salt="([^"]+)"/g), ...all(body, /aria-label="([^"]+)"/g), ...all(body.replace(/<\/?(a|strong|em|small|time)\b[^>]*>|<!-- -->/g, ''), />([^<>]+)</g)];
   const sources = body.includes('sources-list') ? new Set(all(body.slice(body.indexOf('sources-list')), />([^<>]+)</g)) : new Set<string>();
   for (const text of new Set(texts)) if (!sources.has(text)) for (const problem of proseProblems(language, text)) report(problem);
-  mainTexts.set(path, decode((/<main.*<\/main>/s.exec(body)?.[0] ?? '').replace(/<[^>]+>/g, ' ')));
+  const mainText = decode((/<main.*<\/main>/s.exec(body)?.[0] ?? '').replace(/<[^>]+>/g, ' '));
+  if (mainText.split(/\s+/).length < MIN_WORDS) report(`fewer than ${MIN_WORDS} words`);
+  mainTexts.set(path, mainText);
 }
 
 for (const [key, url] of alternates) {
@@ -92,12 +109,20 @@ const sitemap = new Set(all(readFileSync('out/sitemap.xml', 'utf8'), /<loc>([^<]
 for (const path of pages.keys()) if (!sitemap.has(SITE_URL + path)) problems.push(`${path} missing from sitemap`);
 if (sitemap.size !== pages.size) problems.push(`sitemap has ${sitemap.size} pages, build has ${pages.size}`);
 
-const { redirects } = JSON.parse(readFileSync('vercel.json', 'utf8')) as { redirects: { source: string; destination: string }[] };
-for (const { source, destination } of redirects) {
+const hosting = readFileSync('vercel.json', 'utf8');
+const { redirects } = JSON.parse(hosting) as { redirects: { source: string; destination: string; permanent: boolean }[] };
+if (/noindex/i.test(hosting)) problems.push('vercel.json sends noindex');
+for (const { source, destination, permanent } of redirects) {
+  if (!permanent) problems.push(`redirect from ${source} is temporary`);
   if (!pages.has(destination)) problems.push(`redirect to missing page ${destination}`);
   if (pages.has(source)) problems.push(`redirect hides page ${source}`);
 }
-for (const path of OLD_PATHS) if (!redirects.some(({ source }) => source === path)) problems.push(`no redirect from ${path}`);
+for (const [source, destination] of Object.entries(EXPECTED_REDIRECTS)) {
+  if (redirects.find((redirect) => redirect.source === source)?.destination !== destination) problems.push(`${source} does not redirect to ${destination}`);
+}
+const robots = existsSync('out/robots.txt') ? readFileSync('out/robots.txt', 'utf8') : '';
+if (/^Disallow: *\S/im.test(robots) || !robots.includes(`Sitemap: ${SITE_URL}/sitemap.xml`)) problems.push('robots.txt blocks pages or does not list the sitemap');
+for (const [home, html] of [['/', pages.get('/')], ['/en/', pages.get('/en/')]]) if (!html?.includes('"@type":"LocalBusiness"')) problems.push(`${home} has no LocalBusiness schema`);
 if (!/<meta name="robots" content="[^"]*noindex/.test(readFileSync('out/404.html', 'utf8'))) problems.push('404 page can be indexed');
 
 console.log(problems.length ? `${problems.join('\n')}\n${problems.length} problems` : `${pages.size} pages checked, no problems`);
