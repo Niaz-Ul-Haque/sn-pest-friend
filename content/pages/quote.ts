@@ -27,6 +27,9 @@ export interface QuoteText extends PageMeta {
   promoApply: string;
   promoValid: string;
   promoInvalid: string;
+  detailsTitle: string;
+  place: string;
+  availability: string;
   estimateTitle: string;
   emptyEstimate: string;
   severeDiscount: string;
@@ -90,6 +93,9 @@ export const QUOTE: Localized<QuoteText> = {
     promoApply: 'Appliquer',
     promoValid: 'Code appliqué.',
     promoInvalid: "Ce code n'est pas valide.",
+    detailsTitle: 'Pour votre message (facultatif)',
+    place: 'Quartier ou ville',
+    availability: 'Vos disponibilités',
     estimateTitle: 'Votre estimation',
     emptyEstimate: 'Choisissez au moins un parasite pour voir un prix.',
     severeDiscount: 'Rabais pour plusieurs infestations graves',
@@ -151,6 +157,9 @@ export const QUOTE: Localized<QuoteText> = {
     promoApply: 'Apply',
     promoValid: 'Code applied.',
     promoInvalid: 'This code is not valid.',
+    detailsTitle: 'For your message (optional)',
+    place: 'Neighbourhood or city',
+    availability: 'When you are available',
     estimateTitle: 'Your estimate',
     emptyEstimate: 'Pick at least one pest to see a price.',
     severeDiscount: 'Discount for several heavy infestations',

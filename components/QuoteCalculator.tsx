@@ -47,6 +47,8 @@ interface QuoteCalculatorProps {
 
 const EMPTY_REQUEST: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
 
+const DETAILS = ['place', 'availability'] as const;
+
 const STORAGE_KEY = 'quote-request';
 
 function savedRequest(): QuoteRequest | null {
@@ -110,6 +112,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     text.properties[request.property],
     ...quote.lines.map((line) => `- ${lineLabel(line)} ${price(line.amount)}`),
     `${totalLabel} ${price(quote.total)}`,
+    ...DETAILS.filter((detail) => request[detail]).map((detail) => `${text[detail]}${language === 'fr' ? ' :' : ':'} ${request[detail]}`),
   ].join('\n');
 
   return (
@@ -161,6 +164,15 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
             <p id="promo-status" role="status">{promoStatus}</p>
           </form>
         </details>
+        <fieldset className="details">
+          <legend>{text.detailsTitle}</legend>
+          {DETAILS.map((detail) => (
+            <label key={detail}>
+              {text[detail]}
+              <input value={request[detail] ?? ''} maxLength={120} onChange={(event) => change({ [detail]: event.target.value })} />
+            </label>
+          ))}
+        </fieldset>
         {quote && <a className="estimate-jump" href="#estimate-title">{text.estimateTitle} <strong>{price(quote.total)}</strong></a>}
       </div>
       <section className="estimate" aria-labelledby="estimate-title">

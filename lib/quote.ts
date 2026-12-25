@@ -61,6 +61,8 @@ export interface QuoteRequest {
   protection: ProtectionPlan;
   services: Partial<Record<ServiceId, Severity>>;
   promoCode?: string;
+  place?: string;
+  availability?: string;
 }
 
 export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is QuoteRequest {
@@ -68,7 +70,7 @@ export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is Qu
     && keysOf(PRICES).includes(saved.property!)
     && keysOf(FREQUENCY_DISCOUNTS).includes(saved.frequency!)
     && keysOf(PROTECTION_PRICES).includes(saved.protection!)
-    && ['undefined', 'string'].includes(typeof saved.promoCode)
+    && [saved.promoCode, saved.place, saved.availability].every((entry) => ['undefined', 'string'].includes(typeof entry))
     && Object.entries(saved.services).every(([id, severity]) => SERVICE_IDS.includes(id as ServiceId) && keysOf(SEVERITY_MULTIPLIERS).includes(severity));
 }
 
