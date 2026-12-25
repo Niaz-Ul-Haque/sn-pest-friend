@@ -1179,6 +1179,10 @@ fieldset > .hint {
   margin-bottom: var(--space-3);
 }
 
+.choices + .hint {
+  margin-top: var(--space-3);
+}
+
 .choices {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
