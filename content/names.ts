@@ -33,6 +33,10 @@ export const PEST_NAMES: Record<PestKey, Localized> = {
   weevils: { fr: 'Charançons', en: 'Weevils' },
   'flour-beetles': { fr: 'Triboliums', en: 'Flour beetles' },
   'larder-beetles': { fr: 'Dermestes', en: 'Larder beetles' },
+  millipedes: { fr: 'Mille-pattes', en: 'Millipedes' },
+  springtails: { fr: 'Collemboles', en: 'Springtails' },
+  crickets: { fr: 'Grillons', en: 'Crickets' },
+  'ground-beetles': { fr: 'Carabes', en: 'Ground beetles' },
   'cluster-flies': { fr: 'Mouches de grenier', en: 'Cluster flies' },
   'fungus-gnats': { fr: 'Mouches de terreau', en: 'Fungus gnats' },
   'phorid-flies': { fr: 'Phorides', en: 'Phorid flies' },
@@ -57,7 +61,8 @@ export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
   {
     title: { fr: 'Sous-sol et salle de bain', en: 'Basement and bathroom' },
     pests: [
-      'silverfish', 'centipedes', 'spiders', 'earwigs', 'woodlice', 'booklice',
+      'silverfish', 'centipedes', 'millipedes', 'spiders', 'earwigs', 'woodlice', 'springtails', 'booklice',
+      'crickets', 'ground-beetles',
     ],
   },
   { title: { fr: 'Bois et tissus', en: 'Wood and fabric' }, pests: ['termites', 'carpet-beetles', 'clothes-moths'] },

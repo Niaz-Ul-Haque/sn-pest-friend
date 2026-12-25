@@ -126,6 +126,22 @@ export const PEST_PHOTOS: Record<PhotoKey, Photo> = {
     alt: { fr: 'Petite mouche brune de la famille des phorides, vue du dessus', en: 'Small brown phorid fly seen from above' },
     credit: { author: 'Katja Schulz', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Scuttle_Fly_(48453821081).jpg' },
   },
+  millipedes: {
+    alt: { fr: 'Mille-pattes brun foncé au long corps cylindrique, sur du bois', en: 'Dark brown millipede with a long, cylindrical body, on wood' },
+    credit: { author: 'Whitney Cranshaw, Colorado State University, Bugwood.org', license: 'CC BY 3.0 US', url: 'https://commons.wikimedia.org/wiki/File:Cylindroiulus_caeruleocinctus.jpg' },
+  },
+  springtails: {
+    alt: { fr: 'Collembole brun foncé à bande pâle, grossi', en: 'Magnified dark brown springtail with a pale band' },
+    credit: { author: 'Alexis', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Orchesella_cincta_146773000.jpg' },
+  },
+  crickets: {
+    alt: { fr: 'Grillon noir aux longues antennes sur une planche de bois grise', en: 'Black field cricket with long antennae on a grey wooden board' },
+    credit: { author: 'Dominique Bérubé', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Gryllus_pennsylvanicus_-_Dominique_B%C3%A9rub%C3%A9_-_721491428.jpeg' },
+  },
+  'ground-beetles': {
+    alt: { fr: 'Carabe noir et luisant aux élytres striés, sur du béton', en: 'Shiny black ground beetle with grooved wing covers, on concrete' },
+    credit: { author: 'Francisco Welter-Schultes', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Pterostichus-melanarius-01-fws.jpg' },
+  },
   'field-mice': {
     alt: { fr: 'Souris sylvestre au dos gris-brun et au ventre blanc, avec de grandes oreilles et une longue queue', en: 'Deer mouse with a grey-brown back, a white belly, large ears and a long tail' },
     credit: { author: 'Famartin', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:2026-04-16_22_42_28_Disoriented,_lethargic_deer_mouse_(likely_due_to_ingesting_rodenticide)_on_a_driveway_at_night_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg' },
