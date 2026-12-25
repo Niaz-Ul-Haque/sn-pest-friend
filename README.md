@@ -39,4 +39,4 @@ Tests and checks need Node.js 24, because Node runs the TypeScript files directl
 
 `npm test` fails if any text breaks the writing rules in `scripts/copyRules.ts`: long dashes, emojis, filler words, claims a pest control company cannot make in Quebec, French spacing, a price that is not in the price list, or a section that exists in only one language.
 
-`npm run build` fails if a page has a broken link, a missing image, a duplicate title, a wrong language link or a page its index does not list, or if two area pages share too much text.
+`npm run build` fails if a page has a broken link, a missing image, a duplicate title, a wrong language link, a source listed twice, an official page in the other language when `content/sources.ts` has the right one, or a page its index does not list. It also fails if two area pages share too much text.

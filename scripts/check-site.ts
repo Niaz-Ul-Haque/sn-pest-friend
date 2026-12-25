@@ -1,6 +1,7 @@
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { PHONE_LINK } from '../constants/contact.ts';
 import { PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
+import { TRANSLATED_SOURCES } from '../content/sources.ts';
 import { overlapBetween, proseProblems } from './copyRules.ts';
 
 const SITE_URL = 'https://www.silvernestpestcontrol.com';
@@ -17,6 +18,9 @@ const EXPECTED_REDIRECTS = {
   '/terms-of-service/': `/${SECTION_SLUGS.terms.fr}/`,
   ...Object.fromEntries(OLD_PESTS.split(' ').map((pest) => [`/pests/${pest}/`, `${pestDirectory}${PEST_SLUGS[RENAMED_PESTS[pest] ?? pest as keyof typeof PEST_SLUGS].fr}/`])),
 };
+
+const officialUrls = (language: 'fr' | 'en') => new Set(TRANSLATED_SOURCES.map((page) => page[language].url));
+const URLS_FOR_OTHER_LANGUAGE = { fr: officialUrls('en'), en: officialUrls('fr') };
 
 const problems: string[] = [];
 const decode = (text: string) => text.replace(/&(#x27|\w+);/g, (entity, name) => ENTITIES[name] ?? entity);
@@ -76,6 +80,7 @@ for (const [path, html] of pages) {
   const ids = new Set(all(html, /\sid="([^"]*)"/g));
   if (ids.size !== all(html, /\sid="([^"]*)"/g).length) report('duplicate id');
   for (const target of all(html, /\s(?:href|src)="([^"]*)"/g)) {
+    if (URLS_FOR_OTHER_LANGUAGE[language].has(target)) report(`official page in the other language ${target}`);
     if (target.startsWith('#') && !ids.has(target.slice(1))) report(`broken anchor ${target}`);
     if (!target.startsWith('/') || target.startsWith('//')) continue;
     const clean = decodeURIComponent(target.split(/[?#]/)[0]);
