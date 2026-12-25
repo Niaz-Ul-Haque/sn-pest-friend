@@ -1283,7 +1283,7 @@ fieldset > .hint {
   font-weight: 600;
 }
 
-.filter p {
+.filter [role='status'] {
   min-height: 1.5em;
   color: var(--slate);
   font-size: var(--text-sm);

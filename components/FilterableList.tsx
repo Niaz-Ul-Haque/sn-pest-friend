@@ -2,26 +2,26 @@
 
 import { useId, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
+import { searchTest } from '@/lib/search';
 
 interface FilterableListProps {
   label: string;
   results: string;
+  none: ReactNode;
   children: ReactNode;
 }
 
-const withoutAccents = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replaceAll('œ', 'oe');
-
-export default function FilterableList({ label, results, children }: FilterableListProps) {
+export default function FilterableList({ label, results, none, children }: FilterableListProps) {
   const id = useId();
   const list = useRef<HTMLDivElement>(null);
   const [found, setFound] = useState<number>();
 
   function filter(query: string) {
-    const words = withoutAccents(query).split(/\s+/).filter(Boolean);
+    const matches = searchTest(query);
     const items = [...list.current!.querySelectorAll<HTMLElement>('.card-grid > li, .pest-grid > li')];
-    for (const item of items) item.hidden = !words.every((word) => withoutAccents(item.textContent!).includes(word));
+    for (const item of items) item.hidden = matches ? !matches(item.textContent!) : false;
     for (const group of list.current!.querySelectorAll('section')) group.hidden = !group.querySelector('li:not([hidden])');
-    setFound(words.length ? items.filter((item) => !item.hidden).length : undefined);
+    setFound(matches ? items.filter((item) => !item.hidden).length : undefined);
   }
 
   return (
@@ -29,7 +29,10 @@ export default function FilterableList({ label, results, children }: FilterableL
       <div className="filter">
         <label htmlFor={id}>{label}</label>
         <input id={id} type="search" autoComplete="off" onChange={(event) => filter(event.target.value)} />
-        <p role="status">{found !== undefined && `${results} ${found}`}</p>
+        <div role="status">
+          {found !== undefined && <p>{results} {found}</p>}
+          {found === 0 && <p>{none}</p>}
+        </div>
       </div>
       <div ref={list}>{children}</div>
     </>

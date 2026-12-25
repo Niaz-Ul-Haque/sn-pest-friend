@@ -10,7 +10,7 @@ French pages are at the root and English pages are under `/en/`. Spanish (`/es/`
 | --- | --- |
 | `npm install` | Installs the dependencies |
 | `npm run dev` | Starts a local copy at http://localhost:3000 |
-| `npm test` | Checks the calculator, the insect finder, the downloadable figures, the copy rules and the types |
+| `npm test` | Checks the calculator, the insect finder, the search, the downloadable figures, the copy rules and the types |
 | `npm run build` | Builds the site into `out/`, then checks every page |
 | `node scripts/make-share-images.ts` | Draws the missing share images of the pest pages. Add `--all` to redraw them |
 | `npm run indexnow` | Tells Bing and other search engines that the pages changed. Run it after a deployment |

@@ -30,7 +30,7 @@ function TraitLines({ language, pest }: { language: Language; pest: PestKey }) {
 
 const LISTS = {
   pests: (language: Language) => (
-    <FilterableList label={UI[language].searchPests} results={UI[language].searchResults}>
+    <FilterableList label={UI[language].searchPests} results={UI[language].searchResults} none={<RichText language={language} text={UI[language].noPestFound} />}>
       {PEST_GROUPS.map(({ title, pests }) => (
         <section key={title.en}>
           <h2>{title[language]}</h2>
@@ -41,7 +41,7 @@ const LISTS = {
   ),
   areas: (language: Language) => <AreaLinks language={language} areas={Object.keys(AREA_SLUGS) as AreaKey[]} />,
   guides: (language: Language) => (
-    <FilterableList label={UI[language].searchGuides} results={UI[language].searchResults}>
+    <FilterableList label={UI[language].searchGuides} results={UI[language].searchResults} none={<RichText language={language} text={UI[language].noGuideFound} />}>
       <JumpLinks label={UI[language].onThisPage} headings={GUIDE_GROUPS.map(({ title }) => title[language])} />
       {GUIDE_GROUPS.map(({ title, guides }) => (
         <section key={title.en} id={headingId(title[language])}>
