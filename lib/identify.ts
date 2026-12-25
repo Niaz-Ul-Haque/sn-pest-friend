@@ -4,7 +4,7 @@ export type Room = 'kitchen' | 'bathroom' | 'bedroom' | 'living-room' | 'basemen
 export type SizeClass = 'small' | 'medium' | 'large';
 
 export interface Traits {
-  kind: Kind;
+  kinds: Kind[];
   colours: Colour[];
   sizeMm: [smallest: number, largest: number];
   rooms: Room[];
@@ -20,13 +20,13 @@ export interface Answers {
 const SIZE_CLASS_MM: Record<SizeClass, [from: number, to: number]> = { small: [0, 3], medium: [3, 10], large: [10, Infinity] };
 const YOUNG_CRAWLER_SHARE_OF_ADULT_SIZE = 0.5;
 
-export function matches({ kind, colours, sizeMm: [smallest, largest], rooms }: Traits, answers: Answers): boolean {
+export function matches({ kinds, colours, sizeMm: [smallest, largest], rooms }: Traits, answers: Answers): boolean {
   if (answers.size) {
     const [from, to] = SIZE_CLASS_MM[answers.size];
-    const smallestSeen = kind === 'crawls' ? smallest * YOUNG_CRAWLER_SHARE_OF_ADULT_SIZE : smallest;
+    const smallestSeen = kinds.includes('crawls') ? smallest * YOUNG_CRAWLER_SHARE_OF_ADULT_SIZE : smallest;
     if (smallestSeen > to || largest < from) return false;
   }
-  return (!answers.kind || answers.kind === kind)
+  return (!answers.kind || kinds.includes(answers.kind))
     && (!answers.colour || colours.includes(answers.colour))
     && (!answers.room || rooms.includes(answers.room));
 }

@@ -3,8 +3,8 @@ import { test } from 'node:test';
 import { matches } from './identify.ts';
 import type { Answers, Traits } from './identify.ts';
 
-const crawler: Traits = { kind: 'crawls', colours: ['brown', 'red'], sizeMm: [4, 7], rooms: ['bedroom'] };
-const flyer: Traits = { ...crawler, kind: 'flies' };
+const crawler: Traits = { kinds: ['crawls'], colours: ['brown', 'red'], sizeMm: [4, 7], rooms: ['bedroom'] };
+const flyer: Traits = { ...crawler, kinds: ['flies'] };
 
 test('keeps every pest while nothing is answered', () => {
   assert.ok(matches(crawler, {}));
@@ -16,6 +16,11 @@ test('every answer has to fit', () => {
   for (const misfit of [{ kind: 'flies' }, { colour: 'black' }, { size: 'large' }, { room: 'kitchen' }] satisfies Answers[]) {
     assert.ok(!matches(crawler, { ...fitting, ...misfit }), JSON.stringify(misfit));
   }
+});
+
+test('a pest that walks and flies fits both answers', () => {
+  const both: Traits = { ...crawler, kinds: ['crawls', 'flies'] };
+  for (const kind of ['crawls', 'flies'] as const) assert.ok(matches(both, { kind }), kind);
 });
 
 test('a size range fits every class it overlaps', () => {
