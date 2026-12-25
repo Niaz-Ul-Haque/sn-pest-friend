@@ -1,3 +1,5 @@
+import { formatPrice } from '@/lib/format';
+import { SECOND_BED_BUG_TREATMENT } from '@/lib/quote';
 import type { Frequency, PackageId, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
 import type { Localized, PageMeta } from '../types';
 
@@ -62,7 +64,7 @@ export const QUOTE: Localized<QuoteText> = {
       ants: "N'arrosez pas la piste avant notre visite. On la suit jusqu'au nid.",
       cockroaches: "N'utilisez pas d'aérosol. Il les disperse et nuit au gel-appât.",
       wasps: "Laissez le trou d'entrée ouvert et tenez les enfants loin du nid.",
-      'bed-bugs': "Ne déplacez pas le matelas dans une autre pièce. Si un deuxième traitement est nécessaire, il coûte 75 $.",
+      'bed-bugs': `Ne déplacez pas le matelas dans une autre pièce. Si un deuxième traitement est nécessaire, il coûte ${formatPrice('fr', SECOND_BED_BUG_TREATMENT)}.`,
       fleas: "Faites traiter votre animal par le vétérinaire le même jour que le logement.",
       silverfish: "Ils aiment l'humidité. Un déshumidificateur au sous-sol aide beaucoup.",
       'carpenter-ants': 'Cherchez de la fine sciure près des fenêtres et des poutres.',
@@ -120,7 +122,7 @@ export const QUOTE: Localized<QuoteText> = {
       ants: 'Leave the trail alone until we visit. We follow it back to the nest.',
       cockroaches: 'Do not use a spray. It scatters them and works against the gel bait.',
       wasps: 'Leave the entry hole open and keep children away from the nest.',
-      'bed-bugs': 'Do not move the mattress to another room. If a second treatment is needed, it costs $75.',
+      'bed-bugs': `Do not move the mattress to another room. If a second treatment is needed, it costs ${formatPrice('en', SECOND_BED_BUG_TREATMENT)}.`,
       fleas: 'Have your vet treat your pet on the same day we treat the home.',
       silverfish: 'They like damp rooms. A dehumidifier in the basement helps a lot.',
       'carpenter-ants': 'Look for fine sawdust near windows and beams.',

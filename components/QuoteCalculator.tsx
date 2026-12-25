@@ -7,11 +7,9 @@ import type { QuoteText } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, togglePackage, toggleService } from '@/lib/quote';
+import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, keysOf, togglePackage, toggleService } from '@/lib/quote';
 import type { Frequency, PackageId, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import { ChevronDownIcon } from './icons';
-
-const keysOf = <Key extends string>(record: Record<Key, unknown>) => Object.keys(record) as Key[];
 
 interface ChoicesProps<Value extends string> {
   name: string;
@@ -74,7 +72,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     event.preventDefault();
     const promoCode = String(new FormData(event.currentTarget).get('promo')).trim().toUpperCase();
     change({ promoCode });
-    setPromoStatus(PROMO_DISCOUNTS[promoCode] ? text.promoValid : text.promoInvalid);
+    setPromoStatus(promoCode && (PROMO_DISCOUNTS[promoCode] ? text.promoValid : text.promoInvalid));
   }
 
   const message = quote && [
@@ -148,7 +146,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
           )}
           <form className="promo" onSubmit={applyPromo}>
             <label htmlFor="promo">{text.promoLabel}</label>
-            <input id="promo" name="promo" autoComplete="off" autoCapitalize="characters" required aria-describedby="promo-status" />
+            <input id="promo" name="promo" autoComplete="off" autoCapitalize="characters" aria-describedby="promo-status" />
             <button type="submit" className="btn btn-secondary btn-small">{text.promoApply}</button>
             <p id="promo-status" role="status">{promoStatus}</p>
           </form>

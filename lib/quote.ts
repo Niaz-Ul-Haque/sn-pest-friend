@@ -15,6 +15,8 @@ const RESIDENTIAL_PRICES: Record<ServiceId | PackageId, number> = {
   'rodent-family': 220, 'crawling-defense': 280, 'general-guard': 240,
 };
 
+export const keysOf = <Key extends string>(record: Record<Key, unknown>) => Object.keys(record) as Key[];
+
 export const PRICES: Record<PropertyType, Record<ServiceId | PackageId, number>> = {
   apartment: RESIDENTIAL_PRICES,
   townhouse: { ...RESIDENTIAL_PRICES, 'bed-bugs': 200 },

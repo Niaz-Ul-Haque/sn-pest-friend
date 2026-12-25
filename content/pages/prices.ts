@@ -1,11 +1,11 @@
 import { formatPrice } from '@/lib/format';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, SECOND_BED_BUG_TREATMENT, SERVICE_IDS, SEVERITY_MULTIPLIERS } from '@/lib/quote';
+import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, SECOND_BED_BUG_TREATMENT, SERVICE_IDS, SEVERITY_MULTIPLIERS, keysOf } from '@/lib/quote';
 import type { PackageId, PropertyType, ServiceId } from '@/lib/quote';
 import { PEST_NAMES } from '../names';
 import type { Block, Language, Localized, PageText } from '../types';
 import { QUOTE } from './quote';
 
-const keysOf = <Key extends string>(record: Record<Key, unknown>) => Object.keys(record) as Key[];
+const { spiders, mice, wasps } = PRICES.apartment;
 const percent = (language: Language, ratio: number) => `${Math.round(ratio * 100)}${language === 'fr' ? ' %' : '%'}`;
 
 function pestTable(language: Language, caption: string, head: string[]): Block {
@@ -41,13 +41,13 @@ export const PRICES_PAGE: Localized<PageText> = {
     title: "Prix d'un exterminateur à Montréal, par parasite",
     description: 'Souris, rats, punaises de lit, coquerelles, fourmis : nos prix de départ, taxes incluses, et ce qui les fait monter. Soumission gratuite au 514 582-4400.',
     heading: "Prix d'un exterminateur à Montréal",
-    summary: "Un traitement en logement commence à 100 $ ou 120 $ pour la plupart des parasites et à 150 $ pour les punaises de lit ou les guêpes. Ces prix comprennent les taxes. On confirme le montant après l'inspection, avant de commencer.",
+    summary: `Un traitement en logement commence à ${formatPrice('fr', spiders)} ou ${formatPrice('fr', mice)} pour la plupart des parasites et à ${formatPrice('fr', wasps)} pour les punaises de lit ou les guêpes. Ces prix comprennent les taxes. On confirme le montant après l'inspection, avant de commencer.`,
     sections: [
       {
         heading: 'Prix de départ par parasite',
         blocks: [
           pestTable('fr', 'Prix de départ, taxes incluses', ['Parasite', 'Appartement ou condo', 'Maison', 'Commerce']),
-          "Pour les punaises de lit, une maison de ville commence à 200 $. Si un deuxième traitement est nécessaire, il coûte " + secondTreatment('fr') + '.',
+          `Pour les punaises de lit, une maison de ville commence à ${formatPrice('fr', PRICES.townhouse['bed-bugs'])}. Si un deuxième traitement est nécessaire, il coûte ${secondTreatment('fr')}.`,
           "Votre parasite n'est pas dans le tableau? Appelez-nous ou envoyez une photo, et on vous donne un prix.",
         ],
       },
@@ -102,13 +102,13 @@ export const PRICES_PAGE: Localized<PageText> = {
     title: 'Exterminator Cost in Montreal, Pest by Pest',
     description: 'Mice, rats, bed bugs, cockroaches, ants: our starting prices with taxes included, and what pushes them up. Free quote by phone at 514 582-4400.',
     heading: 'What an exterminator costs in Montreal',
-    summary: 'An apartment treatment starts at $100 or $120 for most pests and $150 for bed bugs or wasps. These prices include taxes. We confirm the amount after the inspection, before we start.',
+    summary: `An apartment treatment starts at ${formatPrice('en', spiders)} or ${formatPrice('en', mice)} for most pests and ${formatPrice('en', wasps)} for bed bugs or wasps. These prices include taxes. We confirm the amount after the inspection, before we start.`,
     sections: [
       {
         heading: 'Starting prices by pest',
         blocks: [
           pestTable('en', 'Starting prices, taxes included', ['Pest', 'Apartment or condo', 'House', 'Business']),
-          'For bed bugs, a townhouse starts at $200. If a second treatment is needed, it costs ' + secondTreatment('en') + '.',
+          `For bed bugs, a townhouse starts at ${formatPrice('en', PRICES.townhouse['bed-bugs'])}. If a second treatment is needed, it costs ${secondTreatment('en')}.`,
           'If your pest is not in the table, call us or send a photo and we will give you a price.',
         ],
       },
