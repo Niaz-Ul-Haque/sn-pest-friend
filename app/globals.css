@@ -1373,7 +1373,10 @@ fieldset > .hint {
 }
 
 @media (max-height: 30rem) {
-  .header,
+  .header {
+    position: relative;
+  }
+
   .call-bar {
     position: static;
   }
