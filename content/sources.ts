@@ -79,7 +79,7 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
   },
   {
     fr: { label: 'Ville de Montréal, utilisation des pesticides', url: 'https://montreal.ca/sujets/utilisation-des-pesticides' },
-    en: { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/pesticide-use' },
+    en: { label: 'City of Montreal, pesticide use', url: 'https://montreal.ca/en/topics/using-pesticides' },
   },
   {
     fr: { label: 'Ville de Montréal, Côte-des-Neiges-Notre-Dame-de-Grâce', url: 'https://montreal.ca/apropos/cote-des-neiges-notre-dame-de-grace' },
@@ -376,5 +376,177 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
   {
     fr: { label: "Le Manuel Merck, morsures d'araignées", url: 'https://www.merckmanuals.com/fr-ca/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/morsures-d-araign%C3%A9es' },
     en: { label: 'Merck Manual, spider bites', url: 'https://www.merckmanuals.com/en-ca/home/injuries-and-poisoning/bites-and-stings/spider-bites' },
+  },
+  {
+    fr: { label: 'Santé Canada, soyez patient après une application de pesticide', url: 'https://www.canada.ca/fr/sante-canada/services/publications/securite-produits/securite-tous-patience-application-pesticide.html' },
+    en: { label: 'Health Canada, be patient after pesticides have been applied', url: 'https://www.canada.ca/en/health-canada/services/publications/product-safety/everyone-safety-patient-after-pesticides-applied.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, utilisation sécuritaire des pesticides', url: 'https://www.canada.ca/fr/sante-canada/services/sujet-pesticides/utilisation-securitaire-pesticides.html' },
+    en: { label: 'Health Canada, use pesticides safely', url: 'https://www.canada.ca/en/health-canada/services/about-pesticides/use-pesticides-safely.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, protéger votre famille lorsque vous utilisez des pesticides', url: 'https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/rapports-publications/pesticides-lutte-antiparasitaire/fiches-renseignements-autres-ressources/comment-proteger-votre-famille-lorsque-vous-utilisez-pesticides.html' },
+    en: { label: 'Health Canada, keep your family safe when using pesticides', url: 'https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/pesticides-pest-management/fact-sheets-other-resources/keep-your-family-safe-when-using-pesticides.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, protéger vos animaux de compagnie lorsque vous utilisez des pesticides', url: 'https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/rapports-publications/pesticides-lutte-antiparasitaire/fiches-renseignements-autres-ressources/proteger-vos-animaux-compagnie-lorsque-vous-utilisez-pesticides.html' },
+    en: { label: 'Health Canada, keep your pets safe when using pesticides', url: 'https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/pesticides-pest-management/fact-sheets-other-resources/keep-your-pets-safe-when-using-pesticides.html' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, pesticides et santé', url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/pesticides' },
+    en: { label: 'Gouvernement du Québec, pesticides and health risks', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/pesticides' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, problèmes de santé causés par les chauves-souris', url: 'https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/prevenir-les-problemes-de-sante-causes-par-les-chauves-souris' },
+    en: { label: 'Gouvernement du Québec, preventing health problems caused by bats', url: 'https://www.quebec.ca/en/health/advice-and-prevention/health-and-environment/preventing-health-problems-caused-by-bats' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, rage chez l'humain", url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/rage-chez-humain/a-propos' },
+    en: { label: 'Gouvernement du Québec, about rabies in humans', url: 'https://www.quebec.ca/en/health/health-issues/a-z/rabies-in-humans/about' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, rage chez les animaux', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/rage-chez-les-animaux' },
+    en: { label: 'Gouvernement du Québec, rabies in animals', url: 'https://www.quebec.ca/en/agriculture-environment-and-natural-resources/animal-health/animal-diseases/list-animal-diseases/rabies-in-animals' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, oiseaux et autres animaux sauvages', url: 'https://montreal.ca/sujets/oiseaux-et-autres-animaux-sauvages' },
+    en: { label: 'City of Montreal, birds and other wild animals', url: 'https://montreal.ca/en/topics/birds-and-other-wild-animals' },
+  },
+  {
+    fr: { label: "Santé Canada, punaises de lit : comment s'assurer qu'elles ne reviendront pas", url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/punaises-lit-comment-assurer-qu-elles-reviendront-pas.html' },
+    en: { label: "Health Canada, bedbugs: how do I make sure they don't come back?", url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/bedbugs-how-do-i-make-sure-they-don-t-come-back.html' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, bac brun : éviter les odeurs et les animaux', url: 'https://montreal.ca/articles/bac-brun-trucs-et-astuces-pour-eviter-les-odeurs-et-les-animaux-indesirables-20724' },
+    en: { label: 'City of Montreal, brown bin, avoiding bad smells and unwanted animals', url: 'https://montreal.ca/en/articles/brown-bin-tips-and-tricks-to-avoid-bad-smells-and-unwanted-animals-20724' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, modalités de la collecte des résidus alimentaires', url: 'https://montreal.ca/demarches/connaitre-les-modalites-de-la-collecte-des-residus-alimentaires' },
+    en: { label: 'City of Montreal, details about food waste collections', url: 'https://montreal.ca/en/how-to/get-details-about-food-waste-collections' },
+  },
+  {
+    fr: { label: 'Santé Canada, produits chimiques ménagers', url: 'https://www.canada.ca/fr/sante-canada/services/securite-domicile/securite-produits-chimiques-menagers.html' },
+    en: { label: 'Health Canada, use household chemicals safely', url: 'https://www.canada.ca/en/health-canada/services/home-safety/household-chemical-safety.html' },
+  },
+  {
+    fr: { label: 'Tribunal administratif du logement, accès au logement', url: 'https://www.tal.gouv.qc.ca/fr/le-logement/acces-au-logement-et-visite' },
+    en: { label: 'Tribunal administratif du logement, access to the dwelling and visiting rights', url: 'https://www.tal.gouv.qc.ca/en/the-dwelling/access-to-the-dwelling-and-visiting-rights' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, signaler un animal mort', url: 'https://montreal.ca/signaler-un-animal-mort' },
+    en: { label: 'City of Montreal, report a dead animal', url: 'https://montreal.ca/en/report-dead-animal' },
+  },
+  {
+    fr: { label: "Santé Canada, problèmes d'humidité et moisissure", url: 'https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/prendre-charge-problemes-humidite-et-moisissure-votre-demeure.html' },
+    en: { label: 'Health Canada, guide to addressing moisture and mould indoors', url: 'https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, humidité dans l'habitation", url: 'https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/conseils-consommation-energie-maison/isolation-etancheite-ventilation/humidite' },
+    en: { label: 'Gouvernement du Québec, basement moisture', url: 'https://www.quebec.ca/en/housing-territory/heating-energy-consumption/reducing-energy-consumption-at-home/building-insulation-management/basement-moisture' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, zones réglementées pour l'agrile du frêne", url: 'https://inspection.canada.ca/fr/protection-vegetaux/phytoravageurs-plantes-envahissantes/directives/produits-forestiers/03-08/zones-reglementees' },
+    en: { label: 'Canadian Food Inspection Agency, emerald ash borer regulated areas', url: 'https://inspection.canada.ca/en/plant-health/invasive-pests-and-plants/directives/forest-products/03-08/regulated-areas' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, déplacement du bois de chauffage", url: 'https://inspection.canada.ca/fr/protection-vegetaux/forets/dangers-lies-au-deplacement-du-bois-chauffage' },
+    en: { label: 'Canadian Food Inspection Agency, hazards of moving firewood', url: 'https://inspection.canada.ca/en/plant-health/forestry/hazards-moving-firewood' },
+  },
+  {
+    fr: { label: 'Santé Canada, punaises de lit : comment les éviter en voyage', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/punaises-lit-comment-eviter-voyage.html' },
+    en: { label: 'Health Canada, bedbugs: how do I avoid them when travelling?', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/bedbugs-how-do-i-avoid-them-when-travelling.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, vers blancs', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/vers-blancs.html' },
+    en: { label: 'Health Canada, white grubs', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/white-grubs.html' },
+  },
+  {
+    fr: { label: "Gouvernement de l'Ontario, scarabée japonais dans les pépinières et les pelouses", url: 'https://www.ontario.ca/fr/page/le-scarabee-japonais-dans-les-pepinieres-et-les-pelouses' },
+    en: { label: 'Government of Ontario, Japanese beetles in nursery and turf', url: 'https://www.ontario.ca/page/japanese-beetles-nursery-and-turf' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, abris temporaires', url: 'https://montreal.ca/sujets/abris-temporaires' },
+    en: { label: 'City of Montreal, temporary shelters', url: 'https://montreal.ca/en/topics/temporary-shelters' },
+  },
+  {
+    fr: { label: "Ville de Montréal, inspection d'un logement locatif : à quoi s'attendre", url: 'https://montreal.ca/articles/inspection-dun-logement-locatif-quoi-sattendre-98463' },
+    en: { label: 'City of Montreal, rental unit inspection, what to expect', url: 'https://montreal.ca/en/articles/rental-unit-inspection-what-to-expect-98463' },
+  },
+  {
+    fr: { label: 'Santé Canada, pigeons', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/pigeons.html' },
+    en: { label: 'Health Canada, pigeons', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/pigeons.html' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, surveillance de la rage du raton laveur', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/rage-chez-les-animaux/operations-de-surveillance-de-la-rage-du-raton-laveur' },
+    en: { label: 'Gouvernement du Québec, animal rabies, surveillance and control', url: 'https://www.quebec.ca/en/agriculture-environment-and-natural-resources/animal-health/animal-diseases/list-animal-diseases/rabies-in-animals/rabies-surveillance-operation' },
+  },
+  {
+    fr: { label: "Manuel Merck, piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: 'https://www.merckmanuals.com/fr-ca/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis' },
+    en: { label: 'Merck Manual, bee, wasp, hornet and ant stings', url: 'https://www.merckmanuals.com/en-ca/home/injuries-and-poisoning/bites-and-stings/bee-wasp-hornet-and-ant-stings' },
+  },
+  {
+    fr: { label: 'Agence de la santé publique du Canada, façon de retirer une tique', url: 'https://www.canada.ca/fr/sante-publique/services/maladies/tiques-maladies-transmises/facon-retirer-tique.html' },
+    en: { label: 'Public Health Agency of Canada, how to remove a tick', url: 'https://www.canada.ca/en/public-health/services/diseases/ticks-tick-borne-diseases/remove-tick.html' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, maladie de Lyme chez les animaux', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/maladie-lyme-animaux' },
+    en: { label: 'Gouvernement du Québec, Lyme disease in animals', url: 'https://www.quebec.ca/en/agriculture-environment-and-natural-resources/animal-health/animal-diseases/list-animal-diseases/lyme-disease' },
+  },
+  {
+    fr: { label: 'Ville de Montréal, inspection des aliments', url: 'https://montreal.ca/sujets/inspection-des-aliments' },
+    en: { label: 'City of Montreal, food inspection', url: 'https://montreal.ca/en/topics/food-inspection' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, lutte antiparasitaire", url: 'https://inspection.canada.ca/fr/controles-preventifs/lutte-antiparasitaire' },
+    en: { label: 'Canadian Food Inspection Agency, pest control', url: 'https://inspection.canada.ca/en/preventive-controls/pest-control' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, animaux sauvages sur votre propriété', url: 'https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/quoi-faire-presence-animaux-sauvages-propriete' },
+    en: { label: 'Gouvernement du Québec, wild animals on your property', url: 'https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/wild-animals-on-your-property' },
+  },
+  {
+    fr: { label: 'Le Manuel Merck, oxyurose', url: 'https://www.merckmanuals.com/fr-ca/accueil/infections/infections-parasitaires-n%C3%A9matodes-vers-ronds/oxyurose' },
+    en: { label: 'Merck Manual, pinworm infection', url: 'https://www.merckmanuals.com/en-ca/home/infections/parasitic-infections-roundworms-nematodes/pinworm-infection' },
+  },
+  {
+    fr: { label: "Environnement et Changement climatique Canada, protection des nids d'oiseaux migrateurs", url: 'https://www.canada.ca/fr/environnement-changement-climatique/services/prevention-effets-nefastes-oiseaux-migrateurs/fiche-information-protection-nids-vertu-rom-2022.html' },
+    en: { label: 'Environment and Climate Change Canada, fact sheet on nest protection', url: 'https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/fact-sheet-nest-protection-under-mbr-2022.html' },
+  },
+  {
+    fr: { label: 'Santé Canada, taupes et campagnols', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/taupes-et-campagnols.html' },
+    en: { label: 'Health Canada, moles and voles', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/moles-voles.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, tribolium rouge de la farine', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/tribolium-rouge-farine.html' },
+    en: { label: 'Canadian Grain Commission, red flour beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/red-flour-beetle.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, tribolium brun de la farine', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/tribolium-brun-farine.html' },
+    en: { label: 'Canadian Grain Commission, confused flour beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/confused-flour-beetle.html' },
+  },
+  {
+    fr: { label: 'Environnement Canada, Espèces sauvages 2010, carabes', url: 'https://www.canada.ca/fr/environnement-changement-climatique/services/registre-public-especes-peril/publications/especes-sauvages-2010/chapitre-13.html' },
+    en: { label: 'Environment Canada, Wild Species 2010, ground beetles', url: 'https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/publications/wild-species-2010/chapter-13.html' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, dermeste du lard', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-secondaires/dermeste-lard.html' },
+    en: { label: 'Canadian Grain Commission, larder beetle', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/secondary-insect-pests/larder-beetle.html' },
+  },
+  {
+    fr: { label: 'COSEPAC, coccinelle à neuf points, 2016', url: 'https://www.canada.ca/fr/environnement-changement-climatique/services/registre-public-especes-peril/evaluations-rapports-situations-cosepac/coccinelle-neuf-points-2016.html' },
+    en: { label: 'COSEWIC, nine-spotted lady beetle, 2016', url: 'https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/nine-spotted-lady-beetle-2016.html' },
+  },
+  {
+    fr: { label: 'Office de la protection du consommateur, garanties légales', url: 'https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/loi/application-legale' },
+    en: { label: 'Office de la protection du consommateur, legal warranties that apply to all goods', url: 'https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/law/application-legal-warranties' },
+  },
+  {
+    fr: { label: "Gouvernement de l'Ontario, la punaise marbrée", url: 'https://www.ontario.ca/fr/page/la-punaise-marbree' },
+    en: { label: 'Government of Ontario, brown marmorated stink bug', url: 'https://www.ontario.ca/page/brown-marmorated-stink-bug' },
+  },
+  {
+    fr: { label: 'Commission canadienne des grains, charançon du riz', url: 'https://www.canada.ca/fr/commission-grains/services/qualite-grains/gestion-grain-entrepose/identification-insectes/insectes-ravageurs-primaires/charancon-riz.html' },
+    en: { label: 'Canadian Grain Commission, rice weevil', url: 'https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/rice-weevil.html' },
   },
 ];
