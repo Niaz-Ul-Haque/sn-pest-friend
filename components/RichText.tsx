@@ -65,7 +65,7 @@ export function Blocks({ language, blocks }: WithLanguage<SiteLanguage> & { bloc
     if ('checklist' in block) {
       return (
         <div key={index}>
-          <Checklist name={String(index)} items={block.checklist.map((item) => <RichText key={item} language={language} text={item} />)} />
+          <Checklist name={block.checklist[0]} items={block.checklist.map((item) => <RichText key={item} language={language} text={item} />)} />
           <PrintButton label={COMMON_UI[language].print} />
         </div>
       );
