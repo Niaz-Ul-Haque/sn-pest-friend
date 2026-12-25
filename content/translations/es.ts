@@ -48,7 +48,7 @@ const translation: Translation = {
     whatsappMessages: {
       general: 'Hola, tengo un problema de plagas. Esto es lo que vi / Hi, I have a pest problem. Here is what I saw: ',
       photo: 'Hola, le mando una foto. ¿Me puede decir qué es? / Hi, here is a photo. Can you tell me what this is? ',
-      about: (page, pageInEnglish) => `Hola, leí la página "${page}" en español. Esto es lo que vi / Hi, I read the page "${pageInEnglish}" in Spanish. Here is what I saw: `,
+      about: (page) => `Hola, leí la página "${page}" en español. Esto es lo que vi / Hi, I read the page "${page}" in Spanish. Here is what I saw: `,
     },
     emergency: 'Emergencias las 24 horas:',
     emergencyLabel: 'Emergencia',
@@ -65,9 +65,9 @@ const translation: Translation = {
       },
     },
     footerText: 'Exterminador en LaSalle desde 2020. Tratamos apartamentos, casas y comercios en todo el Gran Montreal.',
-    privacy: 'Privacidad',
-    terms: 'Condiciones del servicio',
-    accessibility: 'Accesibilidad',
+    privacy: 'Privacidad (en inglés)',
+    terms: 'Condiciones del servicio (en inglés)',
+    accessibility: 'Accesibilidad (en inglés)',
     rights: 'Todos los derechos reservados.',
     backToTop: 'Volver arriba',
     print: 'Imprimir esta página',
@@ -97,6 +97,7 @@ const translation: Translation = {
               ],
             },
             'También tratamos avispas, arañas, pulgas y otros insectos. Si no reconoce lo que vio, mándenos una foto [por WhatsApp](whatsapp) y le decimos qué es.',
+            'Mucha gente llama a todo esto fumigación. Según la plaga, ponemos cebo o trampas, o aplicamos un insecticida.',
           ],
         },
         {
@@ -124,7 +125,8 @@ const translation: Translation = {
           heading: 'Dónde trabajamos',
           blocks: [
             'Vamos a toda la isla de Montreal, a Laval y a la Rive-Sud (la orilla sur), hasta 50 km del centro.',
-            'En una emergencia, calcule de 2 a 4 horas en el Gran Montreal. Llame en vez de escribir si tiene chinches de cama activas, una rata dentro de la casa o un avispero cerca de una puerta.',
+            'En una emergencia, calcule que llegamos en 2 a 4 horas en el Gran Montreal. Llame en vez de escribir si tiene chinches de cama activas, una rata dentro de la casa o un avispero cerca de una puerta.',
+            'Las chinches de cama no se tratan en esa primera visita. En Montreal, el exterminador debe inspeccionar primero y avisar por escrito a los residentes al menos 3 días antes del tratamiento ([reglamento 03-096](https://montreal.ca/en/reglements-municipaux/recherche/60d7656afd6531443f578d96), en francés).',
           ],
         },
         {
@@ -182,7 +184,7 @@ const translation: Translation = {
                 'Deje el colchón y el sofá donde están. Si los mueve, o si se va a dormir a la sala, puede llevar las chinches a otro cuarto.',
               ],
             },
-            'No use insecticida de la tienda. La salud pública de Montreal lo desaconseja en un [folleto en español](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_DepliantPesticides_ESP.pdf), porque puede irritar la piel y empujar a los insectos hacia otras partes del edificio.',
+            'No use insecticida de la tienda. La salud pública de Montreal lo desaconseja en un [folleto en español](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_DepliantPesticides_ESP.pdf), porque puede irritar la piel, dificultar la respiración y empujar a los insectos hacia otras partes del edificio.',
           ],
         },
         {
@@ -203,7 +205,8 @@ const translation: Translation = {
           heading: 'Cómo tratamos las chinches',
           blocks: [
             'Revisamos la cama, los sofás, los zócalos y los enchufes para ver hasta dónde llegaron. En un edificio recomendamos revisar también los apartamentos de los lados, el de arriba y el de abajo.',
-            'Los productos que aplicamos están registrados por Health Canada, el ministerio de salud. Durante la aplicación, las personas y las mascotas deben estar fuera. La [salud pública de Montreal](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/punaises-de-lit) aconseja esperar al menos 6 horas para volver, hasta 12 horas para los niños y las personas con alergias o problemas respiratorios, y hasta 24 horas para los bebés y las mujeres embarazadas. El técnico le dice la hora exacta según el producto.',
+            'En Montreal, el exterminador debe inspeccionar primero y avisar por escrito a los residentes al menos 3 días antes del tratamiento ([reglamento 03-096](https://montreal.ca/en/reglements-municipaux/recherche/60d7656afd6531443f578d96), en francés).',
+            'Los productos que aplicamos están registrados por Health Canada, el ministerio de salud federal, y los usamos según la etiqueta. Durante la aplicación, las personas y las mascotas deben estar fuera. La [salud pública de Montreal](https://santepubliquemontreal.ca/conseils-et-prevention/conseils/punaises-de-lit) aconseja esperar al menos 6 horas para volver, hasta 12 horas para los niños y las personas con alergias o problemas respiratorios, y hasta 24 horas para los bebés y las mujeres embarazadas. El técnico le dice la hora exacta según el producto.',
             'Al volver, ventile y no camine descalzo durante 48 horas. Puede dormir en su cama, con sábanas recién salidas de la secadora. Un huevo puede tardar hasta 17 días en abrirse, así que a veces hace falta un segundo tratamiento.',
           ],
         },
@@ -224,7 +227,7 @@ const translation: Translation = {
         {
           heading: 'Precio y garantía',
           blocks: [
-            `Desde ${price(apartment['bed-bugs'])} en un apartamento y desde ${price(house['bed-bugs'])} en una casa, con impuestos incluidos. Un segundo tratamiento, si hace falta, cuesta ${price(SECOND_BED_BUG_TREATMENT)}. El monto depende de cuántos cuartos haya que tratar. La garantía dura normalmente de 30 a 90 días.`,
+            `Desde ${price(apartment['bed-bugs'])} en un apartamento y desde ${price(house['bed-bugs'])} en una casa, con impuestos incluidos. Un segundo tratamiento, si hace falta, cuesta ${price(SECOND_BED_BUG_TREATMENT)}. El monto depende del número de cuartos y de cuántas chinches haya. La garantía dura normalmente de 30 a 90 días.`,
           ],
         },
         {
@@ -241,7 +244,7 @@ const translation: Translation = {
         },
         {
           question: '¿Tengo que botar el colchón?',
-          answer: 'No necesariamente. Se puede aspirar, tratar con vapor y meter en una funda contra chinches. Si está roto y lo bota, envuélvalo, córtelo y escriba encima "punaises / bed bugs" para que nadie se lo lleve.',
+          answer: 'No necesariamente. Se puede aspirar, tratar con vapor y meter en una funda contra chinches. Si está roto y lo bota, envuélvalo, hágale cortes y escriba encima "punaises / bed bugs" para que nadie se lo lleve.',
         },
         {
           question: '¿Las chinches transmiten enfermedades?',
@@ -282,14 +285,14 @@ const translation: Translation = {
                 'Cucarachas de 3 mm sin alas. Acaban de nacer, así que se están reproduciendo en su casa o muy cerca.',
               ],
             },
-            'Si las ve en pleno día, probablemente ya son demasiadas para sus escondites. Si es mucho más grande, puede ser la americana (unos 5 cm) o la oriental (unos 3 cm, casi negra). Esas suelen subir del sótano o de los desagües, y el gel en la cocina no basta.',
+            'Si las ve en pleno día, probablemente ya son demasiadas para sus escondites. Si la que vio es mucho más grande, puede ser la americana (unos 5 cm) o la oriental (unos 3 cm, casi negra). Esas suelen subir del sótano o de los desagües, y el gel en la cocina no basta.',
           ],
         },
         {
           heading: 'Cómo tratamos las cucarachas',
           blocks: [
             'Identificamos la especie y revisamos la cocina, el baño y los huecos por donde pasan los tubos. Para la cucaracha alemana ponemos gotitas de cebo en gel en las grietas, en las bisagras, debajo del fregadero y detrás de los electrodomésticos. De noche salen, comen el cebo y mueren.',
-            'Según [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/cockroaches.html), mueren entre 48 y 96 horas después de comerlo. Puede hacer falta otra visita, porque la hembra carga sus huevos de 20 a 30 días y las crías nacen después.',
+            'Según [Health Canada](https://www.canada.ca/en/health-canada/services/pest-control-tips/cockroaches.html), mueren entre 48 y 96 horas después de comer el cebo. Para ver una diferencia clara hacen falta 7 días o más, según la Universidad de California. Puede hacer falta otra visita, porque la hembra carga sus huevos de 20 a 30 días y las crías nacen después.',
           ],
         },
         {
@@ -324,7 +327,7 @@ const translation: Translation = {
       faqs: [
         {
           question: '¿Funcionan las bombas insecticidas?',
-          answer: 'No. La [Universidad Estatal de Carolina del Norte](https://news.ncsu.edu/2019/01/27/bug-bombs-are-ineffective) probó cuatro en 20 apartamentos y un mes después había tantas cucarachas como antes. En otros 10 tratados con gel, el número bajó claramente. El aerosol de la tienda mata unas pocas y manda a las demás a las paredes o al apartamento de al lado.',
+          answer: 'No. La [Universidad Estatal de Carolina del Norte](https://news.ncsu.edu/2019/01/27/bug-bombs-are-ineffective) probó cuatro productos en 20 apartamentos y un mes después había tantas cucarachas como antes. En otros 10 tratados con gel, el número bajó claramente. El aerosol de la tienda mata unas pocas y manda a las demás a las paredes o al apartamento de al lado.',
         },
         {
           question: '¿Es normal ver cucarachas después del tratamiento?',
@@ -401,12 +404,12 @@ const translation: Translation = {
         {
           heading: 'Cómo limpiar los excrementos',
           blocks: [
-            'No barra ni aspire excrementos secos. Estos pasos siguen los consejos de los [CDC de Estados Unidos](https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html) y de la [Agencia de la salud pública de Canadá](https://www.canada.ca/fr/sante-publique/services/maladies/hantavirus/prevention-infection-hantavirus.html).',
+            'No barra ni aspire excrementos secos. Estos pasos siguen los consejos de los [CDC de Estados Unidos](https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html) y de la [Agencia de Salud Pública de Canadá](https://www.canada.ca/en/public-health/services/diseases/hantaviruses/prevention-hantavirus-infection.html).',
             {
               steps: [
                 'Abra las ventanas y salga del cuarto durante 30 minutos.',
                 'Póngase guantes de goma o de plástico, y una mascarilla N95 si el lugar es cerrado.',
-                'Moje los excrementos con desinfectante, o con una parte de cloro (eau de Javel) y nueve de agua. Espere 10 minutos. Nunca mezcle cloro con otro limpiador.',
+                'Moje los excrementos con desinfectante, o con una mezcla recién hecha de una parte de cloro (eau de Javel) y nueve de agua. Espere 10 minutos. Nunca mezcle cloro con otro limpiador.',
                 'Recoja todo con toallas de papel, tírelas en un basurero con tapa y desinfecte alrededor.',
                 'Lave los guantes antes de quitárselos y después lávese las manos.',
               ],
@@ -435,7 +438,7 @@ const translation: Translation = {
         },
         {
           question: '¿Los ratones transmiten enfermedades?',
-          answer: 'Para la mayoría de la gente el riesgo es bajo. El hantavirus es raro, con [seis casos en Quebec](https://www.quebec.ca/sante/problemes-de-sante/a-z/hantavirus) desde 2005. Si le da fiebre, dolor de cabeza y dolores musculares entre 1 y 8 semanas después de limpiar excrementos, vea pronto a un médico y cuénteselo.',
+          answer: 'Para la mayoría de la gente el riesgo es bajo. El hantavirus es raro, con [seis casos en Quebec](https://www.quebec.ca/en/health/health-issues/a-z/hantavirus-infection) desde 2005. Si le da fiebre, dolor de cabeza y dolores musculares entre 1 y 8 semanas después de limpiar excrementos, vea pronto a un médico y cuénteselo.',
         },
       ],
     },
@@ -491,13 +494,13 @@ const translation: Translation = {
                 'En una pared o en el techo de un dúplex o tríplex: un espacio alrededor de los tubos, a veces en el apartamento del vecino.',
               ],
             },
-            'Según la [Ciudad de Montreal](https://montreal.ca/sujets/rats-et-rongeurs), también salen a la superficie cuando se daña una alcantarilla o durante una excavación.',
+            'Según la [Ciudad de Montreal](https://montreal.ca/en/topics/rodent-control), también salen a la superficie cuando se daña una alcantarilla o durante una excavación.',
           ],
         },
         {
           heading: 'Cómo tratamos las ratas',
           blocks: [
-            'Una rata dentro de la casa es una emergencia. En el Gran Montreal, calcule de 2 a 4 horas. Revisamos el sótano, los tubos, los desagües, las puertas y las paredes de afuera, y le damos el precio antes de empezar.',
+            'Una rata dentro de la casa es una emergencia. En el Gran Montreal, calcule que llegamos en 2 a 4 horas. Revisamos el sótano, los tubos, los desagües, las puertas y las paredes de afuera, y le damos el precio antes de empezar.',
             'Ponemos trampas de resorte a lo largo de las paredes. Si hace falta cebo, va en una estación cerrada con llave. Las ratas desconfían de los objetos nuevos, por eso una trampa puede pasar días vacía y a veces hace falta otra visita. Después cerramos las aberturas con metal, malla metálica o cemento. Si hay un tubo de alcantarilla roto, también se necesita un plomero.',
             'Antes de la visita, despeje la base de las paredes del sótano y el espacio debajo de los fregaderos, y deje a perros y gatos en un cuarto cerrado.',
           ],
@@ -533,7 +536,7 @@ const translation: Translation = {
         },
         {
           question: '¿Cuánto se tarda en resolver el problema?',
-          answer: 'Depende sobre todo de por dónde entran. Lo damos por resuelto después de una semana sin capturas ni señales nuevas.',
+          answer: 'Depende sobre todo de por dónde entran. Si hay un tubo roto, seguirán entrando hasta que se repare. Lo damos por resuelto después de una semana sin capturas ni señales nuevas.',
         },
         {
           question: '¿Qué enfermedades transmiten las ratas?',
@@ -543,7 +546,7 @@ const translation: Translation = {
     },
     'pest/ants': {
       title: 'Exterminador de hormigas en Montreal | SN Pest Control',
-      description: `¿Hormigas en la cocina? Siga la fila hasta el nido y guarde el aerosol. Tratamiento desde ${price(apartment.ants)} por apartamento, impuestos incluidos. Llame al 514-582-4400.`,
+      description: `¿Hormigas en la cocina? Siga la fila hasta el nido y no use aerosol. Tratamiento desde ${price(apartment.ants)} por apartamento, impuestos incluidos. Llame al 514-582-4400.`,
       name: 'Hormigas',
       cardText: 'Cómo encontrar el nido y saber si son hormigas carpinteras.',
       heading: 'Control de hormigas en casas y apartamentos de Montreal',
@@ -557,7 +560,7 @@ const translation: Translation = {
               steps: [
                 'Siga la fila antes de limpiarla. Tome una foto del punto exacto donde desaparecen las hormigas.',
                 'Guarde el azúcar, la miel, el cereal y la comida seca de las mascotas en recipientes cerrados.',
-                'Guarde el aerosol. Mata a las hormigas que se ven, pero deja viva a la reina y estropea el cebo que pondríamos después.',
+                'No use aerosol. Mata a las hormigas que se ven, pero deja viva a la reina y estropea el cebo que pondríamos después.',
                 'Limpie los mostradores, saque la basura y enjuague los envases del reciclaje.',
                 '[Mándenos una foto](whatsapp) de una hormiga al lado de una moneda. El tamaño nos ayuda a saber qué especie es.',
               ],
@@ -622,11 +625,11 @@ const translation: Translation = {
       faqs: [
         {
           question: '¿El bórax mata las hormigas?',
-          answer: 'Puede matar algunas, pero no prepare la mezcla usted mismo. Health Canada pide [no fabricar pesticidas caseros con ácido bórico](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html), y el bórax puede producirlo. Compre un cebo registrado, ya medido y en una estación cerrada. Si alguien traga bórax, llame al centro de toxicología de Quebec (Centre antipoison) al 1 800 463-5060.',
+          answer: 'Puede matar algunas, pero es tóxico y no conviene preparar la mezcla en casa. Health Canada pide [no fabricar pesticidas caseros con ácido bórico](https://www.canada.ca/en/health-canada/services/chemicals-product-safety/boric-acid.html), y el bórax puede producirlo. Compre un cebo registrado, ya medido y en una estación cerrada. Si alguien traga bórax, llame al centro de toxicología de Quebec (Centre antipoison) al 1 800 463-5060.',
         },
         {
           question: 'Ya rocié insecticida. ¿Qué hago ahora?',
-          answer: 'Deje de rociar, anote dónde lo hizo y guarde el envase para decirnos el nombre del producto. Espere a que las hormigas vuelvan a marcar un camino claro. El cebo se pone en una superficie que nunca se roció.',
+          answer: 'Deje de rociar, anote dónde lo hizo y guarde el envase para decirnos el nombre del producto. Espere a que las hormigas vuelvan a marcar un camino claro. El cebo se pone donde nunca se haya rociado.',
         },
         {
           question: '¿Sirve echar agua hirviendo en el nido?',
@@ -723,7 +726,7 @@ const translation: Translation = {
     },
     'guide/who-pays-exterminator': {
       title: '¿Quién paga al exterminador en Quebec, dueño o inquilino?',
-      description: 'En Quebec casi siempre paga el dueño. Vea las excepciones, los plazos en Montreal, Laval y Longueuil, y una carta en francés para copiar y mandar hoy.',
+      description: 'En Quebec suele pagar el dueño. Vea las excepciones, los plazos en Montreal, Laval y Longueuil, y una carta en francés para copiar y mandar hoy.',
       name: 'Quién paga',
       cardText: 'La regla en Quebec, las excepciones y una carta en francés para el dueño.',
       heading: 'Quién debe pagar al exterminador, el dueño o el inquilino',
@@ -735,7 +738,7 @@ const translation: Translation = {
           blocks: [
             'El dueño debe mantener la vivienda en buen estado durante todo el contrato. El [Tribunal administratif du logement](https://www.tal.gouv.qc.ca/en/the-dwelling/unsanitary-conditions) (TAL), el tribunal de la vivienda, nombra las cucarachas, las chinches de cama, las hormigas, las ratas y los ratones como ejemplos de insalubridad.',
             'El inquilino mantiene la vivienda limpia, avisa de los problemas serios y deja entrar al exterminador. En 2023, en Savard c. Clerveau, unos inquilinos que no avisaron de las cucarachas en un plazo razonable tuvieron que devolver los $605 de la factura ([resúmenes del TAL](https://www.tal.gouv.qc.ca/en/summary-decisions-condition-dwelling)).',
-            'Esta guía es información general y no reemplaza un consejo legal. Éducaloi, una organización de información jurídica, tiene una [miniguía en español](https://educaloi.qc.ca/wp-content/uploads/mini-guide_droits-des-locataires-es.pdf) sobre los derechos del inquilino.',
+            'Esta guía es información general y no reemplaza la asesoría legal. Éducaloi, una organización de información jurídica, tiene una [miniguía en español](https://educaloi.qc.ca/wp-content/uploads/mini-guide_droits-des-locataires-es.pdf) sobre los derechos del inquilino.',
           ],
         },
         {
@@ -757,12 +760,12 @@ const translation: Translation = {
         {
           heading: 'Una carta en francés para copiar',
           blocks: [
-            'Está en francés para que el dueño pueda leerla. Dice qué plaga hay, desde cuándo y en qué cuartos, que usted ya avisó y que adjunta fotos, así que inclúyalas. Pide que una empresa con permiso inspeccione y trate la vivienda en 10 días hábiles. Usted se compromete a dar acceso con un aviso de 24 horas y a preparar los cuartos. Advierte que, si no se hace nada, usted podrá quejarse ante la Ciudad e ir al TAL. Es una [mise en demeure](https://www.tal.gouv.qc.ca/en/the-dwelling/formal-notice) (aviso formal), y el TAL considera razonable un plazo de 10 días.',
+            'Está en francés para que el dueño pueda leerla. Dice que va por correo certificado, así que mándela de esa forma. Explica qué plaga hay, desde cuándo y en qué cuartos, que usted ya avisó y que adjunta fotos (inclúyalas). Pide que una empresa con permiso inspeccione y trate la vivienda en los 10 días hábiles después de recibir la carta. Usted se compromete a dar acceso con un aviso de 24 horas y a seguir las instrucciones de preparación. Si no se hace nada, podrá quejarse ante la Ciudad e ir al TAL sin otro aviso. "Sous toutes réserves" quiere decir que usted no renuncia a ningún derecho. Es una [mise en demeure](https://www.tal.gouv.qc.ca/en/the-dwelling/formal-notice) (aviso formal), y el TAL considera razonable un plazo de 10 días.',
             'Cambie lo que está entre corchetes, en este orden:',
             {
               list: [
                 'Ciudad y fecha. Nombre y dirección del dueño.',
-                'La plaga: souris (ratones), coquerelles (cucarachas) o punaises de lit (chinches). Dirección y número de su apartamento.',
+                'La plaga: souris (ratones), coquerelles (cucarachas), punaises de lit (chinches) o rats (ratas). Dirección y número de su apartamento.',
                 'La fecha en que empezó, la plaga otra vez y los cuartos: cuisine (cocina), chambre (dormitorio), salle de bain (baño).',
                 'La fecha en que avisó y cómo: téléphone (llamada) o texto (mensaje).',
                 'Su nombre, dirección, teléfono, correo electrónico y firma.',
@@ -777,7 +780,7 @@ const translation: Translation = {
             {
               list: [
                 'Montreal: 10 días hábiles en la mayoría de los distritos. En Rosemont-La Petite-Patrie y Ahuntsic-Cartierville se pide actuar lo antes posible. Quejas: 311.',
-                'Laval: con chinches de cama, el inquilino avisa sin demora y el dueño contrata una empresa certificada en 7 días como máximo ([reglamento L-12519](https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf), en francés). Quejas: 311 o 450 978-8000.',
+                'Laval: con chinches de cama, el inquilino avisa sin demora. El dueño avisa a la Ciudad por escrito y contrata una empresa certificada en 7 días como máximo. El tratamiento se hace de 7 a 10 días después de firmar el contrato ([reglamento L-12519](https://www.laval.ca/wp-content/uploads/2024/12/reglement-l-12519.pdf), en francés). Quejas: 311 o 450 978-8000.',
                 'Longueuil: aviso por escrito si el dueño no responde, con 10 días de plazo ([folleto](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/depliant-trajectoire-logement-insalubre.pdf) en francés). Quejas: 311.',
               ],
             },
@@ -786,22 +789,22 @@ const translation: Translation = {
         {
           heading: 'El día del tratamiento',
           blocks: [
-            'Salvo una reparación urgente, el dueño avisa con 24 horas de anticipación, de palabra o por escrito, y el trabajo se hace entre las 7 a. m. y las 7 p. m. ([reglas del TAL](https://www.tal.gouv.qc.ca/en/the-dwelling/access-to-the-dwelling-and-visiting-rights)). Mientras se aplica un pesticida, usted y sus mascotas deben estar fuera. Vuelva a la hora que le indiquen.',
+            'Salvo una reparación urgente, el dueño avisa con 24 horas de anticipación, de palabra o por escrito, y el trabajo se hace entre las 7 a. m. y las 7 p. m. ([reglas del TAL](https://www.tal.gouv.qc.ca/en/the-dwelling/access-to-the-dwelling-and-visiting-rights)). Para las chinches de cama, en Montreal el exterminador inspecciona primero y avisa por escrito al menos 3 días antes del tratamiento ([reglamento 03-096](https://montreal.ca/en/reglements-municipaux/recherche/60d7656afd6531443f578d96), en francés). Mientras se aplica un pesticida, usted y sus mascotas deben estar fuera. Vuelva a la hora que le indiquen.',
           ],
         },
       ],
       faqs: [
         {
           question: '¿Puedo contratar a un exterminador y descontarlo del alquiler?',
-          answer: 'Hable antes con el TAL. El inquilino puede pagar [reparaciones urgentes y necesarias](https://www.tal.gouv.qc.ca/en/the-dwelling/urgent-and-necessary-repairs) si el dueño no actúa, y luego retener el monto si no se lo devuelve. Las plagas no están entre los ejemplos del TAL.',
+          answer: 'Hable antes con el TAL. El inquilino puede pagar [reparaciones urgentes y necesarias](https://www.tal.gouv.qc.ca/en/the-dwelling/urgent-and-necessary-repairs) si el dueño, ya avisado, no actúa, y luego retener ese monto del alquiler si no se lo devuelve. Las plagas no están entre los ejemplos del TAL.',
         },
         {
           question: '¿Puedo irme o dejar de pagar el alquiler por las chinches?',
-          answer: 'Es arriesgado. En 2019, en Chabot-Fournier c. Gagné, el Tribunal decidió que las chinches no hacían inhabitable la vivienda, y los inquilinos que se fueron debían tres meses de alquiler. Pida al TAL una rebaja del alquiler.',
+          answer: 'Es arriesgado. En 2019, en Chabot-Fournier c. Gagné, el Tribunal decidió que las chinches no hacían inhabitable la vivienda y que el dueño había actuado con diligencia. Los inquilinos que se fueron debían tres meses de alquiler. Es mejor pedir al TAL una rebaja del alquiler.',
         },
         {
           question: 'Mi contrato dice que yo pago si aparecen chinches. ¿Es válido?',
-          answer: 'En 2022, en Royer c. Groupe immobilier Eddy Savoie inc., una cláusula así no tuvo efecto. La inquilina obtuvo además una rebaja del 15% durante cinco meses, porque el problema había durado demasiado.',
+          answer: 'En 2022, en Royer c. Groupe immobilier Eddy Savoie inc., no tuvo efecto una cláusula que hacía pagar a la inquilina si aparecían chinches en los primeros 6 meses. La inquilina obtuvo además una rebaja del 15% durante cinco meses, porque el problema había durado demasiado.',
         },
       ],
     },
