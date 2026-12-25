@@ -78,7 +78,7 @@ const waspNest: Guide = {
           heading: 'Un nid dans un mur ou un soffite',
           blocks: [
             "Des guêpes entrent et sortent par une fente de la brique ou du revêtement, et vous ne voyez pas de nid. Il est dans la cavité.",
-            "Laissez la fente ouverte. Selon le gouvernement de la Colombie-Britannique, des guêpes enfermées peuvent ronger le bois ou suivre les fils électriques jusque dans la maison. Si une tache humide apparaît sur le plafond ou le mur du même côté, n'y touchez pas : le nid peut être juste derrière.",
+            "Laissez la fente ouverte. Selon le gouvernement de la Colombie-Britannique, des guêpes enfermées peuvent ronger le bois ou suivre les fils électriques jusque dans la maison. Par prudence, ne touchez pas à une tache humide sur le plafond ou le mur du même côté, car le nid peut être juste derrière.",
             "En attendant la visite, fermez les fenêtres les plus proches et gardez les enfants et le chien loin de ce mur. Filmez le va-et-vient à distance. La vidéo nous montre l'entrée exacte.",
             "La fente se bouche plus tard, une fois la colonie morte. Sinon, une nouvelle reine peut s'y installer au printemps.",
           ],
@@ -192,7 +192,7 @@ const waspNest: Guide = {
           heading: 'A nest in a wall or soffit',
           blocks: [
             'Wasps go in and out of a gap in the brick or siding, and you cannot see a nest. It is in the cavity.',
-            'Leave the gap open. According to the British Columbia government, trapped wasps can chew through wood or follow the wiring into the house. If a damp patch appears on the ceiling or wall on that side, do not touch it, because the nest may be right behind.',
+            'Leave the gap open. According to the British Columbia government, trapped wasps can chew through wood or follow the wiring into the house. To be careful, do not touch a damp patch on the ceiling or wall on that side, because the nest may be right behind it.',
             'While you wait for us, close the nearest windows and keep children and the dog away from that wall. Film the traffic from a distance. The video shows us the exact entrance.',
             'The gap gets sealed later, once the colony is dead. If it stays open, a new queen can settle there in spring.',
           ],
