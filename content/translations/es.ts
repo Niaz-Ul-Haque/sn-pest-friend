@@ -6,7 +6,7 @@ const phone = `[${PHONE_NUMBER}](${PHONE_LINK})`;
 
 const translation: Translation = {
   updated: '2026-12-25',
-  topics: 'Plagas y precios',
+  topics: 'Nuestras páginas en español',
   ui: {
     skipToContent: 'Ir al contenido',
     mainNavigation: 'Navegación principal',
