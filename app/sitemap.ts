@@ -4,6 +4,8 @@ import { GUIDES } from '@/content/guides';
 import { ACCESSIBILITY, PRIVACY, TERMS } from '@/content/pages/legal';
 import { PESTS } from '@/content/pests';
 import type { AreaKey, GuideKey, PageRef, PestKey, SectionKey } from '@/content/slugs';
+import { TRANSLATIONS } from '@/content/translations';
+import { isAdded } from '@/lib/locales';
 import { languageAlternates } from '@/lib/metadata';
 import { photoOf } from '@/lib/photos';
 import { ALL_PAGES, SITE_URL, languagesOf, urlTo } from '@/lib/routes';
@@ -42,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const photo = photoOf(page);
     return languagesOf(page).map((language) => ({
       url: urlTo(language, page),
-      lastModified: updatedOn(page),
+      lastModified: isAdded(language) ? TRANSLATIONS[language].updated : updatedOn(page),
       alternates: { languages: languageAlternates(page) },
       images: photo && [`${SITE_URL}/images/pests/${photo}.webp`],
     }));
