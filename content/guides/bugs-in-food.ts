@@ -31,8 +31,8 @@ const bugsInFood: Guide = {
                 rows: [
                   ['[Tribolium](pest/flour-beetles)', '3 à 4 mm, brun rougeâtre', 'Farine, grains brisés', "Odeur désagréable quand il y en a beaucoup"],
                   ['[Charançon du riz ou des grains](pest/weevils)', '2 à 4 mm, brun, long museau', 'Riz, blé et autres grains entiers', 'Petits trous dans les grains'],
-                  ['Stégobie des pharmacies et lasioderme du tabac', '2 à 3 mm, brun rougeâtre, ovale', 'Épices, chocolat, nourriture pour chiens', 'Vole, souvent vers la fenêtre ou la lumière'],
-                  ['Cucujide dentelé des grains', 'Environ 3 mm, brun, mince et plat', 'Céréales, farine, fruits séchés', 'Petites dents sur les côtés, derrière la tête'],
+                  ['[Stégobie des pharmacies et lasioderme du tabac](pest/pantry-beetles)', '2 à 3 mm, brun rougeâtre, ovale', 'Épices, chocolat, nourriture pour chiens', 'Vole, souvent vers la fenêtre ou la lumière'],
+                  ['[Cucujide dentelé des grains](pest/pantry-beetles)', 'Environ 3 mm, brun, mince et plat', 'Céréales, farine, fruits séchés', 'Petites dents sur les côtés, derrière la tête'],
                   ['[Mite alimentaire](pest/pantry-moths)', 'Papillon de 8 à 10 mm, gris et brun cuivré', 'Farine, céréales, noix', 'Fils de soie et mottes'],
                   ['[Psoque](pest/booklice)', '1 à 2 mm, beige, mou', "Farine ou riz qui a pris l'humidité", 'Difficile à voir sans loupe'],
                 ],
@@ -128,8 +128,8 @@ const bugsInFood: Guide = {
                 rows: [
                   ['[Flour beetle](pest/flour-beetles)', '3 to 4 mm, reddish brown', 'Flour, broken grain', 'Bad smell when there are a lot of them'],
                   ['[Rice or granary weevil](pest/weevils)', '2 to 4 mm, brown, long snout', 'Rice, wheat and other whole grains', 'Small holes in the kernels'],
-                  ['Drugstore or cigarette beetle', '2 to 3 mm, reddish brown, oval', 'Spices, chocolate, dry dog food', 'Flies, often toward a window or light'],
-                  ['Sawtoothed grain beetle', 'About 3 mm, brown, slim and flat', 'Cereal, flour, dried fruit', 'Tiny teeth along the sides, behind the head'],
+                  ['[Drugstore or cigarette beetle](pest/pantry-beetles)', '2 to 3 mm, reddish brown, oval', 'Spices, chocolate, dry dog food', 'Flies, often toward a window or light'],
+                  ['[Sawtoothed grain beetle](pest/pantry-beetles)', 'About 3 mm, brown, slim and flat', 'Cereal, flour, dried fruit', 'Tiny teeth along the sides, behind the head'],
                   ['[Pantry moth](pest/pantry-moths)', 'Moth, 8 to 10 mm, grey and copper brown', 'Flour, cereal, nuts', 'Silky threads and clumps'],
                   ['[Booklouse](pest/booklice)', '1 to 2 mm, tan, soft', 'Flour or rice that got damp', 'Hard to see without a magnifier'],
                 ],
