@@ -873,4 +873,12 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Université de Californie, punaises de lit (en anglais)', url: 'https://ipm.ucanr.edu/home-and-landscape/bed-bugs/' },
     en: { label: 'University of California, bed bugs', url: 'https://ipm.ucanr.edu/home-and-landscape/bed-bugs/' },
   },
+  {
+    fr: { label: "Ville de Montréal, données ouvertes, déclarations d'exterminations de punaises de lit", url: 'https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit' },
+    en: { label: 'City of Montreal, open data on bed bug extermination declarations (in French)', url: 'https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit' },
+  },
+  {
+    fr: { label: 'Santé publique de Montréal, les punaises de lit, état de situation (2019)', url: 'https://ciusss-centresudmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_PunaisesLit_2019_EtatSituationMTL.pdf' },
+    en: { label: 'Montreal public health, bed bugs in Montreal, status report (2019, in French)', url: 'https://ciusss-centresudmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/CP_PunaisesLit_2019_EtatSituationMTL.pdf' },
+  },
 ];
