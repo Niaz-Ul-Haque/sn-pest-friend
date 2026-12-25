@@ -88,6 +88,7 @@ export const GUIDE_SLUGS = {
   'small-bugs': { fr: 'petites-bibittes-dans-la-maison', en: 'small-bugs-in-house' },
   'bugs-in-food': { fr: 'bibittes-dans-la-farine-et-le-riz', en: 'bugs-in-flour-and-rice' },
   'winter-insects': { fr: 'mouches-et-coccinelles-en-hiver', en: 'cluster-flies-and-ladybugs' },
+  'bed-bug-heat-treatment': { fr: 'traitement-thermique-punaises-de-lit', en: 'bed-bug-heat-treatment' },
 } as const satisfies Record<string, Localized>;
 
 export type SectionKey = keyof typeof SECTION_SLUGS;

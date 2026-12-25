@@ -28,6 +28,7 @@ import identifyBugBites from './identify-bug-bites';
 import smallBugs from './small-bugs';
 import bugsInFood from './bugs-in-food';
 import winterInsects from './winter-insects';
+import bedBugHeatTreatment from './bed-bug-heat-treatment';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -58,6 +59,7 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'small-bugs': smallBugs,
   'bugs-in-food': bugsInFood,
   'winter-insects': winterInsects,
+  'bed-bug-heat-treatment': bedBugHeatTreatment,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest);
