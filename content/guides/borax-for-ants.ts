@@ -140,7 +140,7 @@ const boraxForAnts: Guide = {
                 ],
               },
             },
-            'The label on stations and gels says to place them where neither a child nor a pet can get at them. If there is an old bottle under your sink, take it to an ecocentre. [The ones in Montreal](https://montreal.ca/sujets/residus-domestiques-dangereux) (page in French) accept pesticides in a leakproof container of 20 litres or less.',
+            'The label on stations and gels says to place them where neither a child nor a pet can get at them. If there is an old bottle under your sink, take it to an ecocentre. [The ones in Montreal](https://montreal.ca/en/topics/hazardous-household-waste) accept pesticides in a leakproof container of 20 litres or less.',
           ],
         },
         {

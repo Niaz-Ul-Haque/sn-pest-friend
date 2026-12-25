@@ -143,7 +143,7 @@ const miceInWalls: Guide = {
                 ],
               },
             },
-            'Noise is a clue, but it cannot identify the animal for certain, says [CAA-Québec](https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat) (in French).',
+            'Noise is a clue, but it cannot identify the animal for certain, says [CAA-Québec](https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-animal-pests/mice-and-rats).',
             'We do not handle squirrels or bats. Call a company that specializes in wildlife, because [the City of Montreal](https://montreal.ca/en/topics/birds-and-other-wild-animals) prohibits capturing, relocating or killing a wild animal. For bats, the [Quebec government](https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/biodiversite/wildlife/living-with-wildlife/what-to-do-when-bats-are-found-in-a-building) recommends getting them out between October and May. Do not close off their way in during the summer, because the young would die inside.',
             'Bats are protected, and some carry rabies. Never touch one with bare hands. If one has bitten, scratched or touched you, wash the skin with soap and water for 10 to 15 minutes, then [call Info-Santé at 811](https://www.quebec.ca/en/health/health-issues/a-z/rabies-in-humans/about) right away.',
           ],

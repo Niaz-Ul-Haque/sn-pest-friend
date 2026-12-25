@@ -230,7 +230,7 @@ const mouseTraps: Guide = {
         },
         {
           question: 'I rent. Is it up to me to set traps?',
-          answer: 'No. The [City of Montreal](https://montreal.ca/demander-une-inspection-dans-un-logement) (in French) tells tenants not to fix the problem themselves. The landlord has to bring in an exterminator, so notify them in writing.',
+          answer: 'No. The [City of Montreal](https://montreal.ca/en/request-dwelling-inspection) tells tenants not to fix the problem themselves. The landlord has to bring in an exterminator, so notify them in writing.',
         },
       ],
     },

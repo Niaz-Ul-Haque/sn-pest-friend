@@ -302,7 +302,7 @@ const bedBugs: Pest = {
         {
           heading: 'Mandatory declaration to the City',
           blocks: [
-            'In Montreal, an exterminator must [declare every bed bug treatment](https://montreal.ca/demarches/declarer-une-intervention-dextermination-de-punaises-de-lit) to the City within 5 days. The tenant has no form to fill out.',
+            'In Montreal, an exterminator must [declare every bed bug treatment](https://montreal.ca/en/declare-bedbug-extermination-work) to the City within 5 days. The tenant has no form to fill out.',
             'Once notified, the landlord must call an exterminator right away and give them access to the whole building. If nothing happens, the tenant can call 311.',
           ],
         },

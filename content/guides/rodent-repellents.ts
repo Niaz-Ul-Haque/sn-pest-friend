@@ -145,7 +145,7 @@ const rodentRepellents: Guide = {
         {
           heading: 'Peppermint oil for mice',
           blocks: [
-            '[CAA-Québec](https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat) (in French) says the smell may bother mice, but that it is not a reliable method. [North Carolina State University](https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice) reaches the same conclusion and adds that these oils disappear quickly. Near a trap, they can also interfere with the bait.',
+            '[CAA-Québec](https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-animal-pests/mice-and-rats) says the smell may bother mice, but that it is not a reliable method. [North Carolina State University](https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice) reaches the same conclusion and adds that these oils disappear quickly. Near a trap, they can also interfere with the bait.',
             'We looked for a trial of peppermint against mice in real homes and did not find one.',
             'Be careful if you have a cat. Peppermint oil is [toxic to cats](https://vetmeds.org/pet-poison-control-list/Peppermint-Oil/) that swallow or breathe it in, and to birds as well. A cat can easily reach a soaked cotton ball behind the stove.',
           ],
@@ -192,7 +192,7 @@ const rodentRepellents: Guide = {
         },
         {
           question: 'I already put mothballs in the attic. What should I do?',
-          answer: 'Pick them up with gloves, put them in a closed container and air out the space. Take them to an [ecocentre](https://montreal.ca/sujets/residus-domestiques-dangereux) (page in French), which accepts pesticides. If someone swallowed one or feels unwell, call the Quebec Poison Control Centre at 1 800 463-5060.',
+          answer: 'Pick them up with gloves, put them in a closed container and air out the space. Take them to an [ecocentre](https://montreal.ca/en/topics/hazardous-household-waste), which accepts pesticides. If someone swallowed one or feels unwell, call the Quebec Poison Control Centre at 1 800 463-5060.',
         },
         {
           question: 'Does ammonia keep mice away?',

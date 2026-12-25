@@ -160,7 +160,7 @@ const whoPaysExterminator: Guide = {
               steps: [
                 'Take photos. Write down the date, the room and what you saw.',
                 'Call or text your landlord the same day. For bed bugs, Montreal tells tenants to do it immediately.',
-                'Follow up in writing. In LaSalle, Lachine and the Plateau, the [city page](https://montreal.ca/demander-une-inspection-dans-un-logement) (in French) asks for registered mail and a deadline of 10 working days.',
+                'Follow up in writing. In LaSalle, Lachine and the Plateau, the [city page](https://montreal.ca/en/request-dwelling-inspection) asks for registered mail and a deadline of 10 working days.',
                 'Keep a copy, the Canada Post receipt and the photos. The city warns that without proof of notice, your TAL case could be dismissed.',
                 'Do not treat it yourself. The city asks tenants not to, and that includes bed bugs.',
                 'If your landlord does nothing, call 311. You can go to the TAL at the same time or later.',

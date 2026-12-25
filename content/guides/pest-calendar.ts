@@ -170,7 +170,7 @@ const pestCalendar: Guide = {
                 'Pack steel wool and caulk into any hole of 6 mm or more. That is big enough for a mouse.',
               ],
             },
-            '[CAA-Québec](https://www.caaquebec.com/fr/conseils/entretenir-une-residence/guides/guide-des-animaux-envahissants/la-souris-et-le-rat) also recommends keeping doors firmly shut on the first cold days. If you are already finding droppings, go to our [mouse guide](guide/get-rid-of-mice). Wolf spiders come in around the same time. A vacuum is enough for those.',
+            '[CAA-Québec](https://www.caaquebec.com/en/advices/maintaining-a-home/guides/guide-to-animal-pests/mice-and-rats) also recommends keeping doors firmly shut on the first cold days. If you are already finding droppings, go to our [mouse guide](guide/get-rid-of-mice). Wolf spiders come in around the same time. A vacuum is enough for those.',
           ],
         },
         {

@@ -114,7 +114,7 @@ const verdun: Area = {
       faqs: [
         {
           question: 'My landlord insists on a registered letter. Is that right?',
-          answer: "The city does not require it. In Verdun, its [inspection page](https://montreal.ca/demander-une-inspection-dans-un-logement) also accepts a text, an email, hand delivery with a signature or witness, or a bailiff. That page does call a registered letter essential proof if your case goes to the rental board (TAL). Send a text tonight and the letter after. For what happens next, see [who pays the exterminator](guide/who-pays-exterminator).",
+          answer: "The city does not require it. In Verdun, its [inspection page](https://montreal.ca/en/request-dwelling-inspection) also accepts a text, an email, hand delivery with a signature or witness, or a bailiff. That page does call a registered letter essential proof if your case goes to the rental board (TAL). Send a text tonight and the letter after. For what happens next, see [who pays the exterminator](guide/who-pays-exterminator).",
         },
         {
           question: 'The work on boulevard LaSalle is done. Will the rats leave?',

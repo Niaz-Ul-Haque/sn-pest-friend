@@ -142,7 +142,7 @@ const reportRats: Guide = {
                   ['Rented home', 'The landlord, in writing', '311 comes next if nothing happens'],
                   ['House you own', 'An exterminator', 'Have the sewer connection checked too'],
                   ["A neighbour's yard", 'The neighbour, then 311', '311 takes reports of unsanitary lots'],
-                  ['Inside a restaurant or grocery store', 'Food inspection, 514 280-4300', 'You can also [file a complaint online](https://montreal.ca/porter-plainte-contre-un-etablissement-alimentaire) (page in French)'],
+                  ['Inside a restaurant or grocery store', 'Food inspection, 514 280-4300', 'You can also [file a complaint online](https://montreal.ca/en/file-complaint-against-food-facility)'],
                   ['Behind a restaurant', '311', 'Same number for garbage and odours'],
                 ],
               },
@@ -200,7 +200,7 @@ const reportRats: Guide = {
         {
           heading: 'If you own the house, the sewer connection is yours',
           blocks: [
-            'The City links rats inside a house or store to the sewer pipe that leaves the building. You are [responsible for that connection](https://montreal.ca/demarches/demander-la-reparation-dun-branchement-degout) all the way to the municipal sewer under the street.',
+            'The City links rats inside a house or store to the sewer pipe that leaves the building. You are [responsible for that connection](https://montreal.ca/en/how-to/apply-to-have-sewer-connection-repaired) all the way to the municipal sewer under the street.',
             'Have a plumbing company run a camera through it. Choose one that belongs to the CMMTQ, the plumbers\' corporation, and holds a licence from the RBQ, Quebec\'s building authority. Keep the video and the report. If the pipe is broken under public land, the borough may do the work, with conditions, and will ask you for both. That work usually happens from May to November, except in an emergency.',
             'Until then, [trap the rats that are inside](guide/get-rid-of-rats). We can also come and look: the [inspection is free](quote), and our [rat extermination](pest/rats) page explains the treatment.',
           ],

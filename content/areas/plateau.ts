@@ -107,7 +107,7 @@ const plateau: Area = {
           heading: 'The divided houses of Milton-Parc',
           blocks: [
             'On Hutchison, Jeanne-Mance and Sainte-Famille, the city has recorded houses from 1875 to 1900 that were later split into two or more units. New kitchens meant new pipes. Cockroaches travel around those pipes, so we put gel bait on both sides of the wall.',
-            'Everyone has to agree to that. If a tenant refuses to open the door, the rental board (TAL) can order access. Notify your landlord first, by registered letter, which is what the [city page](https://montreal.ca/demander-une-inspection-dans-un-logement) asks for on the Plateau. As for the bill, read [who pays the exterminator](guide/who-pays-exterminator).',
+            'Everyone has to agree to that. If a tenant refuses to open the door, the rental board (TAL) can order access. Notify your landlord first, by registered letter, which is what the [city page](https://montreal.ca/en/request-dwelling-inspection) asks for on the Plateau. As for the bill, read [who pays the exterminator](guide/who-pays-exterminator).',
           ],
         },
         {

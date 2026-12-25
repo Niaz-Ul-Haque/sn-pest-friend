@@ -199,7 +199,7 @@ const keepRatsAway: Guide = {
               list: [
                 'Have a plumber cap any connection you no longer use, such as the one left by an old toilet.',
                 'Get a cracked pipe or a broken drain repaired.',
-                'Check the backwater valve twice a year. The City warns that [rats can gnaw on these valves](https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249).',
+                'Check the backwater valve twice a year. The City warns that [rats can gnaw on these valves](https://montreal.ca/en/articles/check-valves-are-key-to-preventing-sewer-backups-and-flooding-27249).',
                 'Keep food scraps out of the toilet and the garburator.',
               ],
             },

@@ -111,7 +111,7 @@ const downtown: Area = {
                   ['A rented apartment', 'The landlord or building manager', 'For the city, a text or an email counts as written notice. Ask for action within 10 working days.'],
                   ['An OMHM (social housing) unit', 'Their call centre, 514 872-6646', 'The housing office sends its own exterminator.'],
                   ['A condo', 'The condo syndicate, then us', 'The syndicate opens service rooms and talks to the neighbours.'],
-                  ['A restaurant kitchen or dining room', 'City [food inspection](https://montreal.ca/demarches/porter-plainte-contre-un-etablissement-alimentaire), 514 280-4300', 'Note the date, time and address.'],
+                  ['A restaurant kitchen or dining room', 'City [food inspection](https://montreal.ca/en/file-complaint-against-food-facility), 514 280-4300', 'Note the date, time and address.'],
                   ['A park, street or lane', '311', 'Dial 514 872-0311 from a phone outside Montreal.'],
                 ],
               },

@@ -130,7 +130,7 @@ const movingDay: Guide = {
         {
           heading: 'Before you sign the lease',
           blocks: [
-            "Ask in writing whether the apartment or the building has had bed bugs, and what was done about it. In a [2019 decision](https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement) (in French), Quebec's housing tribunal found that a landlord who must have known about bed bugs in the building had to tell tenants when they signed the lease.",
+            "Ask in writing whether the apartment or the building has had bed bugs, and what was done about it. In a [2019 decision](https://www.tal.gouv.qc.ca/en/summary-decisions-condition-dwelling), Quebec's housing tribunal found that a landlord who must have known about bed bugs in the building had to tell tenants when they signed the lease.",
             'The City also publishes [bed bug extermination declarations](https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit) (in French). For privacy, each case is placed at a nearby intersection, and the City states that it does not validate the data. It will show you whether the area is affected, but not whether your building is.',
           ],
         },
@@ -210,7 +210,7 @@ const movingDay: Guide = {
       faqs: [
         {
           question: 'Can I refuse an apartment that has bed bugs?',
-          answer: "A tenant can refuse a dwelling that is unfit for habitation, meaning its condition is a serious threat to health or safety, according to Quebec's [housing tribunal](https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite) (in French). In one case, though, the tribunal found that bed bugs did not make a dwelling unfit. Check with the tribunal before you walk away from a lease.",
+          answer: "A tenant can refuse a dwelling that is unfit for habitation, meaning its condition is a serious threat to health or safety, according to Quebec's [housing tribunal](https://www.tal.gouv.qc.ca/en/the-dwelling/unsanitary-conditions). In one case, though, the tribunal found that bed bugs did not make a dwelling unfit. Check with the tribunal before you walk away from a lease.",
         },
         {
           question: 'Can bed bugs live in your car?',
@@ -218,7 +218,7 @@ const movingDay: Guide = {
         },
         {
           question: 'Should I have the new apartment treated just in case?',
-          answer: 'No. The Quebec government says an exterminator should apply pesticides [only as a last resort](https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/recourir-services-entreprise-gestion-parasitaire) (in French). If you checked and found nothing, put an encasement on the mattress and interceptors under the bed legs, and check them every week.',
+          answer: 'No. The Quebec government says an exterminator should apply pesticides [only as a last resort](https://www.quebec.ca/en/housing-territory/healthy-living-environment/hire-pest-management-company). If you checked and found nothing, put an encasement on the mattress and interceptors under the bed legs, and check them every week.',
         },
         {
           question: 'How long should I keep checking after the move?',

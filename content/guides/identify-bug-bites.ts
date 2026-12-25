@@ -189,7 +189,7 @@ const identifyBugBites: Guide = {
         {
           heading: 'Easing the bite, and when to call',
           blocks: [
-            'Wash the skin with soap and water, then hold a cold compress on it. The [INSPQ](https://www.inspq.qc.ca/node/670856) also suggests a paste of equal parts water and baking soda. If you see a stinger, take it out.',
+            'Wash the skin with soap and water, then hold a cold compress on it. The [INSPQ](https://www.inspq.qc.ca/en/tiny-tot/child/care-health/first-aid/insec-bites) also suggests a paste of equal parts water and baking soda. If you see a stinger, take it out.',
             'Call Info-Santé at 811:',
             {
               list: [

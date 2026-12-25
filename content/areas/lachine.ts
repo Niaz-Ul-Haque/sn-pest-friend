@@ -144,7 +144,7 @@ const lachine: Area = {
         },
         {
           question: 'Is an email to my landlord enough in Lachine?',
-          answer: 'To let the landlord know quickly, yes. Before the city gets involved, its [inspection page](https://montreal.ca/demander-une-inspection-dans-un-logement) asks for a registered letter that gives the landlord 10 working days. Hang on to the postal receipt, because you will be asked for it. You can also read [who pays the exterminator](guide/who-pays-exterminator).',
+          answer: 'To let the landlord know quickly, yes. Before the city gets involved, its [inspection page](https://montreal.ca/en/request-dwelling-inspection) asks for a registered letter that gives the landlord 10 working days. Hang on to the postal receipt, because you will be asked for it. You can also read [who pays the exterminator](guide/who-pays-exterminator).',
         },
         {
           question: 'Do you come to Saint-Pierre?',
