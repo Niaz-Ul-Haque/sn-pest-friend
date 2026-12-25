@@ -1029,4 +1029,28 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'DermNet, taches foncées après une inflammation de la peau (en anglais)', url: 'https://dermnetnz.org/topics/postinflammatory-hyperpigmentation' },
     en: { label: 'DermNet, postinflammatory hyperpigmentation', url: 'https://dermnetnz.org/topics/postinflammatory-hyperpigmentation' },
   },
+  {
+    fr: { label: 'Direction de santé publique de Montréal, moisissures, coquerelles et rongeurs (2011, PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf' },
+    en: { label: 'Montreal public health, mould, cockroaches and rodents (2011, PDF in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_BlattesRongeurs_SanteRespiratoireDep_FR.pdf' },
+  },
+  {
+    fr: { label: 'Direction de santé publique de Montréal, étude sur la santé respiratoire des enfants (2011, PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Moisissures_EtudeSanteRespiratoireEnfants.pdf' },
+    en: { label: "Montreal public health, study of children's respiratory health (2011, PDF in French)", url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Moisissures_EtudeSanteRespiratoireEnfants.pdf' },
+  },
+  {
+    fr: { label: 'Asthma and Allergy Foundation of America, allergie aux coquerelles (en anglais)', url: 'https://aafa.org/allergies/types-of-allergies/insect-allergy/cockroach-allergy/' },
+    en: { label: 'Asthma and Allergy Foundation of America, cockroach allergy', url: 'https://aafa.org/allergies/types-of-allergies/insect-allergy/cockroach-allergy/' },
+  },
+  {
+    fr: { label: "New England Journal of Medicine, allergie aux coquerelles et asthme chez l'enfant (1997, en anglais)", url: 'https://doi.org/10.1056/NEJM199705083361904' },
+    en: { label: 'New England Journal of Medicine, cockroach allergy and asthma in children (1997)', url: 'https://doi.org/10.1056/NEJM199705083361904' },
+  },
+  {
+    fr: { label: "Journal of Allergy and Clinical Immunology, réduire l'allergène de coquerelle (2003, en anglais)", url: 'https://doi.org/10.1067/mai.2003.1597' },
+    en: { label: 'Journal of Allergy and Clinical Immunology, cockroach allergen abatement (2003)', url: 'https://doi.org/10.1067/mai.2003.1597' },
+  },
+  {
+    fr: { label: "Journal of Allergy and Clinical Immunology, appât et asthme chez l'enfant (2017, en anglais)", url: 'https://doi.org/10.1016/j.jaci.2016.10.019' },
+    en: { label: 'Journal of Allergy and Clinical Immunology, bait and asthma in children (2017)', url: 'https://doi.org/10.1016/j.jaci.2016.10.019' },
+  },
 ];
