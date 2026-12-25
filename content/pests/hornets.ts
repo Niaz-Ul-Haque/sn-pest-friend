@@ -110,7 +110,7 @@ const hornets: Pest = {
       ],
       health: [
         "Une piqûre fait mal, comme celle d'une autre guêpe. Celle du frelon européen se compare à celle d'une abeille, selon l'université Penn State. Ces insectes défendent leur nid quand on le dérange et s'occupent peu de vous le reste du temps.",
-        "Le danger vient des allergies et des piqûres multiples. Composez le 911 si la personne a de la difficulté à respirer. Consultez tout de suite en cas d'enflure inhabituelle ou d'étourdissements.",
+        "Le danger vient des allergies et des piqûres multiples. Composez le 911 si la personne a de la difficulté à respirer, si ses lèvres ou sa langue enflent, si elle vomit ou si elle perd connaissance. Consultez tout de suite pour une autre enflure inhabituelle ou des étourdissements.",
       ],
       prevention: [
         {
@@ -275,7 +275,7 @@ const hornets: Pest = {
       ],
       health: [
         'The sting hurts, like that of any wasp. Penn State University compares a European hornet sting to one from a honey bee. These insects defend the nest when it is disturbed and mostly ignore you the rest of the time.',
-        'The danger comes from allergies and multiple stings. Call 911 if the person has trouble breathing. Get medical help right away for unusual swelling or dizziness.',
+        'The danger comes from allergies and multiple stings. Call 911 if the person has trouble breathing, if their lips or tongue swell, if they vomit or if they pass out. Get medical help right away for other unusual swelling or dizziness.',
       ],
       prevention: [
         {

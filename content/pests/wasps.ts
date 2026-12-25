@@ -110,7 +110,7 @@ const wasps: Pest = {
       ],
       health: [
         "Une piqûre fait mal et passe d'elle-même chez la plupart des gens. De la glace ou une pâte de bicarbonate de soude soulage. Plusieurs piqûres peuvent être dangereuses même sans allergie connue.",
-        "Composez le 911 si la personne a de la difficulté à respirer. Consultez tout de suite en cas d'enflure inhabituelle, de démangeaisons ou d'étourdissements. Pour une question moins urgente, Info-Santé répond au 811.",
+        "Composez le 911 si la personne a de la difficulté à respirer, si ses lèvres ou sa langue enflent, si elle vomit ou si elle perd connaissance. Consultez tout de suite pour une autre enflure inhabituelle, des démangeaisons ou des étourdissements. Pour une question moins urgente, Info-Santé répond au 811.",
       ],
       prevention: [
         {
@@ -176,7 +176,7 @@ const wasps: Pest = {
         },
         {
           question: 'Comment éliminer un nid de guêpes dans le sol?',
-          answer: "Ne creusez pas et n'y versez rien. CAA-Québec recommande un exterminateur pour les nids dans la terre, qui sont plus risqués que les autres. Si le nid est loin de tout, laissez-le mourir à l'automne.",
+          answer: "[Ne creusez pas et n'y versez rien](guide/ground-wasp-nest). CAA-Québec recommande un exterminateur pour les nids dans la terre, qui sont plus risqués que les autres. Si le nid est loin de tout, laissez-le mourir à l'automne.",
         },
         {
           question: 'Pourquoi les guêpes dérangent-elles plus en août?',
@@ -283,7 +283,7 @@ const wasps: Pest = {
       ],
       health: [
         'A sting hurts and goes away by itself for most people. Ice or a baking soda paste helps. Several stings can be dangerous even without a known allergy.',
-        'Call 911 if the person has trouble breathing. Get medical help right away for unusual swelling, itching or dizziness. For a less urgent question, call Info-Santé at 811.',
+        'Call 911 if the person has trouble breathing, if their lips or tongue swell, if they vomit or if they pass out. Get medical help right away for other unusual swelling, itching or dizziness. For a less urgent question, call Info-Santé at 811.',
       ],
       prevention: [
         {
@@ -349,7 +349,7 @@ const wasps: Pest = {
         },
         {
           question: 'How do I get rid of a wasp nest in the ground?',
-          answer: 'Do not dig and do not pour anything in. CAA-Québec recommends an exterminator for ground nests, which are riskier than the others. If the nest is far from everything, let it die off in the fall.',
+          answer: '[Do not dig and do not pour anything in](guide/ground-wasp-nest). CAA-Québec recommends an exterminator for ground nests, which are riskier than the others. If the nest is far from everything, let it die off in the fall.',
         },
         {
           question: 'Why are wasps worse in August?',
