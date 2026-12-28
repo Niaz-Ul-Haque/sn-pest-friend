@@ -1,9 +1,10 @@
-import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
+import { AREA_SLUGS, BUSINESS_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS } from '../content/slugs.ts';
 import type { SiteLanguage } from '../content/types.ts';
 
 const PAGE_REFS = new Set([
   'whatsapp',
   ...Object.keys(SECTION_SLUGS),
+  ...Object.keys(BUSINESS_SLUGS).map((key) => `business/${key}`),
   ...Object.keys(PEST_SLUGS).map((key) => `pest/${key}`),
   ...Object.keys(AREA_SLUGS).map((key) => `area/${key}`),
   ...Object.keys(GUIDE_SLUGS).map((key) => `guide/${key}`),

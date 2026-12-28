@@ -1,6 +1,6 @@
-import { servicePage } from '@/views/TextPages';
+import { commercialPage } from '@/views/CommercialPages';
 
-const { metadata, Page } = servicePage('commercial', 'fr');
+const { metadata, Page } = commercialPage('fr');
 
 export { metadata };
 export default Page;

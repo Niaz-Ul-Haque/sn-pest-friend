@@ -16,5 +16,7 @@ export function whatsappFrom(language: SiteLanguage, page: PageRef): string {
     const name = pageName(language, page);
     return whatsappLink(about(name, name));
   }
-  return whatsappLink(page === 'commercial' || page === 'cleaning' ? UI[language].whatsappMessages[page] : general);
+  const { commercial, cleaning } = UI[language].whatsappMessages;
+  if (page.startsWith('commercial')) return whatsappLink(commercial);
+  return whatsappLink(page === 'cleaning' ? cleaning : general);
 }

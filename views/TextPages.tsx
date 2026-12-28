@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
+import Exterminator from '@/components/Exterminator';
 import { FaqList, PageEnd, PageHero, TextSection } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import Reviews from '@/components/Reviews';
 import { CLEANING } from '@/content/pages/cleaning';
-import { ABOUT, COMMERCIAL } from '@/content/pages/company';
+import { ABOUT } from '@/content/pages/company';
 import { ACCESSIBILITY, PRIVACY, TERMS } from '@/content/pages/legal';
 import type { LegalPage } from '@/content/pages/legal';
 import { PRICES_PAGE } from '@/content/pages/prices';
@@ -12,8 +13,8 @@ import { UI } from '@/content/ui';
 import { buildMetadata } from '@/lib/metadata';
 import { serviceSchema } from '@/lib/schema';
 
-const SERVICE_PAGES: Record<'prices' | 'commercial' | 'cleaning' | 'about', Localized<PageText>> = {
-  prices: PRICES_PAGE, commercial: COMMERCIAL, cleaning: CLEANING, about: ABOUT,
+const SERVICE_PAGES: Record<'prices' | 'cleaning' | 'about', Localized<PageText>> = {
+  prices: PRICES_PAGE, cleaning: CLEANING, about: ABOUT,
 };
 const LEGAL_PAGES: Record<'privacy' | 'terms' | 'accessibility', LegalPage> = { privacy: PRIVACY, terms: TERMS, accessibility: ACCESSIBILITY };
 
@@ -24,12 +25,12 @@ interface PageRoute {
 
 export function servicePage(page: keyof typeof SERVICE_PAGES, language: Language): PageRoute {
   const text = SERVICE_PAGES[page][language];
-  const schema = page === 'commercial' || page === 'cleaning' ? [serviceSchema(language, page, { name: text.heading, description: text.description })] : [];
+  const schema = page === 'cleaning' ? [serviceSchema(language, page, { name: text.heading, description: text.description })] : [];
   return {
     metadata: buildMetadata(language, page, text),
     Page: () => (
       <PageShell language={language} page={page} crumbs={[{ label: UI[language][page], page }]} schema={schema}>
-        <PageHero language={language} page={page} heading={text.heading} summary={text.summary} />
+        <PageHero language={language} page={page} heading={text.heading} summary={text.summary} figure={page === 'about' && <Exterminator language={language} />} />
         <div className="container narrow">
           {text.sections.map((section) => <TextSection key={section.heading} language={language} section={section} />)}
           <Reviews language={language} page={page} />

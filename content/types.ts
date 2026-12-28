@@ -96,6 +96,19 @@ export interface Area {
   text: Localized<AreaText>;
 }
 
+export interface BusinessText extends PageText {
+  name: string;
+  cardText: string;
+}
+
+export interface Business {
+  updated: string;
+  photo: PhotoKey;
+  related: PageRef[];
+  sources: Source[];
+  text: Localized<BusinessText>;
+}
+
 export interface GuideText extends PageText {
   cardText: string;
 }

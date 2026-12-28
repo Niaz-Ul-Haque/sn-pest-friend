@@ -1,4 +1,4 @@
-import { AREA_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS, TRANSLATED_SLUGS } from '@/content/slugs';
+import { AREA_SLUGS, BUSINESS_SLUGS, GUIDE_SLUGS, PEST_SLUGS, SECTION_SLUGS, TRANSLATED_SLUGS } from '@/content/slugs';
 import type { PageRef, SectionKey, TranslatedKey } from '@/content/slugs';
 import type { Language, Localized, SiteLanguage } from '@/content/types';
 import { ADDED_LANGUAGES, LANGUAGES, isAdded } from './locales';
@@ -6,6 +6,7 @@ import { ADDED_LANGUAGES, LANGUAGES, isAdded } from './locales';
 export const SITE_URL = 'https://www.silvernestpestcontrol.com';
 
 const COLLECTIONS: Record<string, { section: SectionKey; slugs: Record<string, Localized> }> = {
+  business: { section: 'commercial', slugs: BUSINESS_SLUGS },
   pest: { section: 'pests', slugs: PEST_SLUGS },
   area: { section: 'areas', slugs: AREA_SLUGS },
   guide: { section: 'guides', slugs: GUIDE_SLUGS },

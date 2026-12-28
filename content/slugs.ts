@@ -9,12 +9,22 @@ export const SECTION_SLUGS = {
   prices: { fr: 'prix', en: 'prices' },
   quote: { fr: 'soumission', en: 'quote' },
   commercial: { fr: 'commercial', en: 'commercial' },
+  commercialQuote: { fr: 'commercial/soumission', en: 'commercial/quote' },
   cleaning: { fr: 'nettoyage-et-debarras', en: 'cleaning-and-junk-removal' },
   about: { fr: 'a-propos', en: 'about' },
   contact: { fr: 'contact', en: 'contact' },
   privacy: { fr: 'politique-de-confidentialite', en: 'privacy-policy' },
   terms: { fr: 'conditions-utilisation', en: 'terms-of-service' },
   accessibility: { fr: 'accessibilite', en: 'accessibility' },
+} as const satisfies Record<string, Localized>;
+
+export const BUSINESS_SLUGS = {
+  restaurants: { fr: 'restaurants', en: 'restaurants' },
+  groceries: { fr: 'epiceries', en: 'grocery-stores' },
+  warehouses: { fr: 'entrepots', en: 'warehouses' },
+  hotels: { fr: 'hotels', en: 'hotels' },
+  'property-managers': { fr: 'gestionnaires-immobiliers', en: 'property-managers' },
+  'monthly-contract': { fr: 'contrat-mensuel', en: 'monthly-contract' },
 } as const satisfies Record<string, Localized>;
 
 export const PEST_SLUGS = {
@@ -196,6 +206,13 @@ export const GUIDE_SLUGS = {
   'pest-control-words': { fr: 'extermination-fumigation-ou-gestion-parasitaire', en: 'extermination-fumigation-or-pest-control' },
   'pesticide-rules': { fr: 'regles-sur-les-pesticides-par-ville', en: 'pesticide-rules-by-city' },
   'daycare-pests': { fr: 'parasites-dans-une-garderie', en: 'pests-in-daycare' },
+  'commercial-contract': { fr: 'contrat-de-gestion-parasitaire', en: 'commercial-pest-control-contract' },
+  'pest-log': { fr: 'registre-de-gestion-parasitaire', en: 'pest-control-log-template' },
+  'grocery-pests': { fr: 'insectes-et-rongeurs-dans-une-epicerie', en: 'pests-in-grocery-store' },
+  'warehouse-rodents': { fr: 'souris-et-rats-dans-un-entrepot', en: 'mice-and-rats-in-warehouse' },
+  'hotel-bed-bug-plan': { fr: 'punaises-de-lit-guide-pour-hoteliers', en: 'bed-bug-guide-for-hotel-managers' },
+  'whole-building': { fr: 'traiter-tout-un-immeuble', en: 'treating-a-whole-building' },
+  'pests-at-work': { fr: 'souris-et-coquerelles-au-travail', en: 'mice-and-cockroaches-at-work' },
 } as const satisfies Record<string, Localized>;
 
 export const TRANSLATED_SLUGS = {
@@ -211,8 +228,9 @@ export const TRANSLATED_SLUGS = {
 
 export type TranslatedKey = keyof typeof TRANSLATED_SLUGS;
 export type SectionKey = keyof typeof SECTION_SLUGS;
+export type BusinessKey = keyof typeof BUSINESS_SLUGS;
 export type PestKey = keyof typeof PEST_SLUGS;
 export type PhotoKey = PestKey | 'bats' | 'japanese-beetles' | 'pigeons' | 'raccoons' | 'red-ants' | 'skunks' | 'squirrels';
 export type AreaKey = keyof typeof AREA_SLUGS;
 export type GuideKey = keyof typeof GUIDE_SLUGS;
-export type PageRef = SectionKey | `pest/${PestKey}` | `area/${AreaKey}` | `guide/${GuideKey}`;
+export type PageRef = SectionKey | `business/${BusinessKey}` | `pest/${PestKey}` | `area/${AreaKey}` | `guide/${GuideKey}`;

@@ -95,6 +95,11 @@ export const PEST_GROUPS: { title: Localized; pests: PestKey[] }[] = [
   },
 ];
 
+export const COMMERCIAL_GUIDES: GuideKey[] = [
+  'commercial-contract', 'pest-log', 'restaurant-pests', 'grocery-pests', 'warehouse-rodents',
+  'hotel-bed-bug-plan', 'whole-building', 'daycare-pests', 'pests-at-work',
+];
+
 export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
   {
     title: { fr: 'Rats et souris', en: 'Rats and mice' },
@@ -150,10 +155,11 @@ export const GUIDE_GROUPS: { title: Localized; guides: GuideKey[] }[] = [
     title: { fr: 'Payer, choisir et préparer', en: 'Paying, choosing and preparing' },
     guides: [
       'who-pays-exterminator', 'landlord-pests', 'insurance', 'help-to-pay', 'choose-exterminator',
-      'after-treatment', 'pests-from-neighbours', 'condo-pests', 'buying-house-pests', 'restaurant-pests',
-      'how-urgent', 'pest-control-words', 'pesticide-rules', 'daycare-pests',
+      'after-treatment', 'pests-from-neighbours', 'condo-pests', 'buying-house-pests',
+      'how-urgent', 'pest-control-words', 'pesticide-rules',
     ],
   },
+  { title: { fr: 'Commerces et immeubles', en: 'Businesses and buildings' }, guides: COMMERCIAL_GUIDES },
 ];
 
 export const AREA_NAMES: Record<AreaKey, Localized> = {
