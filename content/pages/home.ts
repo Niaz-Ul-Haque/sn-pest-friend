@@ -21,6 +21,7 @@ interface HomeText extends PageMeta {
   pickerNote: string;
   services: { eyebrow: string; title: string; text: string; items: Service[] };
   alsoOffered: string;
+  commercial: { eyebrow: string; title: string; text: string };
   process: { eyebrow: string; title: string; text: string; steps: Card[] };
   proof: { title: string; stats: { value: string; label: string }[] };
   areas: { eyebrow: string; title: string; text: string };
@@ -76,6 +77,11 @@ export const HOME: Localized<HomeText> = {
       ],
     },
     alsoOffered: 'Autres services :',
+    commercial: {
+      eyebrow: 'Commerces et immeubles',
+      title: 'Un exterminateur pour votre commerce',
+      text: "On travaille dans les restaurants, les épiceries, les entrepôts, les hôtels et les immeubles à logements. On vient pour un seul traitement ou chaque mois.",
+    },
     process: {
       eyebrow: 'Déroulement',
       title: 'De votre appel au suivi',
@@ -180,6 +186,11 @@ export const HOME: Localized<HomeText> = {
       ],
     },
     alsoOffered: 'Other services:',
+    commercial: {
+      eyebrow: 'Businesses and buildings',
+      title: 'Pest control for your business',
+      text: 'We work in restaurants, grocery stores, warehouses, hotels and apartment buildings. We come for a single treatment or every month.',
+    },
     process: {
       eyebrow: 'How it works',
       title: 'From your call to the follow-up',

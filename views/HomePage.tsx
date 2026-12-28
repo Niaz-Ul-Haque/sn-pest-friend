@@ -1,9 +1,11 @@
+import BusinessCards from '@/components/BusinessCards';
 import ContactActions from '@/components/ContactActions';
 import ContactDetails from '@/components/ContactDetails';
+import Exterminator from '@/components/Exterminator';
 import GuideCards from '@/components/GuideCards';
 import { CheckIcon } from '@/components/icons';
 import LocalLink from '@/components/LocalLink';
-import { AreaLinks, FaqList, GoogleRating, PestPhoto } from '@/components/PageParts';
+import { AreaLinks, FaqList, GoogleRating, PestPhoto, Stats } from '@/components/PageParts';
 import PageShell from '@/components/PageShell';
 import { ReviewCards } from '@/components/Reviews';
 import { PEST_NAMES } from '@/content/names';
@@ -76,6 +78,23 @@ export function homePage(language: Language) {
         </div>
       </section>
 
+      <section className="band tinted">
+        <div className="container">
+          <div className="hero-grid">
+            <div>
+              <SectionIntro {...text.commercial} />
+              <Stats stats={[ui.unitsInADay]} />
+              <div className="actions">
+                <LocalLink language={language} to="commercialQuote" className="btn btn-primary">{ui.commercialQuote}</LocalLink>
+                <LocalLink language={language} to="commercial" className="btn btn-secondary">{ui.allCommercial}</LocalLink>
+              </div>
+            </div>
+            <Exterminator language={language} />
+          </div>
+          <BusinessCards language={language} />
+        </div>
+      </section>
+
       <section className="band dark">
         <div className="container">
           <SectionIntro {...text.process} />
@@ -88,9 +107,7 @@ export function homePage(language: Language) {
       <section className="band">
         <div className="container">
           <div className="section-intro"><h2>{text.proof.title}</h2></div>
-          <dl className="stats">
-            {text.proof.stats.map(({ value, label }) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
-          </dl>
+          <Stats stats={text.proof.stats} />
           <ReviewCards language={language} page="home" />
         </div>
       </section>

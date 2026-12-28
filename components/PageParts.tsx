@@ -106,6 +106,15 @@ export function Facts({ language, facts }: WithLanguage & { facts: Fact[] }) {
   );
 }
 
+export interface Stat {
+  value: string;
+  label: string;
+}
+
+export function Stats({ stats }: { stats: Stat[] }) {
+  return <dl className="stats">{stats.map(({ value, label }) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>;
+}
+
 export function Cards({ language, cards, tone }: WithLanguage & { cards: Card[]; tone?: 'warning' | 'tip' }) {
   return (
     <ul className="card-grid">

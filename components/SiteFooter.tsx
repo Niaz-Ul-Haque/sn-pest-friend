@@ -1,14 +1,17 @@
 import Image from 'next/image';
-import { ADDRESS, BUSINESS_NAME, EMAIL, EMAIL_LINK, GOOGLE_PROFILE, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
+import { ADDRESS, BUSINESS_NAME, EMAIL, EMAIL_LINK, GOOGLE_PROFILE, PHONE_LINK, PHONE_NUMBER, SOCIAL_PROFILES } from '@/constants/contact';
+import { BUSINESSES } from '@/content/business';
 import { AREA_NAMES, PEST_NAMES } from '@/content/names';
 import type { AreaKey, PageRef, PestKey } from '@/content/slugs';
 import { COMMON_UI, TRANSLATIONS } from '@/content/translations';
 import type { SiteLanguage, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
+import { isCommercial } from '@/lib/commercial';
 import { isAdded } from '@/lib/locales';
+import { keysOf } from '@/lib/quote';
 import { TRANSLATED_KEYS } from '@/lib/routes';
 import ContactActions from './ContactActions';
-import { MailIcon, MapPinIcon, PhoneIcon } from './icons';
+import { FacebookIcon, InstagramIcon, MailIcon, MapPinIcon, PhoneIcon } from './icons';
 import LanguageLinks from './LanguageLinks';
 import LocalLink from './LocalLink';
 
@@ -25,14 +28,18 @@ function columnsIn(language: SiteLanguage): FooterColumn[] {
   return [
     [ui.pests, [...FOOTER_PESTS.map((pest): [PageRef, string] => [`pest/${pest}`, PEST_NAMES[pest][language]]), ['pests', ui.allPests]]],
     [ui.areas, (Object.keys(AREA_NAMES) as AreaKey[]).map((area) => [`area/${area}`, AREA_NAMES[area][language]])],
-    [ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['commercial', ui.commercial], ['cleaning', ui.cleaning], ['guides', ui.guides], ['identify', ui.identify], ['contact', ui.contact]]],
+    [ui.commercial, [
+      ...keysOf(BUSINESSES).map((business): [PageRef, string] => [`business/${business}`, BUSINESSES[business].text[language].name]),
+      ['commercialQuote', ui.commercialQuote], ['commercial', ui.allCommercial],
+    ]],
+    [ui.company, [['about', ui.about], ['prices', ui.prices], ['quote', ui.quote], ['cleaning', ui.cleaning], ['guides', ui.guides], ['identify', ui.identify], ['contact', ui.contact]]],
   ];
 }
 
 export default function SiteFooter({ language, page }: WithLanguage<SiteLanguage> & { page: PageRef }) {
   const ui = COMMON_UI[language];
-  const isTrade = page === 'commercial' || page === 'cleaning';
-  const cta = isTrade && !isAdded(language) ? UI[language].footerCta[page] : ui.footerCta.general;
+  const subject = isCommercial(page) ? 'commercial' : 'general';
+  const cta = isAdded(language) ? ui.footerCta.general : UI[language].footerCta[page === 'cleaning' ? page : subject];
 
   return (
     <footer className="footer">
@@ -52,6 +59,8 @@ export default function SiteFooter({ language, page }: WithLanguage<SiteLanguage
               <li><PhoneIcon size={18} /><a href={PHONE_LINK}>{PHONE_NUMBER}</a></li>
               <li><MailIcon size={18} /><a href={EMAIL_LINK}>{EMAIL}</a></li>
               <li><MapPinIcon size={18} /><a href={GOOGLE_PROFILE.url}><bdi>{`${ADDRESS.street}, ${ADDRESS.city}, ${ADDRESS.province} ${ADDRESS.postalCode}`}</bdi></a></li>
+              <li><FacebookIcon size={18} /><a href={SOCIAL_PROFILES.facebook.url}>{SOCIAL_PROFILES.facebook.name}</a></li>
+              <li><InstagramIcon size={18} /><a href={SOCIAL_PROFILES.instagram.url}>{SOCIAL_PROFILES.instagram.name}</a></li>
             </ul>
           </div>
           {columnsIn(language).map(([title, links]) => (
