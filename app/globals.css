@@ -553,6 +553,20 @@ main:focus {
   gap: var(--space-5);
 }
 
+.exterminator {
+  width: clamp(14rem, 34vw, 26rem);
+  height: auto;
+  margin-inline: auto;
+}
+
+.band > .container > .hero-grid {
+  margin-bottom: var(--space-6);
+}
+
+.hero-grid :is(.section-intro, .stats) {
+  margin-bottom: 0;
+}
+
 .hero h1 {
   font-size: var(--text-4xl);
   line-height: 1.05;
@@ -1133,6 +1147,7 @@ tbody tr:last-child > * {
 
 .estimate-notice {
   max-width: 46rem;
+  margin-top: var(--space-3);
   padding: var(--space-3) var(--space-4);
   border-inline-start: 4px solid var(--amber);
   border-radius: var(--radius);
@@ -1146,6 +1161,10 @@ tbody tr:last-child > * {
 .quote {
   display: grid;
   gap: var(--space-6);
+}
+
+.quote + .prose {
+  margin-top: var(--space-8);
 }
 
 .quote-form,
