@@ -11,25 +11,25 @@ test('returns nothing until a service is chosen', () => {
 });
 
 test('prices bed bugs by property type', () => {
-  assert.equal(total({ services: { 'bed-bugs': 'low' } }), 150);
-  assert.equal(total({ property: 'townhouse', services: { 'bed-bugs': 'low' } }), 200);
-  assert.equal(total({ property: 'detached-large', services: { 'bed-bugs': 'low' } }), 250);
+  assert.equal(total({ services: { 'bed-bugs': 'low' } }), 475);
+  assert.equal(total({ property: 'townhouse', services: { 'bed-bugs': 'low' } }), 575);
+  assert.equal(total({ property: 'detached-large', services: { 'bed-bugs': 'low' } }), 750);
 });
 
 test('applies the severity multiplier to a single service', () => {
-  assert.equal(total({ services: { rats: 'high' } }), 180);
+  assert.equal(total({ services: { rats: 'high' } }), 450);
 });
 
 const seen = (severity: Severity, ...ids: ServiceId[]) => Object.fromEntries(ids.map((id) => [id, severity]));
 
 test('applies a package as soon as all its pests are chosen', () => {
-  assert.equal(total({ services: seen('medium', 'mice', 'rats') }), 220);
-  assert.equal(total({ services: seen('high', 'mice', 'rats') }), 220);
+  assert.equal(total({ services: seen('medium', 'mice', 'rats') }), 460);
+  assert.equal(total({ services: seen('high', 'mice', 'rats') }), 460);
 });
 
 test('uses the cheapest packages when they overlap', () => {
-  assert.equal(total({ services: seen('medium', 'ants', 'spiders', 'cockroaches', 'mice', 'rats') }), 500);
-  assert.equal(total({ services: seen('medium', 'ants', 'spiders', 'cockroaches', 'mice') }), 384);
+  assert.equal(total({ services: seen('medium', 'ants', 'spiders', 'cockroaches', 'mice', 'rats') }), 975);
+  assert.equal(total({ services: seen('medium', 'ants', 'spiders', 'cockroaches', 'mice') }), 695);
 });
 
 test('a package never costs more than its pests one by one', () => {
@@ -39,24 +39,24 @@ test('a package never costs more than its pests one by one', () => {
 });
 
 test('ignores a protection plan left over from a recurring plan', () => {
-  assert.equal(total({ protection: '1-year', services: { spiders: 'low' } }), 100);
-  assert.equal(total({ frequency: 'seasonal', protection: '1-year', services: { spiders: 'low' } }), 128);
+  assert.equal(total({ protection: '1-year', services: { spiders: 'low' } }), 200);
+  assert.equal(total({ frequency: 'seasonal', protection: '1-year', services: { spiders: 'low' } }), 280);
 });
 
 test('stacks severe, promo and plan discounts in order', () => {
   assert.equal(
     total({ frequency: 'monthly', promoCode: 'SILVER10', services: { rats: 'high', cockroaches: 'high' } }),
-    195,
+    465,
   );
 });
 
 test('takes 20% off with the larger promo code', () => {
-  assert.equal(total({ promoCode: 'SAVE20', services: { spiders: 'low' } }), 80);
+  assert.equal(total({ promoCode: 'SAVE20', services: { spiders: 'low' } }), 160);
 });
 
 test('ignores an unknown promo code', () => {
-  assert.equal(total({ promoCode: 'NOPE', services: { spiders: 'low' } }), 100);
-  assert.equal(total({ promoCode: 'toString', services: { spiders: 'low' } }), 100);
+  assert.equal(total({ promoCode: 'NOPE', services: { spiders: 'low' } }), 200);
+  assert.equal(total({ promoCode: 'toString', services: { spiders: 'low' } }), 200);
 });
 
 test('ticking a pest twice removes it', () => {

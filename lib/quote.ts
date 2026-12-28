@@ -10,18 +10,18 @@ export type Frequency = 'one-time' | 'seasonal' | 'monthly';
 export type ProtectionPlan = 'none' | '4-month' | '6-month' | '1-year';
 
 const RESIDENTIAL_PRICES: Record<ServiceId | PackageId, number> = {
-  mice: 120, rats: 120, ants: 120, spiders: 100, cockroaches: 120, wasps: 150, 'bed-bugs': 150,
-  fleas: 120, silverfish: 100, earwigs: 100, centipedes: 100, 'carpenter-ants': 120, 'fruit-flies': 100,
-  'rodent-family': 220, 'crawling-defense': 280, 'general-guard': 240,
+  mice: 200, rats: 300, ants: 200, spiders: 200, cockroaches: 225, wasps: 250, 'bed-bugs': 475,
+  fleas: 300, silverfish: 150, earwigs: 250, centipedes: 250, 'carpenter-ants': 200, 'fruit-flies': 200,
+  'rodent-family': 460, 'crawling-defense': 515, 'general-guard': 425,
 };
 
 export const keysOf = <Key extends string>(record: Partial<Record<Key, unknown>>) => Object.keys(record) as Key[];
 
 export const PRICES: Record<PropertyType, Record<ServiceId | PackageId, number>> = {
   apartment: RESIDENTIAL_PRICES,
-  townhouse: { ...RESIDENTIAL_PRICES, 'bed-bugs': 200 },
-  'detached-small': { ...RESIDENTIAL_PRICES, 'bed-bugs': 250 },
-  'detached-large': { ...RESIDENTIAL_PRICES, 'bed-bugs': 250 },
+  townhouse: { ...RESIDENTIAL_PRICES, 'bed-bugs': 575 },
+  'detached-small': { ...RESIDENTIAL_PRICES, 'bed-bugs': 675 },
+  'detached-large': { ...RESIDENTIAL_PRICES, 'bed-bugs': 750 },
   commercial: {
     mice: 80, rats: 80, ants: 69, spiders: 69, cockroaches: 80, wasps: 100, 'bed-bugs': 100,
     fleas: 80, silverfish: 69, earwigs: 69, centipedes: 69, 'carpenter-ants': 80, 'fruit-flies': 69,
@@ -36,7 +36,7 @@ export function serviceFor(pest: string): ServiceId | undefined {
   return SERVICE_IDS.find((id) => id === service);
 }
 
-export const SECOND_BED_BUG_TREATMENT = 75;
+export const SECOND_BED_BUG_TREATMENT = 200;
 
 export const PACKAGES: Record<PackageId, ServiceId[]> = {
   'rodent-family': ['mice', 'rats'],
@@ -45,7 +45,7 @@ export const PACKAGES: Record<PackageId, ServiceId[]> = {
 };
 
 export const SEVERITY_MULTIPLIERS: Record<Severity, number> = { low: 1, medium: 1.2, high: 1.5, 'no-idea': 1.25 };
-export const PROTECTION_PRICES: Record<ProtectionPlan, number> = { none: 0, '4-month': 40, '6-month': 50, '1-year': 60 };
+export const PROTECTION_PRICES: Record<ProtectionPlan, number> = { none: 0, '4-month': 100, '6-month': 125, '1-year': 150 };
 export const FREQUENCY_DISCOUNTS: Record<Frequency, number> = { 'one-time': 0, seasonal: 0.2, monthly: 0.3 };
 export const PROMO_DISCOUNTS = new Map([['SILVER10', 0.1], ['SAVE20', 0.2]]);
 export const MULTIPLE_SEVERE_DISCOUNT = 50;
