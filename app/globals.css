@@ -437,10 +437,14 @@ main:focus {
     display: none;
   }
 
+  .menu {
+    flex: 1;
+  }
+
   .nav-links {
     display: flex;
-    gap: clamp(0.875rem, 1.6vw, 1.625rem);
-    margin-inline: auto;
+    justify-content: space-evenly;
+    gap: var(--space-2);
   }
 
   .dropdown-panel {
