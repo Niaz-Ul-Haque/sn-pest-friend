@@ -4,7 +4,7 @@ const condoPests: Guide = {
   published: '2026-12-24',
   updated: '2026-12-25',
   photo: 'mice',
-  related: ['guide/pests-from-neighbours', 'guide/who-pays-exterminator', 'guide/seal-out-mice', 'pest/cockroaches', 'pest/bed-bugs'],
+  related: ['guide/pests-from-neighbours', 'guide/who-pays-exterminator', 'guide/seal-out-mice', 'pest/cockroaches', 'pest/bed-bugs', 'guide/whole-building'],
   sources: [
     { label: 'Code civil du Québec, à jour au 9 septembre 2026 (PDF, Éditeur officiel du Québec)', url: 'https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/CodificationsAdministratives/CQQ_complet.pdf' },
     { label: "Société d'habitation du Québec, guide sur la copropriété divise (PDF)", url: 'https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Documents/publications/Guide-Explicatif-Mesures-Copropriete-Divise.pdf' },
@@ -103,7 +103,7 @@ const condoPests: Guide = {
         },
         {
           question: "Combien coûte le traitement d'un condo?",
-          answer: "Ça dépend du travail à faire : le parasite, le nombre de pièces et les ouvertures à boucher. Pour des [punaises de lit](pest/bed-bugs), chaque pièce où on dort est à traiter. Pour plusieurs logements, le conseil peut demander une [soumission](quote) pour l'immeuble.",
+          answer: "Ça dépend du travail à faire : le parasite, le nombre de pièces et les ouvertures à boucher. Pour des [punaises de lit](pest/bed-bugs), chaque pièce où on dort est à traiter. Pour plusieurs logements, le conseil peut demander une [soumission](commercialQuote) pour l'immeuble.",
         },
         {
           question: "J'achète un condo. Comment savoir s'il y a eu des parasites?",
@@ -200,7 +200,7 @@ const condoPests: Guide = {
         },
         {
           question: 'How much does it cost to treat a condo?',
-          answer: 'It depends on the work: which pest, how many rooms and which openings need sealing. For [bed bugs](pest/bed-bugs), every room where someone sleeps has to be treated. For several units, the board can ask for a [quote](quote) for the building.',
+          answer: 'It depends on the work: which pest, how many rooms and which openings need sealing. For [bed bugs](pest/bed-bugs), every room where someone sleeps has to be treated. For several units, the board can ask for a [quote](commercialQuote) for the building.',
         },
         {
           question: 'I am buying a condo. How do I find out about past pests?',

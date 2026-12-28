@@ -65,7 +65,7 @@ const verdun: Area = {
         },
         {
           question: 'Est-ce plus cher pour une maison de Crawford que pour un appartement?',
-          answer: "Pas forcément. Le prix dépend du travail à faire, par exemple des trous à boucher pour des souris. Pour des punaises de lit, une grande maison en demande plus, parce qu'il faut traiter chaque pièce où quelqu'un dort. Le [calculateur](quote) demande le type de logement.",
+          answer: "Pas forcément. Le prix dépend du travail à faire, par exemple des trous à boucher pour des souris. Pour des punaises de lit, une grande maison en demande plus, parce qu'il faut traiter chaque pièce où quelqu'un dort. Le [calculateur](quote) demande le nombre de chambres.",
         },
       ],
     },
@@ -122,7 +122,7 @@ const verdun: Area = {
         },
         {
           question: 'Does a house in Crawford cost more than an apartment?',
-          answer: 'Not always. The price depends on the work, such as the holes to seal for mice. Bed bugs take more work in a big house, because every room where someone sleeps has to be treated. The [calculator](quote) asks what type of home you have.',
+          answer: 'Not always. The price depends on the work, such as the holes to seal for mice. Bed bugs take more work in a big house, because every room where someone sleeps has to be treated. The [calculator](quote) asks how many bedrooms you have.',
         },
       ],
     },

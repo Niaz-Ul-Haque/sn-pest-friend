@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const rats: Pest = {
   updated: '2026-12-25',
-  related: ['pest/mice', 'guide/get-rid-of-rats', 'guide/keep-rats-away', 'guide/mouse-or-rat-droppings', 'guide/report-rats'],
+  related: ['pest/mice', 'guide/get-rid-of-rats', 'guide/keep-rats-away', 'guide/mouse-or-rat-droppings', 'guide/report-rats', 'guide/warehouse-rodents'],
   sources: [
     { label: 'Ville de Montréal, rats et rongeurs', url: 'https://montreal.ca/sujets/rats-et-rongeurs' },
     { label: 'Health Canada, rats and mice', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/rats-mice.html' },

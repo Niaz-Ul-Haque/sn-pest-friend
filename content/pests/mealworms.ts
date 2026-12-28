@@ -57,7 +57,7 @@ const mealworms: Pest = {
           list: [
             "vous trouvez encore des vers trois semaines après avoir jeté le sac;",
             "ils sortent d'un mur ou d'un plafond, où une [souris](pest/mice) a pu cacher du grain;",
-            "vous gérez une animalerie, une boulangerie ou un [entrepôt](commercial).",
+            "vous gérez une animalerie, une boulangerie ou un [entrepôt](business/warehouses).",
           ],
         },
         "Une [photo par WhatsApp](whatsapp) nous permet de nommer l'insecte avant de nous déplacer.",
@@ -187,7 +187,7 @@ const mealworms: Pest = {
           list: [
             'you still find worms three weeks after throwing out the bag;',
             'they come out of a wall or ceiling, where a [mouse](pest/mice) may have hidden grain;',
-            'you run a pet store, a bakery or a [warehouse](commercial).',
+            'you run a pet store, a bakery or a [warehouse](business/warehouses).',
           ],
         },
         'A [photo on WhatsApp](whatsapp) lets us name the insect before we make the trip.',

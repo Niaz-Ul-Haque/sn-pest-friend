@@ -63,7 +63,7 @@ const lachine: Area = {
         {
           heading: 'Entrepôts et ateliers du parc industriel',
           blocks: [
-            "Laissez un passage libre entre les palettes et le mur. Sans lui, on ne peut ni voir les crottes ni poser une station au bon endroit. Vérifiez ensuite les joints des quais de chargement, le soir, avec la lumière allumée à l'intérieur : de dehors, vous verrez chaque fente. La page [pour les commerces](commercial) explique les visites régulières.",
+            "Laissez un passage libre entre les palettes et le mur. Sans lui, on ne peut ni voir les crottes ni poser une station au bon endroit. Vérifiez ensuite les joints des quais de chargement, le soir, avec la lumière allumée à l'intérieur : de dehors, vous verrez chaque fente. La page [pour les entrepôts](business/warehouses) explique ce qu'on vérifie d'autre.",
           ],
         },
       ],
@@ -133,7 +133,7 @@ const lachine: Area = {
         {
           heading: 'Warehouses and workshops in the industrial park',
           blocks: [
-            'Leave a clear path between the pallets and the wall. Without one, we can neither spot droppings nor put a station where it belongs. Then check the loading dock seals at night with the inside lights on. From outside, every gap will show. The [commercial](commercial) page explains regular visits.',
+            'Leave a clear path between the pallets and the wall. Without one, we can neither spot droppings nor put a station where it belongs. Then check the loading dock seals at night with the inside lights on. From outside, every gap will show. The [warehouse](business/warehouses) page lists what else we check.',
           ],
         },
       ],

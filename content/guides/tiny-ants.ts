@@ -68,7 +68,7 @@ const tinyAnts: Guide = {
                 "Laissez entrer le technicien à chaque visite, même si vous n'en voyez plus.",
               ],
             },
-            "Le propriétaire d'un immeuble peut nous joindre par la page [commercial](commercial) pour faire inspecter plusieurs logements.",
+            "Le propriétaire d'un immeuble peut nous joindre par la page [pour les gestionnaires immobiliers](business/property-managers) pour faire inspecter plusieurs logements.",
           ],
         },
         {
@@ -160,7 +160,7 @@ const tinyAnts: Guide = {
                 'Let the technician in at every visit, even if you have stopped seeing ants.',
               ],
             },
-            'Building owners can reach us through the [commercial](commercial) page to have several units inspected.',
+            'Building owners can reach us through the page [for property managers](business/property-managers) to have several units inspected.',
           ],
         },
         {

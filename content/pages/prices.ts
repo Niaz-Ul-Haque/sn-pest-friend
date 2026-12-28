@@ -42,7 +42,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         heading: "Pourquoi cette page n'a pas de liste de prix",
         blocks: [
           "Deux logements avec des souris peuvent demander un travail très différent. Dans l'un, elles entrent par un seul trou sous l'évier. Dans l'autre, elles passent par la fondation et par le mur mitoyen, et il faut plusieurs visites. Un montant affiché ici vous donnerait une fausse idée de votre prix.",
-          "Notre [calculateur](quote) donne une estimation à partir de vos réponses. Le vrai prix peut être plus bas ou plus haut, parce qu'il dépend entièrement du travail à faire.",
+          "Notre [calculateur](quote) donne une estimation à partir de vos réponses. Le vrai prix peut être plus bas ou plus haut, parce qu'il dépend entièrement du travail à faire. Pour un commerce ou un immeuble, prenez plutôt le [calculateur commercial](commercialQuote).",
         ],
       },
       {
@@ -125,7 +125,7 @@ export const PRICES_PAGE: Localized<PageText> = {
         heading: 'Why this page has no price list',
         blocks: [
           'Two homes with mice can need very different work. In one, they come in through a single hole under the sink. In the other, they use the foundation and the wall shared with a neighbour, and it takes several visits. An amount posted here would give you the wrong idea about your price.',
-          'Our [calculator](quote) gives an estimate from your answers. The real price can be lower or higher, because it depends entirely on the work needed.',
+          'Our [calculator](quote) gives an estimate from your answers. The real price can be lower or higher, because it depends entirely on the work needed. For a business or a building, use the [business calculator](commercialQuote) instead.',
         ],
       },
       {

@@ -68,7 +68,7 @@ const downtown: Area = {
         {
           heading: 'Vieux-Montréal, Quartier chinois et chantier de la rue Guy',
           blocks: [
-            "Des magasins-entrepôts du Vieux-Montréal sont devenus des condos, des hôtels et des restaurants. On y cherche les anciens passages de tuyaux restés ouverts entre une cuisine et les étages. Les [coquerelles](pest/cockroaches) et les souris s'en servent. Les restaurateurs du Quartier chinois et des environs trouveront nos visites régulières sur la page [pour les commerces](commercial).",
+            "Des magasins-entrepôts du Vieux-Montréal sont devenus des condos, des hôtels et des restaurants. On y cherche les anciens passages de tuyaux restés ouverts entre une cuisine et les étages. Les [coquerelles](pest/cockroaches) et les souris s'en servent. Les restaurateurs du Quartier chinois et des environs trouveront nos visites régulières sur la page [pour les restaurants](business/restaurants).",
             "Sur Guy, entre William et René-Lévesque, la Ville refait des conduites de juin 2026 à décembre 2027. Si votre immeuble donne sur le chantier, demandez au gestionnaire de vérifier la porte du garage et le local à déchets, deux entrées faciles pour un [rat](pest/rats) délogé.",
           ],
         },
@@ -144,7 +144,7 @@ const downtown: Area = {
         {
           heading: 'Old Montreal, Chinatown and the rue Guy worksite',
           blocks: [
-            'Some of the former warehouses in Old Montreal are now condos, hotels and restaurants. There we look for old pipe openings that were never closed between a kitchen and the floors above, because [cockroaches](pest/cockroaches) and mice use them. If you run a restaurant in or near Chinatown, regular visits are explained on the [commercial](commercial) page.',
+            'Some of the former warehouses in Old Montreal are now condos, hotels and restaurants. There we look for old pipe openings that were never closed between a kitchen and the floors above, because [cockroaches](pest/cockroaches) and mice use them. If you run a restaurant in or near Chinatown, regular visits are explained on the [restaurant](business/restaurants) page.',
             'On Guy, between William and René-Lévesque, the city is rebuilding pipes from June 2026 to December 2027. If your building faces the worksite, ask the manager to check the garage door and the garbage room. Both are easy ways in for a [rat](pest/rats) driven out by the digging.',
           ],
         },

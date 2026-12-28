@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const bedBugs: Pest = {
   updated: '2026-12-25',
-  related: ['guide/bed-bug-bites', 'guide/prepare-bed-bug-treatment', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'guide/moving-day'],
+  related: ['guide/bed-bug-bites', 'guide/prepare-bed-bug-treatment', 'guide/get-rid-of-bed-bugs', 'guide/bed-bug-eggs', 'guide/moving-day', 'business/hotels'],
   sources: [
     { label: 'Ville de Montréal, punaises de lit', url: 'https://montreal.ca/sujets/punaises-de-lit' },
     { label: 'Gouvernement du Québec, reconnaître les punaises de lit', url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-les-punaises-de-lit-et-en-prevenir-l-infestation' },

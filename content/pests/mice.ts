@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const mice: Pest = {
   updated: '2026-12-25',
-  related: ['guide/get-rid-of-mice', 'guide/mouse-or-rat-droppings', 'pest/rats', 'guide/who-pays-exterminator', 'guide/pest-calendar'],
+  related: ['guide/get-rid-of-mice', 'guide/mouse-or-rat-droppings', 'pest/rats', 'guide/who-pays-exterminator', 'guide/pest-calendar', 'guide/warehouse-rodents'],
   sources: [
     { label: 'Health Canada, rats and mice', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/rats-mice.html' },
     { label: 'Gouvernement du Québec, hantavirus', url: 'https://www.quebec.ca/sante/problemes-de-sante/a-z/hantavirus' },

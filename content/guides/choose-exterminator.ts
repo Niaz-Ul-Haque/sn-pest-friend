@@ -4,7 +4,7 @@ const chooseExterminator: Guide = {
   published: '2026-12-24',
   updated: '2026-12-25',
   photo: 'rats',
-  related: ['guide/who-pays-exterminator', 'prices', 'about', 'guide/prepare-bed-bug-treatment'],
+  related: ['guide/who-pays-exterminator', 'prices', 'about', 'guide/prepare-bed-bug-treatment', 'guide/commercial-contract'],
   sources: [
     { label: "Gouvernement du Québec, recourir aux services d'une entreprise de gestion parasitaire", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/recourir-services-entreprise-gestion-parasitaire' },
     { label: "Gouvernement du Québec, gestion parasitaire à l'intérieur des habitations (PDF)", url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf' },

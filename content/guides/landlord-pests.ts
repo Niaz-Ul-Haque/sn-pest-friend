@@ -4,7 +4,7 @@ const landlordPests: Guide = {
   published: '2026-12-25',
   updated: '2026-12-25',
   photo: 'cockroaches',
-  related: ['guide/who-pays-exterminator', 'guide/pests-from-neighbours', 'guide/condo-pests', 'guide/after-treatment', 'guide/prepare-bed-bug-treatment'],
+  related: ['guide/who-pays-exterminator', 'guide/pests-from-neighbours', 'guide/condo-pests', 'guide/after-treatment', 'guide/prepare-bed-bug-treatment', 'guide/whole-building', 'business/property-managers'],
   sources: [
     { label: 'Code civil du Québec, à jour au 9 septembre 2026 (PDF, Éditeur officiel du Québec)', url: 'https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/CodificationsAdministratives/CQQ_complet.pdf' },
     { label: 'Tribunal administratif du logement, accès au logement', url: 'https://www.tal.gouv.qc.ca/fr/le-logement/acces-au-logement-et-visite' },
@@ -72,7 +72,7 @@ const landlordPests: Guide = {
             "Quand une punaise de lit est trouvée, la [santé publique de Montréal](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) recommande d'inspecter les logements de chaque côté, au-dessus et en dessous. On recommence autour de chaque nouveau cas. Le guide est écrit pour les résidences d'aînés, mais la même méthode peut servir dans un immeuble locatif.",
             "Prévoyez aussi une visite de contrôle. À Montréal, l'exterminateur doit revenir entre le 15e et le 30e jour après un traitement contre les punaises (article 25.0.2). [Santé Montérégie](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/punaises-2020.pdf) recommande une deuxième visite après 2 à 4 semaines.",
             "La préparation compte dans chaque logement. En 2018, dans [Laroche c. SHDM](https://www.tal.gouv.qc.ca/fr/resumes-decisions-etat-logement), le propriétaire avait fait venir des exterminateurs plusieurs fois contre des coquerelles, sans s'assurer que les autres locataires suivaient les consignes. Le locataire a obtenu 30 % de moins de loyer et 2 500 $.",
-            "On fait des [soumissions gratuites](quote) pour un logement ou pour tout l'immeuble. Le guide sur les [parasites du voisin](guide/pests-from-neighbours) explique par où ils passent.",
+            "On fait des [soumissions gratuites](commercialQuote) pour un logement ou pour tout l'immeuble. Le guide sur les [parasites du voisin](guide/pests-from-neighbours) explique par où ils passent.",
           ],
         },
         {
@@ -186,7 +186,7 @@ const landlordPests: Guide = {
             "When a bed bug is found, [Montreal public health](https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_Pub_2025_03_27_GuidePGIPunaisesLitPersonnesAineesMtl.pdf) (in French) recommends inspecting the units on each side, above and below. The same is done around every new case. The guide is written for seniors' residences, but the same method can be used in a rental building.",
             'Plan a follow-up visit too. In Montreal, the exterminator must come back between day 15 and day 30 after a bed bug treatment (article 25.0.2). [Santé Montérégie](https://extranet.santemonteregie.qc.ca/app/uploads/2024/02/punaises-2020.pdf) (in French) recommends a second visit after 2 to 4 weeks.',
             "Preparation counts in every unit. In 2018, in [Laroche c. SHDM](https://www.tal.gouv.qc.ca/en/summary-decisions-condition-dwelling), the landlord had called in exterminators several times for cockroaches without making sure the other tenants followed the instructions. The tenant got 30% off the rent and $2,500.",
-            'We give [free quotes](quote) for one unit or the whole building. Our guide to [pests from the neighbours](guide/pests-from-neighbours) explains how they get through.',
+            'We give [free quotes](commercialQuote) for one unit or the whole building. Our guide to [pests from the neighbours](guide/pests-from-neighbours) explains how they get through.',
           ],
         },
         {

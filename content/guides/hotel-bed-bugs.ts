@@ -4,7 +4,7 @@ const hotelBedBugs: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'bed-bugs',
-  related: ['pest/bed-bugs', 'guide/bed-bug-bites', 'guide/bed-bug-look-alikes', 'guide/bed-bugs-in-couch', 'guide/get-rid-of-bed-bugs'],
+  related: ['pest/bed-bugs', 'guide/bed-bug-bites', 'guide/bed-bug-look-alikes', 'guide/bed-bugs-in-couch', 'guide/get-rid-of-bed-bugs', 'guide/hotel-bed-bug-plan'],
   sources: [
     { label: 'Santé Canada, punaises de lit : comment les éviter en voyage', url: 'https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/punaises-lit-comment-eviter-voyage.html' },
     { label: "Gouvernement du Québec, reconnaître les punaises de lit et en prévenir l'infestation", url: 'https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-les-punaises-de-lit-et-en-prevenir-l-infestation' },

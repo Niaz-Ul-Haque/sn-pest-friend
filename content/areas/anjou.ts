@@ -53,7 +53,7 @@ const anjou: Area = {
           blocks: [
             "Le boulevard des Galeries-d'Anjou et son centre commercial regroupent plus de 175 boutiques, restaurants et services, et le marché public Les Halles d'Anjou est dans les environs. Au nord-est, le secteur industriel couvre 40 % de l'arrondissement et compte plus de 600 entreprises.",
             "La collecte municipale prend au plus 720 litres d'ordures par établissement, l'équivalent de deux bacs de 360 litres. La même limite vaut pour un commerce de l'avenue de Chaumont ou de la rue Jarry Est, dans le Haut-Anjou. Si votre cuisine en produit davantage, les sacs qui restent dehors peuvent nourrir des souris et des rats. Réglez ça avec un conteneur fermé avant de payer pour des trappes.",
-            'Dans un bureau ou un entrepôt, on demande à voir la salle à manger des employés : sous le frigo, derrière la machine distributrice, dans le bac de canettes. La page [pour les commerces](commercial) décrit ce service.',
+            'Dans un bureau ou un entrepôt, on demande à voir la salle à manger des employés : sous le frigo, derrière la machine distributrice, dans le bac de canettes. La page [pour les entrepôts](business/warehouses) décrit ce service.',
           ],
         },
       ],
@@ -112,7 +112,7 @@ const anjou: Area = {
           blocks: [
             "Boulevard des Galeries-d'Anjou and its mall have more than 175 stores, restaurants and services, and the public market, Les Halles d'Anjou, is in the same area. To the northeast, the industrial district covers 40% of the borough and has more than 600 companies.",
             'City collection takes 720 litres of garbage per business at most, which is two 360-litre bins. The same limit applies to a shop on avenue de Chaumont or on Jarry East in Haut-Anjou. If your kitchen makes more than that, the bags left outside can feed mice and rats. Sort that out with a closed container before you pay for traps.',
-            'In an office or a warehouse, we ask to see the staff lunchroom: under the fridge, behind the vending machine, in the bin of empty cans. Our [commercial](commercial) page describes that service.',
+            'In an office or a warehouse, we ask to see the staff lunchroom: under the fridge, behind the vending machine, in the bin of empty cans. Our [warehouse](business/warehouses) page describes that service.',
           ],
         },
       ],

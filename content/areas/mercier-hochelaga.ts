@@ -73,7 +73,7 @@ const mercierHochelaga: Area = {
       faqs: [
         {
           question: 'Il y a des crottes de souris dans mon commerce de la rue Ontario Est. Par quoi commencer?',
-          answer: "Jetez les aliments touchés, notez l'heure et l'endroit, puis appelez-nous. Déplacez ensuite les caisses pour dégager le bas des murs. Un client qui voit une souris peut le signaler à l'inspection des aliments de la Ville. Le guide [insectes et rongeurs au restaurant](guide/restaurant-pests) détaille ce que les inspecteurs vérifient, et la page [commerces](commercial) explique nos visites.",
+          answer: "Jetez les aliments touchés, notez l'heure et l'endroit, puis appelez-nous. Déplacez ensuite les caisses pour dégager le bas des murs. Un client qui voit une souris peut le signaler à l'inspection des aliments de la Ville. Le guide [insectes et rongeurs au restaurant](guide/restaurant-pests) détaille ce que les inspecteurs vérifient, et la page [pour les épiceries](business/groceries) explique nos visites.",
         },
         {
           question: "J'ai vu un rat rue Notre-Dame Est, du côté du port. Qui s'en occupe?",
@@ -145,7 +145,7 @@ const mercierHochelaga: Area = {
       faqs: [
         {
           question: 'There are mouse droppings in my shop on Ontario East. Where do I start?',
-          answer: "Throw out any food they touched, write down the time and place, and call us. Then move the crates so the bottom of the walls is clear. A customer who sees a mouse can report it to the city's food inspectors. Our guide to [pests in restaurants](guide/restaurant-pests) covers what inspectors check, and the [commercial](commercial) page explains our visits.",
+          answer: "Throw out any food they touched, write down the time and place, and call us. Then move the crates so the bottom of the walls is clear. A customer who sees a mouse can report it to the city's food inspectors. Our guide to [pests in restaurants](guide/restaurant-pests) covers what inspectors check, and the [grocery store](business/groceries) page explains our visits.",
         },
         {
           question: 'I saw a rat on Notre-Dame East, on the port side. Who handles it?',

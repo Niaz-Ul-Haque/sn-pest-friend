@@ -2,7 +2,7 @@ import type { Pest } from '../types';
 
 const cockroaches: Pest = {
   updated: '2026-12-25',
-  related: ['guide/get-rid-of-cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'pest/silverfish', 'commercial', 'guide/cockroach-eggs'],
+  related: ['guide/get-rid-of-cockroaches', 'guide/identify-cockroaches', 'guide/who-pays-exterminator', 'pest/silverfish', 'guide/whole-building', 'guide/cockroach-eggs'],
   sources: [
     { label: 'Santé publique de Montréal, coquerelles', url: 'https://santepubliquemontreal.ca/conseils-et-prevention/conseils/coquerelles-blattes' },
     { label: 'Health Canada, cockroaches', url: 'https://www.canada.ca/en/health-canada/services/pest-control-tips/cockroaches.html' },
@@ -148,7 +148,7 @@ const cockroaches: Pest = {
         },
         {
           question: 'Combien coûte un exterminateur de coquerelles à Montréal?',
-          answer: 'Le prix dépend du travail à faire. Une infestation avancée ou plusieurs logements en demandent plus. Le [calculateur](quote) donne une estimation. Pour un restaurant ou un immeuble, voyez la page [commercial](commercial).',
+          answer: 'Le prix dépend du travail à faire. Une infestation avancée ou plusieurs logements en demandent plus. Le [calculateur](quote) donne une estimation. Pour un restaurant ou un immeuble, voyez nos pages pour les [restaurants](business/restaurants) et les [gestionnaires](business/property-managers).',
         },
       ],
     },
@@ -288,7 +288,7 @@ const cockroaches: Pest = {
         },
         {
           question: 'How much does a cockroach exterminator cost in Montreal?',
-          answer: 'It depends on the work needed. There is more to do for a heavy infestation or several units. The [calculator](quote) gives an estimate. For a restaurant or building, see the [commercial](commercial) page.',
+          answer: 'It depends on the work needed. There is more to do for a heavy infestation or several units. The [calculator](quote) gives an estimate. For a restaurant or building, see our pages for [restaurants](business/restaurants) and [property managers](business/property-managers).',
         },
       ],
     },

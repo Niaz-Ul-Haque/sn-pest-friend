@@ -4,7 +4,7 @@ const pestsFromNeighbours: Guide = {
   published: '2026-12-24',
   updated: '2026-12-24',
   photo: 'cockroaches',
-  related: ['guide/who-pays-exterminator', 'pest/cockroaches', 'pest/bed-bugs', 'guide/condo-pests', 'guide/seal-out-mice'],
+  related: ['guide/who-pays-exterminator', 'pest/cockroaches', 'pest/bed-bugs', 'guide/condo-pests', 'guide/seal-out-mice', 'guide/whole-building'],
   sources: [
     { label: "Ville de Montréal, demander une inspection dans un logement", url: 'https://montreal.ca/demander-une-inspection-dans-un-logement' },
     { label: "Ville de Montréal, inspection d'un logement locatif : à quoi s'attendre", url: 'https://montreal.ca/articles/inspection-dun-logement-locatif-quoi-sattendre-98463' },
