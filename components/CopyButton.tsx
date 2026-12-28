@@ -7,9 +7,10 @@ interface CopyButtonProps {
   label: string;
   copied: string;
   copyFailed: string;
+  className?: string;
 }
 
-export default function CopyButton({ text, label, copied, copyFailed }: CopyButtonProps) {
+export default function CopyButton({ text, label, copied, copyFailed, className = 'btn-secondary' }: CopyButtonProps) {
   const [status, setStatus] = useState('');
   useEffect(() => setStatus(''), [text]);
 
@@ -24,7 +25,7 @@ export default function CopyButton({ text, label, copied, copyFailed }: CopyButt
 
   return (
     <>
-      <button type="button" className="btn btn-secondary" onClick={copy}>{label}</button>
+      <button type="button" className={`btn ${className}`} onClick={copy}>{label}</button>
       <p role="status" className="hint">{status}</p>
     </>
   );

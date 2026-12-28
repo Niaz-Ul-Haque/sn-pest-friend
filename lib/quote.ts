@@ -61,15 +61,15 @@ export const FREQUENCY_DISCOUNTS: Record<Frequency, number> = { 'one-time': 0, s
 export const PROMO_DISCOUNTS = new Map([['SILVER10', 0.1], ['SAVE20', 0.2]]);
 export const MULTIPLE_SEVERE_DISCOUNT = 50;
 
-export interface QuoteRequest {
+export const DETAILS = ['name', 'company', 'phone', 'address', 'size', 'availability'] as const;
+export type Detail = (typeof DETAILS)[number];
+
+export interface QuoteRequest extends Partial<Record<Detail, string>> {
   property: PropertyType;
   frequency: Frequency;
   protection: ProtectionPlan;
   services: Partial<Record<ServiceId, Severity>>;
   promoCode?: string;
-  size?: string;
-  place?: string;
-  availability?: string;
 }
 
 export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is QuoteRequest {
@@ -77,7 +77,7 @@ export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is Qu
     && keysOf(PRICES).includes(saved.property!)
     && keysOf(FREQUENCY_DISCOUNTS).includes(saved.frequency!)
     && keysOf(PROTECTION_PRICES).includes(saved.protection!)
-    && [saved.promoCode, saved.size, saved.place, saved.availability].every((entry) => ['undefined', 'string'].includes(typeof entry))
+    && [saved.promoCode, ...DETAILS.map((detail) => saved[detail])].every((entry) => ['undefined', 'string'].includes(typeof entry))
     && Object.entries(saved.services).every(([id, severity]) => SERVICE_IDS.includes(id as ServiceId) && keysOf(SEVERITY_MULTIPLIERS).includes(severity));
 }
 

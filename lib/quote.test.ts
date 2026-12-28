@@ -89,7 +89,7 @@ test('restores only choices the calculator still knows', () => {
     { property: 'castle' }, { property: 'apartment' }, { property: 'toString' },
     { frequency: 'hourly' }, { frequency: ['one-time'] },
     { protection: undefined }, { protection: 'constructor' },
-    { promoCode: 10 }, { size: 10 }, { place: 10 }, { availability: ['lundi'] },
+    { promoCode: 10 }, { size: 10 }, { phone: 5145550100 }, { availability: ['lundi'] },
     { services: undefined }, { services: { mice: 'low', dragons: 'low' } }, { services: { mice: 'toString', rats: 'low' } },
   ];
   for (const change of changes) assert.ok(!isQuoteRequest({ ...saved, ...change } as never), JSON.stringify(change));

@@ -1,14 +1,14 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import type { FormEvent } from 'react';
+import type { FormEvent, InputHTMLAttributes } from 'react';
 import { BUSINESS_NAME, EMAIL_LINK, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
 import type { QuoteText } from '@/content/pages/quote';
 import type { Language } from '@/content/types';
 import { formatPrice, typeset } from '@/lib/format';
 import { whatsappLink } from '@/lib/links';
-import { FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, isQuoteRequest, keysOf, serviceFor, toggleService } from '@/lib/quote';
-import type { Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
+import { DETAILS, FREQUENCY_DISCOUNTS, PACKAGES, PRICES, PROMO_DISCOUNTS, PROTECTION_PRICES, SEVERITY_MULTIPLIERS, calculateQuote, isQuoteRequest, keysOf, serviceFor, toggleService } from '@/lib/quote';
+import type { Detail, Frequency, PropertyType, ProtectionPlan, QuoteLine, QuoteRequest, ServiceId, Severity } from '@/lib/quote';
 import Choices from './Choices';
 import CopyButton from './CopyButton';
 import { ChevronDownIcon } from './icons';
@@ -21,7 +21,12 @@ interface QuoteCalculatorProps {
   serviceNames: Record<ServiceId, string>;
 }
 
-const DETAILS = ['size', 'place', 'availability'] as const;
+const DETAIL_INPUTS: Partial<Record<Detail, InputHTMLAttributes<HTMLInputElement>>> = {
+  name: { autoComplete: 'name' },
+  company: { autoComplete: 'organization' },
+  phone: { type: 'tel', autoComplete: 'tel' },
+  address: { autoComplete: 'address-line1' },
+};
 
 function savedRequest(storageKey: string): QuoteRequest | null {
   try {
@@ -82,19 +87,19 @@ export default function QuoteCalculator({ language, page, text, serviceNames }: 
     event.preventDefault();
     const promoCode = String(new FormData(event.currentTarget).get('promo')).trim().toUpperCase();
     change({ promoCode });
-    setPromoStatus(promoCode && (PROMO_DISCOUNTS.has(promoCode) ? text.promoValid : text.promoInvalid));
+    const rejected = event.type === 'submit' && promoCode ? text.promoInvalid : '';
+    setPromoStatus(PROMO_DISCOUNTS.has(promoCode) ? text.promoValid : rejected);
   }
 
   const property = text.properties[request.property]!;
-  const details = DETAILS.filter((detail) => request[detail]).map((detail) => `${text[detail]}${language === 'fr' ? ' :' : ':'} ${request[detail]}`);
+  const labelled = (label: string, value: string) => `${label}${language === 'fr' ? ' :' : ':'} ${value}`;
+  const details = DETAILS.filter((detail) => request[detail]?.trim()).map((detail) => labelled(text.details[detail]!, request[detail]!.trim()));
   const message = quote && [
     text.messageIntro,
-    property,
-    ...quote.lines.map((line) => `- ${lineLabel(line)} ${price(line.amount)}`),
-    `${totalLabel} ${price(quote.total)}`,
-    text.messageNote,
-    ...details,
-  ].join('\n');
+    [property, ...quote.lines.map((line) => `- ${labelled(lineLabel(line), price(line.amount))}`), labelled(totalLabel, price(quote.total))].join('\n'),
+    ...(details.length ? [details.join('\n')] : []),
+    text.messageEnd,
+  ].join('\n\n');
 
   return (
     <div className="quote">
@@ -138,19 +143,20 @@ export default function QuoteCalculator({ language, page, text, serviceNames }: 
               selected={request.protection} onSelect={(protection) => change({ protection })}
             />
           )}
-          <form className="promo" onSubmit={applyPromo}>
+          <form className="promo" onSubmit={applyPromo} onChange={applyPromo}>
             <label htmlFor="promo">{text.promoLabel}</label>
             <input id="promo" name="promo" defaultValue={request.promoCode} autoComplete="off" autoCapitalize="characters" aria-describedby="promo-status" />
             <button type="submit" className="btn btn-secondary btn-small">{text.promoApply}</button>
             <p id="promo-status" role="status">{promoStatus}</p>
           </form>
         </details>
-        <fieldset className="details">
+        <fieldset className="details" aria-describedby="details-hint">
           <legend>{text.detailsTitle}</legend>
-          {DETAILS.filter((detail) => text[detail]).map((detail) => (
+          <p id="details-hint" className="hint">{text.detailsHint}</p>
+          {DETAILS.filter((detail) => text.details[detail]).map((detail) => (
             <label key={detail}>
-              {text[detail]}
-              <input value={request[detail] ?? ''} maxLength={120} onChange={(event) => change({ [detail]: event.target.value })} />
+              {text.details[detail]}
+              <input {...DETAIL_INPUTS[detail]} value={request[detail] ?? ''} maxLength={120} onChange={(event) => change({ [detail]: event.target.value })} />
             </label>
           ))}
         </fieldset>
@@ -168,11 +174,15 @@ export default function QuoteCalculator({ language, page, text, serviceNames }: 
         <p className="estimate-notice">{typeset(language, text.disclaimer)}</p>
         {message && (
           <div className="estimate-actions">
-            <a className="btn btn-primary" href={whatsappLink(message)}>{text.sendWhatsapp}</a>
-            <a className="btn btn-secondary" href={`${EMAIL_LINK}?subject=${encodeURIComponent(`${BUSINESS_NAME}: ${text.estimateTitle}`)}&body=${encodeURIComponent(message)}`}>{text.sendEmail}</a>
-            <CopyButton text={message} label={text.copy} copied={text.copied} copyFailed={text.copyFailed} />
+            <CopyButton className="btn-primary" text={message} label={text.copy} copied={text.copied} copyFailed={text.copyFailed} />
+            <a className="btn btn-secondary btn-small" href={whatsappLink(message)}>WhatsApp</a>
+            <a className="btn btn-secondary btn-small" href={`${EMAIL_LINK}?subject=${encodeURIComponent(`${BUSINESS_NAME}: ${text.estimateTitle}`)}&body=${encodeURIComponent(message)}`}>{text.sendEmail}</a>
             <PrintButton label={text.print} />
-            <a className="btn btn-secondary" href={PHONE_LINK}>{PHONE_NUMBER}</a>
+            <a className="btn btn-secondary btn-small" href={PHONE_LINK}>{PHONE_NUMBER}</a>
+            <details>
+              <summary>{text.showMessage}</summary>
+              <p className="estimate-message">{message}</p>
+            </details>
           </div>
         )}
       </section>

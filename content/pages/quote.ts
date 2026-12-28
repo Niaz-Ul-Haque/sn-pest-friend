@@ -1,6 +1,7 @@
+import { BUSINESS_NAME, EMAIL } from '@/constants/contact';
 import { formatPercent, formatPrice } from '@/lib/format';
 import { FREQUENCY_DISCOUNTS, SECOND_BED_BUG_TREATMENT } from '@/lib/quote';
-import type { Frequency, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
+import type { Detail, Frequency, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
 import type { Faq, Localized, PageMeta, RichString } from '../types';
 
 export interface QuoteText extends PageMeta {
@@ -29,9 +30,8 @@ export interface QuoteText extends PageMeta {
   promoValid: string;
   promoInvalid: string;
   detailsTitle: string;
-  size?: string;
-  place: string;
-  availability: string;
+  detailsHint: string;
+  details: Partial<Record<Detail, string>>;
   estimateTitle: string;
   emptyEstimate: string;
   severeDiscount: string;
@@ -41,14 +41,14 @@ export interface QuoteText extends PageMeta {
   totalFirstVisit: string;
   notice: string;
   disclaimer: string;
-  messageNote: string;
-  sendWhatsapp: string;
   sendEmail: string;
   copy: string;
+  showMessage: string;
   print: string;
   copied: string;
   copyFailed: string;
   messageIntro: string;
+  messageEnd: string;
   faqs?: Faq[];
 }
 
@@ -95,26 +95,26 @@ export const QUOTE: Localized<QuoteText> = {
     promoApply: 'Appliquer',
     promoValid: 'Code appliqué.',
     promoInvalid: "Ce code n'est pas valide.",
-    detailsTitle: 'Pour votre message (facultatif)',
-    place: 'Quartier ou ville',
-    availability: 'Vos disponibilités',
+    detailsTitle: 'Vos coordonnées pour le message (facultatif)',
+    detailsHint: 'On les reçoit seulement si vous nous envoyez le message.',
+    details: { name: 'Nom', phone: 'Téléphone', address: 'Adresse et ville', availability: 'Disponibilités' },
     estimateTitle: 'Votre estimation',
-    emptyEstimate: 'Choisissez au moins un parasite pour voir une estimation.',
+    emptyEstimate: 'Choisissez au moins un parasite pour voir une estimation et un message prêt à envoyer.',
     severeDiscount: 'Rabais pour plusieurs infestations graves',
     promoDiscount: 'Code promo',
     total: 'Total estimé, taxes incluses',
     totalPerVisit: 'Total estimé par visite, taxes incluses',
     totalFirstVisit: 'Total estimé de la première visite, taxes incluses',
-    notice: "Les montants de cette page sont seulement des estimations. Le prix dépend entièrement du travail à faire : le nombre de parasites, la taille du logement, l'accès et les visites. Il peut être plus bas ou plus haut. On vous le confirme après l'inspection gratuite, avant de commencer.",
-    disclaimer: "Ceci est une estimation. Le vrai prix dépend entièrement du travail à faire, et on le fixe après l'inspection. Montants en dollars canadiens, TPS et TVQ comprises.",
-    messageNote: "C'est seulement une estimation. Le prix dépend du travail à faire et sera confirmé après l'inspection.",
-    sendWhatsapp: 'Envoyer par WhatsApp',
-    sendEmail: 'Envoyer par courriel',
-    copy: "Copier l'estimation",
-    print: "Imprimer l'estimation",
-    copied: 'Estimation copiée.',
-    copyFailed: "La copie n'a pas fonctionné. Sélectionnez le texte à la main.",
-    messageIntro: "Bonjour, j'aimerais une soumission. Voici mon estimation en ligne :",
+    notice: "Les montants de cette page sont seulement des estimations. Le prix dépend entièrement du travail à faire : le nombre de parasites, la taille du logement, l'accès et les visites. Il peut être plus bas ou plus haut. On vous le confirme après l'inspection gratuite, avant de commencer. Montants en dollars canadiens, TPS et TVQ comprises.",
+    disclaimer: "C'est seulement une estimation. Le vrai prix dépend du travail à faire, et on le fixe après l'inspection.",
+    sendEmail: 'Courriel',
+    copy: 'Copier le message complet',
+    showMessage: 'Voir le message',
+    print: 'Imprimer',
+    copied: `Message copié. Collez-le dans WhatsApp ou dans un courriel à ${EMAIL}.`,
+    copyFailed: "La copie n'a pas fonctionné. Ouvrez « Voir le message » et copiez le texte à la main.",
+    messageIntro: `Bonjour ${BUSINESS_NAME},\n\nJ'aimerais une soumission pour mon logement. Voici ce que j'ai rempli sur votre site :`,
+    messageEnd: "Je sais que c'est une estimation et que vous confirmez le prix après l'inspection.\n\nMerci!",
   },
   en: {
     title: 'Pest control quote in Montreal: online estimate',
@@ -158,26 +158,26 @@ export const QUOTE: Localized<QuoteText> = {
     promoApply: 'Apply',
     promoValid: 'Code applied.',
     promoInvalid: 'This code is not valid.',
-    detailsTitle: 'For your message (optional)',
-    place: 'Neighbourhood or city',
-    availability: 'When you are available',
+    detailsTitle: 'Your details for the message (optional)',
+    detailsHint: 'We only get them if you send us the message.',
+    details: { name: 'Name', phone: 'Phone', address: 'Address and city', availability: 'Availability' },
     estimateTitle: 'Your estimate',
-    emptyEstimate: 'Pick at least one pest to see an estimate.',
+    emptyEstimate: 'Pick at least one pest to see an estimate and a message ready to send.',
     severeDiscount: 'Discount for several heavy infestations',
     promoDiscount: 'Promo code',
     total: 'Estimated total, taxes included',
     totalPerVisit: 'Estimated total per visit, taxes included',
     totalFirstVisit: 'Estimated total for the first visit, taxes included',
-    notice: 'The amounts on this page are only estimates. The price depends entirely on the work needed: how many pests there are, the size of the home, access and the number of visits. It can be lower or higher. We confirm it after the free inspection, before we start.',
-    disclaimer: 'This is an estimate. The real price depends entirely on the work needed, and we set it after the inspection. Amounts in Canadian dollars, GST and QST included.',
-    messageNote: 'This is only an estimate. The price depends on the work needed and will be confirmed after the inspection.',
-    sendWhatsapp: 'Send on WhatsApp',
-    sendEmail: 'Send by email',
-    copy: 'Copy the estimate',
-    print: 'Print the estimate',
-    copied: 'Estimate copied.',
-    copyFailed: 'Could not copy. Select the text and copy it yourself.',
-    messageIntro: 'Hi, I would like a quote. Here is my online estimate:',
+    notice: 'The amounts on this page are only estimates. The price depends entirely on the work needed: how many pests there are, the size of the home, access and the number of visits. It can be lower or higher. We confirm it after the free inspection, before we start. Amounts in Canadian dollars, GST and QST included.',
+    disclaimer: 'This is only an estimate. The real price depends on the work needed, and we set it after the inspection.',
+    sendEmail: 'Email',
+    copy: 'Copy the full message',
+    showMessage: 'See the message',
+    print: 'Print',
+    copied: `Message copied. Paste it in WhatsApp or in an email to ${EMAIL}.`,
+    copyFailed: 'Could not copy. Open "See the message" and copy the text yourself.',
+    messageIntro: `Hi ${BUSINESS_NAME},\n\nI would like a quote for my home. Here is what I filled in on your website:`,
+    messageEnd: 'I know this is an estimate and that you confirm the price after the inspection.\n\nThank you!',
   },
 };
 
@@ -208,11 +208,15 @@ export const BUSINESS_QUOTE: Localized<QuoteText> = {
       'fruit-flies': 'Regardez dans les drains, sous les équipements et près des bouteilles vides.',
     },
     optionsTitle: 'Fréquence des visites et code promo',
-    size: 'Superficie, ou nombre de logements ou de chambres',
-    notice: "Les montants de cette page sont seulement des estimations pour un seul local, une seule chambre ou un seul logement. Pour un immeuble, un hôtel ou un grand entrepôt, on fixe le prix après l'inspection gratuite, selon le travail à faire : la superficie, l'accès, les parasites et le nombre de visites. Il peut être plus bas ou plus haut.",
-    disclaimer: "Ceci est une estimation pour un seul local, une seule chambre ou un seul logement. Le vrai prix dépend entièrement du travail à faire, et on le fixe après l'inspection. Montants en dollars canadiens, TPS et TVQ comprises.",
-    messageNote: "C'est seulement une estimation, pour un seul local, une seule chambre ou un seul logement. Le prix dépend du travail à faire et sera confirmé après l'inspection.",
-    messageIntro: "Bonjour, j'aimerais une soumission pour mon commerce ou mon immeuble. Voici mon estimation en ligne :",
+    details: {
+      ...QUOTE.fr.details,
+      company: "Nom du commerce ou de l'immeuble",
+      size: 'Superficie, ou nombre de logements ou de chambres',
+    },
+    notice: "Les montants de cette page sont seulement des estimations pour un seul local, une seule chambre ou un seul logement. Pour un immeuble, un hôtel ou un grand entrepôt, on fixe le prix après l'inspection gratuite, selon le travail à faire : la superficie, l'accès, les parasites et le nombre de visites. Il peut être plus bas ou plus haut. Montants en dollars canadiens, TPS et TVQ comprises.",
+    disclaimer: "C'est seulement une estimation pour un local, une chambre ou un logement. Le vrai prix dépend du travail à faire, et on le fixe après l'inspection.",
+    messageIntro: `Bonjour ${BUSINESS_NAME},\n\nJ'aimerais une soumission pour mon commerce ou mon immeuble. Voici ce que j'ai rempli sur votre site :`,
+    messageEnd: "Je sais que l'estimation est pour un seul local, une seule chambre ou un seul logement, et que vous confirmez le prix après l'inspection.\n\nMerci!",
     faqs: [
       {
         question: 'Pourquoi le montant est-il pour un seul local?',
@@ -254,11 +258,15 @@ export const BUSINESS_QUOTE: Localized<QuoteText> = {
       'fruit-flies': 'Look in the drains, under the equipment and near empty bottles.',
     },
     optionsTitle: 'How often we visit, and promo code',
-    size: 'Square footage, or number of apartments or rooms',
-    notice: 'The amounts on this page are only estimates for one commercial space, one room or one apartment. For a building, a hotel or a large warehouse, we set the price after the free inspection, based on the work needed: the area, access, the pests and the number of visits. It can be lower or higher.',
-    disclaimer: 'This is an estimate for one commercial space, one room or one apartment. The real price depends entirely on the work needed, and we set it after the inspection. Amounts in Canadian dollars, GST and QST included.',
-    messageNote: 'This is only an estimate, for one commercial space, one room or one apartment. The price depends on the work needed and will be confirmed after the inspection.',
-    messageIntro: 'Hi, I would like a quote for my business or building. Here is my online estimate:',
+    details: {
+      ...QUOTE.en.details,
+      company: 'Business or building name',
+      size: 'Square footage, or number of apartments or rooms',
+    },
+    notice: 'The amounts on this page are only estimates for one commercial space, one room or one apartment. For a building, a hotel or a large warehouse, we set the price after the free inspection, based on the work needed: the area, access, the pests and the number of visits. It can be lower or higher. Amounts in Canadian dollars, GST and QST included.',
+    disclaimer: 'This is only an estimate for one space, room or apartment. The real price depends on the work needed, and we set it after the inspection.',
+    messageIntro: `Hi ${BUSINESS_NAME},\n\nI would like a quote for my business or building. Here is what I filled in on your website:`,
+    messageEnd: 'I know the estimate is for one commercial space, one room or one apartment, and that you confirm the price after the inspection.\n\nThank you!',
     faqs: [
       {
         question: 'Why is the amount for one space only?',
