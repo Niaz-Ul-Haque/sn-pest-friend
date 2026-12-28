@@ -19,7 +19,7 @@ const afterTreatment: Guide = {
       description: "De 6 à 24 heures dehors selon les personnes et le produit. Quand rentrer, quoi aérer, quoi laver et quoi laisser en place après l'exterminateur.",
       cardText: "Combien de temps rester dehors, quoi laver en rentrant et quoi ne pas toucher.",
       heading: "Après le passage de l'exterminateur : quand rentrer et quoi faire",
-      summary: "Restez dehors au moins 6 heures, ou 12 comme le conseille Santé Canada. Prenez les 12 heures pour un enfant ou une personne asthmatique ou allergique, et 24 pour un bébé ou une femme enceinte après des punaises de lit. L'heure de l'avis du technicien l'emporte. En rentrant, aérez et lavez les surfaces qui touchent la nourriture.",
+      summary: "Restez dehors au moins 6 heures, ou 12 comme le conseille Santé Canada. Prenez les 12 heures pour un enfant ou une personne asthmatique ou allergique, et 24 pour un bébé ou une femme enceinte après des punaises de lit. Si l'avis du technicien donne une heure plus tardive, suivez l'avis. En rentrant, aérez et lavez les surfaces qui touchent la nourriture.",
       sections: [
         {
           heading: 'Combien de temps rester dehors',
@@ -124,7 +124,7 @@ const afterTreatment: Guide = {
       description: 'Plan on 6 to 24 hours out, depending on the product and on who lives there. When to go back in, and what to air out, wash and leave alone afterward.',
       cardText: 'How long to stay out, what to wash when you get back and what to leave alone.',
       heading: 'After the exterminator leaves: when to go back in and what to do',
-      summary: "Stay out for at least 6 hours, or 12 as Health Canada advises. Take the 12 hours for a child or anyone with asthma or allergies, and 24 for a baby or a pregnant woman after a bed bug treatment. The time on the technician's notice comes first. Back home, air the place out and wash the surfaces that touch food.",
+      summary: "Stay out for at least 6 hours, or 12 as Health Canada advises. Take the 12 hours for a child or anyone with asthma or allergies, and 24 for a baby or a pregnant woman after a bed bug treatment. If the technician's notice gives a later time, follow the notice. Back home, air the place out and wash the surfaces that touch food.",
       sections: [
         {
           heading: 'How long to stay out',
