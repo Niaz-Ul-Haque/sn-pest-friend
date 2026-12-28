@@ -1401,4 +1401,108 @@ export const TRANSLATED_SOURCES: Localized<Source>[] = [
     fr: { label: 'Santé publique de Montréal, guide sur les punaises de lit en service de garde (2012, PDF)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_SalubriteMV_GuidePunaisesLitInterventionServiceGarde.pdf' },
     en: { label: 'Montreal public health, bed bug guide for daycares (2012, PDF, in French)', url: 'https://ccsmtlpro.ca/sites/mtlpro/files/media/document/DRSP_SalubriteMV_GuidePunaisesLitInterventionServiceGarde.pdf' },
   },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, tenue de registres", url: 'https://inspection.canada.ca/fr/salubrite-alimentaire-lindustrie/plans-controle-preventif/tenue-registres' },
+    en: { label: 'Canadian Food Inspection Agency, record keeping', url: 'https://inspection.canada.ca/en/food-safety-industry/preventive-control-plans/record-keeping' },
+  },
+  {
+    fr: { label: "Santé Canada, pesticides : information pour les propriétaires et gestionnaires d'immeubles", url: 'https://www.canada.ca/fr/sante-canada/services/publications/securite-produits/information-utilisation-pesticides-intention-proprietaires-gestionnaires-immeubles.html' },
+    en: { label: 'Health Canada, pesticide information for landlords and building managers', url: 'https://www.canada.ca/en/health-canada/services/publications/product-safety/information-pesticide-use-landlords-building-managers.html' },
+  },
+  {
+    fr: { label: 'CCHST, punaises de lit', url: 'https://www.cchst.ca/oshanswers/biol_hazards/bed_bugs.html' },
+    en: { label: 'CCOHS, bed bugs', url: 'https://www.ccohs.ca/oshanswers/biol_hazards/bed_bugs.html' },
+  },
+  {
+    fr: { label: "CNESST, situations justifiant le dépôt d'une plainte", url: 'https://www.cnesst.gouv.qc.ca/fr/service-clientele/plaintes-recours/situations-justifiant-depot-dune-plainte' },
+    en: { label: 'CNESST, situations where there are grounds for filing a complaint', url: 'https://www.cnesst.gouv.qc.ca/en/client-services/complaints-recourses/situations-where-there-are-grounds-filing' },
+  },
+  {
+    fr: { label: 'CNESST, différend avec votre employeur en santé et sécurité', url: 'https://www.cnesst.gouv.qc.ca/fr/service-clientele/plaintes-recours/plaintes-recours-en-sante-securite-travail/differend-avec-votre-employeur-en-matiere-sante' },
+    en: { label: 'CNESST, dispute with your employer about health and safety', url: 'https://www.cnesst.gouv.qc.ca/en/client-services/complaints-recourses/occupational-health-and-safety-complaints-and/dispute-your-employer-regarding-occupational' },
+  },
+  {
+    fr: { label: 'Gouvernement du Canada, milieux de travail de réglementation fédérale', url: 'https://www.canada.ca/fr/services/emplois/milieu-travail/milieux-reglementation-federale.html' },
+    en: { label: 'Government of Canada, federally regulated industries', url: 'https://www.canada.ca/en/services/jobs/workplace/federally-regulated-industries.html' },
+  },
+  {
+    fr: { label: 'Université du Kentucky, mouches à fruits (en anglais)', url: 'https://entomology.mgcafe.uky.edu/ef621' },
+    en: { label: 'University of Kentucky, fruit flies', url: 'https://entomology.mgcafe.uky.edu/ef621' },
+  },
+  {
+    fr: { label: 'Safer Pest Control Project, liste de vérification pour les hôtels (PDF, en anglais)', url: 'https://extension.entm.purdue.edu/bedbugs/pdf/Hotel_Checklist.pdf' },
+    en: { label: 'Safer Pest Control Project, bed bug checklist for hotels (PDF)', url: 'https://extension.entm.purdue.edu/bedbugs/pdf/Hotel_Checklist.pdf' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, guide de référence du Code de gestion des pesticides (PDF)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/guide-reference-code-gestion-pesticides.pdf' },
+    en: { label: 'Quebec government, reference guide to the Pesticides Management Code (PDF, in French)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/guide-reference-code-gestion-pesticides.pdf' },
+  },
+  {
+    fr: { label: 'Gouvernement du Québec, avis aux occupants après un pesticide (PDF)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/gestion-parasitaire-avis-ecrit.pdf' },
+    en: { label: 'Quebec government, written notice to occupants after a pesticide (PDF, in French)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/gestion-parasitaire-avis-ecrit.pdf' },
+  },
+  {
+    fr: { label: "Gouvernement du Québec, gestion parasitaire à l'intérieur des habitations (PDF)", url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf' },
+    en: { label: 'Quebec government, pest management inside dwellings (PDF, in French)', url: 'https://cdn-contenu.quebec.ca/cdn-contenu/environnement/pesticides/obligations-gestion-parasitaire.pdf' },
+  },
+  {
+    fr: { label: "Université du Nebraska, bâtiments à l'épreuve des rongeurs (G1530, en anglais)", url: 'https://extensionpubs.unl.edu/publication/g1530/2003/html/view' },
+    en: { label: 'University of Nebraska, rodent-proof construction (G1530)', url: 'https://extensionpubs.unl.edu/publication/g1530/2003/html/view' },
+  },
+  {
+    fr: { label: 'Office de la protection du consommateur, transaction entre 2 commerçants', url: 'https://www.opc.gouv.qc.ca/commercant/pratique-commerce/transaction/deux-commercants/' },
+    en: { label: 'Office de la protection du consommateur, deals between two merchants (in French)', url: 'https://www.opc.gouv.qc.ca/commercant/pratique-commerce/transaction/deux-commercants/' },
+  },
+  {
+    fr: { label: 'Office de la protection du consommateur, consommateur ou commerçant?', url: 'https://www.opc.gouv.qc.ca/commercant/secteur/vehicule/garage/reparation/consommateur-commercant/' },
+    en: { label: 'Office de la protection du consommateur, consumer or merchant? (in French)', url: 'https://www.opc.gouv.qc.ca/commercant/secteur/vehicule/garage/reparation/consommateur-commercant/' },
+  },
+  {
+    fr: { label: "Langlois avocats, la résiliation d'un contrat d'entreprise ou de service", url: 'https://langlois.ca/ressources/le-regime-de-la-resiliation-dun-contrat-dentreprise-ou-de-service-avantageux/' },
+    en: { label: 'Langlois Lawyers, ending a contract of enterprise or for services', url: 'https://langlois.ca/en/insights/specific-regime-termination-contract-enterprise-contract-services-pros-cons/' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, exigences pour les contrôles préventifs", url: 'https://inspection.canada.ca/fr/salubrite-alimentaire-lindustrie/plans-controle-preventif/exigences-reglementaires' },
+    en: { label: 'Canadian Food Inspection Agency, regulatory requirements for preventive controls', url: 'https://inspection.canada.ca/en/food-safety-industry/preventive-control-plans/regulatory-requirements' },
+  },
+  {
+    fr: { label: "Agence canadienne d'inspection des aliments, activités des entreprises alimentaires et licences", url: 'https://inspection.canada.ca/fr/licences-aliments/activites-entreprises-alimentaires' },
+    en: { label: 'Canadian Food Inspection Agency, food business activities that need a licence', url: 'https://inspection.canada.ca/en/food-licences/food-business-activities' },
+  },
+  {
+    fr: { label: "Service des parcs nationaux des États-Unis, manuel d'exclusion des rongeurs (2019, PDF, en anglais)", url: 'https://www.nps.gov/orgs/1103/upload/NPS-Rodent-Exclusion-Manual-Mechanical-Rodent-Proofing-Techniques_2019_508.pdf' },
+    en: { label: 'US National Park Service, Rodent Exclusion Manual (2019, PDF)', url: 'https://www.nps.gov/orgs/1103/upload/NPS-Rodent-Exclusion-Manual-Mechanical-Rodent-Proofing-Techniques_2019_508.pdf' },
+  },
+  {
+    fr: { label: "Université de l'Arkansas, lutte antiparasitaire dans les lieux de transformation et d'entreposage d'aliments (AG1157, PDF, en anglais)", url: 'https://www.uaex.uada.edu/farm-ranch/pest-management/docs/training-manuals/AG1157%20Class%207%20Food%20Mfg%20Processing%20%20Storage%20Pest%20Control%20Updated%20050120....pdf' },
+    en: { label: 'University of Arkansas, pest control in food processing and storage (AG1157, PDF)', url: 'https://www.uaex.uada.edu/farm-ranch/pest-management/docs/training-manuals/AG1157%20Class%207%20Food%20Mfg%20Processing%20%20Storage%20Pest%20Control%20Updated%20050120....pdf' },
+  },
+  {
+    fr: { label: 'Université Rutgers, étude sur les déplacements des punaises de lit (2015, en anglais)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4564232/' },
+    en: { label: 'Rutgers University, study of how bed bugs move around (2015)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4564232/' },
+  },
+  {
+    fr: { label: 'Journal of Economic Entomology, coquerelles dans deux ensembles de logements, 2009 (résumé, en anglais)', url: 'https://doi.org/10.1603/029.102.0428' },
+    en: { label: 'Journal of Economic Entomology, cockroach management in two housing developments, 2009 (abstract)', url: 'https://doi.org/10.1603/029.102.0428' },
+  },
+  {
+    fr: { label: "Pest Management Science, programme contre les punaises à l'échelle d'un ensemble, 2016 (résumé, en anglais)", url: 'https://doi.org/10.1002/ps.3982' },
+    en: { label: 'Pest Management Science, building-wide bed bug program, 2016 (abstract)', url: 'https://doi.org/10.1002/ps.3982' },
+  },
+  {
+    fr: { label: 'Journal of Medical Entomology, punaises de lit dans 2 372 logements, 2016 (résumé, en anglais)', url: 'https://doi.org/10.1093/jme/tjw018' },
+    en: { label: 'Journal of Medical Entomology, bed bugs in 2,372 apartments, 2016 (abstract)', url: 'https://doi.org/10.1093/jme/tjw018' },
+  },
+  {
+    fr: { label: 'CNESST, droit de refuser de faire une tâche', url: 'https://www.cnesst.gouv.qc.ca/fr/conditions-travail/horaire-travail/droit-refus/droit-refuser-faire-une-tache' },
+    en: { label: 'CNESST, right to refuse to perform a task', url: 'https://www.cnesst.gouv.qc.ca/en/working-conditions/work-schedule-and-termination-employment/work-schedule/right-refuse-work/right-refuse-perform-task' },
+  },
+  {
+    fr: { label: 'CNESST, droits et obligations en santé et sécurité du travail, présentation (PDF)', url: 'https://www.cnesst.gouv.qc.ca/sites/default/files/documents/jsst-2025_droits-et-obligations.pdf' },
+    en: { label: 'CNESST, rights and obligations in workplace health and safety, presentation (PDF, in French)', url: 'https://www.cnesst.gouv.qc.ca/sites/default/files/documents/jsst-2025_droits-et-obligations.pdf' },
+  },
+  {
+    fr: { label: 'CNESST, Règlement sur la santé et la sécurité du travail, ancienne copie (PDF)', url: 'https://risquesdelesions.cnesst.gouv.qc.ca/SiteCollectionDocuments/www.csst.qc.ca/portail/fr/multimedias/RSST.pdf' },
+    en: { label: 'CNESST, Regulation respecting occupational health and safety, older copy (PDF, in French)', url: 'https://risquesdelesions.cnesst.gouv.qc.ca/SiteCollectionDocuments/www.csst.qc.ca/portail/fr/multimedias/RSST.pdf' },
+  },
 ];

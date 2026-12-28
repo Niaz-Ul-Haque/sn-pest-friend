@@ -102,6 +102,13 @@ import howUrgent from './how-urgent';
 import pestControlWords from './pest-control-words';
 import pesticideRules from './pesticide-rules';
 import daycarePests from './daycare-pests';
+import commercialContract from './commercial-contract';
+import pestLog from './pest-log';
+import groceryPests from './grocery-pests';
+import warehouseRodents from './warehouse-rodents';
+import hotelBedBugPlan from './hotel-bed-bug-plan';
+import wholeBuilding from './whole-building';
+import pestsAtWork from './pests-at-work';
 
 export const GUIDES: Record<GuideKey, Guide> = {
   'get-rid-of-rats': getRidOfRats,
@@ -206,6 +213,13 @@ export const GUIDES: Record<GuideKey, Guide> = {
   'pest-control-words': pestControlWords,
   'pesticide-rules': pesticideRules,
   'daycare-pests': daycarePests,
+  'commercial-contract': commercialContract,
+  'pest-log': pestLog,
+  'grocery-pests': groceryPests,
+  'warehouse-rodents': warehouseRodents,
+  'hotel-bed-bug-plan': hotelBedBugPlan,
+  'whole-building': wholeBuilding,
+  'pests-at-work': pestsAtWork,
 };
 
 export const guidesAbout = (pest: PestKey) => (Object.keys(GUIDES) as GuideKey[]).filter((guide) => GUIDES[guide].photo === pest || GUIDES[guide].related.includes(`pest/${pest}`));
