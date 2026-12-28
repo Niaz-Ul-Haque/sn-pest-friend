@@ -5,6 +5,7 @@ import type { PageRef } from '@/content/slugs';
 import { COMMON_UI, TRANSLATIONS } from '@/content/translations';
 import type { AddedLanguage, SiteLanguage, WithLanguage } from '@/content/types';
 import { UI } from '@/content/ui';
+import { quoteLink } from '@/lib/commercial';
 import { LOCALES, isAdded } from '@/lib/locales';
 import { TRANSLATED_KEYS, otherLanguage, pathTo } from '@/lib/routes';
 import Disclosure from './Disclosure';
@@ -46,7 +47,7 @@ function MainMenu({ language, page }: WithLanguage & { page: PageRef }) {
         <LocalLink key={navPage} language={language} to={navPage} className="nav-link">{navPage === 'commercial' ? ui.commercialShort : ui[navPage]}</LocalLink>
       ))}
       {PHONE_NAV_PAGES.map((navPage) => (
-        <LocalLink key={navPage} language={language} to={navPage} className="nav-link phone-only">{ui[navPage]}</LocalLink>
+        <LocalLink key={navPage} language={language} {...(navPage === 'quote' ? quoteLink(page) : { to: navPage })} className="nav-link phone-only">{ui[navPage]}</LocalLink>
       ))}
       <a href={pathTo(alternate, page)} className="nav-link" lang={LOCALES[alternate]} hrefLang={LOCALES[alternate]}>
         {ui.switchLanguage}
@@ -86,7 +87,7 @@ export default function SiteHeader({ language, page }: WithLanguage<SiteLanguage
           </Disclosure>
           <div className="nav-actions">
             <a href={PHONE_LINK} className="btn btn-secondary btn-small"><PhoneIcon size={16} />{PHONE_NUMBER}</a>
-            <LocalLink language={language} to="quote" className="btn btn-primary btn-small">{ui.quote}</LocalLink>
+            <LocalLink language={language} {...quoteLink(page)} className="btn btn-primary btn-small">{ui.quote}</LocalLink>
           </div>
         </nav>
       </header>

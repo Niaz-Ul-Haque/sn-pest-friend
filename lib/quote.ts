@@ -4,29 +4,40 @@ export const SERVICE_IDS = [
 ] as const;
 export type ServiceId = (typeof SERVICE_IDS)[number];
 export type PackageId = 'rodent-family' | 'crawling-defense' | 'general-guard';
-export type PropertyType = 'apartment' | 'townhouse' | 'detached-small' | 'detached-large' | 'commercial';
+export const HOME_SIZES = ['one-bedroom', 'two-bedrooms', 'three-bedrooms', 'four-bedrooms'] as const;
+export const BUSINESS_TYPES = ['restaurants', 'groceries', 'warehouses', 'hotels', 'property-managers', 'offices'] as const;
+export type PropertyType = (typeof HOME_SIZES | typeof BUSINESS_TYPES)[number];
 export type Severity = 'low' | 'medium' | 'high' | 'no-idea';
 export type Frequency = 'one-time' | 'seasonal' | 'monthly';
 export type ProtectionPlan = 'none' | '4-month' | '6-month' | '1-year';
 
-const RESIDENTIAL_PRICES: Record<ServiceId | PackageId, number> = {
+type PriceList = Record<ServiceId | PackageId, number>;
+
+const HOME_PRICES: PriceList = {
   mice: 200, rats: 300, ants: 200, spiders: 200, cockroaches: 225, wasps: 250, 'bed-bugs': 475,
   fleas: 300, silverfish: 150, earwigs: 250, centipedes: 250, 'carpenter-ants': 200, 'fruit-flies': 200,
   'rodent-family': 460, 'crawling-defense': 515, 'general-guard': 425,
 };
 
+const BUSINESS_PRICES: PriceList = {
+  mice: 360, rats: 360, ants: 360, spiders: 300, cockroaches: 360, wasps: 450, 'bed-bugs': 750,
+  fleas: 360, silverfish: 300, earwigs: 300, centipedes: 300, 'carpenter-ants': 360, 'fruit-flies': 300,
+  'rodent-family': 660, 'crawling-defense': 840, 'general-guard': 720,
+};
+
 export const keysOf = <Key extends string>(record: Partial<Record<Key, unknown>>) => Object.keys(record) as Key[];
 
-export const PRICES: Record<PropertyType, Record<ServiceId | PackageId, number>> = {
-  apartment: RESIDENTIAL_PRICES,
-  townhouse: { ...RESIDENTIAL_PRICES, 'bed-bugs': 575 },
-  'detached-small': { ...RESIDENTIAL_PRICES, 'bed-bugs': 675 },
-  'detached-large': { ...RESIDENTIAL_PRICES, 'bed-bugs': 750 },
-  commercial: {
-    mice: 80, rats: 80, ants: 69, spiders: 69, cockroaches: 80, wasps: 100, 'bed-bugs': 100,
-    fleas: 80, silverfish: 69, earwigs: 69, centipedes: 69, 'carpenter-ants': 80, 'fruit-flies': 69,
-    'rodent-family': 150, 'crawling-defense': 180, 'general-guard': 160,
-  },
+export const PRICES: Record<PropertyType, PriceList> = {
+  'one-bedroom': HOME_PRICES,
+  'two-bedrooms': { ...HOME_PRICES, 'bed-bugs': 575 },
+  'three-bedrooms': { ...HOME_PRICES, 'bed-bugs': 675 },
+  'four-bedrooms': { ...HOME_PRICES, 'bed-bugs': 750 },
+  restaurants: BUSINESS_PRICES,
+  groceries: BUSINESS_PRICES,
+  warehouses: BUSINESS_PRICES,
+  hotels: BUSINESS_PRICES,
+  'property-managers': BUSINESS_PRICES,
+  offices: BUSINESS_PRICES,
 };
 
 const BILLED_AS: Record<string, ServiceId> = { 'field-mice': 'mice', 'pharaoh-ants': 'ants', 'pavement-ants': 'ants' };
@@ -56,6 +67,7 @@ export interface QuoteRequest {
   protection: ProtectionPlan;
   services: Partial<Record<ServiceId, Severity>>;
   promoCode?: string;
+  size?: string;
   place?: string;
   availability?: string;
 }
@@ -65,7 +77,7 @@ export function isQuoteRequest(saved: Partial<QuoteRequest> | null): saved is Qu
     && keysOf(PRICES).includes(saved.property!)
     && keysOf(FREQUENCY_DISCOUNTS).includes(saved.frequency!)
     && keysOf(PROTECTION_PRICES).includes(saved.protection!)
-    && [saved.promoCode, saved.place, saved.availability].every((entry) => ['undefined', 'string'].includes(typeof entry))
+    && [saved.promoCode, saved.size, saved.place, saved.availability].every((entry) => ['undefined', 'string'].includes(typeof entry))
     && Object.entries(saved.services).every(([id, severity]) => SERVICE_IDS.includes(id as ServiceId) && keysOf(SEVERITY_MULTIPLIERS).includes(severity));
 }
 

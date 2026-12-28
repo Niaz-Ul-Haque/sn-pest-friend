@@ -16,49 +16,49 @@ import PrintButton from './PrintButton';
 
 interface QuoteCalculatorProps {
   language: Language;
+  page: 'quote' | 'commercialQuote';
   text: QuoteText;
   serviceNames: Record<ServiceId, string>;
 }
 
-const EMPTY_REQUEST: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
+const DETAILS = ['size', 'place', 'availability'] as const;
 
-const DETAILS = ['place', 'availability'] as const;
-
-const STORAGE_KEY = 'quote-request';
-
-function savedRequest(): QuoteRequest | null {
+function savedRequest(storageKey: string): QuoteRequest | null {
   try {
-    const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY) ?? 'null');
+    const saved = JSON.parse(sessionStorage.getItem(storageKey) ?? 'null');
     return isQuoteRequest(saved) ? saved : null;
   } catch {
     return null;
   }
 }
 
-function saveRequest(request: QuoteRequest) {
+function saveRequest(storageKey: string, request: QuoteRequest) {
   try {
-    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(request));
+    sessionStorage.setItem(storageKey, JSON.stringify(request));
   } catch {
     // Browsers that block storage only lose the saved choices.
   }
 }
 
-function initialRequest(): QuoteRequest {
-  const request = savedRequest() ?? EMPTY_REQUEST;
-  const service = serviceFor(window.location.hash.slice(1));
-  if (!service) return request;
-  window.history.replaceState(null, '', window.location.pathname);
-  return request.services[service] ? request : { ...request, services: toggleService(request.services, service) };
+function linkedRequest(request: QuoteRequest, properties: PropertyType[]): QuoteRequest {
+  const choice = window.location.hash.slice(1);
+  const property = properties.find((id) => id === choice);
+  const service = serviceFor(choice);
+  if (property || service) window.history.replaceState(null, '', window.location.pathname);
+  if (property) return { ...request, property };
+  return !service || request.services[service] ? request : { ...request, services: toggleService(request.services, service) };
 }
 
-export default function QuoteCalculator({ language, text, serviceNames }: QuoteCalculatorProps) {
-  const [request, setRequest] = useState(EMPTY_REQUEST);
+export default function QuoteCalculator({ language, page, text, serviceNames }: QuoteCalculatorProps) {
+  const storageKey = `${page}-request`;
+  const properties = keysOf(text.properties);
+  const [request, setRequest] = useState<QuoteRequest>({ property: properties[0], frequency: 'one-time', protection: 'none', services: {} });
   const [promoStatus, setPromoStatus] = useState('');
   const update = (changed: QuoteRequest) => {
     setRequest(changed);
-    saveRequest(changed);
+    saveRequest(storageKey, changed);
   };
-  useEffect(() => update(initialRequest()), []);
+  useEffect(() => update(linkedRequest(savedRequest(storageKey) ?? request, properties)), []);
   const quote = calculateQuote(request);
   const regularTotalLabel = request.protection === 'none' ? text.totalPerVisit : text.totalFirstVisit;
   const totalLabel = request.frequency === 'one-time' ? text.total : regularTotalLabel;
@@ -85,7 +85,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     setPromoStatus(promoCode && (PROMO_DISCOUNTS.has(promoCode) ? text.promoValid : text.promoInvalid));
   }
 
-  const property = text.properties[request.property];
+  const property = text.properties[request.property]!;
   const details = DETAILS.filter((detail) => request[detail]).map((detail) => `${text[detail]}${language === 'fr' ? ' :' : ':'} ${request[detail]}`);
   const message = quote && [
     text.messageIntro,
@@ -100,7 +100,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
     <div className="quote">
       <div className="quote-form">
         <Choices<PropertyType>
-          name="property" legend={text.propertyTitle} labels={text.properties} values={keysOf(PRICES)}
+          name="property" legend={text.propertyTitle} hint={text.propertyHint} labels={text.properties} values={properties}
           selected={request.property} onSelect={(property) => change({ property })}
         />
         <fieldset aria-describedby="pests-hint">
@@ -126,7 +126,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
             {text.tips[service] && <p className="hint">{typeset(language, text.tips[service])}</p>}
           </div>
         ))}
-        <details className="options">
+        <details className="options" open={page === 'commercialQuote'}>
           <summary>{text.optionsTitle}<ChevronDownIcon /></summary>
           <Choices<Frequency>
             name="frequency" legend={text.frequencyTitle} labels={text.frequencies} values={keysOf(FREQUENCY_DISCOUNTS)}
@@ -147,7 +147,7 @@ export default function QuoteCalculator({ language, text, serviceNames }: QuoteC
         </details>
         <fieldset className="details">
           <legend>{text.detailsTitle}</legend>
-          {DETAILS.map((detail) => (
+          {DETAILS.filter((detail) => text[detail]).map((detail) => (
             <label key={detail}>
               {text[detail]}
               <input value={request[detail] ?? ''} maxLength={120} onChange={(event) => change({ [detail]: event.target.value })} />

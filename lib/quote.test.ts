@@ -1,19 +1,35 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PACKAGES, PRICES, calculateQuote, isQuoteRequest, keysOf, serviceFor, toggleService } from './quote.ts';
+import { BUSINESS_TYPES, HOME_SIZES, PACKAGES, PRICES, calculateQuote, isQuoteRequest, keysOf, serviceFor, toggleService } from './quote.ts';
 import type { QuoteRequest, ServiceId, Severity } from './quote.ts';
 
-const request: QuoteRequest = { property: 'apartment', frequency: 'one-time', protection: 'none', services: {} };
+const request: QuoteRequest = { property: 'one-bedroom', frequency: 'one-time', protection: 'none', services: {} };
 const total = (changes: Partial<QuoteRequest>) => calculateQuote({ ...request, ...changes })?.total;
 
 test('returns nothing until a service is chosen', () => {
   assert.equal(calculateQuote(request), null);
 });
 
-test('prices bed bugs by property type', () => {
-  assert.equal(total({ services: { 'bed-bugs': 'low' } }), 475);
-  assert.equal(total({ property: 'townhouse', services: { 'bed-bugs': 'low' } }), 575);
-  assert.equal(total({ property: 'detached-large', services: { 'bed-bugs': 'low' } }), 750);
+test("gives the owner's price for each pest", () => {
+  const ownerPrices: Partial<Record<ServiceId, number>> = {
+    mice: 200, cockroaches: 225, ants: 200, 'carpenter-ants': 200, wasps: 250, spiders: 200, silverfish: 150, 'fruit-flies': 200,
+  };
+  for (const property of HOME_SIZES) {
+    for (const id of keysOf(ownerPrices)) assert.equal(total({ property, services: { [id]: 'low' } }), ownerPrices[id], id);
+  }
+});
+
+test('prices bed bugs by the size of the home', () => {
+  const byHome = HOME_SIZES.map((property) => total({ property, services: { 'bed-bugs': 'low' } }));
+  assert.deepEqual(byHome, [475, 575, 675, 750]);
+});
+
+test('a business never pays less than a home', () => {
+  for (const business of BUSINESS_TYPES) {
+    for (const home of HOME_SIZES) {
+      for (const id of keysOf(PRICES[home])) assert.ok(PRICES[business][id] >= PRICES[home][id], `${business} ${id}`);
+    }
+  }
 });
 
 test('applies the severity multiplier to a single service', () => {
@@ -66,14 +82,14 @@ test('ticking a pest twice removes it', () => {
 });
 
 test('restores only choices the calculator still knows', () => {
-  const saved = { property: 'apartment', frequency: 'one-time', protection: 'none', services: { mice: 'low' } } as const;
+  const saved = { property: 'one-bedroom', frequency: 'one-time', protection: 'none', services: { mice: 'low' } } as const;
   assert.ok(isQuoteRequest(saved));
   assert.ok(isQuoteRequest({ ...saved, promoCode: 'NOPE' }));
   const changes = [
-    { property: 'castle' }, { property: 'toString' },
+    { property: 'castle' }, { property: 'apartment' }, { property: 'toString' },
     { frequency: 'hourly' }, { frequency: ['one-time'] },
     { protection: undefined }, { protection: 'constructor' },
-    { promoCode: 10 }, { place: 10 }, { availability: ['lundi'] },
+    { promoCode: 10 }, { size: 10 }, { place: 10 }, { availability: ['lundi'] },
     { services: undefined }, { services: { mice: 'low', dragons: 'low' } }, { services: { mice: 'toString', rats: 'low' } },
   ];
   for (const change of changes) assert.ok(!isQuoteRequest({ ...saved, ...change } as never), JSON.stringify(change));

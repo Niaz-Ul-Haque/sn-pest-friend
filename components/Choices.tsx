@@ -2,7 +2,7 @@ interface ChoicesProps<Value extends string> {
   name: string;
   legend: string;
   hint?: string;
-  labels: Record<Value, string>;
+  labels: Partial<Record<Value, string>>;
   values: Value[];
   selected: Value;
   onSelect: (value: Value) => void;

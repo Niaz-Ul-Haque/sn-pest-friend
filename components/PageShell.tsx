@@ -3,6 +3,7 @@ import { PHONE_LINK } from '@/constants/contact';
 import type { PageRef } from '@/content/slugs';
 import { COMMON_UI } from '@/content/translations';
 import type { SiteLanguage } from '@/content/types';
+import { quoteLink } from '@/lib/commercial';
 import { breadcrumbSchema, businessSchema } from '@/lib/schema';
 import type { Crumb, SchemaNode } from '@/lib/schema';
 import { whatsappFrom } from '@/lib/whatsapp';
@@ -46,7 +47,7 @@ export default function PageShell({ language, page, crumbs = [], schema = [], ch
       <nav className="call-bar" aria-label={ui.quickContact}>
         <a href={PHONE_LINK}><PhoneIcon size={18} />{ui.call}</a>
         <a href={whatsappFrom(language, page)}><ChatIcon size={18} />{ui.whatsapp}</a>
-        <LocalLink language={language} to="quote">{ui.quote}</LocalLink>
+        <LocalLink language={language} {...quoteLink(page)}>{ui.quote}</LocalLink>
       </nav>
       <script
         type="application/ld+json"

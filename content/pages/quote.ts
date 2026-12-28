@@ -1,13 +1,15 @@
 import { formatPercent, formatPrice } from '@/lib/format';
 import { FREQUENCY_DISCOUNTS, SECOND_BED_BUG_TREATMENT } from '@/lib/quote';
-import type { Frequency, PackageId, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
-import type { Localized, PageMeta } from '../types';
+import type { Frequency, PropertyType, ProtectionPlan, ServiceId, Severity } from '@/lib/quote';
+import type { Faq, Localized, PageMeta, RichString } from '../types';
 
 export interface QuoteText extends PageMeta {
   heading: string;
   summary: string;
+  otherCalculator: RichString;
   propertyTitle: string;
-  properties: Record<PropertyType, string>;
+  propertyHint: string;
+  properties: Partial<Record<PropertyType, string>>;
   pestsTitle: string;
   pestsHint: string;
   severityLabel: string;
@@ -17,7 +19,6 @@ export interface QuoteText extends PageMeta {
   from: string;
   notListed: string;
   packageLabel: string;
-  packages: Record<PackageId, string>;
   frequencyTitle: string;
   frequencies: Record<Frequency, string>;
   protectionTitle: string;
@@ -28,6 +29,7 @@ export interface QuoteText extends PageMeta {
   promoValid: string;
   promoInvalid: string;
   detailsTitle: string;
+  size?: string;
   place: string;
   availability: string;
   estimateTitle: string;
@@ -47,21 +49,23 @@ export interface QuoteText extends PageMeta {
   copied: string;
   copyFailed: string;
   messageIntro: string;
+  faqs?: Faq[];
 }
 
 export const QUOTE: Localized<QuoteText> = {
   fr: {
     title: 'Soumission exterminateur Montréal : estimation en ligne',
-    description: "Choisissez votre logement et le parasite pour voir une estimation, sans donner d'adresse. Le prix dépend du travail à faire et se fixe après l'inspection.",
+    description: "Choisissez la taille du logement et le parasite pour voir une estimation, sans donner d'adresse. Le prix se fixe après l'inspection, selon le travail à faire.",
     heading: 'Obtenez une estimation en ligne',
-    summary: "Choisissez votre logement et ce que vous avez vu. L'estimation s'affiche tout de suite, taxes incluses.",
-    propertyTitle: 'Votre logement ou commerce',
+    summary: "Choisissez la taille de votre logement et ce que vous avez vu. L'estimation s'affiche tout de suite, taxes incluses.",
+    otherCalculator: "C'est pour un commerce ou un immeuble? Utilisez le [calculateur commercial](commercialQuote).",
+    propertyTitle: 'Taille de votre logement ou de votre maison',
+    propertyHint: 'La taille change seulement le prix pour les punaises de lit.',
     properties: {
-      apartment: 'Appartement ou condo',
-      townhouse: 'Maison de ville',
-      'detached-small': 'Petite maison',
-      'detached-large': 'Grande maison',
-      commercial: 'Commerce',
+      'one-bedroom': '3½ ou moins (1 chambre)',
+      'two-bedrooms': '4½ (2 chambres)',
+      'three-bedrooms': '5½ (3 chambres)',
+      'four-bedrooms': '6½ ou plus (4 chambres ou plus)',
     },
     pestsTitle: "Ce que vous avez vu",
     pestsHint: "Vous pouvez choisir plus d'un parasite. Si vos choix forment un forfait, l'estimation reste la même, peu importe combien vous en voyez.",
@@ -82,11 +86,6 @@ export const QUOTE: Localized<QuoteText> = {
     from: 'environ',
     notListed: "Votre parasite n'est pas dans la liste? Appelez-nous :",
     packageLabel: 'Forfait :',
-    packages: {
-      'rodent-family': 'Souris et rats',
-      'crawling-defense': 'Fourmis, araignées et coquerelles',
-      'general-guard': 'Fourmis, araignées et souris',
-    },
     frequencyTitle: 'Fréquence',
     frequencies: { 'one-time': 'Une seule fois', seasonal: `Chaque saison (${formatPercent('fr', FREQUENCY_DISCOUNTS.seasonal)} de rabais)`, monthly: `Chaque mois (${formatPercent('fr', FREQUENCY_DISCOUNTS.monthly)} de rabais)` },
     protectionTitle: 'Plan de protection',
@@ -119,16 +118,17 @@ export const QUOTE: Localized<QuoteText> = {
   },
   en: {
     title: 'Pest control quote in Montreal: online estimate',
-    description: 'Pick your type of home and the pest to see an estimate without giving your address. The real price depends on the work needed and is set after an inspection.',
+    description: 'Pick the size of your home and the pest to see an estimate without giving your address. We set the real price after an inspection, based on the work needed.',
     heading: 'Get an online estimate',
-    summary: 'Pick your type of home and what you saw. The estimate shows up right away, taxes included.',
-    propertyTitle: 'Your home or business',
+    summary: 'Pick the size of your home and what you saw. The estimate shows up right away, taxes included.',
+    otherCalculator: 'Is it for a business or a building? Use the [business calculator](commercialQuote).',
+    propertyTitle: 'Size of your apartment or house',
+    propertyHint: 'The size only changes the price for bed bugs.',
     properties: {
-      apartment: 'Apartment or condo',
-      townhouse: 'Townhouse',
-      'detached-small': 'Small house',
-      'detached-large': 'Large house',
-      commercial: 'Business',
+      'one-bedroom': 'Studio or 1 bedroom (3½ or smaller)',
+      'two-bedrooms': '2 bedrooms (4½)',
+      'three-bedrooms': '3 bedrooms (5½)',
+      'four-bedrooms': '4 bedrooms or more (6½ or larger)',
     },
     pestsTitle: 'What you saw',
     pestsHint: 'You can pick more than one pest. If your picks make up a package, the estimate stays the same however many you see.',
@@ -149,11 +149,6 @@ export const QUOTE: Localized<QuoteText> = {
     from: 'about',
     notListed: 'Is your pest not listed? Call us:',
     packageLabel: 'Package:',
-    packages: {
-      'rodent-family': 'Mice and rats',
-      'crawling-defense': 'Ants, spiders and cockroaches',
-      'general-guard': 'Ants, spiders and mice',
-    },
     frequencyTitle: 'How often',
     frequencies: { 'one-time': 'One time', seasonal: `Every season (${formatPercent('en', FREQUENCY_DISCOUNTS.seasonal)} off)`, monthly: `Every month (${formatPercent('en', FREQUENCY_DISCOUNTS.monthly)} off)` },
     protectionTitle: 'Protection plan',
@@ -183,5 +178,100 @@ export const QUOTE: Localized<QuoteText> = {
     copied: 'Estimate copied.',
     copyFailed: 'Could not copy. Select the text and copy it yourself.',
     messageIntro: 'Hi, I would like a quote. Here is my online estimate:',
+  },
+};
+
+export const BUSINESS_QUOTE: Localized<QuoteText> = {
+  fr: {
+    ...QUOTE.fr,
+    title: 'Exterminateur commercial : calculateur de prix à Montréal',
+    description: "Restaurant, épicerie, entrepôt, hôtel ou immeuble : choisissez les parasites et la fréquence des visites pour voir une estimation, sans donner d'adresse.",
+    heading: 'Calculateur de prix pour commerces et immeubles',
+    summary: "Choisissez votre type de commerce, ce que vous avez vu et la fréquence des visites. L'estimation s'affiche tout de suite, taxes incluses.",
+    otherCalculator: "C'est pour votre logement? Utilisez le [calculateur résidentiel](quote).",
+    propertyTitle: 'Votre commerce ou immeuble',
+    propertyHint: "Le montant est pour un seul local, une seule chambre ou un seul logement.",
+    properties: {
+      restaurants: 'Restaurant ou bar',
+      groceries: 'Épicerie ou commerce alimentaire',
+      warehouses: 'Entrepôt',
+      hotels: 'Hôtel ou auberge',
+      'property-managers': 'Immeuble à logements',
+      offices: 'Bureau ou boutique',
+    },
+    tips: {
+      mice: 'Gardez la porte de livraison fermée entre deux livraisons et notez où vous trouvez des crottes.',
+      rats: "Notez l'endroit où vous l'avez vu, même dehors près des conteneurs à déchets.",
+      ants: QUOTE.fr.tips.ants,
+      cockroaches: QUOTE.fr.tips.cockroaches,
+      'bed-bugs': "À l'hôtel, ne louez plus la chambre. Partout, laissez les meubles et la literie sur place jusqu'à notre visite.",
+      'fruit-flies': 'Regardez dans les drains, sous les équipements et près des bouteilles vides.',
+    },
+    optionsTitle: 'Fréquence des visites et code promo',
+    size: 'Superficie, ou nombre de logements ou de chambres',
+    notice: "Les montants de cette page sont seulement des estimations pour un seul local, une seule chambre ou un seul logement. Pour un immeuble, un hôtel ou un grand entrepôt, on fixe le prix après l'inspection gratuite, selon le travail à faire : la superficie, l'accès, les parasites et le nombre de visites. Il peut être plus bas ou plus haut.",
+    disclaimer: "Ceci est une estimation pour un seul local, une seule chambre ou un seul logement. Le vrai prix dépend entièrement du travail à faire, et on le fixe après l'inspection. Montants en dollars canadiens, TPS et TVQ comprises.",
+    messageNote: "C'est seulement une estimation, pour un seul local, une seule chambre ou un seul logement. Le prix dépend du travail à faire et sera confirmé après l'inspection.",
+    messageIntro: "Bonjour, j'aimerais une soumission pour mon commerce ou mon immeuble. Voici mon estimation en ligne :",
+    faqs: [
+      {
+        question: 'Pourquoi le montant est-il pour un seul local?',
+        answer: "Un petit entrepôt et un grand centre de distribution ne demandent pas le même travail, et un immeuble de 6 logements ne se traite pas comme un immeuble de 80. Le calculateur vous donne un point de départ. On compte les logements, les chambres ou les quais pendant l'inspection gratuite, puis on fixe le prix.",
+      },
+      {
+        question: 'Comment voir le prix du service mensuel?',
+        answer: "Choisissez « Chaque mois » dans la fréquence des visites. Le total devient un montant par visite, avec le rabais du service mensuel. Notre page sur le [contrat mensuel](business/monthly-contract) explique ce qu'on vérifie à chaque passage.",
+      },
+      {
+        question: "Quoi envoyer avec l'estimation?",
+        answer: "La superficie ou le nombre de logements, vos heures d'ouverture et des photos de ce que vous avez vu. Si un inspecteur vous a remis un rapport, envoyez aussi la partie qui parle des parasites.",
+      },
+    ],
+  },
+  en: {
+    ...QUOTE.en,
+    title: 'Commercial pest control cost in Montreal: calculator',
+    description: 'Restaurant, grocery store, warehouse, hotel or apartment building: pick the pests and how often we visit to see an estimate, without giving your address.',
+    heading: 'Commercial pest control price calculator',
+    summary: 'Pick your type of business, what you saw and how often you want visits. The estimate shows up right away, taxes included.',
+    otherCalculator: 'Is it for your home? Use the [home calculator](quote).',
+    propertyTitle: 'Your business or building',
+    propertyHint: 'The amount is for one commercial space, one room or one apartment.',
+    properties: {
+      restaurants: 'Restaurant or bar',
+      groceries: 'Grocery store or food shop',
+      warehouses: 'Warehouse',
+      hotels: 'Hotel or inn',
+      'property-managers': 'Apartment building',
+      offices: 'Office or shop',
+    },
+    tips: {
+      mice: 'Keep the delivery door closed between deliveries and note where you find droppings.',
+      rats: 'Note where you saw it, even if it was outside near the garbage containers.',
+      ants: QUOTE.en.tips.ants,
+      cockroaches: QUOTE.en.tips.cockroaches,
+      'bed-bugs': 'In a hotel, stop renting the room. Everywhere, leave furniture and bedding where they are until we visit.',
+      'fruit-flies': 'Look in the drains, under the equipment and near empty bottles.',
+    },
+    optionsTitle: 'How often we visit, and promo code',
+    size: 'Square footage, or number of apartments or rooms',
+    notice: 'The amounts on this page are only estimates for one commercial space, one room or one apartment. For a building, a hotel or a large warehouse, we set the price after the free inspection, based on the work needed: the area, access, the pests and the number of visits. It can be lower or higher.',
+    disclaimer: 'This is an estimate for one commercial space, one room or one apartment. The real price depends entirely on the work needed, and we set it after the inspection. Amounts in Canadian dollars, GST and QST included.',
+    messageNote: 'This is only an estimate, for one commercial space, one room or one apartment. The price depends on the work needed and will be confirmed after the inspection.',
+    messageIntro: 'Hi, I would like a quote for my business or building. Here is my online estimate:',
+    faqs: [
+      {
+        question: 'Why is the amount for one space only?',
+        answer: 'A small warehouse and a large distribution centre do not need the same work, and a building with 6 apartments is not treated like one with 80. The calculator gives you a starting point. We count the apartments, rooms or loading docks during the free inspection, then set the price.',
+      },
+      {
+        question: 'How do I see the price of monthly service?',
+        answer: 'Pick "Every month" under how often we visit. The total becomes an amount per visit, with the monthly discount taken off. Our page on the [monthly contract](business/monthly-contract) says what we check each time.',
+      },
+      {
+        question: 'What should I send with the estimate?',
+        answer: 'The square footage or the number of apartments, your opening hours and photos of what you saw. If an inspector gave you a report, send the part about pests too.',
+      },
+    ],
   },
 };
