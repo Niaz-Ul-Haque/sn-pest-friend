@@ -1,4 +1,4 @@
-import { ADDRESS, EMAIL, EMAIL_LINK, GOOGLE_PROFILE, PHONE_LINK, PHONE_NUMBER } from '@/constants/contact';
+import { ADDRESS, EMAIL, EMAIL_LINK, GOOGLE_PROFILE, PHONE_LINK, PHONE_NUMBER, SOCIAL_PROFILES } from '@/constants/contact';
 import type { Language } from '@/content/types';
 import { UI } from '@/content/ui';
 
@@ -15,6 +15,10 @@ export default function ContactDetails({ language }: { language: Language }) {
       <div>
         <dt>{ui.hours}</dt>
         <dd>{ui.weekdays}<br />{ui.weekdayHours}<br />{ui.weekend}<br />{ui.weekendHours}<br />{ui.emergencyHours}</dd>
+      </div>
+      <div>
+        <dt>{ui.social}</dt>
+        {Object.values(SOCIAL_PROFILES).map(({ name, url }) => <dd key={name}><a href={url}>{name}</a></dd>)}
       </div>
     </dl>
   );

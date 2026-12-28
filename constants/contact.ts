@@ -21,6 +21,11 @@ export const OPENING_HOURS = {
   weekend: { opens: '08:00', closes: '19:00' },
 };
 
+export const SOCIAL_PROFILES = {
+  facebook: { name: 'Facebook', url: 'https://www.facebook.com/snpestcontrol' },
+  instagram: { name: 'Instagram', url: 'https://www.instagram.com/silvernestpestcontrol/' },
+};
+
 export const GOOGLE_PROFILE = {
   url: 'https://www.google.com/maps?cid=7704953807366703522',
   rating: 5,

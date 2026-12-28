@@ -1,4 +1,4 @@
-import { ADDRESS, BUSINESS_NAME, EMAIL, FOUNDING_YEAR, GOOGLE_PROFILE, OPENING_HOURS, PHONE_E164 } from '@/constants/contact';
+import { ADDRESS, BUSINESS_NAME, EMAIL, FOUNDING_YEAR, GOOGLE_PROFILE, OPENING_HOURS, PHONE_E164, SOCIAL_PROFILES } from '@/constants/contact';
 import { AREA_NAMES } from '@/content/names';
 import type { PageRef } from '@/content/slugs';
 import type { Dataset, Language, SiteLanguage } from '@/content/types';
@@ -37,7 +37,7 @@ export function businessSchema(language: SiteLanguage): SchemaNode {
     },
     geo: { '@type': 'GeoCoordinates', latitude: ADDRESS.latitude, longitude: ADDRESS.longitude },
     hasMap: GOOGLE_PROFILE.url,
-    sameAs: [GOOGLE_PROFILE.url],
+    sameAs: [GOOGLE_PROFILE.url, SOCIAL_PROFILES.facebook.url, SOCIAL_PROFILES.instagram.url],
     openingHoursSpecification: [
       { '@type': 'OpeningHoursSpecification', dayOfWeek: WEEKDAYS, ...OPENING_HOURS.weekdays },
       { '@type': 'OpeningHoursSpecification', dayOfWeek: WEEKEND, ...OPENING_HOURS.weekend },
