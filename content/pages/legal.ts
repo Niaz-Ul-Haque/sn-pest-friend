@@ -15,7 +15,7 @@ const CONTACT_FR = 'Écrivez à [snpest20@gmail.com](mailto:snpest20@gmail.com) 
 const CONTACT_EN = 'Write to [snpest20@gmail.com](mailto:snpest20@gmail.com) or call [514 582-4400](tel:+15145824400). Our address is 2311 rue Lise, Montréal, Quebec H8N 1M7.';
 
 export const PRIVACY: LegalPage = {
-  updated: '2026-12-25',
+  updated: '2027-01-02',
   text: {
     fr: {
       title: 'Politique de confidentialité | SN Pest Control',
@@ -53,7 +53,7 @@ export const PRIVACY: LegalPage = {
           heading: 'Renseignements recueillis par le site',
           blocks: [
             "Le site n'a pas de formulaire de contact, de compte client ni de paiement en ligne.",
-            "Le serveur de [Vercel](https://vercel.com/legal/privacy-notice), qui héberge le site, peut enregistrer votre adresse IP, la ville et le pays qui y correspondent, votre type de navigateur, votre système d'exploitation, les pages vues et le moment de la visite.",
+            "Le serveur de [Cloudflare](https://www.cloudflare.com/fr-fr/privacypolicy/), qui héberge le site, peut enregistrer votre adresse IP, la ville et le pays qui y correspondent, votre type de navigateur, votre système d'exploitation, les pages vues et le moment de la visite.",
             "Le calculateur de prix fonctionne dans votre navigateur. Il garde vos choix et ce que vous y écrivez jusqu'à ce que vous fermiez l'onglet. Ils ne nous sont pas envoyés, sauf si vous nous transmettez l'estimation par WhatsApp ou par courriel.",
             "Certains guides ont une liste à cocher. Votre navigateur garde les cases cochées sur votre appareil jusqu'à ce que vous les décochiez ou que vous effaciez les données du site. Elles ne nous sont pas envoyées.",
             "Le site ne dépose pas de témoins (cookies). Il n'a ni outil de statistiques ni publicité.",
@@ -93,7 +93,7 @@ export const PRIVACY: LegalPage = {
         {
           heading: "Renseignements à l'extérieur du Québec",
           blocks: [
-            "Google, WhatsApp et Vercel peuvent traiter ou garder vos courriels, vos messages et les données techniques de votre visite dans d'autres pays, comme les États-Unis. D'autres lois s'y appliquent.",
+            "Google, WhatsApp et Cloudflare peuvent traiter ou garder vos courriels, vos messages et les données techniques de votre visite dans d'autres pays, comme les États-Unis. D'autres lois s'y appliquent.",
             'Pour nous joindre sans courriel ni WhatsApp, appelez le [514 582-4400](tel:+15145824400).',
           ],
         },
@@ -199,7 +199,7 @@ export const PRIVACY: LegalPage = {
           heading: 'Information the site collects',
           blocks: [
             'The site has no contact form, customer account or online payment.',
-            'The server of [Vercel](https://vercel.com/legal/privacy-notice), which hosts the site, may record your IP address, the city and country it points to, your browser type, operating system, the pages you view and the time of your visit.',
+            'The server of [Cloudflare](https://www.cloudflare.com/privacypolicy/), which hosts the site, may record your IP address, the city and country it points to, your browser type, operating system, the pages you view and the time of your visit.',
             'The price calculator runs in your browser. It keeps your choices and what you type until you close the tab. They are not sent to us unless you send us the estimate by WhatsApp or email.',
             'Some guides have a tick list. Your browser keeps the ticked boxes on your device until you untick them or clear the site data. They are not sent to us.',
             'The site does not set cookies. It has no analytics tools and no advertising.',
@@ -239,7 +239,7 @@ export const PRIVACY: LegalPage = {
         {
           heading: 'Information outside Quebec',
           blocks: [
-            'Google, WhatsApp and Vercel may process or keep your emails, your messages and the technical data about your visit in other countries, such as the United States. Other laws apply there.',
+            'Google, WhatsApp and Cloudflare may process or keep your emails, your messages and the technical data about your visit in other countries, such as the United States. Other laws apply there.',
             'To reach us without email or WhatsApp, call [514 582-4400](tel:+15145824400).',
           ],
         },
