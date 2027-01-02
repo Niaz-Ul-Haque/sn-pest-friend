@@ -157,11 +157,10 @@ if (sitemap.size !== pages.size) problems.push(`sitemap has ${sitemap.size} page
 
 for (const [entry] of readFileSync('out/sitemap.xml', 'utf8').matchAll(/<url>.*?<\/url>/gs)) if (!entry.includes('<lastmod>')) problems.push(`sitemap entry without a date ${entry.slice(0, 120)}`);
 
-const hosting = readFileSync('vercel.json', 'utf8');
-const { redirects } = JSON.parse(hosting) as { redirects: { source: string; destination: string; permanent: boolean }[] };
-if (/noindex/i.test(hosting)) problems.push('vercel.json sends noindex');
-for (const { source, destination, permanent } of redirects) {
-  if (!permanent) problems.push(`redirect from ${source} is temporary`);
+if (/noindex/i.test(readFileSync('out/_headers', 'utf8'))) problems.push('_headers sends noindex');
+const redirects = readFileSync('out/_redirects', 'utf8').trim().split(/\r?\n/).map((line) => line.split(' ')).map(([source, destination, status]) => ({ source, destination, status })).filter(({ status }) => status !== '200');
+for (const { source, destination, status } of redirects) {
+  if (status !== '308') problems.push(`redirect from ${source} is temporary`);
   if (!pages.has(destination)) problems.push(`redirect to missing page ${destination}`);
   if (pages.has(source)) problems.push(`redirect hides page ${source}`);
 }
