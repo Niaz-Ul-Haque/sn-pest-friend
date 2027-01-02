@@ -2,7 +2,7 @@
 
 Site for SN Pest Control (SilverNest), an exterminator in LaSalle, Montreal. It is live at https://www.silvernestpestcontrol.com.
 
-French pages are at the root and English pages are under `/en/`. Spanish (`/es/`), Arabic (`/ar/`) and Simplified Chinese (`/zh/`) have eight pages each, and link to the English site for the rest. Next.js exports the whole site as static files, and Vercel publishes every push to `main`.
+French pages are at the root and English pages are under `/en/`. Spanish (`/es/`), Arabic (`/ar/`) and Simplified Chinese (`/zh/`) have eight pages each, and link to the English site for the rest. Next.js exports the whole site as static files. Every push to `main` is tested, built and published to Cloudflare by `.github/workflows/publish.yml`. Redirects are in `public/_redirects` and headers in `public/_headers`.
 
 ## Commands
 
