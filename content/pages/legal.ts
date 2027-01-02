@@ -80,7 +80,7 @@ export const PRIVACY: LegalPage = {
             "Dans l'entreprise, la loi réserve l'accès à vos renseignements aux personnes qui en ont besoin pour leur travail. À l'extérieur, certains renseignements passent par :",
             {
               list: [
-                "Vercel, l'hébergeur du site, pour les données techniques de votre visite;",
+                "Cloudflare, l'hébergeur du site, pour les données techniques de votre visite;",
                 'Google, pour les courriels envoyés à notre adresse Gmail;',
                 'WhatsApp, si vous choisissez de nous y écrire;',
                 'le fournisseur externe qui traite les paiements par carte;',
@@ -226,7 +226,7 @@ export const PRIVACY: LegalPage = {
             'Inside the business, the law limits access to your information to the people who need it for their work. Outside, some information goes through:',
             {
               list: [
-                'Vercel, which hosts the site, for the technical data about your visit;',
+                'Cloudflare, which hosts the site, for the technical data about your visit;',
                 'Google, for emails sent to our Gmail address;',
                 'WhatsApp, if you choose to write to us there;',
                 'the outside provider that processes card payments;',
